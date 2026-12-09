@@ -356,3 +356,35 @@ html[data-theme="Dark"] #skills, html[data-theme="Dark"] .egg {
 
 	color-scheme: dark;
 }
+
+/* Shrine terminal accents. The finale inherits the original palette above. */
+#skills {
+	--accent: #9acac9;
+	--accent-deep: #345c60;
+	--accent-ink: #172d33;
+	--accent-soft: #739b9c29;
+	--pink: #e3a5a8;
+	--pink-deep: #8c394d;
+	--pink-soft: #bf687b35;
+	--arc: #d2a76b;
+	--arc-2: #f0c997;
+	--arc-soft: #c8995d2e;
+	--arc-glow: #cc9f6561;
+	--grad-arc: linear-gradient(120deg, #94c9c7, #e7c48e 48%, #e3a5a8);
+	--selection: #a9d4ce55;
+}
+html[data-theme="Dark"] #skills {
+	--accent: #aed5d2;
+	--accent-deep: #a9d5d2;
+	--accent-ink: #13282c;
+	--accent-soft: #8fc1bf31;
+	--pink: #edaeb0;
+	--pink-deep: #f0a7ad;
+	--pink-soft: #dea2ac30;
+	--arc: #e8bb83;
+	--arc-2: #fbdaa9;
+	--arc-soft: #e8bb832e;
+	--arc-glow: #e8bb835c;
+	--grad-arc: linear-gradient(120deg, #a9d4ce, #efcd9b 48%, #edaeb0);
+	--selection: #b9e5db55;
+}

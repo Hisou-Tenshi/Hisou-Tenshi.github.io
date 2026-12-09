@@ -98,8 +98,7 @@
 	})();
 
 	/* ------------------------------------------------- idle image loading */
-	/* Load the complete moving strip only near its section, so CSS scrolling
-	   never reveals blanks and a Hero-only visit does not fetch every portrait. */
+	/* Load the portraits near the gallery so horizontal scrolling reveals loaded images. */
 	(function idleImages() {
 		var imgs = $$('img[data-src]');
 		if (!imgs.length) return;
@@ -131,21 +130,39 @@
 		if (!nav) return;
 		var burger = $('#burger');
 		var ticking = false;
+		/* Headroom: tuck the bar away while reading down, bring it back on any
+		   scroll toward the top. It always shows near the top, while its menu is
+		   open, and while it holds keyboard focus. */
+		var lastY = window.pageYOffset;
+		var travel = 0;
 		var onScroll = function () {
 			if (ticking) return;
 			ticking = true;
 			window.requestAnimationFrame(function () {
-				nav.classList.toggle('is-scrolled', window.pageYOffset > 10);
+				var y = Math.max(0, window.pageYOffset);
+				var delta = y - lastY;
+				lastY = y;
+				nav.classList.toggle('is-scrolled', y > 10);
+				if (y < 80 || nav.classList.contains('is-open') || nav.contains(doc.activeElement)) {
+					travel = 0;
+					nav.classList.remove('is-tucked');
+				} else if (delta !== 0) {
+					travel = (delta > 0) === (travel > 0) ? travel + delta : delta;
+					if (travel > 24) nav.classList.add('is-tucked');
+					else if (travel < -6) nav.classList.remove('is-tucked');
+				}
 				ticking = false;
 			});
 		};
 		window.addEventListener('scroll', onScroll, { passive: true });
+		nav.addEventListener('focusin', function () { nav.classList.remove('is-tucked'); });
 		onScroll();
 
 		if (burger) {
 			var links = $$('.nav__link', nav);
 			var setOpen = function (open) {
 				nav.classList.toggle('is-open', open);
+				if (open) nav.classList.remove('is-tucked');
 				burger.setAttribute('aria-expanded', open ? 'true' : 'false');
 			};
 			burger.addEventListener('click', function (e) {
@@ -436,7 +453,7 @@
 			if (labelSub) labelSub.textContent = t.artist || 'BGM';
 			if (curEl) curEl.textContent = '0:00';
 			if (durEl) durEl.textContent = '0:00';
-			if (fillEl) fillEl.style.width = '0%';
+			if (fillEl) fillEl.style.setProperty('--progress', 0);
 			markList();
 			fitMarquees();
 			if (autoplay) audio.play().catch(function () {});
@@ -458,12 +475,13 @@
 		}
 		function setOpen(open) {
 			box.classList.toggle('is-open', open);
+			if (panel) panel.inert = !open;
 			/* the open panel covers the fixed section rail on the right edge */
 			document.body.classList.toggle('has-player-open', open);
 			pill.setAttribute('aria-expanded', open ? 'true' : 'false');
 			if (open) {
 				if (!booted) boot();
-				/* the panel had zero width while closed — measure now */
+				/* Measure song labels after the panel becomes visible. */
 				requestAnimationFrame(fitMarquees);
 			}
 		}
@@ -495,7 +513,7 @@
 		});
 		audio.addEventListener('timeupdate', function () {
 			var pct = audio.duration ? (audio.currentTime / audio.duration) * 100 : 0;
-			fillEl && (fillEl.style.width = pct.toFixed(2) + '%');
+			fillEl && (fillEl.style.setProperty('--progress', pct / 100));
 			curEl && (curEl.textContent = fmt(audio.currentTime));
 			barEl && barEl.setAttribute('aria-valuenow', String(Math.round(pct)));
 		});
@@ -539,7 +557,7 @@
 			if (labelSub) labelSub.textContent = 'Dan Salvato · 终章';
 			if (curEl) curEl.textContent = '0:00';
 			if (durEl) durEl.textContent = '0:00';
-			if (fillEl) fillEl.style.width = '0%';
+			if (fillEl) fillEl.style.setProperty('--progress', 0);
 			fitMarquees();
 		}
 
@@ -640,7 +658,7 @@
 				var r = barEl.getBoundingClientRect();
 				var ratio = Math.min(1, Math.max(0, (clientX - r.left) / r.width));
 				if (audio.duration) audio.currentTime = ratio * audio.duration;
-				fillEl && (fillEl.style.width = (ratio * 100).toFixed(2) + '%');
+				fillEl && (fillEl.style.setProperty('--progress', ratio));
 			};
 			var dragging = false;
 			barEl.addEventListener('pointerdown', function (e) {
