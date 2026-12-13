@@ -46,6 +46,6 @@ Noto 许可文本来源：[Google Fonts 的 Noto Sans SC OFL 文件](https://git
 
 普通缺陷和改进可通过 [GitHub Issues](https://github.com/Hisou-Tenshi/Hisou-Tenshi.github.io/issues) 或 pull request 提交。代码贡献默认按所修改文件适用的许可提交；贡献者保留自己的版权，不需要因此转让著作权。请说明引入的第三方内容和许可，不要提交无权提供的素材、私人资料或访问凭证。
 
-隐私、安全漏洞、素材版权和署名请求请私下联系：<shameimaru.ayaaya@gmail.com>。版权请求可附页面及具体文件 URL、原作或权利依据、代表身份、回复方式及期望处理；不要在公开 issue 中附密码、解密后的私人内容或不必要的身份证明。详见[侵权反馈与处理](https://tenshi.qzz.io/terms-and-conditions/#feedback)及 [GitHub 的独立版权投诉程序](https://docs.github.com/en/site-policy/content-removal-policies/dmca-takedown-policy)。
+隐私、安全漏洞、素材版权和署名请求请私下联系：<admin@tenshi.qzz.io>。版权请求可附页面及具体文件 URL、原作或权利依据、代表身份、回复方式及期望处理；不要在公开 issue 中附密码、解密后的私人内容或不必要的身份证明。详见[侵权反馈与处理](https://tenshi.qzz.io/terms-and-conditions/#feedback)及 [GitHub 的独立版权投诉程序](https://docs.github.com/en/site-policy/content-removal-policies/dmca-takedown-policy)。
 
 公开页面另见 [服务条款](https://tenshi.qzz.io/terms-and-conditions/#open-source) 和 [隐私政策](https://tenshi.qzz.io/privacy-policy/)。
