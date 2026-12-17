@@ -1,0 +1,853 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<title>2026 阅览年鉴 - 全人類の緋想天</title>
+<meta name="description" content="回看 68 部作品的四季分布、九维评分和阅览笔记。">
+<link rel="canonical" href="https://tenshi.qzz.io/blogs/2026-yearbook/">
+<link rel="icon" href="/static/img/opt/favicon-32.png?v=6d841c43" sizes="32x32" type="image/png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2026 阅览年鉴">
+<meta property="og:url" content="https://tenshi.qzz.io/blogs/2026-yearbook/">
+<meta property="og:description" content="从 68 部作品里，重读这一年的喜欢和遗憾。">
+<style>:root{--paper:#faf8f2;--fg:#242a27;--muted:#666b65;--line:#d8d6cb;--r:#ae402b;--g:#306460;--ser:"Songti SC","Noto Serif CJK SC","STSong","Source Han Serif SC","SimSun",serif;--num:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:12px}
+body{margin:0;background:var(--paper);color:var(--fg);font:16px/1.85 "PingFang SC","Microsoft YaHei",Arial,sans-serif;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,figure,blockquote{margin:0}h1,h2,h3,.ser{font-family:var(--ser);line-height:1.3;font-weight:700}
+a,button{color:inherit;text-decoration:none;cursor:pointer}
+button,select,input{font:inherit;border:0;background:none;color:inherit;padding:0;text-align:inherit}
+button,a,select{-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--r);outline-offset:2px}
+button:hover,a:hover{color:var(--r)}
+.wrap{width:min(88%,1160px);margin-inline:auto}
+header,header nav,.byline,.cap,.key,.group,figcaption,.end,.toolbar{display:flex;align-items:center;justify-content:space-between}
+header{height:80px;border-bottom:1.5px solid var(--fg)}
+header nav{gap:32px;font-size:14px}
+.cover{display:grid;grid-template-columns:35fr 60fr;gap:5%;align-items:end;padding:61px 0 47px}
+h1{font-size:clamp(52px,5.55vw,80px);letter-spacing:.025em;line-height:1.21}
+h1 i{font:italic 1.31em/.9 var(--num);display:block;color:var(--r);letter-spacing:-.055em;margin:0 0 12px -.045em}
+.title p{max-width:23em;line-height:1.95;margin-top:22px;letter-spacing:.015em;color:#404743}
+figure svg{display:block;width:100%;overflow:visible}
+.spine{cursor:pointer;transition:transform .16s;outline:none}
+.spine:hover,.spine:focus-visible{transform:translateY(-10px)}
+.spine:focus-visible rect:first-child{stroke:var(--r);stroke-width:3px}
+figcaption{gap:6px;color:var(--muted);font-size:12px;margin-top:11px;line-height:1.6}
+#preview{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+figcaption span:last-child{flex:none}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid #a7a99e;padding:23px 0 21px}
+.metrics>div{padding-left:clamp(18px,3.7vw,70px);border-left:1px solid var(--line)}
+.metrics>div:first-child{border:0;padding-left:0}
+.metrics b{font:normal clamp(38px,3.5vw,54px)/1.1 var(--num);letter-spacing:-.035em}
+.metrics span{margin-left:13px;font-size:14px;white-space:nowrap}
+.metrics small{display:block;color:var(--muted);font-size:13px;margin-top:5px}
+.byline,.note,.th,.cap small,.method{color:var(--muted);font-size:13px}
+.byline{margin-top:10px;font-size:12px}
+section{padding:65px 0 61px}
+section+section,.themes{border-top:1px solid #babcb1}
+.kicker{font:600 13px/1.25 "PingFang SC","Microsoft YaHei",sans-serif;color:var(--r);letter-spacing:.16em;display:flex;align-items:center;gap:14px}
+.kicker i{font:italic 23px/1 var(--num);letter-spacing:0;border-right:1px solid var(--r);padding-right:15px}
+h2{margin:15px 0 35px;font-size:clamp(29px,3vw,43px);letter-spacing:.01em;text-wrap:balance}
+h3{font-size:21px}
+.split,.copy,.quotes{display:grid;grid-template-columns:1.28fr 1fr;gap:6%}
+.cap,.group{padding-bottom:13px;border-bottom:1px solid var(--fg)}
+.key{gap:16px;font-size:12px}
+.key span:before{content:"";width:9px;height:9px;margin-right:5px;background:var(--g);display:inline-block}
+.key span:nth-child(2):before{background:var(--r)}
+.key span:last-child:before{background:#b48749}
+.typerow,.searow,.grow,.dim,.topicrow{display:grid;align-items:center;gap:15px;width:100%;text-align:right;font:15px/1.4 Arial,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.typerow,.searow,.feature{border-bottom:1px solid var(--line)}
+.typerow{grid-template-columns:1fr .45fr .6fr .6fr;height:45px}
+.searow{grid-template-columns:78px 1fr 34px 36px 52px;height:56.25px}
+.searow.th span:nth-child(-n+2){text-align:left}.searow b,.typerow>:first-child,.grow>:first-child,.topicrow>:first-child,.dim>:first-child{text-align:left}
+.searow b,.grow b{font:700 19px var(--ser)}
+.searow small{font:normal 12px Arial,sans-serif;margin-left:8px;color:var(--muted)}
+.track{display:flex;gap:0;background:#eae8de;height:8px}
+.searow .track{height:27px;background:transparent}
+.track i{display:block;font:normal 13px/27px Arial,sans-serif;text-align:center;color:#fff;border-right:1px solid var(--paper)}
+.searow .track i[style*="b48749"]{color:#181b18;background:#d3ae71!important}
+.searow .track i{overflow:visible}
+.note{margin-top:14px;line-height:1.8}
+.copy,.quotes{grid-template-columns:1fr 1fr;margin-top:30px}
+p{line-height:1.95;overflow-wrap:anywhere;text-wrap:pretty}
+aside{border-left:2px solid var(--r);padding:0 0 0 19px;color:#535951;font-size:14px;margin-top:24px}
+.ratings{grid-template-columns:1.03fr 1fr}
+.grow{grid-template-columns:28px 65px 1fr 34px 53px;height:38px}
+.grow .track{height:15px;background:none}
+.grow small{font-size:13px;color:var(--muted);text-align:left}
+.grow b{font:normal 20px var(--num)}
+.th{font-size:12px;height:38px;color:var(--muted);border:0}
+.ratings .note+p{margin-top:22px}
+.feature{display:grid;grid-template-columns:90px 1fr;width:100%;gap:15px;align-items:start;padding:17px 0}
+.feature:last-child{border:0}
+.fscore{font:normal 33px/1.13 var(--num);color:var(--r);letter-spacing:-1px}
+.fscore small{display:block;color:var(--muted);font:12px/1.6 Arial,sans-serif;letter-spacing:.04em;margin-top:4px}
+.feature:last-child .fscore{color:var(--fg)}
+.feature b{display:block;font:700 19px/1.45 var(--ser);margin-bottom:4px}
+.feature em{font:14px Arial;color:var(--muted)}
+.feature span span{display:block;line-height:1.65;font-size:14px;color:#525951}
+.dims{display:grid;grid-template-columns:repeat(3,1fr);gap:5%}
+.group{margin-bottom:10px}.group b{font:normal 24px/1.2 var(--num);color:var(--g)}
+.group small{color:var(--muted);font-size:13px}
+.dim{height:39px;grid-template-columns:68px 1fr 42px}
+.tint{background:#e7ede6}
+.quotes{margin:0 0 28px}
+blockquote{padding-left:22px;border-left:2px solid var(--g);display:flex;flex-direction:column;justify-content:space-between}
+blockquote p{font:600 clamp(21px,1.9vw,29px)/1.7 var(--ser);color:#284e47}
+blockquote button{font-size:14px;margin-top:14px;color:#3a615b}
+.read{max-width:62em}
+.themes{border-top:0}
+.themes .split{grid-template-columns: .8fr 1.2fr}
+.topicrow{height:42px;grid-template-columns:90px 1fr 28px}
+.topicrow i{background:var(--g)}
+.themes .cap{margin-bottom:8px}
+.essays h3{font-size:26px;margin-bottom:17px}
+.essays p+p{margin-top:14px}
+.essays button{font-weight:600;color:var(--g);display:inline}
+.essays button:hover,blockquote button:hover{text-decoration:underline;text-underline-offset:4px}
+.method{padding:32px 0 22px;border-top:2px solid var(--fg)}
+.method h3{color:var(--fg);font-size:18px;margin-bottom:12px}
+.method p{max-width:80em;margin-bottom:10px}
+.end{margin-top:26px;color:var(--fg);font-size:12px;letter-spacing:.06em}
+dialog{position:fixed;background:var(--paper);border:0;color:var(--fg);width:min(94%,635px);max-height:90dvh;padding:0;overscroll-behavior:contain}
+dialog::backdrop{background:rgb(21 29 26 / .55)}
+body:has(dialog[open]){overflow:hidden}
+.toolbar{padding:13px 30px;background:var(--paper);border-bottom:1px solid var(--line);font-size:14px;position:sticky;top:0;z-index:1}
+.toolbar span,.toolbar button{color:var(--r);font-weight:600}
+#inside{padding:25px 30px 30px}
+#inside h2{font-size:26px;margin:0 0 10px;overflow-wrap:anywhere}
+#inside p{font-size:15px}
+#inside .meta{font-size:13px;color:var(--muted);margin:7px 0;line-height:1.75}
+.detailscores{border-block:1px solid var(--line);padding:15px 0;display:flex;gap:18px;align-items:baseline;margin:17px 0 13px;flex-wrap:wrap}
+.detailscores b{color:var(--r);font:31px var(--num)}
+.detailscores span{font-size:13px}
+.dgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:16px 0 22px}
+.dg{display:flex;justify-content:space-between;gap:2px;font-size:14px}
+.dg:first-child{border-bottom:1px solid var(--line);color:var(--g);font-weight:bold;padding-bottom:4px;margin-bottom:4px}
+#inside h3{font-size:18px;margin:17px 0 7px}
+details{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}summary{cursor:pointer;color:var(--g);font-size:14px}details p{margin-top:15px;white-space:pre-wrap}
+@media(max-width:1050px){
+ .wrap{width:91%}.cover{padding:45px 0 35px;gap:4%;align-items:center;grid-template-columns:36fr 60fr}
+ .metrics>div{padding-left:20px}.metrics span{margin-left:8px;font-size:13px}
+ .title p{font-size:15px;line-height:1.8}.split,.copy{gap:4%}.searow,.grow,.dim{gap:8px}
+
+}
+@media(max-width:800px){
+ header{height:63px}header nav{gap:17px;font-size:13px}
+ .wrap{width:89%}.cover{display:block;padding:36px 0 27px}
+ h1{font-size:clamp(34px,8.6vw,58px)}h1 i{display:inline-block;margin:0 .33em 0 0;font-size:1.12em}
+ .title p{margin:14px 0 25px;max-width:none}
+ .metrics{grid-template-columns:1fr 1fr;row-gap:23px;padding:18px 0}
+ .metrics>div:nth-child(odd){border:0;padding-left:0}
+ .metrics b{font-size:36px}.metrics small{font-size:12px;margin-top:2px}
+ .split,.copy,.quotes,.dims,.themes .split{grid-template-columns:1fr;gap:30px}
+ .copy{gap:16px;margin-top:23px}.quotes{gap:24px}
+ .byline{font-size:11px;gap:6px;flex-wrap:wrap}
+ section{padding:43px 0}h2{margin:12px 0 25px}h3{font-size:19px}
+ .essays h3{font-size:23px}
+
+}
+@media(max-width:560px){
+ body{font-size:15px}.wrap{width:90%}
+ header{flex-wrap:wrap;height:auto;padding-top:20px}
+ header nav{width:100%;justify-content:space-between;padding:14px 0 9px}
+ .cover{padding-top:30px}.metrics span{font-size:12px}.metrics>div{padding-left:12px}
+ .metrics b{font-size:30px}.metrics small{font-size:11px}
+ .byline span:last-child{font-size:10px}figcaption{font-size:11px}
+ h2{font-size:26px;line-height:1.45;text-wrap:pretty}
+ .key{gap:9px}.key span:before{width:7px;height:7px;margin-right:4px}
+ .searow{grid-template-columns:42px 1fr 25px 29px 42px;gap:6px;font-size:13px}
+ .searow b small{font-size:10px;margin:1px 0 0;display:block;white-space:nowrap}.track i{font-size:11px}
+ .searow .track i{border-right:0}.grow{grid-template-columns:22px 56px 1fr 32px 46px;gap:6px}
+ .grow small,.th{font-size:12px}
+ .feature{grid-template-columns:73px 1fr;gap:11px}.fscore{font-size:29px}
+
+ .toolbar{padding:11px 17px}#inside{padding:21px 17px}.dgrid{gap:10px}.dg{font-size:12px}
+ .detailscores{gap:10px}.detailscores b{font-size:25px}.detailscores span{font-size:12px}
+ .end{letter-spacing:0;font-size:11px}.note,.method{font-size:12px}
+}
+@media(max-width:370px){.wrap{width:92%}.dg{font-size:11px}.dgrid{gap:6px}.metrics span{display:block;margin:0}.byline{font-size:10px}.metrics small{font-size:11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.spine{transition:none}}
+@media print{
+ html{scroll-behavior:auto}body{font-size:10pt;background:white}header nav,dialog,figcaption span:last-child,.end a{display:none}
+ .wrap{width:100%}.cover{display:grid;padding:30px 0}.metrics{grid-template-columns:repeat(4,1fr)}
+ .split,.copy,.quotes{grid-template-columns:1fr 1fr;gap:4%}.dims{grid-template-columns:repeat(3,1fr)}
+ section{padding:26px 0}h2{font-size:24px;margin-bottom:18px}
+
+.searow,.grow,.dim{gap:5px}
+ *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
+.extension{margin-top:36px;padding-top:33px;border-top:1px solid var(--line)}
+.extension .essays h3{font-size:23px}
+.vintage{border-collapse:collapse;width:100%;text-align:right;font-size:15px}
+.vintage th,.vintage td{padding:10px 0;border-bottom:1px solid var(--line);font-weight:400}
+.vintage thead th{font-size:13px;color:var(--muted)}
+.vintage th:first-child{text-align:left}
+.vintage td:last-child{font-weight:600;color:var(--g)}
+.length,.mirror{display:grid;align-items:center;text-align:right;gap:10px;font-size:14px;line-height:1.4;min-height:34px;grid-template-columns:72px 50px 1fr 68px}
+
+.length{grid-template-columns:90px 1fr 44px 53px;min-height:39px}
+.length i{background:var(--g)}
+.twinsets{margin-top:0}.twins{margin-bottom:17px}
+.duo,.mirror{display:grid;align-items:center;grid-template-columns:1fr 80px 1fr}
+.duo{border-block:1px solid var(--fg);padding:12px 0;margin-bottom:12px}
+.duo button{color:var(--g);font:600 18px/1.55 var(--ser)}
+.duo button:last-child{text-align:right;color:var(--r)}.duo button:hover,aside button:hover{text-decoration:underline;text-underline-offset:4px}
+.duo strong{font:normal 30px var(--num);text-align:center}
+.mirror{grid-template-columns:30px 1fr 76px 1fr 30px;text-align:center;gap:6px}
+.mirror b:first-child{text-align:left}.mirror b:last-child{text-align:right}
+.mirror span:nth-child(2),.mirror span:nth-child(4){background:#ebe8de;height:8px;display:flex}
+.mirror span:nth-child(2){justify-content:flex-end}
+.mirror i{background:var(--g)}.mirror span:nth-child(4) i{background:var(--r)}
+aside button{color:var(--g);font-weight:600;display:inline}
+
+@media(max-width:960px){
+
+ .vintage{font-size:13px}
+ .duo button{font-size:16px}
+ header nav{gap:16px}
+}
+@media(max-width:560px){
+ .length,.mirror{font-size:13px}
+
+ .length{grid-template-columns:80px 1fr 38px 46px;gap:6px}
+ .vintage td,.vintage th,.vintage thead th{font-size:12px}
+ .duo{grid-template-columns:1fr 64px 1fr}
+ .duo strong{font-size:24px}
+ .duo button{font-size:14px}
+ .mirror{grid-template-columns:25px 1fr 62px 1fr 25px}
+ header nav{gap:6px;font-size:12px}
+}
+@media print{.extension,.twins,.quotes,.split,.copy,.dims{break-inside:avoid}section{break-inside:auto}}
+@font-face{font-family:ShrineHand;src:url("/static/fonts/shrine-hand.woff2?v=0b568301") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+.mast,.homepage,.blogmark{display:inline-flex;align-items:center;flex:none}
+.homepage{gap:8px;white-space:nowrap;font:400 21px/1.3 ShrineHand,"Songti SC",serif;letter-spacing:0}
+.gate{width:24px;height:24px;background:#a43a4d;mask:url("/static/svg/shrine/torii.svg?v=d4e0b46a") center/contain no-repeat;-webkit-mask:url("/static/svg/shrine/torii.svg?v=d4e0b46a") center/contain no-repeat}
+.rule{height:24px;border-left:1px solid #9d9a8c;margin:0 17px 0 19px}
+.blogmark{color:var(--r);height:45px}
+.blogmark:hover{color:var(--g)}
+.blogmark svg{display:block;overflow:visible}
+.explain h3{font-size:26px;margin-bottom:16px}
+.explain p+p{margin-top:14px}
+.mathline{background:#eaece3;line-height:2.1;padding:12px 15px;margin-top:13px}
+.mathline sup{font-size:13px}
+.sample{padding:14px 0;border-bottom:1px solid var(--line)}
+.sample button,.picked #bgtitle{font:600 19px/1.5 var(--ser)}
+.sample p{color:var(--muted);font-size:14px}
+.sample div{font:24px/1.6 var(--num);display:flex;align-items:center;gap:12px}
+.sample i{font:14px Arial;color:var(--muted)}
+.sample strong{color:var(--r);font-weight:normal}
+.extremes .cap+p{margin:18px 0 22px;max-width:52em}
+.profile{width:100%;border-collapse:collapse;table-layout:fixed;text-align:center;font-size:14px}
+.profile th,.profile td{font-weight:400;line-height:1.4;padding:9px 0;border-bottom:1px solid var(--line)}
+.profile thead th{font-size:12px;line-height:1.5;color:var(--muted)}
+.profile th:first-child{text-align:left;width:clamp(155px,21vw,270px);padding-right:8px}
+.profile td:last-child{font-weight:600;color:var(--g)}
+.profile td:not(:last-child){border-inline:2px solid var(--paper)}
+.profile td.high{background:#32675f;color:white}
+.profile td.low{background:#b44930;color:white}
+.profile td.warm{background:#f2d7c8}
+.profile td.cool{background:#d5e4dc}
+.profile .active{font-weight:600}
+.profile button{line-height:1.6}
+.ck{font-size:12px;color:var(--muted)}
+.ck span{margin-left:12px;white-space:nowrap}
+.ck span:before{display:inline-block;content:"";width:9px;height:9px;margin-right:5px;background:#32675f}
+.ck span:last-child:before{background:#b44930}
+.extremes .copy{row-gap:21px}
+.bgintro{max-width:56em;margin-bottom:28px}
+.compare-top,.chart-key,.picked,.bgpaging,.pairnums{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.compare-top{border-bottom:1px solid var(--fg);padding:0 0 14px}
+.compare-top button{font-size:15px;margin-right:22px;border-bottom:2px solid transparent;line-height:2.2;color:var(--muted)}
+.compare-top button[aria-pressed=true]{color:var(--fg);border-color:var(--r);font-weight:600}
+#bgmean{font-size:14px}
+.chart-key{font-size:12px;color:var(--muted);margin:18px 0}
+.barchart{position:relative;padding-left:32px;margin-bottom:7px}
+.scale{position:absolute;inset:0;pointer-events:none}
+.scale span{position:absolute;width:100%;font:12px/1 Arial;color:var(--muted);transform:translateY(-50%)}
+.scale span:after{content:"";left:32px;right:0;top:50%;position:absolute;border-top:1px dashed var(--line)}
+.scale span:nth-child(1){top:5%}
+.scale span:nth-child(2){top:25%}
+.scale span:nth-child(2):after{border-top:1px solid #85887f}
+.scale span:nth-child(3){top:55%}
+.scale span:nth-child(4){top:85%}
+#bars{display:flex;height:255px;position:relative}
+#bars button{height:100%;position:relative;flex:1;min-width:0;touch-action:manipulation}
+#bars i{display:block;position:absolute;inset-inline:12%;min-height:2px;background:var(--g);opacity:.78}
+#bars .negative i{background:var(--r)}
+#bars button.chosen,#bars button:hover{background:#362c1e0d}
+#bars button.chosen i,#bars button:hover i{opacity:1}
+#bars button.chosen:after{content:"";position:absolute;left:50%;bottom:0;transform:translateX(-50%);border:5px solid transparent;border-bottom:7px solid var(--fg)}
+.picked{border-block:1px solid #aaa99d;padding:16px 0;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:36px}
+.picked>div:first-child{display:flex;align-items:center;gap:24px}
+.bgpaging{gap:4px;flex:none;color:var(--muted);font-size:12px}
+.bgpaging button{font:20px/36px Arial;text-align:center;width:34px;color:var(--fg)}
+.bgpaging button:hover{color:var(--r)}
+.pairnums{gap:22px;text-align:right}
+.pairnums b{display:block;font:normal 26px/1.3 var(--num)}
+.pairnums small{color:var(--muted);font-size:12px;white-space:nowrap}
+#bgsource,.source-note{font-size:13px;line-height:1.6;color:var(--g);text-decoration:underline;text-underline-offset:4px}
+#bgsource{min-width:112px;text-align:right}
+#bgsource small{display:block}
+@media(max-width:970px){
+ header nav{gap:14px;font-size:13px}
+ .picked{gap:15px}.picked>div:first-child{gap:10px;align-items:start;flex-direction:column}
+ .sample div{font-size:21px;gap:8px}
+ .profile{font-size:13px}
+}
+@media(max-width:800px){
+ header{height:auto;padding-top:13px;flex-wrap:wrap}
+ header nav{width:100%;padding:10px 0 13px;gap:10px}
+ .homepage{font-size:19px}.gate{width:22px;height:22px}
+ .compare-top{flex-wrap:wrap;gap:8px}
+ .profile th:first-child{width:120px}
+ .profile th,.profile td{font-size:12px}
+ .profile thead th{font-size:11px}
+ .picked{grid-template-columns:1fr auto}
+ .picked>div:first-child{flex-direction:row;align-items:center;grid-column:1/-1}
+ .pairnums{justify-content:start;text-align:left}
+ .pairnums b{font-size:23px}
+ .extremes .cap{flex-wrap:wrap;gap:8px}
+ .ck span{margin:0 12px 0 0}
+}
+@media(max-width:560px){
+ .mast .rule{margin:0 12px}
+ .blogmark svg{width:72px}
+ header nav{gap:4px;font-size:12px}
+ #bars{height:200px}
+ #bars i{inset-inline:9%}
+ .chart-key{display:block}
+ .chart-key span{display:block}
+ .picked{gap:7px}
+ .bgpaging{gap:0}
+ .bgpaging button{width:27px}
+ .picked #bgtitle{font-size:16px}
+ .pairnums{gap:12px}.pairnums small{font-size:11px}
+ #bgsource{font-size:12px;min-width:0}
+ .pairnums b{font-size:21px}
+ .profile th:first-child{width:28%}
+ .profile th,.profile td,.profile thead th{font-size:11px}
+ .profile td:not(:last-child){border-inline-width:1px}
+ .profile td{font-size:10px}
+ .profile th button{font-size:11px}
+ .extremes .cap small{display:none}
+ .mathline{font-size:13px;padding:8px}.mathline sup{font-size:11px}
+ .explain h3{font-size:23px}
+ .sample div{font-size:22px;gap:10px}
+ .compare-top button{font-size:14px;margin-right:14px}
+ #bgmean{font-size:13px}
+}
+@media print{.profile,.versus,.formula-break{break-inside:avoid}.bgpaging{display:none}}
+.crossing{margin:30px 0 0;padding-top:26px;border-top:1px solid var(--line)}
+.crossing h3{margin-bottom:14px}
+.crossing p{max-width:60em}
+.crossing p+p{margin-top:12px}
+.crossing button{display:inline;color:var(--g);font-weight:600}
+.crossing button:hover{text-decoration:underline}
+.length.th{font-size:12px}.length span:first-child{text-align:left}
+@media(max-width:560px){.profile th button{font-size:10.5px}.profile td{font-size:11px}.profile thead th{font-size:10px}}
+
+.scene-foot{display:flex;align-items:center;justify-content:space-between;gap:35px;padding:55px 0 65px;border-top:1px solid var(--line);color:#4e626a;font:11px/2 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;letter-spacing:.1em}
+.scene-foot .global-brand{font:400 20px/1.4 ShrineHand,"Songti SC",serif;white-space:nowrap;letter-spacing:.13em}
+.scene-foot p{margin-top:6px;letter-spacing:.08em}
+.scene-foot p a{text-decoration:underline;text-underline-offset:.15em}
+.scene-foot nav{display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:flex-end;font-size:inherit;width:auto;padding:0}
+.scene-foot nav a{display:inline-flex;align-items:center;min-height:36px}
+@media(max-width:1100px){
+ .scene-foot{flex-wrap:wrap}
+ .scene-foot nav{justify-content:flex-start}
+ .scene-foot .global-brand{font-size:18px}
+}
+@media(max-width:700px){
+ .scene-foot{display:block;padding:35px 0 50px;font-size:10px}
+ .scene-foot nav{margin-top:20px;gap:5px 20px}
+}
+@media print{.scene-foot{display:none}}
+</style></head>
+<body id="top">
+<header class="wrap">
+ <div class="mast">
+  <a class="homepage" href="/" aria-label="全人類の緋想天 — 首页"><span class="gate" aria-hidden="true"></span>全人類の緋想天</a>
+  <span class="rule" aria-hidden="true"></span>
+  <a class="blogmark" href="/blogs/" aria-label="Blog — 返回博客首页">
+   <svg viewBox="0 0 100 47" width="83" height="40" fill="none" aria-hidden="true">
+    <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+     <path stroke-width="2.4" d="M5 19C-1 8 37 -1 38 9C39 16 20 20 18 19C18 17 41 15 36 25C31 36 2 36 5 29C6 27 10 27 14 28"/>
+     <path stroke-width="4.6" d="M24 9Q18 18 13 31"/>
+     <path stroke-width="2.5" d="M33 30C43 27 56 -1 49 5C43 9 33 42 48 28L53 22C49 27 48 33 54 32C61 31 66 18 60 18C54 18 60 28 69 21C73 17 78 17 78 22C72 11 60 41 73 30L80 20C78 30 74 47 62 43C54 39 79 33 88 26"/>
+     <path stroke-width="3.6" d="M42 21Q40 25 40 29M54 22Q51 26 52 29M70 22Q67 26 68 29M79 23L75 34"/>
+    </g>
+    <path d="m92 13 3 3-3 3-3-3z" fill="#ad3c29"/>
+   </svg>
+  </a>
+ </div>
+ <nav aria-label="年鉴章节"><a href="#seasons">四季</a><a href="#scores">评分</a><a href="#dimensions">九维</a><a href="#notes">笔记</a><a href="#twins">同分对照</a><a href="#bangumi">Bangumi</a></nav>
+</header>
+<main>
+<div class="wrap">
+ <div class="cover">
+ <div class="title"><h1><i>2026</i>阅览年鉴</h1>
+ <p>九项打分里，技术完成均分最高，情感共鸣最低。两次共鸣满分，一次给了多年前的入坑作，一次给了“每集泪目”。</p></div>
+ <figure id="shelf"><svg viewBox="0 -10 907.6 337" role="group" aria-label="书架按最终分从左至右递减排列"><g transform="translate(1,318)"><g data-id="15" role="button" tabindex="0" aria-label="暗杀教室 104.3 分" class="spine"><g transform="translate(0,-308)"><rect y="0" width="22" height="308" rx="1.1" fill="#b23f29" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V307"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M21 1V308"/><rect x="1" y="6" width="20" height="0.8" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="8" width="20" height="0.55" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="294" width="20" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="291" width="20" height="0.7" fill="#fcf0d2" opacity="0.74"/><text class="ser" x="11.0" y="31.0" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">暗</text><text class="ser" x="11.0" y="46.8" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">杀</text><text class="ser" x="11.0" y="62.6" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">教</text><text class="ser" x="11.0" y="78.4" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">室</text><text x="11.0" y="284" fill="#fcf0d2" text-anchor="middle" font-size="8.6" font-family="Georgia">φ</text></g></g></g>
+<g transform="translate(23.9,318)"><g data-id="16" role="button" tabindex="0" aria-label="描绘直至生命尽头 93.8 分" class="spine"><g transform="translate(0,-247)"><rect y="0" width="15" height="247" rx="1.1" fill="#944332" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V246"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M14 1V247"/><rect x="2" y="14" width="11" height="69" fill="#fcf0d2" opacity="0.65"/><rect x="1" y="236" width="13" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="233" width="13" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="230" width="13" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="227" width="13" height="1" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(39.8,318)"><g data-id="17" role="button" tabindex="0" aria-label="超时空辉夜姬！ 90.3 分" class="spine"><g transform="translate(0,-273)"><rect y="0" width="22" height="273" rx="1.1" fill="#203e3c" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V272"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M21 1V273"/><rect x="1" y="6" width="20" height="0.8" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="8" width="20" height="0.55" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="259" width="20" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="256" width="20" height="0.7" fill="#fcf0d2" opacity="0.74"/><text class="ser" x="11.0" y="31.0" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">超</text><text class="ser" x="11.0" y="46.8" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">时</text><text class="ser" x="11.0" y="62.6" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">空</text><text class="ser" x="11.0" y="78.4" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">辉</text><text class="ser" x="11.0" y="94.2" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">夜</text><text class="ser" x="11.0" y="110.0" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">姬</text><text class="ser" x="11.0" y="125.80000000000001" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">！</text><text x="11.0" y="249" fill="#fcf0d2" text-anchor="middle" font-size="8.6" font-family="Georgia">S</text></g></g></g>
+<g transform="translate(62.699999999999996,318)"><g data-id="18" role="button" tabindex="0" aria-label="来自风平浪静的明天 88.1 分" class="spine"><g transform="translate(0,-263)"><rect y="0" width="7" height="263" rx="1.1" fill="#e1d6bb" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V262"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M6 1V263"/><rect width="3" height="251" y="6" x="2" stroke="#34362d" stroke-width=".7" opacity=".6" fill="none"/></g></g></g>
+<g transform="translate(70.6,318)"><g data-id="19" role="button" tabindex="0" aria-label="药屋少女的呢喃 86.6 分" class="spine"><g transform="translate(0,-246)"><rect y="0" width="8" height="246" rx="1.1" fill="#944332" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V245"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M7 1V246"/><rect x="2" y="14" width="4" height="69" fill="#fcf0d2" opacity="0.65"/><rect x="1" y="235" width="6" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="232" width="6" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="229" width="6" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="226" width="6" height="1" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(79.5,318)"><g data-id="20" role="button" tabindex="0" aria-label="孤独摇滚！ 86 分" class="spine"><g transform="translate(0,-291)"><rect y="0" width="23" height="291" rx="1.1" fill="#e6d3b8" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V290"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M22 1V291"/><rect x="1" y="6" width="21" height="0.8" fill="#34362d" opacity="0.74"/><rect x="1" y="8" width="21" height="0.55" fill="#34362d" opacity="0.74"/><rect x="1" y="277" width="21" height="1" fill="#34362d" opacity="0.74"/><rect x="1" y="274" width="21" height="0.7" fill="#34362d" opacity="0.74"/><text class="ser" x="11.5" y="31.0" text-anchor="middle" font-size="13" font-weight="600" fill="#34362d">孤</text><text class="ser" x="11.5" y="46.8" text-anchor="middle" font-size="13" font-weight="600" fill="#34362d">独</text><text class="ser" x="11.5" y="62.6" text-anchor="middle" font-size="13" font-weight="600" fill="#34362d">摇</text><text class="ser" x="11.5" y="78.4" text-anchor="middle" font-size="13" font-weight="600" fill="#34362d">滚</text><text class="ser" x="11.5" y="94.2" text-anchor="middle" font-size="13" font-weight="600" fill="#34362d">！</text><text x="11.5" y="267" fill="#34362d" text-anchor="middle" font-size="8.6" font-family="Georgia">A+</text></g></g></g>
+<g transform="translate(103.4,318)"><g data-id="21" role="button" tabindex="0" aria-label="高校舰队 80.1 分" class="spine"><g transform="translate(0,-249)"><rect y="0" width="13" height="249" rx="1.1" fill="#ddcfb2" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V248"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M12 1V249"/><path d="M6.5 13V224" stroke="#34362d" stroke-width="1" opacity=".6"/><rect x="1" y="240" width="11" height="2" fill="#34362d" opacity="0.74"/></g></g></g>
+<g transform="translate(117.30000000000001,318)"><g data-id="22" role="button" tabindex="0" aria-label="脑洞学生会 79.9 分" class="spine"><g transform="translate(0,-245)"><rect y="0" width="9" height="245" rx="1.1" fill="#c7b08e" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V244"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M8 1V245"/><rect x="1" y="5" width="7" height="3" fill="#34362d" opacity="0.74"/><rect x="1" y="11" width="7" height="1" fill="#34362d" opacity="0.74"/><rect x="1" y="230" width="7" height="1" fill="#34362d" opacity="0.74"/><rect x="1" y="236" width="7" height="3" fill="#34362d" opacity="0.74"/></g></g></g>
+<g transform="translate(127.20000000000002,318)"><g data-id="23" role="button" tabindex="0" aria-label="女神“异世界转生想成为什么”我“勇者的肋骨” 79 分" class="spine"><g transform="translate(0,-226)"><rect y="0" width="9" height="226" rx="1.1" fill="#b9bbaa" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V225"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M8 1V226"/><rect width="5" height="214" y="6" x="2" stroke="#34362d" stroke-width=".7" opacity=".6" fill="none"/></g></g></g>
+<g transform="translate(137.10000000000002,318)"><g data-id="24" role="button" tabindex="0" aria-label="异国日记 78.4 分" class="spine"><g transform="translate(0,-231)"><rect y="0" width="23" height="231" rx="1.1" fill="#b74c32" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V230"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M22 1V231"/><rect x="1" y="6" width="21" height="0.8" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="8" width="21" height="0.55" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="217" width="21" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="214" width="21" height="0.7" fill="#fcf0d2" opacity="0.74"/><text class="ser" x="11.5" y="31.0" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">异</text><text class="ser" x="11.5" y="46.8" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">国</text><text class="ser" x="11.5" y="62.6" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">日</text><text class="ser" x="11.5" y="78.4" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">记</text><text x="11.5" y="207" fill="#fcf0d2" text-anchor="middle" font-size="8.6" font-family="Georgia">A-</text></g></g></g>
+<g transform="translate(161.00000000000003,318)"><g data-id="25" role="button" tabindex="0" aria-label="正相反的你与我 75.4 分" class="spine"><g transform="translate(0,-236)"><rect y="0" width="12" height="236" rx="1.1" fill="#b9bbaa" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V235"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M11 1V236"/><rect width="8" height="224" y="6" x="2" stroke="#34362d" stroke-width=".7" opacity=".6" fill="none"/></g></g></g>
+<g transform="translate(173.90000000000003,318)"><g data-id="26" role="button" tabindex="0" aria-label="擅长逃跑的殿下 74.5 分" class="spine"><g transform="translate(0,-262)"><rect y="0" width="7" height="262" rx="1.1" fill="#7e9687" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V261"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M6 1V262"/><path d="M3.5 13V237" stroke="#fcf0d2" stroke-width="1" opacity=".6"/><rect x="1" y="253" width="5" height="2" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(181.80000000000004,318)"><g data-id="27" role="button" tabindex="0" aria-label="恶女不才，请多关照 ～雏宫蝶鼠换身传～ 72.5 分" class="spine"><g transform="translate(0,-235)"><rect y="0" width="9" height="235" rx="1.1" fill="#944332" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V234"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M8 1V235"/><path d="M4.5 13V210" stroke="#fcf0d2" stroke-width="1" opacity=".6"/><rect x="1" y="226" width="7" height="2" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(191.70000000000005,318)"><g data-id="28" role="button" tabindex="0" aria-label="猫与龙 72.4 分" class="spine"><g transform="translate(0,-272)"><rect y="0" width="25" height="272" rx="1.1" fill="#325853" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V271"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M24 1V272"/><rect x="1" y="6" width="23" height="0.8" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="8" width="23" height="0.55" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="258" width="23" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="255" width="23" height="0.7" fill="#fcf0d2" opacity="0.74"/><text class="ser" x="12.5" y="31.0" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">猫</text><text class="ser" x="12.5" y="46.8" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">与</text><text class="ser" x="12.5" y="62.6" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">龙</text><text x="12.5" y="248" fill="#fcf0d2" text-anchor="middle" font-size="8.6" font-family="Georgia">B+</text></g></g></g>
+<g transform="translate(217.60000000000005,318)"><g data-id="29" role="button" tabindex="0" aria-label="上伊那牡丹，酒醉身姿似百合花般 72.1 分" class="spine"><g transform="translate(0,-244)"><rect y="0" width="7" height="244" rx="1.1" fill="#344c49" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V243"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M6 1V244"/><rect x="2" y="14" width="3" height="68" fill="#fcf0d2" opacity="0.65"/><rect x="1" y="233" width="5" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="230" width="5" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="227" width="5" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="224" width="5" height="1" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(225.50000000000006,318)"><g data-id="30" role="button" tabindex="0" aria-label="【我推的孩子】 71.7 分" class="spine"><g transform="translate(0,-205)"><rect y="0" width="7" height="205" rx="1.1" fill="#1c302e" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V204"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M6 1V205"/><rect x="1" y="5" width="5" height="3" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="11" width="5" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="190" width="5" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="196" width="5" height="3" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(233.40000000000006,318)"><g data-id="31" role="button" tabindex="0" aria-label="灼眼的夏娜 70.7 分" class="spine"><g transform="translate(0,-221)"><rect y="0" width="23" height="221" rx="1.1" fill="#181f1e" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V220"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M22 1V221"/><rect x="1" y="6" width="21" height="0.8" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="8" width="21" height="0.55" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="207" width="21" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="204" width="21" height="0.7" fill="#fcf0d2" opacity="0.74"/><text class="ser" x="11.5" y="31.0" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">灼</text><text class="ser" x="11.5" y="46.8" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">眼</text><text class="ser" x="11.5" y="62.6" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">的</text><text class="ser" x="11.5" y="78.4" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">夏</text><text class="ser" x="11.5" y="94.2" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">娜</text><text x="11.5" y="197" fill="#fcf0d2" text-anchor="middle" font-size="8.6" font-family="Georgia">B+</text></g></g></g>
+<g transform="translate(257.30000000000007,318)"><g data-id="32" role="button" tabindex="0" aria-label="FX战士久留美 70.6 分" class="spine"><g transform="translate(0,-209)"><rect y="0" width="15" height="209" rx="1.1" fill="#ede0c7" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V208"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M14 1V209"/><rect x="1.6" y="189" width="11.8" height="13" fill="#34362d" opacity="0.72"/><rect x="1" y="186" width="13" height="1" fill="#34362d" opacity="0.74"/><rect x="2.3" y="14" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="17" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="20" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="23" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="26" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="29" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="32" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="35" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="38" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/></g></g></g>
+<g transform="translate(273.20000000000005,318)"><g data-id="33" role="button" tabindex="0" aria-label="荒野的寿飞行队 69.2 分" class="spine"><g transform="translate(0,-235)"><rect y="0" width="15" height="235" rx="1.1" fill="#d0a16b" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V234"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M14 1V235"/><rect x="1.6" y="215" width="11.8" height="13" fill="#34362d" opacity="0.72"/><rect x="1" y="212" width="13" height="1" fill="#34362d" opacity="0.74"/><rect x="2.3" y="14" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="17" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="20" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="23" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="26" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="29" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="32" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="35" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="38" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/></g></g></g>
+<g transform="translate(289.1,318)"><g data-id="34" role="button" tabindex="0" aria-label="某暗部的少女共栖 69.1 分" class="spine"><g transform="translate(0,-215)"><rect y="0" width="10" height="215" rx="1.1" fill="#7e9687" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V214"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M9 1V215"/><rect x="1.6" y="195" width="6.8" height="13" fill="#fcf0d2" opacity="0.72"/><rect x="1" y="192" width="8" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="2.3" y="14" width="5.4" height="0.8" fill="#fcf0d2" opacity="0.7"/><rect x="2.3" y="17" width="5.4" height="0.8" fill="#fcf0d2" opacity="0.7"/><rect x="2.3" y="20" width="5.4" height="0.8" fill="#fcf0d2" opacity="0.7"/><rect x="2.3" y="23" width="5.4" height="0.8" fill="#fcf0d2" opacity="0.7"/><rect x="2.3" y="26" width="5.4" height="0.8" fill="#fcf0d2" opacity="0.7"/><rect x="2.3" y="29" width="5.4" height="0.8" fill="#fcf0d2" opacity="0.7"/><rect x="2.3" y="32" width="5.4" height="0.8" fill="#fcf0d2" opacity="0.7"/><rect x="2.3" y="35" width="5.4" height="0.8" fill="#fcf0d2" opacity="0.7"/><rect x="2.3" y="38" width="5.4" height="0.8" fill="#fcf0d2" opacity="0.7"/></g></g></g>
+<g transform="translate(300.0,318)"><g data-id="35" role="button" tabindex="0" aria-label="邪神与厨二病少女 68.7 分" class="spine"><g transform="translate(0,-245)"><rect y="0" width="8" height="245" rx="1.1" fill="#566e65" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V244"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M7 1V245"/><path d="M4.0 13V220" stroke="#fcf0d2" stroke-width="1" opacity=".6"/><rect x="1" y="236" width="6" height="2" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(308.9,318)"><g data-id="36" role="button" tabindex="0" aria-label="被讨厌的勇气 68 分" class="spine"><g transform="translate(0,-261)"><rect y="0" width="23" height="261" rx="1.1" fill="#dcc395" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V260"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M22 1V261"/><rect x="1" y="6" width="21" height="0.8" fill="#34362d" opacity="0.74"/><rect x="1" y="8" width="21" height="0.55" fill="#34362d" opacity="0.74"/><rect x="1" y="247" width="21" height="1" fill="#34362d" opacity="0.74"/><rect x="1" y="244" width="21" height="0.7" fill="#34362d" opacity="0.74"/><text class="ser" x="11.5" y="31.0" text-anchor="middle" font-size="13" font-weight="600" fill="#34362d">被</text><text class="ser" x="11.5" y="46.8" text-anchor="middle" font-size="13" font-weight="600" fill="#34362d">讨</text><text class="ser" x="11.5" y="62.6" text-anchor="middle" font-size="13" font-weight="600" fill="#34362d">厌</text><text class="ser" x="11.5" y="78.4" text-anchor="middle" font-size="13" font-weight="600" fill="#34362d">的</text><text class="ser" x="11.5" y="94.2" text-anchor="middle" font-size="13" font-weight="600" fill="#34362d">勇</text><text class="ser" x="11.5" y="110.0" text-anchor="middle" font-size="13" font-weight="600" fill="#34362d">气</text><text x="11.5" y="237" fill="#34362d" text-anchor="middle" font-size="8.6" font-family="Georgia">B</text></g></g></g>
+<g transform="translate(332.79999999999995,318)"><g data-id="37" role="button" tabindex="0" aria-label="成长秀 ～向日葵马戏团～ 67.6 分" class="spine"><g transform="translate(0,-197)"><rect y="0" width="8" height="197" rx="1.1" fill="#566e65" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V196"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M7 1V197"/><rect x="2" y="14" width="4" height="55" fill="#fcf0d2" opacity="0.65"/><rect x="1" y="186" width="6" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="183" width="6" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="180" width="6" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="177" width="6" height="1" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(341.69999999999993,318)"><g data-id="38" role="button" tabindex="0" aria-label="乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录 67.4 分" class="spine"><g transform="translate(0,-243)"><rect y="0" width="9" height="243" rx="1.1" fill="#566e65" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V242"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M8 1V243"/><path d="M4.5 13V218" stroke="#fcf0d2" stroke-width="1" opacity=".6"/><rect x="1" y="234" width="7" height="2" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(351.5999999999999,318)"><g data-id="39" role="button" tabindex="0" aria-label="游戏人生 66.8 分" class="spine"><g transform="translate(0,-211)"><rect y="0" width="8" height="211" rx="1.1" fill="#a63f2c" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V210"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M7 1V211"/><path d="M4.0 13V186" stroke="#fcf0d2" stroke-width="1" opacity=".6"/><rect x="1" y="202" width="6" height="2" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(360.4999999999999,318)"><g data-id="40" role="button" tabindex="0" aria-label="东京地震8.0 66.8 分" class="spine"><g transform="translate(0,-231)"><rect y="0" width="15" height="231" rx="1.1" fill="#1c302e" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V230"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M14 1V231"/><path d="M7.5 13V206" stroke="#fcf0d2" stroke-width="1" opacity=".6"/><rect x="1" y="222" width="13" height="2" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(376.39999999999986,318)"><g data-id="41" role="button" tabindex="0" aria-label="黄泉使者 66.4 分" class="spine"><g transform="translate(0,-225)"><rect y="0" width="12" height="225" rx="1.1" fill="#ddcfb2" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V224"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M11 1V225"/><rect x="1" y="12" width="10" height="2" fill="#34362d" opacity="0.74"/><rect x="1" y="17" width="10" height="1" fill="#34362d" opacity="0.74"/><rect x="1" y="55" width="10" height="1" fill="#34362d" opacity="0.74"/><rect x="1" y="59" width="10" height="2" fill="#34362d" opacity="0.74"/><rect x="1" y="203" width="10" height="3" fill="#34362d" opacity="0.74"/><rect x="1" y="211" width="10" height="1" fill="#34362d" opacity="0.74"/></g></g></g>
+<g transform="translate(389.29999999999984,318)"><g data-id="42" role="button" tabindex="0" aria-label="工作细胞 66.3 分" class="spine"><g transform="translate(0,-222)"><rect y="0" width="22" height="222" rx="1.1" fill="#9f3929" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V221"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M21 1V222"/><rect x="1" y="6" width="20" height="0.8" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="8" width="20" height="0.55" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="208" width="20" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="205" width="20" height="0.7" fill="#fcf0d2" opacity="0.74"/><text class="ser" x="11.0" y="31.0" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">工</text><text class="ser" x="11.0" y="46.8" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">作</text><text class="ser" x="11.0" y="62.6" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">细</text><text class="ser" x="11.0" y="78.4" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">胞</text><text x="11.0" y="198" fill="#fcf0d2" text-anchor="middle" font-size="8.6" font-family="Georgia">B</text></g></g></g>
+<g transform="translate(412.1999999999998,318)"><g data-id="43" role="button" tabindex="0" aria-label="与奔跑在透明之夜的你，谈一场看不见的恋爱 64.5 分" class="spine"><g transform="translate(0,-212)"><rect y="0" width="9" height="212" rx="1.1" fill="#566e65" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V211"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M8 1V212"/><rect x="1" y="12" width="7" height="2" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="17" width="7" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="55" width="7" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="59" width="7" height="2" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="190" width="7" height="3" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="198" width="7" height="1" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(422.0999999999998,318)"><g data-id="44" role="button" tabindex="0" aria-label="蛤蟆先生去看心理医生 62.9 分" class="spine"><g transform="translate(0,-236)"><rect y="0" width="9" height="236" rx="1.1" fill="#344c49" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V235"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M8 1V236"/><rect width="5" height="224" y="6" x="2" stroke="#fcf0d2" stroke-width=".7" opacity=".6" fill="none"/></g></g></g>
+<g transform="translate(431.9999999999998,318)"><g data-id="45" role="button" tabindex="0" aria-label="末日孤舰 62.9 分" class="spine"><g transform="translate(0,-234)"><rect y="0" width="7" height="234" rx="1.1" fill="#1c302e" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V233"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M6 1V234"/><rect x="1.6" y="214" width="3.8" height="13" fill="#fcf0d2" opacity="0.72"/><rect x="1" y="211" width="5" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="2.3" y="14" width="2.4000000000000004" height="0.8" fill="#fcf0d2" opacity="0.7"/><rect x="2.3" y="17" width="2.4000000000000004" height="0.8" fill="#fcf0d2" opacity="0.7"/><rect x="2.3" y="20" width="2.4000000000000004" height="0.8" fill="#fcf0d2" opacity="0.7"/><rect x="2.3" y="23" width="2.4000000000000004" height="0.8" fill="#fcf0d2" opacity="0.7"/><rect x="2.3" y="26" width="2.4000000000000004" height="0.8" fill="#fcf0d2" opacity="0.7"/><rect x="2.3" y="29" width="2.4000000000000004" height="0.8" fill="#fcf0d2" opacity="0.7"/><rect x="2.3" y="32" width="2.4000000000000004" height="0.8" fill="#fcf0d2" opacity="0.7"/><rect x="2.3" y="35" width="2.4000000000000004" height="0.8" fill="#fcf0d2" opacity="0.7"/><rect x="2.3" y="38" width="2.4000000000000004" height="0.8" fill="#fcf0d2" opacity="0.7"/></g></g></g>
+<g transform="translate(439.89999999999975,318)"><g data-id="46" role="button" tabindex="0" aria-label="无职转生～到了异世界就拿出真本事～ 60.7 分" class="spine"><g transform="translate(0,-222)"><rect y="0" width="8" height="222" rx="1.1" fill="#7e9687" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V221"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M7 1V222"/><rect x="1" y="12" width="6" height="2" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="17" width="6" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="55" width="6" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="59" width="6" height="2" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="200" width="6" height="3" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="208" width="6" height="1" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(448.7999999999997,318)"><g data-id="47" role="button" tabindex="0" aria-label="诈欺游戏 60.4 分" class="spine"><g transform="translate(0,-199)"><rect y="0" width="23" height="199" rx="1.1" fill="#284f50" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V198"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M22 1V199"/><rect x="1" y="6" width="21" height="0.8" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="8" width="21" height="0.55" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="185" width="21" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="182" width="21" height="0.7" fill="#fcf0d2" opacity="0.74"/><text class="ser" x="11.5" y="31.0" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">诈</text><text class="ser" x="11.5" y="46.8" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">欺</text><text class="ser" x="11.5" y="62.6" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">游</text><text class="ser" x="11.5" y="78.4" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">戏</text><text x="11.5" y="175" fill="#fcf0d2" text-anchor="middle" font-size="8.6" font-family="Georgia">B-</text></g></g></g>
+<g transform="translate(472.6999999999997,318)"><g data-id="48" role="button" tabindex="0" aria-label="与你相恋到生命尽头 58.5 分" class="spine"><g transform="translate(0,-219)"><rect y="0" width="9" height="219" rx="1.1" fill="#c26443" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V218"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M8 1V219"/><path d="M4.5 13V194" stroke="#fcf0d2" stroke-width="1" opacity=".6"/><rect x="1" y="210" width="7" height="2" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(482.5999999999997,318)"><g data-id="49" role="button" tabindex="0" aria-label="哪吒之魔童降世 58.1 分" class="spine"><g transform="translate(0,-203)"><rect y="0" width="8" height="203" rx="1.1" fill="#ede0c7" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V202"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M7 1V203"/><rect x="2" y="14" width="4" height="57" fill="#34362d" opacity="0.65"/><rect x="1" y="192" width="6" height="1" fill="#34362d" opacity="0.74"/><rect x="1" y="189" width="6" height="1" fill="#34362d" opacity="0.74"/><rect x="1" y="186" width="6" height="1" fill="#34362d" opacity="0.74"/><rect x="1" y="183" width="6" height="1" fill="#34362d" opacity="0.74"/></g></g></g>
+<g transform="translate(491.49999999999966,318)"><g data-id="50" role="button" tabindex="0" aria-label="一叠间漫画咖啡屋生活! 57.2 分" class="spine"><g transform="translate(0,-203)"><rect y="0" width="7" height="203" rx="1.1" fill="#285655" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V202"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M6 1V203"/><rect width="3" height="191" y="6" x="2" stroke="#fcf0d2" stroke-width=".7" opacity=".6" fill="none"/></g></g></g>
+<g transform="translate(499.39999999999964,318)"><g data-id="51" role="button" tabindex="0" aria-label="葬送的芙莉莲 57 分" class="spine"><g transform="translate(0,-233)"><rect y="0" width="25" height="233" rx="1.1" fill="#e8dac1" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V232"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M24 1V233"/><rect x="1" y="6" width="23" height="0.8" fill="#34362d" opacity="0.74"/><rect x="1" y="8" width="23" height="0.55" fill="#34362d" opacity="0.74"/><rect x="1" y="219" width="23" height="1" fill="#34362d" opacity="0.74"/><rect x="1" y="216" width="23" height="0.7" fill="#34362d" opacity="0.74"/><text class="ser" x="12.5" y="31.0" text-anchor="middle" font-size="13" font-weight="600" fill="#34362d">葬</text><text class="ser" x="12.5" y="46.8" text-anchor="middle" font-size="13" font-weight="600" fill="#34362d">送</text><text class="ser" x="12.5" y="62.6" text-anchor="middle" font-size="13" font-weight="600" fill="#34362d">的</text><text class="ser" x="12.5" y="78.4" text-anchor="middle" font-size="13" font-weight="600" fill="#34362d">芙</text><text class="ser" x="12.5" y="94.2" text-anchor="middle" font-size="13" font-weight="600" fill="#34362d">莉</text><text class="ser" x="12.5" y="110.0" text-anchor="middle" font-size="13" font-weight="600" fill="#34362d">莲</text><text x="12.5" y="209" fill="#34362d" text-anchor="middle" font-size="8.6" font-family="Georgia">C+</text></g></g></g>
+<g transform="translate(525.2999999999996,318)"><g data-id="52" role="button" tabindex="0" aria-label="来自深渊 55.2 分" class="spine"><g transform="translate(0,-227)"><rect y="0" width="9" height="227" rx="1.1" fill="#566e65" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V226"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M8 1V227"/><rect x="2" y="14" width="5" height="64" fill="#fcf0d2" opacity="0.65"/><rect x="1" y="216" width="7" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="213" width="7" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="210" width="7" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="207" width="7" height="1" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(535.1999999999996,318)"><g data-id="53" role="button" tabindex="0" aria-label="来自新世界 54.9 分" class="spine"><g transform="translate(0,-215)"><rect y="0" width="13" height="215" rx="1.1" fill="#7e9687" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V214"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M12 1V215"/><path d="M6.5 13V190" stroke="#fcf0d2" stroke-width="1" opacity=".6"/><rect x="1" y="206" width="11" height="2" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(549.0999999999996,318)"><g data-id="54" role="button" tabindex="0" aria-label="夜无疆 54.8 分" class="spine"><g transform="translate(0,-205)"><rect y="0" width="13" height="205" rx="1.1" fill="#944332" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V204"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M12 1V205"/><rect x="1" y="5" width="11" height="3" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="11" width="11" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="190" width="11" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="196" width="11" height="3" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(562.9999999999995,318)"><g data-id="55" role="button" tabindex="0" aria-label="二十世纪电气目录 54.1 分" class="spine"><g transform="translate(0,-223)"><rect y="0" width="15" height="223" rx="1.1" fill="#d0a16b" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V222"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M14 1V223"/><rect x="1" y="12" width="13" height="2" fill="#34362d" opacity="0.74"/><rect x="1" y="17" width="13" height="1" fill="#34362d" opacity="0.74"/><rect x="1" y="55" width="13" height="1" fill="#34362d" opacity="0.74"/><rect x="1" y="59" width="13" height="2" fill="#34362d" opacity="0.74"/><rect x="1" y="201" width="13" height="3" fill="#34362d" opacity="0.74"/><rect x="1" y="209" width="13" height="1" fill="#34362d" opacity="0.74"/></g></g></g>
+<g transform="translate(578.8999999999995,318)"><g data-id="56" role="button" tabindex="0" aria-label="铁旅！邂逅铁道少女 54 分" class="spine"><g transform="translate(0,-211)"><rect y="0" width="13" height="211" rx="1.1" fill="#285655" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V210"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M12 1V211"/><rect x="1.6" y="191" width="9.8" height="13" fill="#fcf0d2" opacity="0.72"/><rect x="1" y="188" width="11" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="2.3" y="14" width="8.4" height="0.8" fill="#fcf0d2" opacity="0.7"/><rect x="2.3" y="17" width="8.4" height="0.8" fill="#fcf0d2" opacity="0.7"/><rect x="2.3" y="20" width="8.4" height="0.8" fill="#fcf0d2" opacity="0.7"/><rect x="2.3" y="23" width="8.4" height="0.8" fill="#fcf0d2" opacity="0.7"/><rect x="2.3" y="26" width="8.4" height="0.8" fill="#fcf0d2" opacity="0.7"/><rect x="2.3" y="29" width="8.4" height="0.8" fill="#fcf0d2" opacity="0.7"/><rect x="2.3" y="32" width="8.4" height="0.8" fill="#fcf0d2" opacity="0.7"/><rect x="2.3" y="35" width="8.4" height="0.8" fill="#fcf0d2" opacity="0.7"/><rect x="2.3" y="38" width="8.4" height="0.8" fill="#fcf0d2" opacity="0.7"/></g></g></g>
+<g transform="translate(592.7999999999995,318)"><g data-id="57" role="button" tabindex="0" aria-label="陷落系列 53.5 分" class="spine"><g transform="translate(0,-188)"><rect y="0" width="9" height="188" rx="1.1" fill="#d0a16b" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V187"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M8 1V188"/><rect x="1" y="5" width="7" height="3" fill="#34362d" opacity="0.74"/><rect x="1" y="11" width="7" height="1" fill="#34362d" opacity="0.74"/><rect x="1" y="173" width="7" height="1" fill="#34362d" opacity="0.74"/><rect x="1" y="179" width="7" height="3" fill="#34362d" opacity="0.74"/></g></g></g>
+<g transform="translate(602.6999999999995,318)"><g data-id="58" role="button" tabindex="0" aria-label="沙丘 53.1 分" class="spine"><g transform="translate(0,-225)"><rect y="0" width="25" height="225" rx="1.1" fill="#bc854b" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V224"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M24 1V225"/><rect x="1" y="6" width="23" height="0.8" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="8" width="23" height="0.55" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="211" width="23" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="208" width="23" height="0.7" fill="#fcf0d2" opacity="0.74"/><text class="ser" x="12.5" y="31.0" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">沙</text><text class="ser" x="12.5" y="46.8" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">丘</text><text x="12.5" y="201" fill="#fcf0d2" text-anchor="middle" font-size="8.6" font-family="Georgia">C</text></g></g></g>
+<g transform="translate(628.5999999999995,318)"><g data-id="59" role="button" tabindex="0" aria-label="被放逐的作弊赋予魔术师享受随心所欲的第二人生。 52.4 分" class="spine"><g transform="translate(0,-199)"><rect y="0" width="10" height="199" rx="1.1" fill="#a63f2c" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V198"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M9 1V199"/><rect x="1" y="5" width="8" height="3" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="11" width="8" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="184" width="8" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="190" width="8" height="3" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(639.4999999999994,318)"><g data-id="60" role="button" tabindex="0" aria-label="尖帽子的魔法工房 51.5 分" class="spine"><g transform="translate(0,-181)"><rect y="0" width="7" height="181" rx="1.1" fill="#b9bbaa" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V180"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M6 1V181"/><path d="M3.5 13V156" stroke="#34362d" stroke-width="1" opacity=".6"/><rect x="1" y="172" width="5" height="2" fill="#34362d" opacity="0.74"/></g></g></g>
+<g transform="translate(647.3999999999994,318)"><g data-id="61" role="button" tabindex="0" aria-label="午夜的倾心旋律 51.1 分" class="spine"><g transform="translate(0,-213)"><rect y="0" width="7" height="213" rx="1.1" fill="#285655" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V212"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M6 1V213"/><rect x="1" y="5" width="5" height="3" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="11" width="5" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="198" width="5" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="204" width="5" height="3" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(655.2999999999994,318)"><g data-id="62" role="button" tabindex="0" aria-label="以死亡游戏为生 50.5 分" class="spine"><g transform="translate(0,-185)"><rect y="0" width="9" height="185" rx="1.1" fill="#944332" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V184"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M8 1V185"/><rect x="1" y="5" width="7" height="3" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="11" width="7" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="170" width="7" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="176" width="7" height="3" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(665.1999999999994,318)"><g data-id="63" role="button" tabindex="0" aria-label="天穗之咲稻姬 46.5 分" class="spine"><g transform="translate(0,-214)"><rect y="0" width="25" height="214" rx="1.1" fill="#355653" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V213"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M24 1V214"/><rect x="1" y="6" width="23" height="0.8" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="8" width="23" height="0.55" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="200" width="23" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="197" width="23" height="0.7" fill="#fcf0d2" opacity="0.74"/><text class="ser" x="12.5" y="31.0" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">天</text><text class="ser" x="12.5" y="46.8" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">穗</text><text class="ser" x="12.5" y="62.6" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">之</text><text class="ser" x="12.5" y="78.4" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">咲</text><text class="ser" x="12.5" y="94.2" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">稻</text><text class="ser" x="12.5" y="110.0" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">姬</text><text x="12.5" y="190" fill="#fcf0d2" text-anchor="middle" font-size="8.6" font-family="Georgia">C</text></g></g></g>
+<g transform="translate(691.0999999999993,318)"><g data-id="64" role="button" tabindex="0" aria-label="女主角？圣女？不，我是杂役女仆（自豪）！ 45.6 分" class="spine"><g transform="translate(0,-188)"><rect y="0" width="9" height="188" rx="1.1" fill="#c26443" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V187"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M8 1V188"/><rect x="2" y="14" width="5" height="53" fill="#fcf0d2" opacity="0.65"/><rect x="1" y="177" width="7" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="174" width="7" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="171" width="7" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="168" width="7" height="1" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(700.9999999999993,318)"><g data-id="65" role="button" tabindex="0" aria-label="奇招百出的维多利亚 44.4 分" class="spine"><g transform="translate(0,-203)"><rect y="0" width="10" height="203" rx="1.1" fill="#c26443" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V202"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M9 1V203"/><rect x="1" y="12" width="8" height="2" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="17" width="8" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="55" width="8" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="59" width="8" height="2" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="181" width="8" height="3" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="189" width="8" height="1" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(711.8999999999993,318)"><g data-id="66" role="button" tabindex="0" aria-label="沙丘：预言 43.8 分" class="spine"><g transform="translate(0,-189)"><rect y="0" width="9" height="189" rx="1.1" fill="#c7b08e" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V188"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M8 1V189"/><rect x="1" y="5" width="7" height="3" fill="#34362d" opacity="0.74"/><rect x="1" y="11" width="7" height="1" fill="#34362d" opacity="0.74"/><rect x="1" y="174" width="7" height="1" fill="#34362d" opacity="0.74"/><rect x="1" y="180" width="7" height="3" fill="#34362d" opacity="0.74"/></g></g></g>
+<g transform="translate(721.7999999999993,318)"><g data-id="67" role="button" tabindex="0" aria-label="穹庐下的魔女 43.2 分" class="spine"><g transform="translate(0,-211)"><rect y="0" width="23" height="211" rx="1.1" fill="#e1d4b8" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V210"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M22 1V211"/><rect x="1" y="6" width="21" height="0.8" fill="#34362d" opacity="0.74"/><rect x="1" y="8" width="21" height="0.55" fill="#34362d" opacity="0.74"/><rect x="1" y="197" width="21" height="1" fill="#34362d" opacity="0.74"/><rect x="1" y="194" width="21" height="0.7" fill="#34362d" opacity="0.74"/><text class="ser" x="11.5" y="31.0" text-anchor="middle" font-size="13" font-weight="600" fill="#34362d">穹</text><text class="ser" x="11.5" y="46.8" text-anchor="middle" font-size="13" font-weight="600" fill="#34362d">庐</text><text class="ser" x="11.5" y="62.6" text-anchor="middle" font-size="13" font-weight="600" fill="#34362d">下</text><text class="ser" x="11.5" y="78.4" text-anchor="middle" font-size="13" font-weight="600" fill="#34362d">的</text><text class="ser" x="11.5" y="94.2" text-anchor="middle" font-size="13" font-weight="600" fill="#34362d">魔</text><text class="ser" x="11.5" y="110.0" text-anchor="middle" font-size="13" font-weight="600" fill="#34362d">女</text><text x="11.5" y="187" fill="#34362d" text-anchor="middle" font-size="8.6" font-family="Georgia">C-</text></g></g></g>
+<g transform="translate(745.6999999999992,318)"><g data-id="68" role="button" tabindex="0" aria-label="BanG Dream！YUME∞MITA 40.8 分" class="spine"><g transform="translate(0,-194)"><rect y="0" width="15" height="194" rx="1.1" fill="#c26443" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V193"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M14 1V194"/><path d="M7.5 13V169" stroke="#fcf0d2" stroke-width="1" opacity=".6"/><rect x="1" y="185" width="13" height="2" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(761.5999999999992,318)"><g data-id="69" role="button" tabindex="0" aria-label="吹响！上低音号 3 38.9 分" class="spine"><g transform="translate(0,-156)"><rect y="0" width="15" height="156" rx="1.1" fill="#d0a16b" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V155"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M14 1V156"/><rect x="1" y="5" width="13" height="3" fill="#34362d" opacity="0.74"/><rect x="1" y="11" width="13" height="1" fill="#34362d" opacity="0.74"/><rect x="1" y="141" width="13" height="1" fill="#34362d" opacity="0.74"/><rect x="1" y="147" width="13" height="3" fill="#34362d" opacity="0.74"/></g></g></g>
+<g transform="translate(777.4999999999992,318)"><g data-id="70" role="button" tabindex="0" aria-label="杖与剑的魔剑谭 38.5 分" class="spine"><g transform="translate(0,-169)"><rect y="0" width="8" height="169" rx="1.1" fill="#285655" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V168"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M7 1V169"/><rect x="1" y="5" width="6" height="3" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="11" width="6" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="154" width="6" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="160" width="6" height="3" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(786.3999999999992,318)"><g data-id="71" role="button" tabindex="0" aria-label="春夏秋冬代行者 春之舞 37.8 分" class="spine"><g transform="translate(0,-190)"><rect y="0" width="15" height="190" rx="1.1" fill="#ddcfb2" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V189"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M14 1V190"/><rect x="2" y="14" width="11" height="53" fill="#34362d" opacity="0.65"/><rect x="1" y="179" width="13" height="1" fill="#34362d" opacity="0.74"/><rect x="1" y="176" width="13" height="1" fill="#34362d" opacity="0.74"/><rect x="1" y="173" width="13" height="1" fill="#34362d" opacity="0.74"/><rect x="1" y="170" width="13" height="1" fill="#34362d" opacity="0.74"/></g></g></g>
+<g transform="translate(802.2999999999992,318)"><g data-id="72" role="button" tabindex="0" aria-label="暴怒千金发誓复仇。～凭借魔导书之力打垮祖国～ 35.9 分" class="spine"><g transform="translate(0,-191)"><rect y="0" width="12" height="191" rx="1.1" fill="#d0a16b" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V190"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M11 1V191"/><rect x="1.6" y="171" width="8.8" height="13" fill="#34362d" opacity="0.72"/><rect x="1" y="168" width="10" height="1" fill="#34362d" opacity="0.74"/><rect x="2.3" y="14" width="7.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="17" width="7.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="20" width="7.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="23" width="7.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="26" width="7.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="29" width="7.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="32" width="7.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="35" width="7.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="38" width="7.4" height="0.8" fill="#34362d" opacity="0.7"/></g></g></g>
+<g transform="translate(815.1999999999991,318)"><g data-id="73" role="button" tabindex="0" aria-label="冰海陷落 35 分" class="spine"><g transform="translate(0,-158)"><rect y="0" width="23" height="158" rx="1.1" fill="#a95238" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V157"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M22 1V158"/><rect x="1" y="6" width="21" height="0.8" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="8" width="21" height="0.55" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="144" width="21" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="141" width="21" height="0.7" fill="#fcf0d2" opacity="0.74"/><text class="ser" x="11.5" y="31.0" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">冰</text><text class="ser" x="11.5" y="46.8" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">海</text><text class="ser" x="11.5" y="62.6" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">陷</text><text class="ser" x="11.5" y="78.4" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">落</text><text x="11.5" y="134" fill="#fcf0d2" text-anchor="middle" font-size="8.6" font-family="Georgia">D</text></g></g></g>
+<g transform="translate(839.0999999999991,318)"><g data-id="74" role="button" tabindex="0" aria-label="『你们先走我断后』，于是10年后我成为了传说 33.3 分" class="spine"><g transform="translate(0,-132)"><rect y="0" width="15" height="132" rx="1.1" fill="#d0a16b" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V131"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M14 1V132"/><rect x="1.6" y="112" width="11.8" height="13" fill="#34362d" opacity="0.72"/><rect x="1" y="109" width="13" height="1" fill="#34362d" opacity="0.74"/><rect x="2.3" y="14" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="17" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="20" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="23" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="26" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="29" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="32" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="35" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="38" width="10.4" height="0.8" fill="#34362d" opacity="0.7"/></g></g></g>
+<g transform="translate(854.9999999999991,318)"><g data-id="75" role="button" tabindex="0" aria-label="蘑菇魔女 33.1 分" class="spine"><g transform="translate(0,-169)"><rect y="0" width="8" height="169" rx="1.1" fill="#285655" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V168"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M7 1V169"/><rect x="2" y="14" width="4" height="47" fill="#fcf0d2" opacity="0.65"/><rect x="1" y="158" width="6" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="155" width="6" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="152" width="6" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="149" width="6" height="1" fill="#fcf0d2" opacity="0.74"/></g></g></g>
+<g transform="translate(863.8999999999991,318)"><g data-id="76" role="button" tabindex="0" aria-label="非人学生与厌世教师 32.6 分" class="spine"><g transform="translate(0,-129)"><rect y="0" width="12" height="129" rx="1.1" fill="#c7b08e" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V128"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M11 1V129"/><rect x="1.6" y="109" width="8.8" height="13" fill="#34362d" opacity="0.72"/><rect x="1" y="106" width="10" height="1" fill="#34362d" opacity="0.74"/><rect x="2.3" y="14" width="7.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="17" width="7.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="20" width="7.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="23" width="7.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="26" width="7.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="29" width="7.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="32" width="7.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="35" width="7.4" height="0.8" fill="#34362d" opacity="0.7"/><rect x="2.3" y="38" width="7.4" height="0.8" fill="#34362d" opacity="0.7"/></g></g></g>
+<g transform="translate(876.799999999999,318)"><g data-id="77" role="button" tabindex="0" aria-label="特种部队 27.5 分" class="spine"><g transform="translate(0,-124)"><rect y="0" width="7" height="124" rx="1.1" fill="#d0a16b" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V123"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M6 1V124"/><rect x="1" y="12" width="5" height="2" fill="#34362d" opacity="0.74"/><rect x="1" y="17" width="5" height="1" fill="#34362d" opacity="0.74"/><rect x="1" y="55" width="5" height="1" fill="#34362d" opacity="0.74"/><rect x="1" y="59" width="5" height="2" fill="#34362d" opacity="0.74"/><rect x="1" y="102" width="5" height="3" fill="#34362d" opacity="0.74"/><rect x="1" y="110" width="5" height="1" fill="#34362d" opacity="0.74"/></g></g></g>
+<g transform="translate(884.699999999999,318)"><g data-id="78" role="button" tabindex="0" aria-label="淡岛百景 19 分" class="spine"><g transform="translate(0,-152)"><rect y="0" width="22" height="152" rx="1.1" fill="#242d2c" stroke="#463b2d" stroke-width=".55"/><path stroke="#fff" opacity=".32" d="M1.6 2V151"/><path stroke="#000" opacity=".22" stroke-width="1.6" d="M21 1V152"/><rect x="1" y="6" width="20" height="0.8" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="8" width="20" height="0.55" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="138" width="20" height="1" fill="#fcf0d2" opacity="0.74"/><rect x="1" y="135" width="20" height="0.7" fill="#fcf0d2" opacity="0.74"/><text class="ser" x="11.0" y="31.0" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">淡</text><text class="ser" x="11.0" y="46.8" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">岛</text><text class="ser" x="11.0" y="62.6" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">百</text><text class="ser" x="11.0" y="78.4" text-anchor="middle" font-size="13" font-weight="600" fill="#fcf0d2">景</text><text x="11.0" y="128" fill="#fcf0d2" text-anchor="middle" font-size="8.6" font-family="Georgia">F</text></g></g></g><path d="M0 319 H907.599999999999" stroke="#232623" stroke-width="2"/><path d="M0 323 H907.599999999999" stroke="#232623" stroke-width=".8"/></svg><figcaption><span id="preview">64 部已评分作品，按分数降序排列</span><span>点选书脊查看笔记 ↗</span></figcaption></figure>
+ </div>
+ <div class="metrics">
+  <div><b>68</b><span>年度条目</span><small>含 4 条待评分</small></div>
+  <div><b>56</b><span>动画作品</span><small>占全部条目的 82.4%</small></div>
+  <div><b>60.09</b><span>平均分</span><small>中位数 60.55</small></div>
+  <div><b>11</b><span>75 分及以上</span><small>全部是动画</small></div>
+ </div>
+ <div class="byline"><span>2026 年冬季至秋季　·　截至 12 月 17 日</span><span>64 条已评分</span></div>
+</div>
+<section id="seasons" class="wrap">
+ <div class="kicker"><i>01</i> 阅览轨迹</div>
+ <h2>春夏各有 24 部，口味却不同</h2>
+ <div class="split"><div>
+ <div class="cap"><h3>四季阅览量</h3><div class="key"><span>动画</span><span>实拍</span><span>文学</span></div></div>
+ <div class="searow th"><span>季度</span><span>各类条目数</span><span>共计</span><span>已评</span><span>均分</span></div>
+ <div class="searow"><b>冬<small>1–3 月</small></b><span class="track"><i style="width:54.167%;background:#306460">13</i><i style="width:4.167%;background:#b48749">1</i></span><strong>14</strong><span>14</span><span>60.19</span></div><div class="searow"><b>春<small>4–6 月</small></b><span class="track"><i style="width:62.500%;background:#306460">15</i><i style="width:29.167%;background:#b23f29">7</i><i style="width:8.333%;background:#b48749">2</i></span><strong>24</strong><span>24</span><span>56.27</span></div><div class="searow"><b>夏<small>7–9 月</small></b><span class="track"><i style="width:91.667%;background:#306460">22</i><i style="width:8.333%;background:#b48749">2</i></span><strong>24</strong><span>22</span><span>64.74</span></div><div class="searow"><b>秋<small>10–12 月</small></b><span class="track"><i style="width:50.000%;background:#306460">12</i><i style="width:4.167%;background:#b48749">1</i></span><strong>13</strong><span>10</span><span>67.07</span></div>
+ <p class="note">8 部横跨两季，每季各计一次，四季共 75 次。另有《夜无疆》只记年份，计入全年。</p>
+ </div><div>
+ <div class="cap"><h3>全年作品构成</h3><small>按条目去重</small></div>
+ <div class="typerow th"><span>形式与载体</span><span>条目</span><span>占比</span><span>均分</span></div><div class="typerow"><span>动画 TV</span><b>53</b><span>77.9%</span><span>61.07</span></div><div class="typerow"><span>动画电影</span><b>3</b><span>4.4%</span><span>74.20</span></div><div class="typerow"><span>实拍 TV</span><b>3</b><span>4.4%</span><span>55.70</span></div><div class="typerow"><span>实拍电影</span><b>4</b><span>5.9%</span><span>42.28</span></div><div class="typerow"><span>文学</span><b>5</b><span>7.4%</span><span>61.90</span></div>
+ <p class="note">按原表地区划分，日韩 57 部，欧美 8 部，内地 3 部。均分只计有分条目。</p>
+ </div></div>
+ <div class="copy">
+ <p><b>春天看得最杂。</b>从《诈欺游戏》到《沙丘》，全年 7 部实拍作品都落在春季。其中 4 部电影都低于 60 分。到了夏天，24 部里有 22 部是动画，年度前两名也都在这一季。即便暂时拿掉这两部，夏季均分仍有 61.31，高于春季。</p>
+ <p><b>新作和旧作几乎各半。</b>35 部在 2026 年首发，33 部首发更早。首发最早的是 1979 年的《哥德尔、埃舍尔、巴赫：集异璧之大成》。</p>
+ </div>
+ <aside><b>跨季的 8 部里，已有评分的 7 部都达到 60 分，均分恰好 71。</b>秋季均分暂居最高，但 13 部里有 10 部仍在进行，3 部还没打分。跨季条目也只有一份总分，四季数字反映的是各季作品构成，无法据此判断评分标准变宽或变严。</aside>
+
+ <div class="extension split">
+ <div><div class="cap"><h3>同样看动画，新旧差距更大</h3><small>已评部数 / 均分</small></div>
+ <table class="vintage"><thead><tr><th>范围</th><th>当年首发</th><th>早年首发</th><th>均分差</th></tr></thead>
+ <tbody><tr><th>全部作品</th><td>33 / 58.01</td><td>31 / 62.31</td><td>4.29</td></tr>
+ <tr><th>只看动画</th><td>33 / 58.01</td><td>21 / 67.12</td><td>9.11</td></tr>
+ <tr><th>只看 TV 动画</th><td>32 / 57.00</td><td>20 / 67.58</td><td>10.57</td></tr></tbody></table>
+ <p class="note">三行逐步缩小比较范围。按条目首发年归类，旧系列的新一季也会归在早年首发一栏。</p></div>
+ <div class="essays"><h3>前七名里，五部来自往年</h3>
+ <p>新作拿走了第二、第三名。再往下，从《来自风平浪静的明天》到《高校舰队》，连续四部都是旧作。</p>
+ <p>这 7 部实拍作品都来自往年，均分只有 48.03。把类型限定在 TV 动画后，旧作有四分之一达到 75 分，新作则是 32 部里有 5 部。</p></div>
+ </div>
+</section>
+<section id="scores" class="wrap">
+ <div class="kicker"><i>02</i> 最终评分</div>
+ <h2>60 分这条线，几乎把作品平分</h2>
+ <div class="split ratings"><div>
+ <div class="cap"><h3>评级分布</h3><small>64 部已评分作品</small></div>
+ <div class="grow th"><span>级</span><span>分段</span><span></span><span>部数</span><span>占比</span></div>
+ <div class="grow"><b>φ</b><small>100+</small><span class="track"><i style="width:4.545454545454546%;background:#b23f29"></i></span><strong>1</strong><span>1.6%</span></div><div class="grow"><b>S</b><small>90–100</small><span class="track"><i style="width:9.090909090909092%;background:#c25336"></i></span><strong>2</strong><span>3.1%</span></div><div class="grow"><b>A</b><small>75–90</small><span class="track"><i style="width:36.36363636363637%;background:#bd8136"></i></span><strong>8</strong><span>12.5%</span></div><div class="grow"><b>B</b><small>60–75</small><span class="track"><i style="width:100.0%;background:#386864"></i></span><strong>22</strong><span>34.4%</span></div><div class="grow"><b>C</b><small>40–60</small><span class="track"><i style="width:95.45454545454545%;background:#71938a"></i></span><strong>21</strong><span>32.8%</span></div><div class="grow"><b>D</b><small>20–40</small><span class="track"><i style="width:40.909090909090914%;background:#797974"></i></span><strong>9</strong><span>14.1%</span></div><div class="grow"><b>F</b><small>0–20</small><span class="track"><i style="width:4.545454545454546%;background:#403f3d"></i></span><strong>1</strong><span>1.6%</span></div>
+ <p class="note">采用原表评级，合并同字母下的正负档。φ 为超百分档，上方分段仅供对照。</p>
+ <p><b>33 部达到 60 分，31 部低于 60 分。</b>最多的是 B 档和 C 档，合计 43 部，占 67.2%。再细分，50 分段和 60 分段恰好各 15 部。</p>
+ </div><div>
+ <div class="cap"><h3>三部过 90，一部低于 20</h3><small>点选查看分项</small></div>
+ <button class="feature" data-id="15"><span class="fscore">104.3<small>最高 · φ</small></span><span><b>暗杀教室 <em>↗</em></b><span>“入坑作，杀老师的影响太深远了”<br>情感共鸣、价值引领和主观印象，三项满分。</span></span></button><button class="feature" data-id="16"><span class="fscore">93.8<small>次席 · S</small></span><span><b>描绘直至生命尽头 <em>↗</em></b><span>“达成成就：每集泪目”<br>共鸣和表现张力双双拿满，也是当年首发最高分。</span></span></button><button class="feature" data-id="17"><span class="fscore">90.3<small>电影 · S</small></span><span><b>超时空辉夜姬！ <em>↗</em></b><span>新编《竹取物语》把伏笔一一收回。技术完成给了 10 分，还留下一句“影院二刷”。</span></span></button><button class="feature" data-id="78"><span class="fscore">19.0<small>最低 · F</small></span><span><b>淡岛百景 <em>↗</em></b><span>几十年时间线里切换数十张相似的脸，连认人都成了负担。形式架构只给了 1 分。</span></span></button>
+ </div></div>
+
+ <div class="extension split ratings formula-break">
+  <div class="explain">
+   <h3>我只填十个数</h3>
+   <p>前九项尽量按同一套标准客观评价，每项满分 10 分。最后一项留给完全主观的整体印象，哪怕说不出理由，也可以给满分。</p>
+   <p>九项加权后满分 90，再加上满分 10 分的主观印象，得到原始分。接下来，<b>公式只用九项分数算出修正系数</b>，再乘以原始分。整体印象不参与系数计算。</p>
+   <details class="mathnote"><summary>展开权重与计算公式</summary>
+    <p>按下方九维图表的顺序，意境、共鸣、价值各占 10%、15%、5%，架构、张力、技术各占 15%、15%、10%，范式、美学、时代各占 10%、7%、3%。整体印象占 10%。</p>
+    <p>设 H 为至少 9 分的项数，L 为低于 5 分的项数。九项从低到高排列，取第 7、8 项的平均值，减去第 2、3 项的平均值，得到四分位距 Q。以 s 表示九项的样本标准差，ln 为自然对数。</p>
+    <div class="mathline">最终分 = 原始分 × (1 − s / 100)<br>　× 1.05<sup>ln(H + 1) × (1 − Q / 10)</sup><br>　× 0.95<sup>ln(L + 1) × (1 + Q / 10)</sup></div>
+    <p>分数越分散，标准差对应的乘数越小。四分位距越大，高分项的增益越弱，低分项的影响越强。乘完后按原表保留一位小数，结果可以超过 100。</p>
+   </details>
+  </div>
+  <div class="recipe">
+   <div class="cap"><h3>同一个公式，两种结果</h3></div>
+   <div class="sample"><button data-id="15">暗杀教室 ↗</button>
+ <p>8 项至少 9 分，最低一项也有 8.5 分。四分位距 0.5，标准差 0.46。</p>
+ <div>94.65<i>×</i>1.1021<i>≈</i><strong>104.3</strong></div></div><div class="sample"><button data-id="55">二十世纪电气目录 ↗</button>
+ <p>3 项至少 9 分，2 项低于 5 分。四分位距 4.75，标准差 3.11。</p>
+ <div>58.55<i>×</i>0.9238<i>≈</i><strong>54.1</strong></div></div>
+   <p class="note">乘数在这里显示到小数点后四位。用未舍入的乘数复算 64 部作品，最终分均与原表一致。</p>
+  </div>
+ </div>
+</section>
+<section id="dimensions" class="wrap">
+ <div class="kicker"><i>03</i> 九维打分</div>
+ <h2>技术可以拿高分，共鸣更难得</h2>
+ <div class="dims"><div><div class="group"><h3>意蕴气质</h3><b>57.62 <small>/ 100</small></b></div><div class="dim"><span>意境格调</span><span class="track"><i style="background:#306460;width:60.625%"></i></span><b>6.06</b></div><div class="dim"><span>情感共鸣</span><span class="track"><i style="background:#b23f29;width:55.46875%"></i></span><b>5.55</b></div><div class="dim"><span>价值引领</span><span class="track"><i style="background:#306460;width:58.046875%"></i></span><b>5.80</b></div></div><div><div class="group"><h3>技巧呈现</h3><b>63.58 <small>/ 100</small></b></div><div class="dim"><span>形式架构</span><span class="track"><i style="background:#306460;width:59.0625%"></i></span><b>5.91</b></div><div class="dim"><span>表现张力</span><span class="track"><i style="background:#306460;width:65.390625%"></i></span><b>6.54</b></div><div class="dim"><span>技术完成</span><span class="track"><i style="background:#306460;width:67.65625%"></i></span><b>6.77</b></div></div><div><div class="group"><h3>创新突破</h3><b>63.03 <small>/ 100</small></b></div><div class="dim"><span>范式突破</span><span class="track"><i style="background:#306460;width:64.6875%"></i></span><b>6.47</b></div><div class="dim"><span>美学独创</span><span class="track"><i style="background:#306460;width:60.78125%"></i></span><b>6.08</b></div><div class="dim"><span>时代意义</span><span class="track"><i style="background:#306460;width:62.734375%"></i></span><b>6.27</b></div></div></div>
+ <p class="note">每项按 10 分计，三组综合分按原表权重折算为百分制。64 部作品共 576 项打分，零分也计入均值。</p>
+ <div class="copy">
+ <p><b>技术完成拿到高分，总分依然可能偏低。</b>技术完成至少 8 分的 21 部作品中，9 部最终分低于 60。《二十世纪电气目录》技术完成 9.5，表现张力 9，情感共鸣却是 0。笔记里写的是“第一次理解了什么是过度演出”。</p>
+ <p><b>共鸣达到 8 分的 9 部，最低也有 70.6。</b>其中 6 部进入 A 档或更高。另一条线索是结构，形式架构达到 8 分的 8 部中，7 部最终分至少 75。两项本身都参与总分计算，这些数字描述的是同一套评分里的联系。</p>
+ </div>
+ <aside><b>576 个分项里，只有 7 个满分，4 个零分。</b>年度前三拿走了 5 个满分，另两个满分出现在同一部 52.4 分的作品上。零分则集中在情感共鸣和价值引领，各有两次。</aside>
+ <div class="extension extremes">
+  <div class="cap"><h3>九项之间，最远差了 9.5 分</h3><small>点选作品读笔记</small></div>
+  <p>今年有 6 部作品的最高项和最低项至少差 7 分。把九项放在一起看，有的只在一处跌到谷底，有的同时拿到两个 10 分和两个 3 分。</p>
+  <table class="profile" aria-label="九项最高分与最低分相差至少 7 分的作品"><thead><tr><th>作品</th><th scope="col">意境<br>格调</th><th scope="col">情感<br>共鸣</th><th scope="col">价值<br>引领</th><th scope="col">形式<br>架构</th><th scope="col">表现<br>张力</th><th scope="col">技术<br>完成</th><th scope="col">范式<br>突破</th><th scope="col">美学<br>独创</th><th scope="col">时代<br>意义</th><th>分差</th></tr></thead><tbody><tr><th scope="row"><button data-id="55" aria-label="二十世纪电气目录">二十世纪电气目录 ↗</button></th><td class="warm">4</td><td class="low">0</td><td class="">5</td><td class="">5</td><td class="high">9</td><td class="high">9.5</td><td class="high">9.5</td><td class="cool">7.5</td><td class="">6</td><td>9.5</td></tr>
+<tr><th scope="row"><button data-id="67" aria-label="穹庐下的魔女">穹庐下的魔女 ↗</button></th><td class="low">1</td><td class="low">1</td><td class="low">0</td><td class="">5</td><td class="cool">7</td><td class="high">9</td><td class="high">8</td><td class="cool">7.5</td><td class="cool">7</td><td>9</td></tr>
+<tr><th scope="row"><button data-id="68" aria-label="BanG Dream！YUME∞MITA">BanG Dream！YUME∞MITA ↗</button></th><td class="">5</td><td class="low">0</td><td class="low">3</td><td class="low">2</td><td class="">6.5</td><td class="cool">7</td><td class="high">8.5</td><td class="">6</td><td class="">6.5</td><td>8.5</td></tr>
+<tr><th scope="row"><button data-id="52" aria-label="来自深渊">来自深渊 ↗</button></th><td class="">5</td><td class="">6</td><td class="low">0</td><td class="">5</td><td class="cool">7.5</td><td class="high">8</td><td class="cool">7</td><td class="">6</td><td class="cool">7</td><td>8</td></tr>
+<tr><th scope="row"><button data-id="59" aria-label="被放逐的作弊赋予魔术师享受随心所欲的第二人生。">被放逐的作弊赋予魔术师… ↗</button></th><td class="">5</td><td class="low">3</td><td class="">5</td><td class="low">3</td><td class="">6</td><td class="high">8</td><td class="high">10</td><td class="high">10</td><td class="">5</td><td>7</td></tr>
+<tr><th scope="row"><button data-id="70" aria-label="杖与剑的魔剑谭">杖与剑的魔剑谭 ↗</button></th><td class="warm">4.5</td><td class="low">1.5</td><td class="warm">3.5</td><td class="warm">3.5</td><td class="cool">7</td><td class="high">8.5</td><td class="warm">4</td><td class="warm">4</td><td class="warm">4</td><td>7</td></tr>
+</tbody></table><div class="ck"><span>8 分及以上</span><span>3 分及以下</span>　分差取最高项减最低项</div>
+  <div class="copy">
+   <p><b>最突出的单项，出现在《杖与剑的魔剑谭》。</b>技术完成拿到 8.5，其余八项平均只有 4.0。表现张力也有 7 分。可一看到主角又在扮弱，笔记里就写下了“典中典中典中典”，情感共鸣只有 1.5 分。全年没有另一个单项比其余八项的均值高出这么多。</p>
+   <p><b>《来自深渊》只有一项不到 5 分，偏偏是 0。</b>技术完成 8 分，表现张力 7.5 分，价值引领却落到了底。笔记里最在意的是孩子为什么要往下走，以及走了这么远，角色究竟有没有成长。</p>
+   <p><b>《穹庐下的魔女》分得最开。</b>技术完成 9 分，范式突破 8 分，主旨三项却只有 1、1、0。笔记里一句“全靠天意莽”，说的是看权谋戏时，情节推进太依赖巧合，人物谋划反而显得不重要。九项的样本标准差为 3.47，全年最大。</p>
+   <p><b>两项满分，也有两项只得 3 分。</b>《被放逐的作弊赋予魔术师享受随心所欲的第二人生。》把夸张的表情玩到极致，范式突破与美学独创都给了 10。故事能否讲通、情绪能否跟上，是另外两件事，架构和共鸣各得 3 分。</p>
+  </div>
+  <aside><b>偏科也能拿到 B+。</b>《FX战士久留美》的价值引领只有 3 分，但另外八项最低也有 6.5，情感共鸣、范式突破和时代意义都拿到了 8.5。最终分 70.6。</aside>
+ </div>
+</section>
+<div class="tint"><section id="notes" class="wrap">
+ <div class="kicker"><i>04</i> 重读笔记</div>
+ <h2>同样是时间跳跃，差了 69.1 分</h2>
+ <div class="quotes">
+ <blockquote><p>“下半季从14集开始突然跳到5年后的转折简直是神来之笔”</p><button data-id="18">来自风平浪静的明天　<b>88.1</b> ↗</button></blockquote>
+ <blockquote><p>“当务之急是让观众把人名和角色关联起来”</p><button data-id="78">淡岛百景　<b>19.0</b> ↗</button></blockquote>
+ </div>
+ <p class="read">《来自风平浪静的明天》跳过五年，一群孩子中，有人长大成人，有人却像只睡了一晚。时间把原有的感情纠葛变成了看得见的距离。《淡岛百景》把几代人交错放在一起，观众还在辨认谁是谁，故事已经跳到了别处。<b>时间线可以打散，人物之间的关系得更清楚。</b></p>
+</section></div>
+<section class="wrap themes">
+ <div class="split">
+ <div><div class="cap"><h3>评语里常谈什么</h3><small>提及该主题的作品数</small></div><div class="topicrow"><span>叙事与节奏</span><span class="track"><i style="width:100.0%"></i></span><b>29</b></div><div class="topicrow"><span>人物与关系</span><span class="track"><i style="width:86.20689655172413%"></i></span><b>25</b></div><div class="topicrow"><span>画面与演出</span><span class="track"><i style="width:62.06896551724138%"></i></span><b>18</b></div><div class="topicrow"><span>情绪与共鸣</span><span class="track"><i style="width:37.93103448275862%"></i></span><b>11</b></div><div class="topicrow"><span>设定与逻辑</span><span class="track"><i style="width:31.03448275862069%"></i></span><b>9</b></div><div class="topicrow"><span>观念与价值</span><span class="track"><i style="width:24.137931034482758%"></i></span><b>7</b></div><div class="topicrow"><span>音乐与配音</span><span class="track"><i style="width:20.689655172413794%"></i></span><b>6</b></div>
+ <p class="note">按笔记内容归纳主题，同一条可以计入多个主题。64 条中有 56 条可归入这七类，其余多为简短感想、玩梗或摘录。这里统计的是评论关注点，并非作品题材。</p></div>
+ <div class="essays">
+ <h3>写得最多的三部，最高只有 68 分</h3>
+ <p>按笔记栏字符数排在前三的是《葬送的芙莉莲》第二季、《被讨厌的勇气》和《哪吒之魔童降世》系列。三条合计约占全部笔记的 28%，各自都写到了作品让人不服气的地方。</p>
+ <p><button data-id="51">《葬送的芙莉莲》↗</button> 的长评从任务和配乐的重复，一直追问到配角有没有自己的人生。最能概括这份期待的，是这句“生活在那些故事里的人，他们才是自己命运的主角”。</p>
+ <p><button data-id="36">《被讨厌的勇气》↗</button> 留下了另一种追问。能帮一些人走出困境的理论，适合所有人吗？与之相照，<button data-id="44">《蛤蟆先生去看心理医生》↗</button> 得到了“适合作为入门读物”的肯定，也被追问发现问题之后怎么办。</p>
+ </div>
+ </div>
+ <div class="extension split">
+ <div><div class="cap"><h3>长评留给了谁</h3><small>每条笔记的字符数</small></div>
+ <div class="length th"><span>评级</span><span></span><span>平均</span><span>中位数</span></div><div class="length"><span>A 档及以上</span><span class="track"><i style="width:64.80%"></i></span><b>54.0</b><span>20</span></div><div class="length"><span>B 档</span><span class="track"><i style="width:60.11%"></i></span><b>50.1</b><span>30</span></div><div class="length"><span>C 档</span><span class="track"><i style="width:94.69%"></i></span><b>78.9</b><span>31</span></div><div class="length"><span>D 与 F 档</span><span class="track"><i style="width:85.56%"></i></span><b>71.3</b><span>38.5</span></div>
+ <p class="note">64 条笔记共 4,066 个字符。最长的是《葬送的芙莉莲》第二季的 393 个字符，最短的是《沙丘》的三个字，“宗教片”。</p></div>
+ <div class="essays"><h3>十篇百字长评，七篇不到 60 分</h3>
+ <p>60 分以下的笔记平均 76.5 个字符，60 分及以上平均 51.4 个。可把每组笔记按长短排开，正中间只差 3 个字符，分别是 32 和 29。真正拉开差距的，是那几篇长评。</p>
+ <p>措辞也有反差。五部作品的笔记都写过“爽”，最高 88.1，最低 35.9。后者是 <button data-id="72">《暴怒千金发誓复仇。》↗</button>。那句“蘸豆爽，复仇爽，砍瓜切菜爽，但是商战不爽”，一口气把喜欢和遗憾都说了。</p></div></div>
+</section>
+<section class="wrap" id="twins">
+ <div class="kicker"><i>05</i> 同分对照</div>
+ <h2>两组同分，四种看法</h2>
+ <div class="copy twinsets">
+ <div><div class="twins">
+ <div class="duo"><button data-id="39">游戏人生 ↗</button><strong>66.8</strong><button data-id="40">东京地震8.0 ↗</button></div>
+ <div class="mirror"><b>6</b><span><i style="width:60%"></i></span><span>意境格调</span><span><i style="width:60%"></i></span><b>6</b></div>
+<div class="mirror"><b>5</b><span><i style="width:50%"></i></span><span>情感共鸣</span><span><i style="width:75.0%"></i></span><b>7.5</b></div>
+<div class="mirror"><b>5.5</b><span><i style="width:55.0%"></i></span><span>价值引领</span><span><i style="width:75.0%"></i></span><b>7.5</b></div>
+<div class="mirror"><b>8</b><span><i style="width:80%"></i></span><span>形式架构</span><span><i style="width:65.0%"></i></span><b>6.5</b></div>
+<div class="mirror"><b>6.5</b><span><i style="width:65.0%"></i></span><span>表现张力</span><span><i style="width:60%"></i></span><b>6</b></div>
+<div class="mirror"><b>7</b><span><i style="width:70%"></i></span><span>技术完成</span><span><i style="width:65.0%"></i></span><b>6.5</b></div>
+<div class="mirror"><b>8.5</b><span><i style="width:85.0%"></i></span><span>范式突破</span><span><i style="width:80%"></i></span><b>8</b></div>
+<div class="mirror"><b>6</b><span><i style="width:60%"></i></span><span>美学独创</span><span><i style="width:55.0%"></i></span><b>5.5</b></div>
+<div class="mirror"><b>8</b><span><i style="width:80%"></i></span><span>时代意义</span><span><i style="width:75.0%"></i></span><b>7.5</b></div>
+</div><p><b>一个靠脑洞，一个靠真实感。</b>《游戏人生》的形式架构高出 1.5 分，笔记里还在催第二季。《东京地震8.0》的情感共鸣反过来多了 2.5 分，最受肯定的是灾难中人物的真实反应。</p></div>
+ <div><div class="twins">
+ <div class="duo"><button data-id="44">蛤蟆先生去看心理医生 ↗</button><strong>62.9</strong><button data-id="45">末日孤舰 ↗</button></div>
+ <div class="mirror"><b>6.5</b><span><i style="width:65.0%"></i></span><span>意境格调</span><span><i style="width:65.0%"></i></span><b>6.5</b></div>
+<div class="mirror"><b>7</b><span><i style="width:70%"></i></span><span>情感共鸣</span><span><i style="width:60%"></i></span><b>6</b></div>
+<div class="mirror"><b>8.5</b><span><i style="width:85.0%"></i></span><span>价值引领</span><span><i style="width:75.0%"></i></span><b>7.5</b></div>
+<div class="mirror"><b>7</b><span><i style="width:70%"></i></span><span>形式架构</span><span><i style="width:70%"></i></span><b>7</b></div>
+<div class="mirror"><b>5.5</b><span><i style="width:55.0%"></i></span><span>表现张力</span><span><i style="width:60%"></i></span><b>6</b></div>
+<div class="mirror"><b>5.5</b><span><i style="width:55.0%"></i></span><span>技术完成</span><span><i style="width:65.0%"></i></span><b>6.5</b></div>
+<div class="mirror"><b>6</b><span><i style="width:60%"></i></span><span>范式突破</span><span><i style="width:60%"></i></span><b>6</b></div>
+<div class="mirror"><b>5</b><span><i style="width:50%"></i></span><span>美学独创</span><span><i style="width:60%"></i></span><b>6</b></div>
+<div class="mirror"><b>7</b><span><i style="width:70%"></i></span><span>时代意义</span><span><i style="width:60%"></i></span><b>6</b></div>
+</div><p><b>一本心理读物和一部海军剧。</b>《蛤蟆先生去看心理医生》在主旨上领先，笔记也肯定了它作为入门读物的价值。《末日孤舰》靠技巧与创新两组分数追回了差距，笔记里却希望故事在第二季就收住。</p></div>
+ </div>
+ <p class="note">64 部已评分作品里，仅这两组最终分相同。两侧横条各按 0 至 10 分从中间向外延伸，点选标题可看笔记。</p>
+</section>
+<section id="bangumi" class="wrap">
+ <div class="kicker"><i>06</i> 我和 Bangumi</div>
+ <h2>均分相差 0.44，单部最多差 6.7 分</h2>
+ <p class="bgintro">能逐部对上的 34 部动画里，我给 17 部的印象分低于社区均分，16 部高于社区，另有 1 部完全相同。高低相抵后，我的均分比社区低 0.44 分。逐部看，不计方向，平均每部相差 1.14 分。</p>
+ <div class="versus">
+  <div class="compare-top"><div role="group" aria-label="选择与 Bangumi 对比的分数"><button data-mode="sub" aria-pressed="true">主观印象</button><button data-mode="final" aria-pressed="false">公式最终分 ÷ 10</button></div><span id="bgmean">个人均分 6.07　/　Bangumi 6.51</span></div>
+  <div class="chart-key"><span>个人分减去 Bangumi 均分</span><span id="tally"></span></div>
+  <div class="barchart" role="group" aria-label="34 部作品的评分差值，点选柱条或用左右键切换"><div class="scale" aria-hidden="true"><span>+2</span><span>0</span><span>−3</span><span>−6</span></div><div id="bars"></div></div>
+  <div class="picked" aria-live="polite">
+   <div><div class="bgpaging"><button id="earlier" aria-label="上一部">←</button><span id="bgpos"></span><button id="later" aria-label="下一部">→</button></div>
+    <button id="bgtitle" data-id="78">淡岛百景 ↗</button>
+   </div>
+   <div class="pairnums"><div><small id="mine">主观印象</small><b id="myvalue"></b></div><div><small>Bangumi</small><b id="theirvalue"></b></div><div><small>相差</small><b id="diff"></b></div></div>
+   <a id="bgsource" target="_blank" rel="noopener noreferrer" href="https://bgm.tv/subject/493724">Bangumi 条目 ↗</a>
+  </div>
+ </div>
+ <p class="note">点选一根柱或用箭头翻阅，点作品名看九维评分。两种比较都用十分尺度，切换时保留当前作品，按分差重新排列。公式最终分除以 10 仅为便于对照，两种评分的规则不同。</p>
+ <div class="copy">
+  <p><b>三部作品拉开了多少？</b>《淡岛百景》主观 1 分，社区 7.7 分，单这一部就差了 6.7 分。《来自新世界》和《穹庐下的魔女》又分别低了 3.1 和 2.9 分。暂时拿开这三部，余下 31 部的主观均分只比社区低 0.07 分。</p>
+  <p><b>比社区多给 1.9 分的是一根肋骨。</b>《女神“异世界转生想成为什么”我“勇者的肋骨”》的笔记只写了“每集都好几种风格，看爽了”。主观印象 9 分，比社区高出 1.9 分，是这组里最大的正差。换成公式最终分，最高的正差就归了《描绘直至生命尽头》。</p>
+ </div>
+ <div class="crossing"><h3>同一部作品，换个分数就站到了另一边</h3>
+ <p>主观印象高于社区的 16 部里，有 8 部的公式最终分折成十分制后，反而低于社区。比如《异国日记》，笔记里写着“文艺片正中好球区”，印象分 8.5 略高于社区的 8.4。但技术完成、美学独创各只有 6.5，九项加权再计入印象分，原始分为 79.10，公式算出的最终分是 78.4。</p>
+ <p>反过来的例子只有 <button data-id="34">《某暗部的少女共栖》↗</button>。印象分 6.5 低于社区的 6.9，最终分折算后为 6.91，仅仅高出 0.01。社区分只显示到小数点后一位，实际可以看作持平。</p></div>
+ <aside><b>恰好同分。</b>《一叠间漫画咖啡屋生活!》的主观印象和社区均分都是 6.0。</aside>
+ <p class="note">数据取自 2026 年 12 月 17 日的 <a class="source-note" href="https://bgm.tv/" target="_blank" rel="noopener noreferrer">Bangumi 番组计划</a> 公开条目，每部等权。54 部已评分动画中，排除 20 部多季、特典或剧场版合评。《葬送的芙莉莲》只对照第二季，《超时空辉夜姬！》的流媒体与院线重看计为同一部。含尚在追看的动画，社区评分会随时间变化。</p>
+</section>
+</main>
+<div class="wrap method" role="region" aria-label="统计说明">
+ <h3>统计说明</h3>
+ <p>笔记经节选或转述，未收录完整原文。 笔记字符数按 Unicode 码点统计，含标点和分隔符。均分差值使用未取整的数据计算。</p>
+ <p>依据《ACGMN+艺术作品列表》“总表”中的记录列筛选 2026 年条目，按原表每行计一部，合并记录的多季、剧场版和重看不再拆分。按“记录”表的季度划分，冬、春、夏、秋分别从 1、4、7、10 月起算。仅有 2027 年计划而无 2026 年标记的作品不计。</p>
+ <p>原表状态为全通 51、通关 1、正在 14、准备 2。全通与通关合计占 76.5%，没有标为暂停或弃坑的条目。两条“准备”均含本年记录和评分，照录纳入。除特别注明外，评分统计采用公式算出的最终分，待评不计作零分。评级沿用原表，未按分数重新判档。</p>
+ <p>笔记栏包含个人评价、摘录与玩笑，跨年条目的总分和笔记反映工作簿当前内容，无法逐段确定写作时间。</p>
+ <div class="end"><span>ACGMN+　/　2026　/　<a href="/blogs/">返回手記</a></span><a href="#top">回到页首 ↑</a></div>
+</div>
+<footer class="scene-foot wrap"><div><a class="global-brand" href="/">全人類の緋想天</a><p>有頂天より</p><p>© 2022–<span data-site-year>2026</span> GitHub@Hisou-Tenshi</p><p><a href="/terms-and-conditions/#touhou">東方Project 非官方二次创作</a></p></div><nav aria-label="页脚导航"><a href="https://github.com/Hisou-Tenshi">GitHub</a><a href="/about-us/">About</a><a href="/contact-us/">Contact</a><a href="/sites/">Directory</a><a href="/blogs/">Blogs</a><a href="/changelog/">Chronicle</a><a href="/privacy-policy/">Privacy</a><a href="/terms-and-conditions/">Terms</a><a href="/terms-and-conditions/#copyright">许可与版权</a></nav></footer>
+<dialog id="detail" aria-labelledby="booktitle"><div class="toolbar"><span>作品手记</span><button id="close" aria-label="关闭详情">关闭　×</button></div><div id="inside"></div></dialog>
+<script type="application/json" id="community">
+[{"idx":16,"id":545917,"score":8,"votes":5400,"title":"描绘直至生命尽头","sub":9.5,"final":9.38,"delta":1.5},
+{"idx":17,"id":604826,"score":8,"votes":23779,"title":"超时空辉夜姬！","sub":9.5,"final":9.03,"delta":1.5},
+{"idx":18,"id":47889,"score":7.5,"votes":9319,"title":"来自风平浪静的明天","sub":9,"final":8.81,"delta":1.5},
+{"idx":22,"id":554779,"score":7.8,"votes":4407,"title":"脑洞学生会","sub":8.5,"final":7.99,"delta":0.7},
+{"idx":23,"id":623854,"score":7.1,"votes":4889,"title":"女神“异世界转生想成为什么”我“勇者的肋骨”","sub":9,"final":7.9,"delta":1.9},
+{"idx":24,"id":493016,"score":8.4,"votes":8602,"title":"异国日记","sub":8.5,"final":7.84,"delta":0.1},
+{"idx":29,"id":543360,"score":7.1,"votes":9794,"title":"上伊那牡丹，酒醉身姿似百合花般","sub":7.5,"final":7.21,"delta":0.4},
+{"idx":32,"id":622288,"score":6.7,"votes":3013,"title":"FX战士久留美","sub":7,"final":7.06,"delta":0.3},
+{"idx":34,"id":537738,"score":6.9,"votes":883,"title":"某暗部的少女共栖","sub":6.5,"final":6.91,"delta":-0.4},
+{"idx":37,"id":570583,"score":7.2,"votes":4851,"title":"成长秀 ～向日葵马戏团～","sub":8,"final":6.76,"delta":0.8},
+{"idx":38,"id":624085,"score":6.8,"votes":1171,"title":"乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录","sub":7.5,"final":6.74,"delta":0.7},
+{"idx":40,"id":1743,"score":7.3,"votes":3007,"title":"东京地震8.0","sub":7,"final":6.68,"delta":-0.3},
+{"idx":41,"id":568572,"score":6.9,"votes":3233,"title":"黄泉使者","sub":7.5,"final":6.64,"delta":0.6},
+{"idx":43,"id":607340,"score":7.3,"votes":3058,"title":"与奔跑在透明之夜的你，谈一场看不见的恋爱","sub":7,"final":6.45,"delta":-0.3},
+{"idx":48,"id":541285,"score":6.6,"votes":4524,"title":"与你相恋到生命尽头","sub":6,"final":5.85,"delta":-0.6},
+{"idx":50,"id":569161,"score":6,"votes":1451,"title":"一叠间漫画咖啡屋生活!","sub":6,"final":5.72,"delta":0},
+{"idx":51,"id":515759,"score":7.5,"votes":13301,"title":"葬送的芙莉莲 第二季","sub":6,"final":5.7,"delta":-1.5},
+{"idx":53,"id":37785,"score":8.1,"votes":15647,"title":"来自新世界","sub":5,"final":5.49,"delta":-3.1},
+{"idx":55,"id":255209,"score":4.7,"votes":4319,"title":"二十世纪电气目录","sub":5,"final":5.41,"delta":0.3},
+{"idx":56,"id":590553,"score":5.6,"votes":327,"title":"铁旅！邂逅铁道少女","sub":5,"final":5.4,"delta":-0.6},
+{"idx":59,"id":625799,"score":6,"votes":1461,"title":"被放逐的作弊赋予魔术师享受随心所欲的第二人生。","sub":5,"final":5.24,"delta":-1},
+{"idx":60,"id":377130,"score":6.2,"votes":5110,"title":"尖帽子的魔法工房","sub":5,"final":5.15,"delta":-1.2},
+{"idx":61,"id":544109,"score":5.8,"votes":3540,"title":"午夜的倾心旋律","sub":5.5,"final":5.11,"delta":-0.3},
+{"idx":62,"id":510753,"score":5.2,"votes":4117,"title":"以死亡游戏为生","sub":5.5,"final":5.05,"delta":0.3},
+{"idx":64,"id":558064,"score":5.9,"votes":1100,"title":"女主角？圣女？不，我是杂役女仆（自豪）！","sub":5.5,"final":4.56,"delta":-0.4},
+{"idx":65,"id":584641,"score":5.9,"votes":584,"title":"奇招百出的维多利亚","sub":4.5,"final":4.44,"delta":-1.4},
+{"idx":67,"id":552533,"score":7.9,"votes":7580,"title":"穹庐下的魔女","sub":5,"final":4.32,"delta":-2.9},
+{"idx":68,"id":583729,"score":4.7,"votes":5978,"title":"BanG Dream！YUME∞MITA","sub":5.5,"final":4.08,"delta":0.8},
+{"idx":71,"id":551455,"score":4.4,"votes":1832,"title":"春夏秋冬代行者 春之舞","sub":4.5,"final":3.78,"delta":0.1},
+{"idx":72,"id":579246,"score":4.7,"votes":643,"title":"暴怒千金发誓复仇。～凭借魔导书之力打垮祖国～","sub":5,"final":3.59,"delta":0.3},
+{"idx":74,"id":590786,"score":5.3,"votes":1192,"title":"『你们先走我断后』，于是10年后我成为了传说","sub":4,"final":3.33,"delta":-1.3},
+{"idx":75,"id":528434,"score":5.1,"votes":885,"title":"蘑菇魔女","sub":3,"final":3.31,"delta":-2.1},
+{"idx":76,"id":583728,"score":5.2,"votes":761,"title":"非人学生与厌世教师","sub":2.5,"final":3.26,"delta":-2.7},
+{"idx":78,"id":493724,"score":7.7,"votes":2837,"title":"淡岛百景","sub":1,"final":1.9,"delta":-6.7}]
+</script>
+<script type="application/json" id="archive">[{"id":15,"title":"暗杀教室","category":"动画TV","year":2015,"area":"日韩","scope":"1-2季+OVA+剧场+十周年剧场","record":"18秋26夏","season":"夏","status":"全通","score":104.3,"grade":"φ","raw":94.65,"sub":10,"group":[98.33333333333334,91.25,93.24999999999999],"dim":[9.5,10,10,8.5,9.5,9.5,9.5,9,9.5],"note":"这部入坑作留下的，是杀老师多年以后仍在的影响。","tags":["人物与关系","情绪与共鸣"]},
+{"id":16,"title":"描绘直至生命尽头","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26夏","season":"夏","status":"全通","score":93.8,"grade":"S","raw":89.1,"sub":9.5,"group":[95.83333333333334,90.625,73],"dim":[9.5,10,8.5,8.5,10,8.5,7,7,9],"note":"“达成成就：每集泪目”","tags":["情绪与共鸣"]},
+{"id":17,"title":"超时空辉夜姬！","category":"动画电影","year":2026,"area":"日韩","scope":"流媒体+院线","record":"26冬","season":"冬","status":"全通","score":90.3,"grade":"S","raw":86.2,"sub":9.5,"group":[77.5,90.625,86.00000000000001],"dim":[7.5,8,7.5,8,9.5,10,8,9.5,8.5],"note":"从《竹取物语》的改写、伏笔回收到结尾转折，都撑住了惊艳的画面和音乐。流媒体看完，又去影院二刷。","tags":["叙事与节奏","画面与演出","音乐与配音","情绪与共鸣"]},
+{"id":18,"title":"来自风平浪静的明天","category":"动画TV","year":2013,"area":"日韩","scope":"","record":"26春夏","season":"春夏","status":"全通","score":88.1,"grade":"A+","raw":84.4,"sub":9,"group":[81.66666666666667,84.375,85.74999999999999],"dim":[8,8.5,7.5,8.5,9,7.5,9,8,8.5],"note":"第 14 集一跃五年。同伴有人长大，有人只睡了一晚，前半季的纠葛一下有了分量。还惦记着美海的单相思。","tags":["叙事与节奏","人物与关系","情绪与共鸣"]},
+{"id":19,"title":"药屋少女的呢喃","category":"动画TV","year":2023,"area":"日韩","scope":"1-3季","record":"24秋25冬春夏27春26秋","season":"秋","status":"正在","score":86.6,"grade":"A+","raw":82.60000000000001,"sub":9.5,"group":[74.16666666666667,90,74.25000000000001],"dim":[7.5,7.5,7,9,9,9,7,8,7.5],"note":"宫廷背景和宫斗情节都很对胃口。","tags":["叙事与节奏"]},
+{"id":20,"title":"孤独摇滚！","category":"动画TV","year":2022,"area":"日韩","scope":"1-2季+剧场1-2","record":"25秋26春","season":"春","status":"全通","score":86,"grade":"A+","raw":81.75,"sub":8.5,"group":[79.16666666666667,78.75,90.00000000000001],"dim":[7.5,8,8.5,7.5,8.5,7.5,9,9,9],"note":"对芳文社的偏爱，浓缩在一句“芳文社是神”里。","tags":[]},
+{"id":21,"title":"高校舰队","category":"动画TV","year":2016,"area":"日韩","scope":"TV+OVA+剧场","record":"26夏","season":"夏","status":"全通","score":80.1,"grade":"A","raw":78.6,"sub":8.5,"group":[65,85.625,81.75],"dim":[7,6,7,8.5,9,8,8.5,8,7.5],"note":"岬和晴风号是记忆点，还有心心念念的大舰巨炮。","tags":["人物与关系"]},
+{"id":22,"title":"脑洞学生会","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26秋","season":"秋","status":"正在","score":79.9,"grade":"A-","raw":77.85,"sub":8.5,"group":[75.83333333333334,76.87499999999999,79.25],"dim":[7.5,7.5,8,7,7.5,9,8,8,7.5],"note":"片头片尾虽来得晚，却格外出彩。还记下了那份像家人一样的亲近感。","tags":["音乐与配音","情绪与共鸣"]},
+{"id":23,"title":"女神“异世界转生想成为什么”我“勇者的肋骨”","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26夏","season":"夏","status":"全通","score":79,"grade":"A-","raw":77.95,"sub":9,"group":[62.500000000000014,81.25,88.49999999999999],"dim":[6,6.5,6,7.5,8.5,8.5,9.5,8.5,7.5],"note":"一集里能换好几种风格，看得过瘾。","tags":["画面与演出"]},
+{"id":24,"title":"异国日记","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26冬","season":"冬","status":"全通","score":78.4,"grade":"A-","raw":79.1,"sub":8.5,"group":[82.49999999999999,78.12499999999999,73],"dim":[8.5,8,8.5,8,8.5,6.5,7.5,6.5,8.5],"note":"文艺气质恰好击中偏好，还摘下了关于感受只属于自己的那句话。","tags":["情绪与共鸣"]},
+{"id":25,"title":"正相反的你与我","category":"动画TV","year":2026,"area":"日韩","scope":"1-2季","record":"26冬夏","season":"冬夏","status":"全通","score":75.4,"grade":"A-","raw":75.95,"sub":8.5,"group":[75.83333333333334,75.625,72.25],"dim":[8.5,7,7.5,7,8.5,7,7.5,6.5,8],"note":"“越往后越神”","tags":["叙事与节奏"]},
+{"id":26,"title":"擅长逃跑的殿下","category":"动画TV","year":2024,"area":"日韩","scope":"1-2季","record":"24夏26夏","season":"夏","status":"全通","score":74.5,"grade":"B+","raw":72.55000000000001,"sub":7,"group":[54.16666666666667,85.625,75.25000000000001],"dim":[6,5,5.5,7,9.5,9.5,6.5,9,7.5],"note":"色彩和画面惊艳，剧情中规中矩，第二季在演出上玩出了新花样。","tags":["画面与演出","叙事与节奏"]},
+{"id":27,"title":"恶女不才，请多关照 ～雏宫蝶鼠换身传～","category":"动画TV","year":2026,"area":"日韩","scope":"1-2季","record":"27冬26夏","season":"夏","status":"准备","score":72.5,"grade":"B+","raw":72.65,"sub":8,"group":[70.83333333333334,71.875,73.24999999999999],"dim":[7,7,7.5,7,7.5,7,7.5,7,7.5],"note":"围着角色打转的众人，成了这部的笑点。","tags":["人物与关系"]},
+{"id":28,"title":"猫与龙","category":"动画TV","year":2026,"area":"日韩","scope":"1-2季","record":"27冬26夏","season":"夏","status":"正在","score":72.4,"grade":"B+","raw":73.05000000000001,"sub":8.5,"group":[80.83333333333334,66.25,69.00000000000001],"dim":[8,8.5,7,6.5,7.5,5.5,7,6.5,7.5],"note":"“好可爱的番，这才是二次元该有的样子”","tags":["情绪与共鸣"]},
+{"id":29,"title":"上伊那牡丹，酒醉身姿似百合花般","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26春","season":"春","status":"全通","score":72.1,"grade":"B+","raw":72.9,"sub":7.5,"group":[70,74.375,73.25],"dim":[8,7,5,7,8.5,6.5,8,6.5,7],"note":"喜欢百合线，也记下了制作质量在集与集之间的落差，对价值表达仍有保留。","tags":["画面与演出","观念与价值","人物与关系"]},
+{"id":30,"title":"【我推的孩子】","category":"动画TV","year":2023,"area":"日韩","scope":"1-3季","record":"23春24夏26冬","season":"冬","status":"全通","score":71.7,"grade":"B+","raw":70.05,"sub":6,"group":[57.5,83.75,66.5],"dim":[6.5,5.5,5,7,9,9.5,6,7,8],"note":"笔记留下了两句话，其中一句是“我爱你们、这句话绝对不是谎言呢…”。","tags":[]},
+{"id":31,"title":"灼眼的夏娜","category":"动画TV","year":2005,"area":"日韩","scope":"1-3季","record":"24秋26春","season":"春","status":"全通","score":70.7,"grade":"B+","raw":69.7,"sub":6.5,"group":[70,64.375,82.24999999999999],"dim":[6,8,6,5.5,7,7,8.5,7.5,9],"note":"经典口头禅一响，记起的是钉宫的配音功力。","tags":["音乐与配音"]},
+{"id":32,"title":"FX战士久留美","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26秋","season":"秋","status":"正在","score":70.6,"grade":"B+","raw":74.9,"sub":7,"group":[74.16666666666667,72.5,83.24999999999999],"dim":[8,8.5,3,7,8,6.5,8.5,8,8.5],"note":"把开播和股市下跌连在一起，给久留美记了一笔玩笑账。","tags":[]},
+{"id":33,"title":"荒野的寿飞行队","category":"动画TV","year":2019,"area":"日韩","scope":"TV+外传+SP+剧场","record":"26夏秋","season":"夏秋","status":"全通","score":69.2,"grade":"B","raw":69.75,"sub":7,"group":[63.333333333333336,71.875,75],"dim":[6.5,6,7,6,7.5,8.5,8,7,7],"note":"3D 和剧情都有些微妙，空战看得爽，姬莉叶讨喜，连字幕组的图解也值得夸。","tags":["画面与演出","叙事与节奏","人物与关系"]},
+{"id":34,"title":"某暗部的少女共栖","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26秋","season":"秋","status":"正在","score":69.1,"grade":"B","raw":69.75,"sub":6.5,"group":[63.333333333333336,79.375,62.50000000000001],"dim":[6.5,6.5,5.5,7.5,8,8.5,6,6.5,6.5],"note":"笔记绕着芙兰达的梗打转。","tags":["人物与关系"]},
+{"id":35,"title":"邪神与厨二病少女","category":"动画TV","year":2018,"area":"日韩","scope":"1-2季","record":"25夏秋26冬春","season":"冬春","status":"正在","score":68.7,"grade":"B","raw":69.19999999999999,"sub":8,"group":[62.49999999999999,69.375,73.49999999999999],"dim":[6.5,6,6.5,7,6.5,7.5,8,7,6],"note":"一句谐音的“总之就是豪堪”，直接表明了好感。","tags":[]},
+{"id":36,"title":"被讨厌的勇气","category":"文学","year":2013,"area":"日韩","scope":"","record":"26春","season":"春","status":"全通","score":68,"grade":"B","raw":68.69999999999999,"sub":7.5,"group":[70,61.875,77.24999999999999],"dim":[8.5,6,7,6.5,6,6,8,7,8.5],"note":"写得最细的是理论的适用边界。对话体的辩论很有力，但把它当普遍的人生指南，反而削弱了现实感。","tags":["观念与价值"]},
+{"id":37,"title":"成长秀 ～向日葵马戏团～","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26夏","season":"夏","status":"全通","score":67.6,"grade":"B","raw":68.05,"sub":8,"group":[73.33333333333334,61.875,66.5],"dim":[7.5,7,8,6.5,6,6,6.5,6.5,7.5],"note":"意外联想到 PA 的作品，留下了一句惊叹。","tags":[]},
+{"id":38,"title":"乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"27冬26秋","season":"秋","status":"正在","score":67.4,"grade":"B","raw":67.7,"sub":7.5,"group":[61.66666666666667,70,68.5],"dim":[6,6,7,7,7,7,7,7,6],"note":"从预想中的开无双，转到一本正经拍电视节目，反差有趣。片尾还让人想起《点兔》。","tags":["音乐与配音","叙事与节奏"]},
+{"id":39,"title":"游戏人生","category":"动画TV","year":2014,"area":"日韩","scope":"TV+剧场","record":"26春","season":"春","status":"全通","score":66.8,"grade":"B","raw":67.6,"sub":7.5,"group":[54.16666666666667,71.875,75.5],"dim":[6,5,5.5,8,6.5,7,8.5,6,8],"note":"脑洞够大，看完惦记着第二季。","tags":["设定与逻辑"]},
+{"id":40,"title":"东京地震8.0","category":"动画TV","year":2009,"area":"日韩","scope":"","record":"26春","season":"春","status":"全通","score":66.8,"grade":"B","raw":67.35,"sub":7,"group":[70,63.125,70.5],"dim":[6,7.5,7.5,6.5,6,6.5,8,5.5,7.5],"note":"头尾好于中段。对灾难中真实反应的刻画，排在了故事和人物之前。","tags":["叙事与节奏","人物与关系"]},
+{"id":41,"title":"黄泉使者","category":"动画TV","year":2026,"area":"日韩","scope":"1季","record":"26春夏","season":"春夏","status":"全通","score":66.4,"grade":"B","raw":66.8,"sub":7.5,"group":[62.49999999999999,70.625,61.5],"dim":[6.5,6,6.5,6.5,7,8,6,6,7],"note":"卡布讨喜。剧情熟悉到不能再熟，但至少走得稳。","tags":["人物与关系","叙事与节奏"]},
+{"id":42,"title":"工作细胞","category":"动画TV","year":2018,"area":"日韩","scope":"1-3季","record":"26冬秋","season":"冬秋","status":"全通","score":66.3,"grade":"B","raw":66.95,"sub":7,"group":[71.66666666666667,60,72.25000000000001],"dim":[7,7,8,6.5,5.5,6,8,6,7.5],"note":"喜欢血小板，觉得 BLACK 比正传更好看。","tags":["人物与关系"]},
+{"id":43,"title":"与奔跑在透明之夜的你，谈一场看不见的恋爱","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26夏","season":"夏","status":"全通","score":64.5,"grade":"B-","raw":65.05,"sub":7,"group":[70,59.375,66.5],"dim":[7.5,6.5,7.5,6,6.5,5,7,6,7],"note":"结尾有冲击力，情绪也带到了，整片的节奏和让人出戏的声线却拖了后腿。","tags":["叙事与节奏","音乐与配音","情绪与共鸣"]},
+{"id":44,"title":"蛤蟆先生去看心理医生","category":"文学","year":1997,"area":"欧美","scope":"","record":"26冬春","season":"冬春","status":"全通","score":62.9,"grade":"B-","raw":63.6,"sub":6.5,"group":[70.83333333333334,60.625,58.00000000000001],"dim":[6.5,7,8.5,7,5.5,5.5,6,5,7],"note":"适合作入门读物，能帮人发现问题，离给出解决办法还有一段距离。","tags":["观念与价值"]},
+{"id":45,"title":"末日孤舰","category":"实拍TV","year":2014,"area":"欧美","scope":"1-2季","record":"26春","season":"春","status":"全通","score":62.9,"grade":"B-","raw":63.25,"sub":6,"group":[64.16666666666667,65,60],"dim":[6.5,6,7.5,7,6,6.5,6,6,6],"note":"军舰勾起了对现实的联想，弹药和枪法却太夸张。更愿意把第二季疫苗线当终点。","tags":["设定与逻辑","叙事与节奏"]},
+{"id":46,"title":"无职转生～到了异世界就拿出真本事～","category":"动画TV","year":2023,"area":"日韩","scope":"2-3季","record":"25秋26夏","season":"夏","status":"全通","score":60.7,"grade":"B-","raw":61.150000000000006,"sub":6,"group":[63.333333333333336,62.5,55.75000000000001],"dim":[6,7,5,6.5,6.5,5.5,6,5,5.5],"note":"最难忘的是画面崩坏时，立刻想起另一部作品的第二季。","tags":["画面与演出"]},
+{"id":47,"title":"诈欺游戏","category":"实拍TV","year":2007,"area":"日韩","scope":"真人TV1-2季+真人剧场1-2季","record":"26春","season":"春","status":"全通","score":60.4,"grade":"B-","raw":60.95,"sub":6,"group":[60.000000000000014,60,64.75],"dim":[7,5,7,6,6,6,7.5,5,6.5],"note":"智斗还算过关，小直的选择却让人着急。","tags":["叙事与节奏","人物与关系"]},
+{"id":48,"title":"与你相恋到生命尽头","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26夏","season":"夏","status":"全通","score":58.5,"grade":"C+","raw":61.25,"sub":6,"group":[63.333333333333336,59.375,62.5],"dim":[6,6.5,6.5,4.5,6,8,6.5,6,6],"note":"记下了一段祝愿，“愿你长久盛放，生机常在”。","tags":[]},
+{"id":49,"title":"哪吒之魔童降世","category":"动画电影","year":2019,"area":"内地","scope":"1-2季","record":"19夏26冬","season":"冬","status":"全通","score":58.1,"grade":"C+","raw":61.85,"sub":6,"group":[68.33333333333334,69.375,38.00000000000001],"dim":[7,7,6,6,6.5,9,4,3,5],"note":"肯定第二部的特效，却对似曾相识的决战、为煽情安排的牺牲、人物造型和台词表达都不满意。","tags":["画面与演出","叙事与节奏","人物与关系","观念与价值"]},
+{"id":50,"title":"一叠间漫画咖啡屋生活!","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26春","season":"春","status":"全通","score":57.2,"grade":"C+","raw":57.6,"sub":6,"group":[50,63.125,56.74999999999999],"dim":[5,5,5,6.5,6,6.5,6,5.5,5],"note":"芳文社的日常感稳定，白发红瞳的人设也很合口味。","tags":["画面与演出","人物与关系"]},
+{"id":51,"title":"葬送的芙莉莲","category":"动画TV","year":2023,"area":"日韩","scope":"2季","record":"26冬","season":"冬","status":"全通","score":57,"grade":"C+","raw":60.3,"sub":6,"group":[58.33333333333335,66.25,51.5],"dim":[7,5,6,5,7,8.5,4,6,7],"note":"任务、战斗、追忆反复循环，配乐也在复用。最介意的是支线人物各自的人生，最后都成了引出同一段回忆的工具。","tags":["叙事与节奏","人物与关系","画面与演出","音乐与配音"]},
+{"id":52,"title":"来自深渊","category":"动画TV","year":2017,"area":"日韩","scope":"1-2季+剧场版1-3+特典","record":"26秋","season":"秋","status":"通关","score":55.2,"grade":"C+","raw":59.05,"sub":5,"group":[46.66666666666667,66.875,66.5],"dim":[5,6,0,5,7.5,8,7,6,7],"note":"对角色动机和成长存疑，第二季单元故事挤走了最想看的探窟主线。","tags":["人物与关系","叙事与节奏"]},
+{"id":53,"title":"来自新世界","category":"动画TV","year":2012,"area":"日韩","scope":"","record":"26春","season":"春","status":"全通","score":54.9,"grade":"C","raw":55.3,"sub":5,"group":[51.66666666666667,57.5,58.99999999999999],"dim":[5,5,6,5,6,6.5,6.5,5,6],"note":"叙事被切得零碎，设定堆叠也没能把主旨说深。尤其难信服的是生产力与社会组织方式的错位。","tags":["设定与逻辑","叙事与节奏","观念与价值"]},
+{"id":54,"title":"夜无疆","category":"文学","year":2024,"area":"内地","scope":"","record":"242526","season":"","status":"正在","score":54.8,"grade":"C","raw":59.35,"sub":7,"group":[45.833333333333336,69.375,54.25000000000001],"dim":[5,4,5.5,6.5,7,7.5,6,5,4.5],"note":"对全员各怀心思的局面看得挺乐。","tags":["人物与关系"]},
+{"id":55,"title":"二十世纪电气目录","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26夏","season":"夏","status":"全通","score":54.1,"grade":"C","raw":58.55,"sub":5,"group":[21.666666666666668,76.25,82.75],"dim":[4,0,5,5,9,9.5,9.5,7.5,6],"note":"“第一次理解了什么是过度演出”","tags":["画面与演出","情绪与共鸣"]},
+{"id":56,"title":"铁旅！邂逅铁道少女","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26秋","season":"秋","status":"正在","score":54,"grade":"C","raw":54.400000000000006,"sub":5,"group":[56.66666666666667,55.625,50.75000000000001],"dim":[6,5,7,6.5,5,5,5,5,5.5],"note":"比起人物，画得更出彩的居然是列车。","tags":["画面与演出"]},
+{"id":57,"title":"陷落系列","category":"实拍电影","year":2013,"area":"欧美","scope":"1白宫2伦敦3天使","record":"26春","season":"春","status":"全通","score":53.5,"grade":"C","raw":53.75,"sub":5,"group":[50.833333333333336,58.749999999999986,50],"dim":[5,5,5.5,6,6,5.5,5,5,5],"note":"当作轻松的爆米花电影来看，刚好。","tags":[]},
+{"id":58,"title":"沙丘","category":"实拍电影","year":2021,"area":"欧美","scope":"1-2部","record":"26春","season":"春","status":"全通","score":53.1,"grade":"C","raw":55.75,"sub":5.5,"group":[60.83333333333332,48.75,62.50000000000001],"dim":[6.5,6,5.5,4,5,6,6,6.5,6.5],"note":"笔记只有三个字，“宗教片”。","tags":["观念与价值"]},
+{"id":59,"title":"被放逐的作弊赋予魔术师享受随心所欲的第二人生。","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26秋","season":"秋","status":"正在","score":52.4,"grade":"C","raw":57,"sub":5,"group":[40,53.75,92.5],"dim":[5,3,5,3,6,8,10,10,5],"note":"夸张的表情和实验意味很抢眼，剧情却很难讲通。","tags":["叙事与节奏","画面与演出"]},
+{"id":60,"title":"尖帽子的魔法工房","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26春","season":"春","status":"全通","score":51.5,"grade":"C","raw":56.3,"sub":5,"group":[39.16666666666667,70,57.75],"dim":[4,3.5,5,5.5,7.5,8.5,5,7,5.5],"note":"华丽画面没能弥补剧情。对传送术的限制、画功决定魔法强弱的规则，都有具体质疑。","tags":["画面与演出","叙事与节奏","设定与逻辑"]},
+{"id":61,"title":"午夜的倾心旋律","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26冬","season":"冬","status":"全通","score":51.1,"grade":"C","raw":55.2,"sub":5.5,"group":[60,51.875,54.74999999999999],"dim":[6,6,6,6.5,5,3.5,6.5,4,5.5],"note":"共通线接个人线，像在玩恋爱游戏。认可反套路的尝试，越往后却越难忽视作画失稳。","tags":["叙事与节奏","画面与演出","人物与关系"]},
+{"id":62,"title":"以死亡游戏为生","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26冬","season":"冬","status":"全通","score":50.5,"grade":"C","raw":54.35,"sub":5.5,"group":[49.16666666666667,54.375,61.75000000000001],"dim":[5,5.5,3,4.5,6,6,6.5,6,5.5],"note":"第一集撑住了期待，后面没有跟上。","tags":["叙事与节奏"]},
+{"id":63,"title":"天穗之咲稻姬","category":"动画TV","year":2024,"area":"日韩","scope":"TV+OVA","record":"24夏25春26冬","season":"冬","status":"全通","score":46.5,"grade":"C","raw":52.2,"sub":5.5,"group":[57.5,53.125,40.99999999999999],"dim":[6.5,5,6.5,6.5,5,4,4.5,4,3],"note":"从种田游戏里提炼出立意值得肯定，演出水准却没跟上。","tags":["观念与价值","画面与演出"]},
+{"id":64,"title":"女主角？圣女？不，我是杂役女仆（自豪）！","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26夏","season":"夏","status":"全通","score":45.6,"grade":"C","raw":48.75,"sub":5.5,"group":[54.16666666666667,42.5,50],"dim":[5,5.5,6,4,4,5,5,5,5],"note":"女主角让人立刻想起伊蕾娜。","tags":["人物与关系"]},
+{"id":65,"title":"奇招百出的维多利亚","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26夏","season":"夏","status":"全通","score":44.4,"grade":"C-","raw":48.75,"sub":4.5,"group":[53.333333333333336,46.874999999999986,47.5],"dim":[5.5,5,6,5,4.5,4.5,5,4.5,4.5],"note":"“奇招”没有兑现，放松下来当感情戏看倒也能看。诺娜让人想起妖梦。","tags":["叙事与节奏","人物与关系"]},
+{"id":66,"title":"沙丘：预言","category":"实拍TV","year":2021,"area":"欧美","scope":"","record":"26春","season":"春","status":"全通","score":43.8,"grade":"C-","raw":49.25,"sub":4,"group":[43.333333333333336,60.625,40],"dim":[5,4,4,6.5,6,5.5,4,4,4],"note":"只留下“意味不明”四个字。","tags":[]},
+{"id":67,"title":"穹庐下的魔女","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26夏","season":"夏","status":"全通","score":43.2,"grade":"C-","raw":49.85,"sub":5,"group":[8.333333333333334,67.5,76.75],"dim":[1,1,0,5,7,9,8,7.5,7],"note":"权谋推进过于依赖天意，人物一路硬闯，难以信服。","tags":["叙事与节奏","设定与逻辑"]},
+{"id":68,"title":"BanG Dream！YUME∞MITA","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26夏","season":"夏","status":"全通","score":40.8,"grade":"C-","raw":46.4,"sub":5.5,"group":[21.666666666666668,49.375,73.25],"dim":[5,0,3,2,6.5,7,8.5,6,6.5],"note":"喜欢角色，对结尾仍感到困惑。","tags":["人物与关系","叙事与节奏"]},
+{"id":69,"title":"吹响！上低音号 3","category":"动画TV","year":2024,"area":"日韩","scope":"3季+剧场5-6","record":"25秋26春","season":"春","status":"准备","score":38.9,"grade":"D+","raw":45.1,"sub":5,"group":[35.833333333333336,58.75,29.25],"dim":[3,4,3.5,4.5,6.5,7,2,4,3.5],"note":"从第八集二次选拔开始失望。几位角色的愿望落空，重现第一季场景也更像在消费情怀。","tags":["叙事与节奏","人物与关系","情绪与共鸣"]},
+{"id":70,"title":"杖与剑的魔剑谭","category":"动画TV","year":2024,"area":"日韩","scope":"1-2季","record":"24夏25冬26春","season":"春","status":"全通","score":38.5,"grade":"D+","raw":44.75,"sub":4,"group":[28.333333333333336,60.62500000000001,40],"dim":[4.5,1.5,3.5,3.5,7,8.5,4,4,4],"note":"对屡见不鲜的扮弱套路失去耐心。","tags":["叙事与节奏","人物与关系"]},
+{"id":71,"title":"春夏秋冬代行者 春之舞","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26春","season":"春","status":"全通","score":37.8,"grade":"D+","raw":42.699999999999996,"sub":4.5,"group":[35,42.499999999999986,53.5],"dim":[4,3,4,3,4,6.5,5,6,5],"note":"画风还吸引人，反复的哭戏却没能打动人。","tags":["画面与演出","情绪与共鸣"]},
+{"id":72,"title":"暴怒千金发誓复仇。～凭借魔导书之力打垮祖国～","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26夏","season":"夏","status":"全通","score":35.9,"grade":"D+","raw":40.25,"sub":5,"group":[43.333333333333336,30.625,50],"dim":[5,4,4,2.5,3,4,5,5,5],"note":"战斗和复仇看得爽，转入商战后，情节和角色已有的实力显得不相称。","tags":["叙事与节奏","设定与逻辑"]},
+{"id":73,"title":"冰海陷落","category":"实拍电影","year":2018,"area":"欧美","scope":"","record":"26春","season":"春","status":"全通","score":35,"grade":"D","raw":39.5,"sub":4,"group":[38.333333333333336,40,40],"dim":[4,4,3,4,4,4,4,4,4],"note":"叛变与通敌的设定让人出戏，观感不及《陷落系列》。","tags":["设定与逻辑"]},
+{"id":74,"title":"『你们先走我断后』，于是10年后我成为了传说","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26夏","season":"夏","status":"全通","score":33.3,"grade":"D","raw":38.1,"sub":4,"group":[45.83333333333334,31.875,38.00000000000001],"dim":[5.5,3.5,6,3.5,3,3,4,3,5],"note":"人人都按正常思路行动，放在同类作品里竟显得反套路。","tags":["人物与关系","设定与逻辑"]},
+{"id":75,"title":"蘑菇魔女","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26冬","season":"冬","status":"全通","score":33.1,"grade":"D","raw":38,"sub":3,"group":[35.833333333333336,44.375,32.5],"dim":[4,3,4.5,4.5,4,5,3.5,3,3],"note":"世界观没能交代清楚。","tags":["设定与逻辑"]},
+{"id":76,"title":"非人学生与厌世教师","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26冬","season":"冬","status":"全通","score":32.6,"grade":"D","raw":37.4,"sub":2.5,"group":[36.66666666666667,39.99999999999999,39.5],"dim":[4,3,5,4.5,2.5,5.5,4,4.5,2.5],"note":"角色不断重复同一个刻板印象，作画也不稳。中后段几个个人回有所改善，仍难挽回整体观感。","tags":["人物与关系","画面与演出","叙事与节奏"]},
+{"id":77,"title":"特种部队","category":"实拍电影","year":2011,"area":"欧美","scope":"","record":"26春","season":"春","status":"全通","score":27.5,"grade":"D","raw":31,"sub":3,"group":[30,32.49999999999999,30],"dim":[3,3,3,3,3,4,3,3,3],"note":"本想看特种行动，看到的却更像公路旅行。","tags":["叙事与节奏"]},
+{"id":78,"title":"淡岛百景","category":"动画TV","year":2026,"area":"日韩","scope":"","record":"26春","season":"春","status":"全通","score":19,"grade":"F","raw":21.95,"sub":1,"group":[30.833333333333336,17.5,23.5],"dim":[4.5,2,3.5,1,2,2.5,2,3,2],"note":"单元剧、群像与跨年代叙事同时铺开，人物外形又难区分。人名还对不上脸，主线也跟着散了。","tags":["叙事与节奏","人物与关系","画面与演出"]},
+{"id":9,"title":"恋爱小行星","category":"动画TV","year":2020,"area":"日韩","scope":"","record":"26秋","season":"秋","status":"正在","score":null,"grade":null,"raw":null,"sub":null,"group":[null,null,null],"dim":[null,null,null,null,null,null,null,null,null],"note":"尚未填写评分和笔记。","tags":[]},
+{"id":10,"title":"缎带英雄","category":"动画电影","year":2026,"area":"日韩","scope":"","record":"26秋","season":"秋","status":"正在","score":null,"grade":null,"raw":"","sub":null,"group":["","",""],"dim":[null,null,null,null,null,null,null,null,null],"note":"尚未填写评分和笔记。","tags":[]},
+{"id":11,"title":"神通者","category":"文学","year":2026,"area":"内地","scope":"","record":"26夏秋","season":"夏秋","status":"正在","score":null,"grade":null,"raw":"","sub":null,"group":["","",""],"dim":[null,null,null,null,null,null,null,null,null],"note":"尚未填写评分和笔记。","tags":[]},
+{"id":12,"title":"哥德尔、埃舍尔、巴赫：集异璧之大成","category":"文学","year":1979,"area":"欧美","scope":"","record":"26夏","season":"夏","status":"正在","score":null,"grade":null,"raw":"","sub":null,"group":["","",""],"dim":[null,null,null,null,null,null,null,null,null],"note":"尚未填写评分和笔记。","tags":[]}]</script>
+<script>document.querySelector('[data-site-year]').textContent = new Date().getFullYear();
+const $=id=>document.getElementById(id);
+const books=JSON.parse($('archive').textContent), byId=new Map(books.map(r=>[String(r.id),r]));
+const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const dim=['意境格调','情感共鸣','价值引领','形式架构','表现张力','技术完成','范式突破','美学独创','时代意义'];
+function openBook(id){
+ const r=byId.get(id);
+ const meta=[r.year+' 首发',r.area,r.category,r.scope,r.status].filter(Boolean).map(esc).join(' · ');
+ const grid=['主旨','技巧','创新'].map((g,j)=>`<div><div class="dg"><span>${g}</span><span>${Number(r.group[j]).toFixed(1)}</span></div>`+dim.slice(3*j,3*j+3).map((x,k)=>`<div class="dg"><span>${x}</span><span>${r.dim[3*j+k]}</span></div>`).join('')+'</div>').join('');
+ const scores=r.score==null?'':`<div class="detailscores"><b>${r.score.toFixed(1)}　${r.grade}</b><span>加权原始分 ${r.raw.toFixed(2)}</span><span>主观印象 ${r.sub} / 10</span></div><div class="dgrid">${grid}</div>`;
+ $('inside').innerHTML=`<h2 id="booktitle">${esc(r.title)}</h2><p class="meta">${meta}</p><p class="meta">2026 年记录　${r.season||"未分季"}</p>${scores}<h3>阅览笔记</h3><p>${esc(r.note)}</p>${r.tags.length?'<p class="meta">'+r.tags.join('　/　')+'</p>':''}${r.original?'<details><summary>展开原文（含摘录）</summary><p>'+esc(r.original)+'</p></details>':''}`;
+ const bg=comparisons.find(a=>a.idx===r.id);
+ if(bg)$('inside').insertAdjacentHTML('beforeend','<p class="meta"><a class="source-note" href="https://bgm.tv/subject/'+bg.id+'" target="_blank" rel="noopener noreferrer">Bangumi '+bg.score.toFixed(1)+' 分 · '+bg.votes.toLocaleString('zh-CN')+' 人评分 ↗</a>　2026.12.17</p>');
+ $('detail').showModal();$('detail').scrollTop=0;
+}
+$('close').onclick=()=>$('detail').close();
+$('detail').addEventListener('click',e=>{if(e.target===$('detail')){const b=$('detail').getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)$('detail').close()}});
+document.addEventListener('click',e=>{
+ const el=e.target.closest('[data-id]');
+ if(el)openBook(el.dataset.id);
+});
+const preview=$('preview'), hint=preview.textContent;
+for(const el of document.querySelectorAll('.spine')){
+ const r=byId.get(el.dataset.id);
+ const show=()=>preview.textContent=r.score.toFixed(1)+'　'+r.title;
+ el.addEventListener('mouseenter',show);el.addEventListener('focus',show);el.addEventListener('blur',()=>preview.textContent=hint);
+ el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openBook(el.dataset.id)}});
+}
+$('shelf').addEventListener('mouseleave',()=>preview.textContent=hint);
+</script>
+<script>
+const comparisons = JSON.parse($('community').textContent);
+let mode = 'sub', selected = 78, sorted = [];
+const difference = r => Math.round((r[mode]-r.score)*100)/100;
+const signed = n => (n>0?'+':n<0?'−':'')+Math.abs(n).toFixed(mode==='sub'?1:2);
+function selectWork(index,focus=false){
+ const pos=(index+sorted.length)%sorted.length;
+ const row=sorted[pos];
+ selected=row.idx;
+ const barButtons=$('bars').children;
+ for(const [i,btn] of Array.from(barButtons).entries()){
+  btn.tabIndex=i===pos?0:-1;
+  btn.classList.toggle('chosen',i===pos);
+  btn.setAttribute('aria-pressed',String(i===pos));
+ }
+ $('bgpos').textContent=(pos+1)+' / '+sorted.length;
+ $('bgtitle').dataset.id=selected;
+ $('bgtitle').textContent=row.title+' ↗';
+ $('mine').textContent=mode==='sub'?'主观印象':'最终分 ÷ 10';
+ $('myvalue').textContent=row[mode].toFixed(mode==='sub'?1:2);
+ $('theirvalue').textContent=row.score.toFixed(1);
+ $('diff').textContent=signed(difference(row));
+ $('diff').style.color=difference(row)<0?'var(--r)':'var(--g)';
+ $('bgsource').href='https://bgm.tv/subject/'+row.id;
+ $('bgsource').innerHTML='Bangumi 条目 ↗<small>'+row.votes.toLocaleString('zh-CN')+' 人评分</small>';
+ if(focus)barButtons[pos].focus({preventScroll:true});
+}
+function drawComparison(){
+ sorted=comparisons.slice().sort((a,b)=>difference(b)-difference(a));
+ const avg=k=>(sorted.reduce((n,r)=>n+r[k],0)/sorted.length).toFixed(2);
+ const higher=sorted.filter(r=>difference(r)>0).length;
+ const lower=sorted.filter(r=>difference(r)<0).length;
+ $('bgmean').textContent='个人均分 '+avg(mode)+'　/　Bangumi '+avg('score');
+ $('tally').textContent='高于 '+higher+' 部　相同 '+(sorted.length-higher-lower)+' 部　低于 '+lower+' 部';
+ $('bars').replaceChildren();
+ sorted.forEach((row,i)=>{
+  const b=document.createElement('button'), bar=document.createElement('i'), d=difference(row);
+  b.className=d<0?'negative':'positive';
+  b.title=row.title+'　'+signed(d);
+  b.setAttribute('aria-label',b.title);
+  bar.style.top=(25-Math.max(d,0)*10)+'%';
+  bar.style.height=Math.abs(d)*10+'%';
+  b.append(bar);
+  b.onclick=()=>selectWork(i);
+  b.onkeydown=e=>{
+   const k=e.key;
+   if(!['ArrowRight','ArrowLeft','Home','End'].includes(k))return;
+   e.preventDefault();
+   selectWork(k==='Home'?0:k==='End'?-1:i+(k==='ArrowLeft'?-1:1),true);
+  };
+  $('bars').append(b);
+ });
+ selectWork(sorted.findIndex(r=>r.idx===selected));
+}
+document.querySelectorAll('[data-mode]').forEach(button=>button.onclick=()=>{
+ mode=button.dataset.mode;
+ document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+ drawComparison();
+});
+$('earlier').onclick=()=>selectWork(sorted.findIndex(r=>r.idx===selected)-1);
+$('later').onclick=()=>selectWork(sorted.findIndex(r=>r.idx===selected)+1);
+drawComparison();
+</script>
+</body></html>

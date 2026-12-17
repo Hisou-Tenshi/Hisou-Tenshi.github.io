@@ -30,6 +30,7 @@
 - Tools：主推 ACGMN-Grid，示例可展开，计算器与 Calling 保留独立入口；`/tools/cellCalculator/` 保留四项原计算及联动。
 - Download：木箱、封印御札、展开卷轴与直接下载链接；原密码入口、密文与解密逻辑保留。
 - `/sites/`：36 个书签按分类显示，移除「全部」筛选；搜索限定当前分类。无 JavaScript 时通过 noscript 展示所有书签。
+- `/blogs/` 收录「雲上手記」。首篇 [2026 阅览年鉴](blogs/2026-yearbook/) 保留独立排版，页面仅收录笔记摘编。
 - `/changelog/`：17 条记录（含全部 15 条原记录）存在于 HTML，按蛇腹朱印帐翻页。桌面每折 4 条、平板 2 条、手机 1 条；无 JavaScript 时全部可读。
 - Privacy / Terms：分别为结界文档与规约卷轴；保留原章节锚点、目录及打印入口，并分别说明数据处理、软件和内容许可、东方二创、下载及侵权处理。
 
@@ -201,7 +202,7 @@ python3 -m http.server 8080
 - 想让它全宽，所在 `section` 要带 `doc--wide`（否则 `.doc__body` 的 76ch 会限制宽度）。
 - 720px 以下 `<cite>` 自动改为块级右对齐。
 
-导航项包括：Home、About us、Contact us、Tools、Download、Privacy Policy、Terms and Conditions。  
+全站导航依次为 Home、About、Tools、Directory、Download、Contact、Blogs、Chronicle、Privacy、Terms。
 新页面统一在 `</body>` 前引入 `/static/js/site-content.js` 与 `/static/js/script.js`，并在 `<head>` 里引入 `/static/css/root.css` + `/static/css/style.css`，即可获得同一套导航栏、页脚、主题与动效。
 
 首屏防闪白的最小 `<head>` 内联脚本（与 `index.html` 一致）：

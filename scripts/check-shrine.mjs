@@ -6,12 +6,15 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const routes = ['index.html', 'about-us/index.html', 'contact-us/index.html', 'tools/index.html', 'tools/cellCalculator/index.html', 'download/index.html', 'privacy-policy/index.html', 'terms-and-conditions/index.html', 'sites/index.html', 'changelog/index.html', '404.html'];
+const shrineRoutes = ['index.html', 'about-us/index.html', 'contact-us/index.html', 'tools/index.html', 'tools/cellCalculator/index.html', 'download/index.html', 'privacy-policy/index.html', 'terms-and-conditions/index.html', 'sites/index.html', 'changelog/index.html', '404.html'];
+const blogs = 'blogs/index.html';
+const yearbook = 'blogs/2026-yearbook/index.html';
+const routes = [...shrineRoutes, blogs, yearbook];
 const html = new Map(routes.map(file => [file, readFileSync(path.join(root, file), 'utf8')]));
 const fail = [];
 const danmaku = createRequire(import.meta.url)('./danmaku-source.cjs');
 const works = Object.entries(danmaku.presets).filter(([key])=>key!=='home').map(([,x])=>x.game);
-if (works.length !== routes.length-1 || new Set(works).size !== works.length) fail.push('Danmaku: active routes must use distinct STG works; Home stays disabled');
+if (works.length !== shrineRoutes.length-1 || new Set(works).size !== works.length) fail.push('Danmaku: active routes must use distinct STG works; Home stays disabled');
 const activeClips=JSON.parse(readFileSync(path.join(root,'static/data/danmaku.json'),'utf8'));
 if(activeClips.items.home?.enabled!==false)fail.push('Home must not have an active danmaku clip');
 const seven = danmaku.build('terms');
@@ -29,10 +32,19 @@ for (const key of Object.keys(danmaku.presets)) {
 }
 const ids = new Map();
 for (const [file, text] of html) {
- const found = [...text.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
+ const found = [...text.matchAll(/\sid="([^"]+)"/g)].map(match => match[1]);
  ids.set(file, new Set(found));
  if (new Set(found).size !== found.length) fail.push(`${file}: duplicate element ID`);
  if ((text.match(/<h1\b/g) || []).length !== 1) fail.push(`${file}: expected one h1`);
+ // The yearbook keeps its own masthead and shares the Blogs footer.
+ if (file === yearbook) {
+  if (!text.includes('class="blogmark" href="/blogs/"')) fail.push('Yearbook: missing return link');
+  const footer = html.get(blogs).match(/<footer class="scene-foot wrap">[\s\S]*?<\/footer>/)?.[0];
+  if (!footer || !text.includes(footer)) fail.push('Yearbook: expected the Blogs footer');
+  if (text.includes('"original":')) fail.push('Yearbook: private notes in public archive');
+  continue;
+ }
+ if (!text.includes('href="/blogs/" data-nav-page="blogs"') || !text.includes('<a href="/blogs/">Blogs</a>')) fail.push(`${file}: missing Blogs navigation`);
  if (!text.includes('id="themeAutoBtn"') || !text.includes('/static/js/shrine.js')) fail.push(`${file}: missing shared interactions`);
  if (!text.includes('/static/css/shrine-details.css')) fail.push(`${file}: missing shared shrine navigation styles`);
  const footer = text.match(/<footer class="scene-foot wrap">[\s\S]*?<\/footer>/)?.[0] || '';
@@ -50,6 +62,7 @@ for (const [file, text] of html) {
   if (u.hash && ids.has(target) && !ids.get(target).has(decodeURIComponent(u.hash.slice(1)))) fail.push(`${file}: missing anchor ${raw}`);
  }
 }
+if (!html.get(blogs).includes('href="/blogs/2026-yearbook/"')) fail.push('Blogs: missing yearbook link');
 const home = html.get('index.html');
 const download = html.get('download/index.html');
 const publicNotice = download.indexOf('id="public-download-notice"');
