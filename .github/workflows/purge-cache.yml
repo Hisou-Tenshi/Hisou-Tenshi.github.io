@@ -60,7 +60,7 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ZONE_ID: ${{ secrets.CLOUDFLARE_ZONE_ID }}
-          BASE_URL: https://tenshi.qzz.io
+          BASE_URL: https://hisoutenshi.uk
         run: node scripts/purge-cloudflare.mjs
 
       - name: Verify shrine routes and archive content

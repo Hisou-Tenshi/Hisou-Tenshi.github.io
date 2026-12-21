@@ -4,7 +4,7 @@
 仓库地址即站点源码，`main` 分支直接部署。
 
 - GitHub Pages：`https://hisou-tenshi.github.io/`
-- 自定义域名（`CNAME`）：`https://tenshi.qzz.io/`
+- 自定义域名（`CNAME`）：`https://hisoutenshi.uk/`
 - 域名注册商 / DNS 托管 / 续期入口：见「域名与 DNS 管理（重要备忘）」一节。
 
 ### 开源与法律说明
@@ -13,10 +13,10 @@
 
 - **软件**：原创站点软件沿用 [AGPL-3.0](LICENSE)，可依许可复制、修改、分发和商业使用；分发和部署修改版时按许可证保留声明并提供对应源码。
 - **内容**：仅 [CONTENT-LICENSE.md](CONTENT-LICENSE.md) 列出的原创文字及逐项明确标注的原创内容采用 **CC BY-NC-SA 4.0**，不覆盖代码、第三方素材或加密档案。两处加密档案及解密文件由各权利人保留所有权利。字体、角色图片、音乐、御神籤页图和发布附件的已知来源、独立许可和待核实事项见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
-- **非官方同人**：本站部分内容基于上海アリス幻樂団（ZUN）的東方Project，与官方或其他权利人无隶属、赞助或背书关系。参见[东方二创说明](https://tenshi.qzz.io/terms-and-conditions/#touhou)和[官方二创指引](https://touhou-project.news/guideline/)。
-- **下载**：先查文件来源和许可；权利不明时不要下载或复用。仅经权利人许可的临时样本适用个人学习、私下技术交流、非商业、不转发和最迟 24 小时删除的提示，独立许可、授权或法律另有允许的除外。参见[下载声明](https://tenshi.qzz.io/terms-and-conditions/#download-terms)和[侵权/署名反馈](https://tenshi.qzz.io/terms-and-conditions/#feedback)。
+- **非官方同人**：本站部分内容基于上海アリス幻樂団（ZUN）的東方Project，与官方或其他权利人无隶属、赞助或背书关系。参见[东方二创说明](https://hisoutenshi.uk/terms-and-conditions/#touhou)和[官方二创指引](https://touhou-project.news/guideline/)。
+- **下载**：先查文件来源和许可；权利不明时不要下载或复用。仅经权利人许可的临时样本适用个人学习、私下技术交流、非商业、不转发和最迟 24 小时删除的提示，独立许可、授权或法律另有允许的除外。参见[下载声明](https://hisoutenshi.uk/terms-and-conditions/#download-terms)和[侵权/署名反馈](https://hisoutenshi.uk/terms-and-conditions/#feedback)。
 
-公开法律页面（2026-11-19 修订）：[隐私政策](https://tenshi.qzz.io/privacy-policy/) · [服务条款](https://tenshi.qzz.io/terms-and-conditions/)。
+公开法律页面（2026-11-19 修订）：[隐私政策](https://hisoutenshi.uk/privacy-policy/) · [服务条款](https://hisoutenshi.uk/terms-and-conditions/)。
 
 ---
 
@@ -126,7 +126,7 @@ node scripts/stamp-assets.mjs --check
 - `template/my_template.html`：Staticrypt 自定义密码页模板（旧方案，现已不再用于上述两页，仅作历史保留）。
 - `.staticrypt.json`：Staticrypt 盐值配置（旧方案遗留）。
 - `vault_build.mjs`：把明文片段加密成 `vault.json` 的构建脚本（Node 内置 webcrypto，无依赖）。
-- `CNAME`：GitHub Pages 自定义域名（当前为 `tenshi.qzz.io`）。
+- `CNAME`：GitHub Pages 自定义域名（当前为 `hisoutenshi.uk`）。
 - `.nojekyll`：禁用 Jekyll 处理，保证静态资源路径原样发布。
 - `_config.yml`：GitHub Pages / Jekyll 配置（兼容保留）。
 - `static/`：站点静态资源根目录。
@@ -543,7 +543,7 @@ staticrypt .\download\download.html `
   --template-instructions "To unlock this file, you should enter the author's mail address." `
   --remember 1 `
   -d $out `
-  --share https://tenshi.qzz.io/download/
+  --share https://hisoutenshi.uk/download/
 ```
 
 注意：
@@ -615,11 +615,11 @@ node scripts/stamp-assets.mjs --check  # 只检查（CI 用，过期则退出码
 
 4. 在 GitHub 仓库设置中确认：
    - Pages 来源为 `main` 分支。
-   - 自定义域名与 `CNAME` 文件一致（当前为 `tenshi.qzz.io`）。
+   - 自定义域名与 `CNAME` 文件一致（当前为 `hisoutenshi.uk`）。
 
 5. 等待数十秒到数分钟，访问：
    - `https://hisou-tenshi.github.io/`
-   - 或 `https://tenshi.qzz.io/`
+   - 或 `https://hisoutenshi.uk/`
 
 ### 备用部署通道：GitHub Data API（大仓库 / 网络受限时）
 
@@ -651,60 +651,54 @@ gh api -X POST repos/.../git/refs --input ref.json        # {"ref":"refs/heads/<
 
 ## 域名与 DNS 管理（重要备忘）
 
-> 目的：以后忘了 `tenshi.qzz.io` 在哪家注册、解析在哪托管时，看这一节即可。
-> 最后核查：2026-10-31，当天的 DNS 快照见本节末尾。
+> 目的：以后忘了 `hisoutenshi.uk` 在哪家注册、解析在哪托管时，看这一节即可。
+> 最后核查：2026-12-21（新域名刚接入 GitHub Pages）。
 
 ### 1. 三层结构一览
 
 | 层级 | 服务商 | 说明 |
 | --- | --- | --- |
-| 域名（子域）注册 / 续期 | **DigitalPlat FreeDomain** | `qzz.io` 是其免费后缀之一（同批还有 `.dpdns.org`、`.us.kg`、`.xx.kg`、`.qd.je`）。本站在其面板注册了 `tenshi` 这个子域。 |
-| DNS 解析托管 | **Cloudflare** | zone 名 `tenshi.qzz.io`，NS 为 `zod.ns.cloudflare.com` / `melissa.ns.cloudflare.com`（免费计划）。A / AAAA / TXT 等记录都在这里改。 |
-| 站点托管 | **GitHub Pages** | 本仓库 `main` 分支直接部署，根目录 `CNAME` 文件内容必须为 `tenshi.qzz.io`。 |
+| 域名注册 / 续期 | **Cloudflare Registrar** | `hisoutenshi.uk` 直接在 Cloudflare 购买（2026-12 入库），与 DNS 同一个账号，无需改 NS。 |
+| DNS 解析托管 | **Cloudflare** | zone 名 `hisoutenshi.uk`，NS 为 `hattie.ns.cloudflare.com` / `kipp.ns.cloudflare.com`（免费计划）。A / AAAA / CNAME / TXT 等记录都在这里改。 |
+| 站点托管 | **GitHub Pages** | 本仓库 `main` 分支直接部署，根目录 `CNAME` 文件内容必须为 `hisoutenshi.uk`。 |
 
-链路：DigitalPlat 在 `qzz.io` 的权威 DNS 中把 `tenshi.qzz.io` 通过 NS 记录**委派**给 Cloudflare → Cloudflare 再把域名指向 GitHub Pages 的 IP → GitHub Pages 负责签发 Let's Encrypt 证书。
+链路：Cloudflare 把 `hisoutenshi.uk` 指向 GitHub Pages 的 IP → GitHub Pages 负责签发 Let's Encrypt 证书。
 
 ### 2. 账号与入口
 
-- **DigitalPlat（域名注册 / 续期 / 改 NS）**
-  - 面板：<https://dash.domain.digitalplat.org/>
-  - **登录方式：GitHub 账号 OAuth 登录**（不是邮箱密码）。对应 GitHub 账号：`Hisou-Tenshi`。
-  - 进入后在 `Domains` 列表里找到 `tenshi.qzz.io`，可查看 / 修改 NS 委派、续期、删除。
-- **Cloudflare（改解析记录）**
+- **Cloudflare（域名注册 / 续期 / 改解析）**
   - 面板：<https://dash.cloudflare.com/>
-  - 找 zone 名为 `tenshi.qzz.io`、且 NS 正好是 `zod` + `melissa` 的那个账号。
+  - 域名：Domains → `hisoutenshi.uk`（注册商管理）；左侧 Websites → `hisoutenshi.uk`（DNS 解析、SSL/TLS、Email Routing、Email Sending）。
 - **GitHub Pages（站点发布）**
   - 仓库：<https://github.com/Hisou-Tenshi/Hisou-Tenshi.github.io>
-  - Settings → Pages：来源 `main` 分支，自定义域名 `tenshi.qzz.io`。
+  - Settings → Pages：来源 `main` 分支，自定义域名 `hisoutenshi.uk`，Enforce HTTPS 开启。
 
-> 判断口诀：**要改 A / CNAME / TXT → Cloudflare；要续期或换 NS 服务商 → DigitalPlat；页面不出来 → 先看 Pages 构建。**
+> 判断口诀：**要改 A / CNAME / TXT 或续费 → Cloudflare；页面不出来 → 先看 Pages 构建。**
 
 ### 3. 当前解析记录（Cloudflare 侧）
 
-| 类型 | 值 | 说明 |
-| --- | --- | --- |
-| `A` | `185.199.108.153`、`185.199.109.153`、`185.199.110.153`、`185.199.111.153` | GitHub Pages 标准 IPv4，四条都要保留 |
-| `AAAA` | `2606:50c0:8000::153`、`2606:50c0:8001::153`、`2606:50c0:8002::153`、`2606:50c0:8003::153` | GitHub Pages 标准 IPv6 |
-| 代理状态 | **仅 DNS（灰云）** | 不要开橙云，否则证书由 Cloudflare 接管，与 GitHub Pages 的签发流程不一致 |
+| 类型 | 名称 | 值 | 说明 |
+| --- | --- | --- | --- |
+| `A` | `@` | `185.199.108.153`、`185.199.109.153`、`185.199.110.153`、`185.199.111.153` | GitHub Pages 标准 IPv4，四条都要保留 |
+| `AAAA` | `@` | `2606:50c0:8000::153`、`2606:50c0:8001::153`、`2606:50c0:8002::153`、`2606:50c0:8003::153` | GitHub Pages 标准 IPv6 |
+| `CNAME` | `www` | `Hisou-Tenshi.github.io` | `www` 子域指向 Pages |
+| 代理状态 | — | **仅 DNS（灰云）** | 不要开橙云，否则证书由 Cloudflare 接管，与 GitHub Pages 的签发流程不一致 |
 
-`www.tenshi.qzz.io` 目前也指向同一组地址；TTL 300。
+TTL 均为 Auto（300）。
 
 ### 4. 续期与找回
 
-- DigitalPlat 的免费域名**免费但不自动续期**，社区反馈需每年手动续一次（到期前约 120 天可续），过期不续可能被回收。
-- 建议每年 7 月（首次注册为 2026-07-03）登录面板检查一次到期时间，或加个日历提醒。
-- 面板支持删除域名，删除会有数天 pending 期，误删前想清楚。
+- Cloudflare Registrar 按年续费，可在 Dashboard → Domains → `hisoutenshi.uk` 查看到期时间、开启自动续费或设置提醒。
+- 域名与 DNS 在同一个 Cloudflare 账号，不需要再去第三方改 NS。
 
 ### 5. 常见故障排查顺序
 
-1. `https://tenshi.qzz.io/` 打不开：
+1. `https://hisoutenshi.uk/` 打不开：
    - 先用 DoH 确认解析是否正常（命令见下节）；A 记录为空 → 去 **Cloudflare** 查记录是否被删。
    - 解析正常仍打不开 → 去 **GitHub** 仓库 Actions / Pages 看构建是否失败，或看 `CNAME` 是否被误改。
    - 证书报错 → 等 GitHub Pages 重签，或在 Pages 设置里移除再重新添加自定义域名。
-2. 忘了 Cloudflare 账号、要换解析服务商：
-   - 在 **DigitalPlat 面板**把 NS 改成新账号给出的两条 NS（或改回 DigitalPlat 自带 DNS），再回 GitHub Pages 重新保存一次自定义域名，等证书重签。
-3. 域名被回收 / 遗失：
-   - 只能去 DigitalPlat 面板确认状态。`.qzz.io` 等免费后缀滥用较多，部分网络会被跳转警示或被墙，此时换后缀重新注册比修 DNS 更省事。
+2. 需要换解析服务商：
+   - 在 Cloudflare 面板导出/迁移 DNS 记录，改 NS 后回 GitHub Pages 重新保存一次自定义域名，等证书重签。
 
 ### 6. 查证用的命令（注意本地代理干扰）
 
@@ -713,25 +707,23 @@ gh api -X POST repos/.../git/refs --input ref.json        # {"ref":"refs/heads/<
 PowerShell：
 
 ```powershell
-Invoke-RestMethod -Uri 'https://cloudflare-dns.com/dns-query?name=tenshi.qzz.io&type=A' -Headers @{ accept = 'application/dns-json' } |
+Invoke-RestMethod -Uri 'https://cloudflare-dns.com/dns-query?name=hisoutenshi.uk&type=A' -Headers @{ accept = 'application/dns-json' } |
   Select-Object -ExpandProperty Answer
 ```
 
 Bash（curl）：
 
 ```bash
-curl -sH 'accept: application/dns-json' 'https://cloudflare-dns.com/dns-query?name=tenshi.qzz.io&type=A'
+curl -sH 'accept: application/dns-json' 'https://cloudflare-dns.com/dns-query?name=hisoutenshi.uk&type=A'
 ```
 
-想看委派是否正确，把 `type=A` 换成 `type=NS`：应返回 `zod.ns.cloudflare.com` 与 `melissa.ns.cloudflare.com`。
+想看 NS，把 `type=A` 换成 `type=NS`：应返回 `hattie.ns.cloudflare.com` 与 `kipp.ns.cloudflare.com`。
 
-### 7. 2026-10-31 核查快照
+### 7. 2026-12-21 核查快照
 
-- 上级域 `qzz.io` 权威 NS：`ns1.qzz.io`、`ns2.qzz.io`、`ns3.qzz.io`（SOA 为 `ns1.dpdns.org`）。
-- `tenshi.qzz.io` NS 委派：`zod.ns.cloudflare.com`、`melissa.ns.cloudflare.com`。
-- A：`185.199.108.153` / `.109.153` / `.110.153` / `.111.153`；AAAA：`2606:50c0:800{0,1,2,3}::153`；TTL 300，仅 DNS。
-- 站点 `https://tenshi.qzz.io/` 返回 200，证书由 Let's Encrypt 签发（`CN=tenshi.qzz.io`），到期 2026-11-30。
-- 仓库 `CNAME` 内容：`tenshi.qzz.io`。
+- `hisoutenshi.uk` NS：`hattie.ns.cloudflare.com`、`kipp.ns.cloudflare.com`（Cloudflare Registrar + Cloudflare DNS）。
+- A：`185.199.108.153` / `.109.153` / `.110.153` / `.111.153`；AAAA：`2606:50c0:800{0,1,2,3}::153`；`www` CNAME → `Hisou-Tenshi.github.io`；TTL Auto，仅 DNS。
+- 仓库 `CNAME` 内容：`hisoutenshi.uk`。
 
 ---
 

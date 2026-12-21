@@ -8,14 +8,14 @@
  *
  * env: CLOUDFLARE_API_TOKEN (Zone → Cache Purge → Purge)
  *      CLOUDFLARE_ZONE_ID
- *      BASE_URL   (default https://tenshi.qzz.io)
+ *      BASE_URL   (default https://hisoutenshi.uk)
  *      CHANGED    newline-separated repo paths (default: read from stdin)
  */
 import { execSync } from 'node:child_process';
 
 const token = process.env.CLOUDFLARE_API_TOKEN;
 const zone = process.env.CLOUDFLARE_ZONE_ID;
-const base = (process.env.BASE_URL || 'https://tenshi.qzz.io').replace(/\/$/, '');
+const base = (process.env.BASE_URL || 'https://hisoutenshi.uk').replace(/\/$/, '');
 
 if (!token || !zone) {
 	console.error('CLOUDFLARE_API_TOKEN / CLOUDFLARE_ZONE_ID are not set — skipping purge');

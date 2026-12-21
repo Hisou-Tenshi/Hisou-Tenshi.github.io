@@ -38,7 +38,7 @@ Noto 许可文本来源：[Google Fonts 的 Noto Sans SC OFL 文件](https://git
 | 技术栈、产品、社交平台的图标与名称 | 相应项目及权利人 | 依实际图标许可和商标规则；标识性使用不代表合作或背书。 |
 | Tools 的 ACGMN-Grid 示例 | `Hisou-Tenshi/ACGMN-Grid` 的 `public/example.webp`，浏览器直接从 GitHub 加载 | 链接项目及示例中可能出现的图片分别适用其实际许可，不因本站展示而统一改为 AGPL。 |
 | 两处加密档案、密文及解密后的资料、文档和下载 | 各文件的实际权利人 | 各权利人保留所有权利；本站不以 AGPL 或 CC 对其授权。密码及访问许可不等于复制或再分发授权；依法取得的独立许可仍按其实际范围适用。 |
-| GitHub Release `assets-v1` 的壁纸、角色原图、测试附件和素材压缩包 | 逐个附件、压缩包内逐个文件处理；目前无统一本人原创或发布授权证明 | 不随仓库采用 AGPL 或 CC。下载前确认文件来源和许可；无法确认时不要下载或复用。参见[下载声明](https://tenshi.qzz.io/terms-and-conditions/#download-terms)。 |
+| GitHub Release `assets-v1` 的壁纸、角色原图、测试附件和素材压缩包 | 逐个附件、压缩包内逐个文件处理；目前无统一本人原创或发布授权证明 | 不随仓库采用 AGPL 或 CC。下载前确认文件来源和许可；无法确认时不要下载或复用。参见[下载声明](https://hisoutenshi.uk/terms-and-conditions/#download-terms)。 |
 
 有关视觉参考、原创绘制部分及素材线索，见 [DESIGN-SOURCES.md](DESIGN-SOURCES.md)。其中用于研究的外部参考图不等于已发布素材；保留的来源记录也不等于已取得授权。独立代码组件若已有许可头或其他声明，应继续保留；没有找到声明时，不应自行替它补造许可。
 
@@ -46,6 +46,6 @@ Noto 许可文本来源：[Google Fonts 的 Noto Sans SC OFL 文件](https://git
 
 普通缺陷和改进可通过 [GitHub Issues](https://github.com/Hisou-Tenshi/Hisou-Tenshi.github.io/issues) 或 pull request 提交。代码贡献默认按所修改文件适用的许可提交；贡献者保留自己的版权，不需要因此转让著作权。请说明引入的第三方内容和许可，不要提交无权提供的素材、私人资料或访问凭证。
 
-隐私、安全漏洞、素材版权和署名请求请私下联系：<admin@tenshi.qzz.io>。版权请求可附页面及具体文件 URL、原作或权利依据、代表身份、回复方式及期望处理；不要在公开 issue 中附密码、解密后的私人内容或不必要的身份证明。详见[侵权反馈与处理](https://tenshi.qzz.io/terms-and-conditions/#feedback)及 [GitHub 的独立版权投诉程序](https://docs.github.com/en/site-policy/content-removal-policies/dmca-takedown-policy)。
+隐私、安全漏洞、素材版权和署名请求请私下联系：<admin@hisoutenshi.uk>。版权请求可附页面及具体文件 URL、原作或权利依据、代表身份、回复方式及期望处理；不要在公开 issue 中附密码、解密后的私人内容或不必要的身份证明。详见[侵权反馈与处理](https://hisoutenshi.uk/terms-and-conditions/#feedback)及 [GitHub 的独立版权投诉程序](https://docs.github.com/en/site-policy/content-removal-policies/dmca-takedown-policy)。
 
-公开页面另见 [服务条款](https://tenshi.qzz.io/terms-and-conditions/#open-source) 和 [隐私政策](https://tenshi.qzz.io/privacy-policy/)。
+公开页面另见 [服务条款](https://hisoutenshi.uk/terms-and-conditions/#open-source) 和 [隐私政策](https://hisoutenshi.uk/privacy-policy/)。
