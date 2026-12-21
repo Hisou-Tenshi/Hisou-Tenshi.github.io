@@ -652,55 +652,83 @@ gh api -X POST repos/.../git/refs --input ref.json        # {"ref":"refs/heads/<
 ## 域名与 DNS 管理（重要备忘）
 
 > 目的：以后忘了 `hisoutenshi.uk` 在哪家注册、解析在哪托管时，看这一节即可。
-> 最后核查：2026-12-21（新域名刚接入 GitHub Pages）。
+> 最后核查：2026-12-21（新域名接入 GitHub Pages，Cloudflare 橙云 + 缓存规则 + 旧域名 301）。
 
 ### 1. 三层结构一览
 
 | 层级 | 服务商 | 说明 |
 | --- | --- | --- |
 | 域名注册 / 续期 | **Cloudflare Registrar** | `hisoutenshi.uk` 直接在 Cloudflare 购买（2026-12 入库），与 DNS 同一个账号，无需改 NS。 |
-| DNS 解析托管 | **Cloudflare** | zone 名 `hisoutenshi.uk`，NS 为 `hattie.ns.cloudflare.com` / `kipp.ns.cloudflare.com`（免费计划）。A / AAAA / CNAME / TXT 等记录都在这里改。 |
-| 站点托管 | **GitHub Pages** | 本仓库 `main` 分支直接部署，根目录 `CNAME` 文件内容必须为 `hisoutenshi.uk`。 |
+| DNS 解析与 CDN | **Cloudflare** | zone `hisoutenshi.uk`，NS 为 `hattie.ns.cloudflare.com` / `kipp.ns.cloudflare.com`。记录为 **Proxied（橙云）**，流量经 Cloudflare 边缘（缓存 / TLS / HSTS / Always Use HTTPS）。 |
+| 站点托管 | **GitHub Pages** | 本仓库 `main` 分支直接部署，根目录 `CNAME` 文件内容必须为 `hisoutenshi.uk`；Cloudflare 以 Full (strict) 回源 GitHub Pages。 |
 
-链路：Cloudflare 把 `hisoutenshi.uk` 指向 GitHub Pages 的 IP → GitHub Pages 负责签发 Let's Encrypt 证书。
+链路：用户 → Cloudflare 边缘（TLS / 缓存 / 跳转）→ GitHub Pages 源站（185.199.108-111.153）→ 返回页面。
 
 ### 2. 账号与入口
 
-- **Cloudflare（域名注册 / 续期 / 改解析）**
+- **Cloudflare（域名注册 / 续期 / 改解析 / CDN）**
   - 面板：<https://dash.cloudflare.com/>
-  - 域名：Domains → `hisoutenshi.uk`（注册商管理）；左侧 Websites → `hisoutenshi.uk`（DNS 解析、SSL/TLS、Email Routing、Email Sending）。
+  - Websites → `hisoutenshi.uk`：DNS、SSL/TLS、Caching → Cache Rules、Rules → Redirect Rules、Email Routing、Email Sending。
+  - 同一账号下还有旧域名 `tenshi.qzz.io` 的 zone（NS `zod` / `melissa`）。
 - **GitHub Pages（站点发布）**
   - 仓库：<https://github.com/Hisou-Tenshi/Hisou-Tenshi.github.io>
   - Settings → Pages：来源 `main` 分支，自定义域名 `hisoutenshi.uk`，Enforce HTTPS 开启。
 
-> 判断口诀：**要改 A / CNAME / TXT 或续费 → Cloudflare；页面不出来 → 先看 Pages 构建。**
+> 判断口诀：**要改 A / CNAME / TXT、缓存、跳转或续费 → Cloudflare；页面不出来 → 先看 Pages 构建。**
 
 ### 3. 当前解析记录（Cloudflare 侧）
 
 | 类型 | 名称 | 值 | 说明 |
 | --- | --- | --- | --- |
-| `A` | `@` | `185.199.108.153`、`185.199.109.153`、`185.199.110.153`、`185.199.111.153` | GitHub Pages 标准 IPv4，四条都要保留 |
-| `AAAA` | `@` | `2606:50c0:8000::153`、`2606:50c0:8001::153`、`2606:50c0:8002::153`、`2606:50c0:8003::153` | GitHub Pages 标准 IPv6 |
-| `CNAME` | `www` | `Hisou-Tenshi.github.io` | `www` 子域指向 Pages |
-| 代理状态 | — | **仅 DNS（灰云）** | 不要开橙云，否则证书由 Cloudflare 接管，与 GitHub Pages 的签发流程不一致 |
+| `A` | `@` | `185.199.108.153`、`185.199.109.153`、`185.199.110.153`、`185.199.111.153` | GitHub Pages 标准 IPv4（Proxied 橙云） |
+| `AAAA` | `@` | `2606:50c0:8000::153`、`2606:50c0:8001::153`、`2606:50c0:8002::153`、`2606:50c0:8003::153` | GitHub Pages 标准 IPv6（Proxied 橙云） |
+| `CNAME` | `www` | `Hisou-Tenshi.github.io` | `www` 子域指向 Pages（Proxied 橙云） |
+| 代理状态 | — | **Proxied（橙云）** | 流量走 Cloudflare 边缘，回源用 Full (strict) 验证 GitHub Pages 证书 |
+| 邮件 | `@` / `cf-bounce` | MX / SPF / DKIM / `_dmarc`（Cloudflare Email Routing + Email Sending） | 仅 DNS，不代理 |
 
 TTL 均为 Auto（300）。
 
-### 4. 续期与找回
+### 4. SSL/TLS 与 HTTPS 设置
+
+- SSL/TLS 模式：**Full (strict)**
+- Always Use HTTPS：On（HTTP 301 → HTTPS）
+- 最低 TLS 版本：1.2；TLS 1.3：On
+- Automatic HTTPS Rewrites：On
+- HSTS：On（max-age 31536000，includeSubDomains，preload off）
+- 边缘证书：Cloudflare Universal SSL（自动续期）；源站证书由 GitHub Pages 签发（Let's Encrypt，到期 2027-03-21）
+
+### 5. 边缘缓存（Cache Rules，与旧域名 `tenshi.qzz.io` 一致）
+
+| 顺序 | 名称 | 匹配条件 | 操作 |
+| --- | --- | --- | --- |
+| 1 | Short Cache - JSON Data | URI 路径开头 `/static/data/` 且结尾 `.json` | Eligible for cache；Edge TTL 300s（override origin） |
+| 2 | Long Cache - Static Assets | URI 路径开头 `/static/img/`、`/static/css/`、`/static/js/`、`/static/svg/`、`/static/fonts/` | Eligible for cache；Edge TTL 2678400s（31 天） |
+| 3 | Bypass Cache - HTML | URI 路径结尾 `/`、`.html` 或 `.htm` | Eligible for cache；Edge TTL 60s，Browser TTL 600s |
+
+HTML 走 60s 边缘缓存，页面更新后由 `purge-cloudflare-cache` 工作流按变更路径 purge（需 `CLOUDFLARE_ZONE_ID` 与有 Cache Purge 权限的 `CLOUDFLARE_API_TOKEN`）。
+
+### 6. 旧域名 `tenshi.qzz.io` 跳转
+
+- 同一 Cloudflare 账号下的旧 zone `tenshi.qzz.io`（NS `zod` / `melissa`）。
+- Redirect Rule（Rules → Redirect Rules，动态重定向）：匹配 `http.host eq "tenshi.qzz.io" or http.host eq "www.tenshi.qzz.io"` → **301** → `concat("https://hisoutenshi.uk", http.request.uri.path)`，保留 query string。
+- 旧 zone 的 DNS 记录（CNAME → `hisou-tenshi.github.io`，橙云）仍保留，但跳转规则在回源前生效。
+
+### 7. 续期与找回
 
 - Cloudflare Registrar 按年续费，可在 Dashboard → Domains → `hisoutenshi.uk` 查看到期时间、开启自动续费或设置提醒。
 - 域名与 DNS 在同一个 Cloudflare 账号，不需要再去第三方改 NS。
 
-### 5. 常见故障排查顺序
+### 8. 常见故障排查顺序
 
 1. `https://hisoutenshi.uk/` 打不开：
-   - 先用 DoH 确认解析是否正常（命令见下节）；A 记录为空 → 去 **Cloudflare** 查记录是否被删。
+   - 先用 DoH 确认解析是否正常（命令见下节）；应返回 Cloudflare IP（`104.x` / `172.67.x`）。
+   - 若返回 52x / 526：检查 SSL/TLS 是否为 Full (strict)，以及 GitHub Pages 自定义域名证书是否 approved。
    - 解析正常仍打不开 → 去 **GitHub** 仓库 Actions / Pages 看构建是否失败，或看 `CNAME` 是否被误改。
-   - 证书报错 → 等 GitHub Pages 重签，或在 Pages 设置里移除再重新添加自定义域名。
-2. 需要换解析服务商：
+2. 页面更新不同步：检查 `purge-cloudflare-cache` 工作流是否成功。
+3. 需要换解析服务商：
    - 在 Cloudflare 面板导出/迁移 DNS 记录，改 NS 后回 GitHub Pages 重新保存一次自定义域名，等证书重签。
 
-### 6. 查证用的命令（注意本地代理干扰）
+### 9. 查证用的命令（注意本地代理干扰）
 
 本机开着 TUN / fake-ip 代理时，`nslookup` / `Resolve-DnsName` 会返回 `198.18.x.x` 之类的假地址，**不代表真实解析**。用 DoH 查权威结果：
 
@@ -719,10 +747,13 @@ curl -sH 'accept: application/dns-json' 'https://cloudflare-dns.com/dns-query?na
 
 想看 NS，把 `type=A` 换成 `type=NS`：应返回 `hattie.ns.cloudflare.com` 与 `kipp.ns.cloudflare.com`。
 
-### 7. 2026-12-21 核查快照
+### 10. 2026-12-21 核查快照
 
 - `hisoutenshi.uk` NS：`hattie.ns.cloudflare.com`、`kipp.ns.cloudflare.com`（Cloudflare Registrar + Cloudflare DNS）。
-- A：`185.199.108.153` / `.109.153` / `.110.153` / `.111.153`；AAAA：`2606:50c0:800{0,1,2,3}::153`；`www` CNAME → `Hisou-Tenshi.github.io`；TTL Auto，仅 DNS。
+- 解析：A 记录 4 条、AAAA 4 条、`www` CNAME → `Hisou-Tenshi.github.io`，全部 Proxied（橙云），边缘解析为 Cloudflare IP（`104.21.x` / `172.67.x`）。
+- 缓存规则 3 条（见第 5 节）；SSL Full (strict) + Always Use HTTPS + TLS 1.2 + HSTS。
+- 旧域名 `tenshi.qzz.io` / `www.tenshi.qzz.io` 301 → `https://hisoutenshi.uk`（保留路径与 query）。
+- 邮件：`noreply@hisoutenshi.uk` 可正常发信进 Gmail 收件箱；`admin@hisoutenshi.uk` 通过 Email Routing 转发至 Gmail。
 - 仓库 `CNAME` 内容：`hisoutenshi.uk`。
 
 ---
