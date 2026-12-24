@@ -1,5 +1,60 @@
 {
-  "keywords": {},
+  "keywords": {
+    "下行调制": {
+      "aliases": [],
+      "article_ids": [
+        "20261225-open-label-placebo-analgesia-mechanisms"
+      ],
+      "canonical": "下行调制",
+      "created_from_article_id": "20261225-open-label-placebo-analgesia-mechanisms",
+      "keyword_id": "kw_8fbbe82e99"
+    },
+    "医患互动": {
+      "aliases": [],
+      "article_ids": [
+        "20261225-open-label-placebo-analgesia-mechanisms"
+      ],
+      "canonical": "医患互动",
+      "created_from_article_id": "20261225-open-label-placebo-analgesia-mechanisms",
+      "keyword_id": "kw_cbdba50dcf"
+    },
+    "开放标签安慰剂": {
+      "aliases": [],
+      "article_ids": [
+        "20261225-open-label-placebo-analgesia-mechanisms"
+      ],
+      "canonical": "开放标签安慰剂",
+      "created_from_article_id": "20261225-open-label-placebo-analgesia-mechanisms",
+      "keyword_id": "kw_09956e344a"
+    },
+    "条件化": {
+      "aliases": [],
+      "article_ids": [
+        "20261225-open-label-placebo-analgesia-mechanisms"
+      ],
+      "canonical": "条件化",
+      "created_from_article_id": "20261225-open-label-placebo-analgesia-mechanisms",
+      "keyword_id": "kw_de76444faa"
+    },
+    "镇痛": {
+      "aliases": [],
+      "article_ids": [
+        "20261225-open-label-placebo-analgesia-mechanisms"
+      ],
+      "canonical": "镇痛",
+      "created_from_article_id": "20261225-open-label-placebo-analgesia-mechanisms",
+      "keyword_id": "kw_6ad5ea706b"
+    },
+    "预期": {
+      "aliases": [],
+      "article_ids": [
+        "20261225-open-label-placebo-analgesia-mechanisms"
+      ],
+      "canonical": "预期",
+      "created_from_article_id": "20261225-open-label-placebo-analgesia-mechanisms",
+      "keyword_id": "kw_c8cdcb6926"
+    }
+  },
   "schema_version": 1,
-  "updated_at": "2026-12-24T08:10:50Z"
+  "updated_at": "2026-12-24T20:12:41Z"
 }
