@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>认知演化引擎 · Cognitive Evolution Engine</title>
+  <meta name="description" content="认知演化引擎（Horizons）：每天，向一个值得理解的问题多走一步。用解释型中文长文讲清原理、机制与因果，并给出可验证的来源、自测与反驳空间。">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f2ede2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' fill='%23f2ede2'/%3E%3Cpath d='M4 24h28' stroke='%231a1915' stroke-width='3'/%3E%3Cpath d='M10 24a8 8 0 0 1 16 0Z' fill='%23b23a1f'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/horizons/static/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="/horizons/static/css/style.css">
+</head>
+<body class="page page-home">
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="/horizons/" aria-label="认知演化引擎 · 返回首页">
+        <svg class="brand-mark" viewBox="0 0 36 36" width="36" height="36" aria-hidden="true" focusable="false">
+          <path d="M3 24h30" fill="none" stroke="currentColor" stroke-width="2.6"/>
+          <path class="brand-sun" d="M9 24a9 9 0 0 1 18 0Z" fill="currentColor"/>
+          <path d="M3 29.5h30" fill="none" stroke="currentColor" stroke-width="1" opacity=".4"/>
+          <path d="M18 5v5M6 8l2.6 2.6M30 8l-2.6 2.6" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".55"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-zh">认知演化引擎</span>
+          <span class="brand-en" lang="en">Horizons · Cognitive Evolution Engine</span>
+        </span>
+      </a>
+      <p class="masthead-note">
+        <span class="masthead-edition">每日一刊</span>
+<span class="masthead-date"><time datetime="2026-12-24T11:14:48Z">2026.12.24</time></span>      </p>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="主导航">
+    <div class="wrap">
+      <ul class="nav-list">
+        <li><a class="nav-link" href="/horizons/" aria-current="page"><span class="nav-no num" aria-hidden="true">01</span><span class="nav-label">首页</span></a></li>
+        <li><a class="nav-link" href="/horizons/articles/"><span class="nav-no num" aria-hidden="true">02</span><span class="nav-label">文章</span></a></li>
+        <li><a class="nav-link" href="/horizons/disciplines/"><span class="nav-no num" aria-hidden="true">03</span><span class="nav-label">学科</span></a></li>
+        <li><a class="nav-link" href="/horizons/knowledge/"><span class="nav-no num" aria-hidden="true">04</span><span class="nav-label">知识索引</span></a></li>
+        <li><a class="nav-link" href="/horizons/about/"><span class="nav-no num" aria-hidden="true">05</span><span class="nav-label">关于</span></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main" class="site-main" tabindex="-1">
+
+<section class="front" aria-labelledby="front-title">
+  <div class="wrap">
+    <div class="front-top">
+      <p class="kicker"><span class="kicker-mark" aria-hidden="true"></span>地平线 <span lang="en">/ HORIZONS</span><span class="kicker-dot" aria-hidden="true">·</span>一份关于“如何理解”的每日刊物</p>
+      <p class="front-coords num" aria-hidden="true">N 00°00′ · E 00°00′ · 观测站</p>
+    </div>
+    <h1 id="front-title" class="front-title">
+      <span class="front-title-zh">认知演化<span class="front-title-tail">引擎</span></span>
+      <span class="front-title-en" lang="en">Horizons</span>
+    </h1>
+    <div class="front-lede">
+      <p class="front-lead">每天，向一个值得理解的问题多走一步。</p>
+      <p class="front-note">用解释型中文长文，讲清原理、机制与因果。阅读与反馈完全自愿——答错不会“记仇”，它只告诉我们，下一篇该从哪里讲起。</p>
+    </div>
+    <div class="tick-rule" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="wrap empty-front" aria-labelledby="empty-heading">
+  <h2 id="empty-heading" class="empty-title">还没有已发布文章</h2>
+  <p class="empty-text">系统正在准备第一篇文章。发布后，这里会出现最新文章与最近文章目录；在等待中，可以先翻看下面的学科地图。</p>
+</section>
+
+
+
+<section class="section section-coverage" aria-labelledby="coverage-heading">
+  <div class="wrap">
+    <div class="section-bar">
+      <h2 class="section-title" id="coverage-heading"><span class="sec-no num" aria-hidden="true">03</span><span class="sec-label">学科覆盖概览</span><span class="sec-en" lang="en">The map</span></h2>
+      <a class="sec-more" href="/horizons/disciplines/">打开完整地图 <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+    <p class="section-note">共 0 篇文章。多学科交叉文章按权重分摊计入长期与近期窗口，合计守恒——地图不重复计数。</p>
+    <ol class="coverage-list">
+  <li class="coverage-row">
+    <div class="coverage-head">
+      <h3 class="coverage-name"><a href="/horizons/disciplines/mathematics/">数学</a></h3>
+      <p class="coverage-figures">
+        <span class="coverage-share num">0.0%</span>
+        <span class="coverage-sep" aria-hidden="true">/</span>
+        <span>长期 <span class="num">0.00</span> 篇</span>
+        <span class="coverage-sep" aria-hidden="true">/</span>
+        <span>目标 <span class="num">8.3%</span></span>
+      </p>
+    </div>
+    <div class="coverage-meter">
+      <div class="coverage-track" role="img" aria-label="数学：长期等效篇数 0.00，长期占比 0.0%，目标长期占比 8.3%">
+        <span class="coverage-fill" style="width: 0.0%"></span>
+      </div>
+      <p class="coverage-sub">
+        <span>长期占比 <span class="num">0.0%</span></span>
+        <span>近期 <span class="num">0.00</span> 篇</span>
+        <span>小类 <span class="num">6</span> 个</span>
+      </p>
+    </div>
+  </li>
+  <li class="coverage-row">
+    <div class="coverage-head">
+      <h3 class="coverage-name"><a href="/horizons/disciplines/physics/">物理学</a></h3>
+      <p class="coverage-figures">
+        <span class="coverage-share num">0.0%</span>
+        <span class="coverage-sep" aria-hidden="true">/</span>
+        <span>长期 <span class="num">0.00</span> 篇</span>
+        <span class="coverage-sep" aria-hidden="true">/</span>
+        <span>目标 <span class="num">8.3%</span></span>
+      </p>
+    </div>
+    <div class="coverage-meter">
+      <div class="coverage-track" role="img" aria-label="物理学：长期等效篇数 0.00，长期占比 0.0%，目标长期占比 8.3%">
+        <span class="coverage-fill" style="width: 0.0%"></span>
+      </div>
+      <p class="coverage-sub">
+        <span>长期占比 <span class="num">0.0%</span></span>
+        <span>近期 <span class="num">0.00</span> 篇</span>
+        <span>小类 <span class="num">7</span> 个</span>
+      </p>
+    </div>
+  </li>
+  <li class="coverage-row">
+    <div class="coverage-head">
+      <h3 class="coverage-name"><a href="/horizons/disciplines/chemistry/">化学</a></h3>
+      <p class="coverage-figures">
+        <span class="coverage-share num">0.0%</span>
+        <span class="coverage-sep" aria-hidden="true">/</span>
+        <span>长期 <span class="num">0.00</span> 篇</span>
+        <span class="coverage-sep" aria-hidden="true">/</span>
+        <span>目标 <span class="num">8.3%</span></span>
+      </p>
+    </div>
+    <div class="coverage-meter">
+      <div class="coverage-track" role="img" aria-label="化学：长期等效篇数 0.00，长期占比 0.0%，目标长期占比 8.3%">
+        <span class="coverage-fill" style="width: 0.0%"></span>
+      </div>
+      <p class="coverage-sub">
+        <span>长期占比 <span class="num">0.0%</span></span>
+        <span>近期 <span class="num">0.00</span> 篇</span>
+        <span>小类 <span class="num">5</span> 个</span>
+      </p>
+    </div>
+  </li>
+  <li class="coverage-row">
+    <div class="coverage-head">
+      <h3 class="coverage-name"><a href="/horizons/disciplines/life_sciences/">生命科学</a></h3>
+      <p class="coverage-figures">
+        <span class="coverage-share num">0.0%</span>
+        <span class="coverage-sep" aria-hidden="true">/</span>
+        <span>长期 <span class="num">0.00</span> 篇</span>
+        <span class="coverage-sep" aria-hidden="true">/</span>
+        <span>目标 <span class="num">8.3%</span></span>
+      </p>
+    </div>
+    <div class="coverage-meter">
+      <div class="coverage-track" role="img" aria-label="生命科学：长期等效篇数 0.00，长期占比 0.0%，目标长期占比 8.3%">
+        <span class="coverage-fill" style="width: 0.0%"></span>
+      </div>
+      <p class="coverage-sub">
+        <span>长期占比 <span class="num">0.0%</span></span>
+        <span>近期 <span class="num">0.00</span> 篇</span>
+        <span>小类 <span class="num">7</span> 个</span>
+      </p>
+    </div>
+  </li>
+  <li class="coverage-row">
+    <div class="coverage-head">
+      <h3 class="coverage-name"><a href="/horizons/disciplines/earth_environment/">地球与环境科学</a></h3>
+      <p class="coverage-figures">
+        <span class="coverage-share num">0.0%</span>
+        <span class="coverage-sep" aria-hidden="true">/</span>
+        <span>长期 <span class="num">0.00</span> 篇</span>
+        <span class="coverage-sep" aria-hidden="true">/</span>
+        <span>目标 <span class="num">8.3%</span></span>
+      </p>
+    </div>
+    <div class="coverage-meter">
+      <div class="coverage-track" role="img" aria-label="地球与环境科学：长期等效篇数 0.00，长期占比 0.0%，目标长期占比 8.3%">
+        <span class="coverage-fill" style="width: 0.0%"></span>
+      </div>
+      <p class="coverage-sub">
+        <span>长期占比 <span class="num">0.0%</span></span>
+        <span>近期 <span class="num">0.00</span> 篇</span>
+        <span>小类 <span class="num">6</span> 个</span>
+      </p>
+    </div>
+  </li>
+  <li class="coverage-row">
+    <div class="coverage-head">
+      <h3 class="coverage-name"><a href="/horizons/disciplines/astronomy_space/">天文学</a></h3>
+      <p class="coverage-figures">
+        <span class="coverage-share num">0.0%</span>
+        <span class="coverage-sep" aria-hidden="true">/</span>
+        <span>长期 <span class="num">0.00</span> 篇</span>
+        <span class="coverage-sep" aria-hidden="true">/</span>
+        <span>目标 <span class="num">8.3%</span></span>
+      </p>
+    </div>
+    <div class="coverage-meter">
+      <div class="coverage-track" role="img" aria-label="天文学：长期等效篇数 0.00，长期占比 0.0%，目标长期占比 8.3%">
+        <span class="coverage-fill" style="width: 0.0%"></span>
+      </div>
+      <p class="coverage-sub">
+        <span>长期占比 <span class="num">0.0%</span></span>
+        <span>近期 <span class="num">0.00</span> 篇</span>
+        <span>小类 <span class="num">6</span> 个</span>
+      </p>
+    </div>
+  </li>
+  <li class="coverage-row">
+    <div class="coverage-head">
+      <h3 class="coverage-name"><a href="/horizons/disciplines/computer_information/">计算机与信息科学</a></h3>
+      <p class="coverage-figures">
+        <span class="coverage-share num">0.0%</span>
+        <span class="coverage-sep" aria-hidden="true">/</span>
+        <span>长期 <span class="num">0.00</span> 篇</span>
+        <span class="coverage-sep" aria-hidden="true">/</span>
+        <span>目标 <span class="num">8.3%</span></span>
+      </p>
+    </div>
+    <div class="coverage-meter">
+      <div class="coverage-track" role="img" aria-label="计算机与信息科学：长期等效篇数 0.00，长期占比 0.0%，目标长期占比 8.3%">
+        <span class="coverage-fill" style="width: 0.0%"></span>
+      </div>
+      <p class="coverage-sub">
+        <span>长期占比 <span class="num">0.0%</span></span>
+        <span>近期 <span class="num">0.00</span> 篇</span>
+        <span>小类 <span class="num">7</span> 个</span>
+      </p>
+    </div>
+  </li>
+  <li class="coverage-row">
+    <div class="coverage-head">
+      <h3 class="coverage-name"><a href="/horizons/disciplines/engineering_technology/">工程与技术</a></h3>
+      <p class="coverage-figures">
+        <span class="coverage-share num">0.0%</span>
+        <span class="coverage-sep" aria-hidden="true">/</span>
+        <span>长期 <span class="num">0.00</span> 篇</span>
+        <span class="coverage-sep" aria-hidden="true">/</span>
+        <span>目标 <span class="num">8.3%</span></span>
+      </p>
+    </div>
+    <div class="coverage-meter">
+      <div class="coverage-track" role="img" aria-label="工程与技术：长期等效篇数 0.00，长期占比 0.0%，目标长期占比 8.3%">
+        <span class="coverage-fill" style="width: 0.0%"></span>
+      </div>
+      <p class="coverage-sub">
+        <span>长期占比 <span class="num">0.0%</span></span>
+        <span>近期 <span class="num">0.00</span> 篇</span>
+        <span>小类 <span class="num">7</span> 个</span>
+      </p>
+    </div>
+  </li>
+  <li class="coverage-row">
+    <div class="coverage-head">
+      <h3 class="coverage-name"><a href="/horizons/disciplines/medicine_health/">医学与健康科学</a></h3>
+      <p class="coverage-figures">
+        <span class="coverage-share num">0.0%</span>
+        <span class="coverage-sep" aria-hidden="true">/</span>
+        <span>长期 <span class="num">0.00</span> 篇</span>
+        <span class="coverage-sep" aria-hidden="true">/</span>
+        <span>目标 <span class="num">8.3%</span></span>
+      </p>
+    </div>
+    <div class="coverage-meter">
+      <div class="coverage-track" role="img" aria-label="医学与健康科学：长期等效篇数 0.00，长期占比 0.0%，目标长期占比 8.3%">
+        <span class="coverage-fill" style="width: 0.0%"></span>
+      </div>
+      <p class="coverage-sub">
+        <span>长期占比 <span class="num">0.0%</span></span>
+        <span>近期 <span class="num">0.00</span> 篇</span>
+        <span>小类 <span class="num">6</span> 个</span>
+      </p>
+    </div>
+  </li>
+  <li class="coverage-row">
+    <div class="coverage-head">
+      <h3 class="coverage-name"><a href="/horizons/disciplines/cognitive_psychology/">认知与心理科学</a></h3>
+      <p class="coverage-figures">
+        <span class="coverage-share num">0.0%</span>
+        <span class="coverage-sep" aria-hidden="true">/</span>
+        <span>长期 <span class="num">0.00</span> 篇</span>
+        <span class="coverage-sep" aria-hidden="true">/</span>
+        <span>目标 <span class="num">8.3%</span></span>
+      </p>
+    </div>
+    <div class="coverage-meter">
+      <div class="coverage-track" role="img" aria-label="认知与心理科学：长期等效篇数 0.00，长期占比 0.0%，目标长期占比 8.3%">
+        <span class="coverage-fill" style="width: 0.0%"></span>
+      </div>
+      <p class="coverage-sub">
+        <span>长期占比 <span class="num">0.0%</span></span>
+        <span>近期 <span class="num">0.00</span> 篇</span>
+        <span>小类 <span class="num">6</span> 个</span>
+      </p>
+    </div>
+  </li>
+  <li class="coverage-row">
+    <div class="coverage-head">
+      <h3 class="coverage-name"><a href="/horizons/disciplines/social_sciences/">社会科学</a></h3>
+      <p class="coverage-figures">
+        <span class="coverage-share num">0.0%</span>
+        <span class="coverage-sep" aria-hidden="true">/</span>
+        <span>长期 <span class="num">0.00</span> 篇</span>
+        <span class="coverage-sep" aria-hidden="true">/</span>
+        <span>目标 <span class="num">8.3%</span></span>
+      </p>
+    </div>
+    <div class="coverage-meter">
+      <div class="coverage-track" role="img" aria-label="社会科学：长期等效篇数 0.00，长期占比 0.0%，目标长期占比 8.3%">
+        <span class="coverage-fill" style="width: 0.0%"></span>
+      </div>
+      <p class="coverage-sub">
+        <span>长期占比 <span class="num">0.0%</span></span>
+        <span>近期 <span class="num">0.00</span> 篇</span>
+        <span>小类 <span class="num">7</span> 个</span>
+      </p>
+    </div>
+  </li>
+  <li class="coverage-row">
+    <div class="coverage-head">
+      <h3 class="coverage-name"><a href="/horizons/disciplines/humanities/">人文科学</a></h3>
+      <p class="coverage-figures">
+        <span class="coverage-share num">0.0%</span>
+        <span class="coverage-sep" aria-hidden="true">/</span>
+        <span>长期 <span class="num">0.00</span> 篇</span>
+        <span class="coverage-sep" aria-hidden="true">/</span>
+        <span>目标 <span class="num">8.3%</span></span>
+      </p>
+    </div>
+    <div class="coverage-meter">
+      <div class="coverage-track" role="img" aria-label="人文科学：长期等效篇数 0.00，长期占比 0.0%，目标长期占比 8.3%">
+        <span class="coverage-fill" style="width: 0.0%"></span>
+      </div>
+      <p class="coverage-sub">
+        <span>长期占比 <span class="num">0.0%</span></span>
+        <span>近期 <span class="num">0.00</span> 篇</span>
+        <span>小类 <span class="num">7</span> 个</span>
+      </p>
+    </div>
+  </li>
+</ol>
+<p class="coverage-key"><span class="key-swatch" aria-hidden="true"></span> 横条长度为长期等效篇数（以当前最大值为满格）。目标长期占比见每行数字。</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="explore-heading">
+  <div class="wrap">
+    <div class="section-bar">
+      <h2 class="section-title" id="explore-heading"><span class="sec-no num" aria-hidden="true">04</span><span class="sec-label">探索入口</span><span class="sec-en" lang="en">Ways in</span></h2>
+      <span class="sec-aside">三条路线，任选其一</span>
+    </div>
+    <nav class="explore-grid" aria-label="探索入口">
+      <a class="explore-link" href="/horizons/disciplines/">
+        <span class="explore-no num" aria-hidden="true">01</span>
+        <span class="explore-body"><span class="explore-title">按学科进入</span><span class="explore-desc">沿着一条长期线索，查看这个学科的篇目、小类与覆盖。</span></span>
+        <span class="explore-go" aria-hidden="true">→</span>
+      </a>
+      <a class="explore-link" href="/horizons/articles/">
+        <span class="explore-no num" aria-hidden="true">02</span>
+        <span class="explore-body"><span class="explore-title">翻阅文章档案</span><span class="explore-desc">按年份与关键词，找到已经写下的全部解释。</span></span>
+        <span class="explore-go" aria-hidden="true">→</span>
+      </a>
+      <a class="explore-link" href="/horizons/knowledge/">
+        <span class="explore-no num" aria-hidden="true">03</span>
+        <span class="explore-body"><span class="explore-title">历史知识索引</span><span class="explore-desc">概念、理论与关键词，以及它们各自落在哪些文章里。</span></span>
+        <span class="explore-go" aria-hidden="true">→</span>
+      </a>
+      <a class="explore-link" href="/horizons/about/">
+        <span class="explore-no num" aria-hidden="true">04</span>
+        <span class="explore-body"><span class="explore-title">这个站点怎么读</span><span class="explore-desc">设计原则、反馈方式，以及“探索而非考试”的意思。</span></span>
+        <span class="explore-go" aria-hidden="true">→</span>
+      </a>
+    </nav>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <p class="footer-title">认知演化引擎 <span class="footer-title-en" lang="en">Horizons</span></p>
+          <p class="footer-motto">探索而非考试。</p>
+          <p class="footer-note">每天，向一个值得理解的问题多走一步。阅读与反馈完全自愿，答错不会被“记仇”。</p>
+        </div>
+        <nav class="footer-nav" aria-label="页脚导航">
+          <p class="footer-label">栏目 <span lang="en">Index</span></p>
+          <ul>
+            <li><a href="/horizons/">首页</a></li>
+            <li><a href="/horizons/articles/">文章档案</a></li>
+            <li><a href="/horizons/disciplines/">学科总览</a></li>
+            <li><a href="/horizons/knowledge/">历史知识索引</a></li>
+            <li><a href="/horizons/about/">关于本站</a></li>
+          </ul>
+        </nav>
+        <div class="footer-colophon">
+          <p class="footer-label">版本说明 <span lang="en">Colophon</span></p>
+          <p>纯静态发布：没有追踪脚本、广告或第三方字体。公式由随站分发的本地 KaTeX 排版。</p>
+        </div>
+      </div>
+      <p class="footer-legal">
+        <span>© 2026 Cognitive Evolution Engine</span>
+<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-24T11:14:48Z">2026-12-24</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span class="footer-end" lang="en">END OF PLATE</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="/horizons/static/vendor/katex/katex.min.js" defer></script>
+  <script src="/horizons/static/vendor/katex/contrib/auto-render.min.js" defer></script>
+  <script src="/horizons/static/js/site.js" defer></script>
+</body>
+</html>

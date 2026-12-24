@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>文章档案 · Cognitive Evolution Engine</title>
+  <meta name="description" content="认知演化引擎的全部文章档案：按年份编排，可按关键词与学科筛选。">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f2ede2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' fill='%23f2ede2'/%3E%3Cpath d='M4 24h28' stroke='%231a1915' stroke-width='3'/%3E%3Cpath d='M10 24a8 8 0 0 1 16 0Z' fill='%23b23a1f'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/horizons/static/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="/horizons/static/css/style.css">
+</head>
+<body class="page page-archive">
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="/horizons/" aria-label="认知演化引擎 · 返回首页">
+        <svg class="brand-mark" viewBox="0 0 36 36" width="36" height="36" aria-hidden="true" focusable="false">
+          <path d="M3 24h30" fill="none" stroke="currentColor" stroke-width="2.6"/>
+          <path class="brand-sun" d="M9 24a9 9 0 0 1 18 0Z" fill="currentColor"/>
+          <path d="M3 29.5h30" fill="none" stroke="currentColor" stroke-width="1" opacity=".4"/>
+          <path d="M18 5v5M6 8l2.6 2.6M30 8l-2.6 2.6" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".55"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-zh">认知演化引擎</span>
+          <span class="brand-en" lang="en">Horizons · Cognitive Evolution Engine</span>
+        </span>
+      </a>
+      <p class="masthead-note">
+        <span class="masthead-edition">每日一刊</span>
+<span class="masthead-date"><time datetime="2026-12-24T11:14:48Z">2026.12.24</time></span>      </p>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="主导航">
+    <div class="wrap">
+      <ul class="nav-list">
+        <li><a class="nav-link" href="/horizons/"><span class="nav-no num" aria-hidden="true">01</span><span class="nav-label">首页</span></a></li>
+        <li><a class="nav-link" href="/horizons/articles/" aria-current="page"><span class="nav-no num" aria-hidden="true">02</span><span class="nav-label">文章</span></a></li>
+        <li><a class="nav-link" href="/horizons/disciplines/"><span class="nav-no num" aria-hidden="true">03</span><span class="nav-label">学科</span></a></li>
+        <li><a class="nav-link" href="/horizons/knowledge/"><span class="nav-no num" aria-hidden="true">04</span><span class="nav-label">知识索引</span></a></li>
+        <li><a class="nav-link" href="/horizons/about/"><span class="nav-no num" aria-hidden="true">05</span><span class="nav-label">关于</span></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main" class="site-main" tabindex="-1">
+
+<header class="page-head">
+  <div class="wrap">
+    <p class="kicker">文章档案 <span lang="en">/ Archive</span><span class="kicker-dot" aria-hidden="true">·</span>共  篇</p>
+    <h1 class="page-title">已经写下的解释，<br class="br-wide">按年份重新翻开。</h1>
+    <p class="page-lede">档案按发布时间倒序编排。每一行是一篇文章的入口；可以用关键词、学科或两者组合来缩小范围。</p>
+  </div>
+</header>
+
+<div class="wrap page-body">
+  <div class="filter-panel" role="search" aria-label="筛选文章">
+    <div class="filter-field filter-keyword">
+      <label for="filter-keyword">关键词筛选</label>
+      <input id="filter-keyword" type="search" placeholder="标题、摘要或关键词…" autocomplete="off" spellcheck="false">
+    </div>
+    <div class="filter-field filter-discipline">
+      <label for="filter-discipline">学科筛选</label>
+      <select id="filter-discipline">
+        <option value="">全部学科</option>
+        <option value="mathematics">数学</option>
+        <option value="physics">物理学</option>
+        <option value="chemistry">化学</option>
+        <option value="life_sciences">生命科学</option>
+        <option value="earth_environment">地球与环境科学</option>
+        <option value="astronomy_space">天文学</option>
+        <option value="computer_information">计算机与信息科学</option>
+        <option value="engineering_technology">工程与技术</option>
+        <option value="medicine_health">医学与健康科学</option>
+        <option value="cognitive_psychology">认知与心理科学</option>
+        <option value="social_sciences">社会科学</option>
+        <option value="humanities">人文科学</option>
+      </select>
+    </div>
+    <div class="filter-status">
+      <span class="filter-label">当前显示</span>
+      <span class="filter-count" id="filter-count" role="status" aria-live="polite">共  篇</span>
+    </div>
+  </div>
+  <p class="section-note">筛选只发生在你的浏览器里，不会发起网络请求。停用脚本时，仍可完整浏览全部篇目。</p>
+
+    <p class="empty-state">还没有已发布文章。</p>
+</div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <p class="footer-title">认知演化引擎 <span class="footer-title-en" lang="en">Horizons</span></p>
+          <p class="footer-motto">探索而非考试。</p>
+          <p class="footer-note">每天，向一个值得理解的问题多走一步。阅读与反馈完全自愿，答错不会被“记仇”。</p>
+        </div>
+        <nav class="footer-nav" aria-label="页脚导航">
+          <p class="footer-label">栏目 <span lang="en">Index</span></p>
+          <ul>
+            <li><a href="/horizons/">首页</a></li>
+            <li><a href="/horizons/articles/">文章档案</a></li>
+            <li><a href="/horizons/disciplines/">学科总览</a></li>
+            <li><a href="/horizons/knowledge/">历史知识索引</a></li>
+            <li><a href="/horizons/about/">关于本站</a></li>
+          </ul>
+        </nav>
+        <div class="footer-colophon">
+          <p class="footer-label">版本说明 <span lang="en">Colophon</span></p>
+          <p>纯静态发布：没有追踪脚本、广告或第三方字体。公式由随站分发的本地 KaTeX 排版。</p>
+        </div>
+      </div>
+      <p class="footer-legal">
+        <span>© 2026 Cognitive Evolution Engine</span>
+<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-24T11:14:48Z">2026-12-24</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span class="footer-end" lang="en">END OF PLATE</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="/horizons/static/vendor/katex/katex.min.js" defer></script>
+  <script src="/horizons/static/vendor/katex/contrib/auto-render.min.js" defer></script>
+  <script src="/horizons/static/js/site.js" defer></script>
+</body>
+</html>
