@@ -1874,6 +1874,21 @@ a.entry-link:hover {
   color: var(--muted);
 }
 
+.sub-new {
+  display: inline-block;
+  padding: 0.1rem 0.45rem;
+  border: 1px solid var(--accent);
+  color: var(--accent-dark);
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.04em;
+  line-height: 1.7;
+}
+
+.sub-item.is-new .sub-name {
+  color: var(--accent-dark);
+}
+
 .back-nav {
   display: flex;
   justify-content: space-between;

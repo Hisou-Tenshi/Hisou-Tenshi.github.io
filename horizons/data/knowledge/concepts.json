@@ -10,7 +10,7 @@
       "deepening_notes": [],
       "description": "状态数指一组等长二进制串能区分的情况总数，也等于无通用约束时可能码字的数量；n 位共有 2^n 种状态。",
       "discipline_ids": [
-        "computer_information"
+        "engineering_technology_information"
       ],
       "first_seen_at": "2026-12-24T13:19:42Z",
       "name": "状态数",
@@ -27,7 +27,7 @@
       "deepening_notes": [],
       "description": "位权是进位计数制中每个数字位置所代表的权重。二进制从右向左的位权依次为 2 的幂，把非零位的权相加即得十进制值。",
       "discipline_ids": [
-        "computer_information"
+        "engineering_technology_information"
       ],
       "first_seen_at": "2026-12-24T13:19:42Z",
       "name": "位权",
@@ -46,7 +46,7 @@
       "deepening_notes": [],
       "description": "二进制位（bit）是二进制计数中的一个二值位置，只有 0 与 1 两种基本状态；n 位组成 2^n 个可能串。",
       "discipline_ids": [
-        "computer_information"
+        "engineering_technology_information"
       ],
       "first_seen_at": "2026-12-24T13:19:42Z",
       "name": "二进制位",
@@ -55,5 +55,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-24T13:19:42Z"
+  "updated_at": "2026-12-24T14:33:31Z"
 }

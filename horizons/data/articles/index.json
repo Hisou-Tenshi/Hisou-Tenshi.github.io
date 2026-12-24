@@ -8,12 +8,12 @@
         "cpt_35d586b4c85b"
       ],
       "discipline_ids": [
-        "computer_information",
-        "mathematics"
+        "engineering_technology_information",
+        "math_natural_sciences"
       ],
       "discipline_weights": {
-        "computer_information": 0.7,
-        "mathematics": 0.3
+        "engineering_technology_information": 0.7,
+        "math_natural_sciences": 0.3
       },
       "exploration_mode": "interdisciplinary",
       "keywords": [
@@ -28,8 +28,8 @@
       "run_id": "20261224T131942Z-fb0001",
       "slug": "feedback-acceptance-sample",
       "subdiscipline_ids": [
-        "computer_architecture_systems",
-        "mathematical_logic"
+        "computer_information",
+        "mathematics"
       ],
       "summary": "这是 Horizons 反馈系统验收用的一篇非正式入门样题。它用四道手写单选题检查二进制的基本含义：一位只有两种状态、按位权把 0 与 1 展开成十进制、8 位共有 256 种状态而不是 255 种，以及区分 17 种状态至少需要 5 位。内容只作系统反馈与入库验收，不代表每日研究或自动生成的文章。",
       "title": "验收样题：用四位二进制读懂计数与信息量",
@@ -37,5 +37,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-24T13:19:42Z"
+  "updated_at": "2026-12-24T14:33:31Z"
 }
