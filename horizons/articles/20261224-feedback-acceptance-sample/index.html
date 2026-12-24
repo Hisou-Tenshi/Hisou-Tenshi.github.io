@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>验收样题：用四位二进制读懂计数与信息量 · Cognitive Evolution Engine</title>
+  <meta name="description" content="这是 Horizons 反馈系统验收用的一篇非正式入门样题。它用四道手写单选题检查二进制的基本含义：一位只有两种状态、按位权把 0 与 1 展开成十进制、8 位共有 256 种状态而不是 255 种，以及区分 17 种状态至少需要 5 位。内容只作系统反馈与入库验收，不代表每日研究或自动生成的文章。">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f2ede2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' fill='%23f2ede2'/%3E%3Cpath d='M4 24h28' stroke='%231a1915' stroke-width='3'/%3E%3Cpath d='M10 24a8 8 0 0 1 16 0Z' fill='%23b23a1f'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/horizons/static/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="/horizons/static/css/style.css">
+  <script type="application/json" id="community-config">{"api_base": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev", "enabled": true, "oauth_login_url": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev/api/auth/login", "site_origin": "https://hisoutenshi.uk"}</script>
+</head>
+<body class="page page-article">
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="/horizons/" aria-label="认知演化引擎 · 返回首页">
+        <svg class="brand-mark" viewBox="0 0 36 36" width="36" height="36" aria-hidden="true" focusable="false">
+          <path d="M3 24h30" fill="none" stroke="currentColor" stroke-width="2.6"/>
+          <path class="brand-sun" d="M9 24a9 9 0 0 1 18 0Z" fill="currentColor"/>
+          <path d="M3 29.5h30" fill="none" stroke="currentColor" stroke-width="1" opacity=".4"/>
+          <path d="M18 5v5M6 8l2.6 2.6M30 8l-2.6 2.6" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".55"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-zh">认知演化引擎</span>
+          <span class="brand-en" lang="en">Horizons · Cognitive Evolution Engine</span>
+        </span>
+      </a>
+      <p class="masthead-note">
+        <span class="masthead-edition">每日一刊</span>
+<span class="masthead-date"><time datetime="2026-12-24T13:20:03Z">2026.12.24</time></span>      </p>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="主导航">
+    <div class="wrap">
+      <ul class="nav-list">
+        <li><a class="nav-link" href="/horizons/"><span class="nav-no num" aria-hidden="true">01</span><span class="nav-label">首页</span></a></li>
+        <li><a class="nav-link" href="/horizons/articles/" aria-current="page"><span class="nav-no num" aria-hidden="true">02</span><span class="nav-label">文章</span></a></li>
+        <li><a class="nav-link" href="/horizons/disciplines/"><span class="nav-no num" aria-hidden="true">03</span><span class="nav-label">学科</span></a></li>
+        <li><a class="nav-link" href="/horizons/knowledge/"><span class="nav-no num" aria-hidden="true">04</span><span class="nav-label">知识索引</span></a></li>
+        <li><a class="nav-link" href="/horizons/about/"><span class="nav-no num" aria-hidden="true">05</span><span class="nav-label">关于</span></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main" class="site-main" tabindex="-1">
+
+<div class="progress-track" aria-hidden="true"><span class="progress-bar" id="reading-progress"></span></div>
+
+<article class="article">
+  <header class="article-head">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="面包屑">
+        <a href="/horizons/articles/">文章档案</a>
+        <span class="crumb-sep" aria-hidden="true">/</span>
+        <span aria-current="page">2026 年</span>
+      </nav>
+
+      <p class="kicker"><time datetime="2026-12-24">2026.12.24</time><span class="kicker-dot" aria-hidden="true">·</span>跨学科<span class="kicker-dot" aria-hidden="true">·</span><span lang="en">Individual article</span></p>
+
+      <h1 class="article-title">验收样题：用四位二进制读懂计数与信息量</h1>
+      <p class="article-standfirst">这是 Horizons 反馈系统验收用的一篇非正式入门样题。它用四道手写单选题检查二进制的基本含义：一位只有两种状态、按位权把 0 与 1 展开成十进制、8 位共有 256 种状态而不是 255 种，以及区分 17 种状态至少需要 5 位。内容只作系统反馈与入库验收，不代表每日研究或自动生成的文章。</p>
+
+      <dl class="article-facts">
+        <div class="fact">
+          <dt>发布</dt>
+          <dd><time datetime="2026-12-24">2026-12-24</time></dd>
+        </div>
+        <div class="fact">
+          <dt>阅读</dt>
+          <dd>约 <span data-reading-time>—</span> 分钟</dd>
+        </div>
+        <div class="fact">
+          <dt>模式</dt>
+          <dd>跨学科</dd>
+        </div>
+        <div class="fact fact-wide">
+          <dt>学科</dt>
+          <dd class="fact-tags">
+            <a class="tag" href="/horizons/disciplines/computer_information/">计算机与信息科学</a>
+            <a class="tag" href="/horizons/disciplines/mathematics/">数学</a>
+          </dd>
+        </div>
+      </dl>
+
+      <ul class="keyword-list" aria-label="关键词">
+        <li><span class="keyword">#二进制</span></li>
+        <li><span class="keyword">#比特</span></li>
+        <li><span class="keyword">#位权</span></li>
+        <li><span class="keyword">#状态计数</span></li>
+        <li><span class="keyword">#反馈验收</span></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="wrap article-shell">
+    <aside class="article-rail" aria-label="阅读辅助">
+      <div class="rail-sticky">
+        <details class="toc" id="toc" open>
+          <summary class="toc-summary">本页目录 <span class="toc-en" lang="en">Contents</span></summary>
+          <ol class="toc-list" id="toc-list"></ol>
+        </details>
+        <div class="rail-meter" aria-hidden="true">
+          <span class="rail-meter-label">已读</span>
+          <span class="rail-meter-value num" id="reading-percent">0%</span>
+        </div>
+        <a class="rail-top" href="#main"><span aria-hidden="true">↑</span> 回到页首</a>
+      </div>
+    </aside>
+
+    <div class="article-main">
+      <section class="objectives" aria-labelledby="objectives-heading">
+        <h2 id="objectives-heading" class="block-title">阅读目标 <span class="block-title-en" lang="en">What you will learn</span></h2>
+        <ol class="objectives-list">
+          <li>能说出 1 个二进制位只有 0 与 1 两种状态，并把 n 位状态数写成 2^n。</li>
+          <li>能按位权 2^k 把 4 位二进制数 1011 展开为十进制数 11。</li>
+          <li>能区分 8 位的状态总数 256 与最大可表示整数 255，不犯差一错误。</li>
+          <li>能把“区分 N 种状态至少需要多少位”转化为寻找最小 n 使 2^n≥N。</li>
+        </ol>
+      </section>
+
+      <div class="article-body" id="article-body">
+        <blockquote>
+<p><strong>验收样题 · 非正式日更文章</strong></p>
+<p>这是一组用于验证 Horizons 阅读反馈系统的轻量测试题，不是每日研究管线自动生成的文章。题面只使用二进制计数的基础知识，选项、订正说明与学习目标均为手写测试素材。</p>
+</blockquote>
+<h2>从一个开关说起</h2>
+<p>想象桌上有 4 盏只能处于“关”或“开”两种状态的灯。把“关”记作 <code>0</code>，“开”记作 <code>1</code>，那么一盏灯就是一个二进制位（bit）。一位只有两种可能；每多一位，新的位又带来两个独立分支，因此 <span class="arithmatex">\(n\)</span> 位一共能区分 <span class="arithmatex">\(2^n\)</span> 种不同的状态。这个结论只数“状态有多少种”，并不等于这些状态对应的最大十进制数。</p>
+<h2>位权怎样把 0 与 1 变成十进制数</h2>
+<p>二进制采用“逢二进一”。从右向左，各位置的位权依次是 <span class="arithmatex">\(2^0=1\)</span>、<span class="arithmatex">\(2^1=2\)</span>、<span class="arithmatex">\(2^2=4\)</span>、<span class="arithmatex">\(2^3=8\)</span>。把每一位的数字乘以所在位置的位权，再把结果相加，就得到十进制值。例如 <code>1011</code> 展开为 <span class="arithmatex">\(1\times 8 + 0\times 4 + 1\times 2 + 1\times 1 = 11\)</span>。注意，前导零也占一个位置：如果约定总共有 4 位，那么 <code>0011</code> 与 <code>1011</code> 是同一个计数网格中的两个 4 位串。</p>
+<h2>状态总数与最大值不是同一个数</h2>
+<p>8 位无符号二进制串共有 <span class="arithmatex">\(2^8=256\)</span> 个不同的串，从 <code>00000000</code> 到 <code>11111111</code>。如果把全零解释为整数 0，那么最大的整数值是 255，因为 0 到 255 恰好包含 256 个整数。题目问“能表示多少种状态”时，答案是 256；问“最大能表示哪个整数”时，答案才是 255。把这两个问题分开，是避免“差一错误”的关键。</p>
+<h2>反过来问：要区分 N 种状态至少需要几位</h2>
+<p>“至少需要几位”等价于寻找最小的整数 <span class="arithmatex">\(n\)</span>，使 <span class="arithmatex">\(2^n \ge N\)</span>。例如，4 位只能提供 <span class="arithmatex">\(2^4=16\)</span> 种状态，无法区分 17 种不同情况；5 位可提供 <span class="arithmatex">\(2^5=32 \ge 17\)</span> 种状态，因此至少需要 5 位。这个简单的不等式也是理解字节、整数宽度与编码上限的起点：<span class="arithmatex">\(k\)</span> 个二进制位通常可区分 <span class="arithmatex">\(2^k\)</span> 种状态。</p>
+<h2>动手检查一下</h2>
+<p>你可以拿一张纸写出全部 4 位二进制串，按 <code>0000</code>、<code>0001</code>、… 的次序排列，并标出每个串的十进制值。数一数会看到正好 16 个串，而最后一个 <code>1111</code> 的十进制值是 15。再思考 17 种状态为何装不进 4 位：不是因为 4 位“太小”之类的直觉，而是因为 <span class="arithmatex">\(16 &lt; 17\)</span>，鸽巢原理保证了至少两个状态会共用同一个码字。</p>
+<h2>把同一套规则用到更多位</h2>
+<p>如果不实际列出所有串，也能计算状态总数：每一位都有 2 种选择，各位的选择彼此独立，所以 <span class="arithmatex">\(n\)</span> 位共有 <span class="arithmatex">\(2 \times 2 \times \cdots \times 2\)</span>（共 <span class="arithmatex">\(n\)</span> 个 2 相乘）<span class="arithmatex">\(=2^n\)</span> 种串。常见宽度可以直接验证：4 位有 16 种状态，最大整数值为 15；8 位有 256 种状态，最大整数值为 255；16 位有 65536 种状态，最大整数值为 65535。每多一位，状态总数乘以 2，而不是加 2。这个“翻倍而非加一”的差别，是理解编码容量增长的关键。</p>
+<p>如果一组串的总位数固定为 <span class="arithmatex">\(n\)</span>，但其中一部分位被保留用于其他用途，那么可用于区分的码字数量会少于 <span class="arithmatex">\(2^n\)</span>。上面的第四条只讨论所有位都可自由取值、且只要求区分不同状态的最理想情况；它不涉及纠错、校验或压缩等额外约束。读题时先确认“总位数”“可用状态数”和“最大可表示整数”分别指什么，再动笔计算，就能避开大部分混淆。</p>
+<h2>为什么计算机偏爱二进制</h2>
+<p>二进制并不是因为十进制“不合法”才被采用，而是因为它的两个符号很容易对应物理上稳定、可重复区分的两种状态，例如电压的高低、磁化方向或开关的通断。用更多离散电平当然也能编码，但电路噪声会让相邻电平更难可靠区分；只判别两种状态则通常更简单。这里不展开硬件细节，只需把握一个抽象模型：把每个二进制位视作独立的是/否选择，<span class="arithmatex">\(n\)</span> 位就组成一个拥有 <span class="arithmatex">\(2^n\)</span> 个元素的码字集合，而位权告诉我们如何把这个码字解释成整数。</p>
+<h2>常见陷阱与复盘</h2>
+<p>第一类陷阱是把“状态总数”和“最大可表示值”混为一谈。无符号编码从 0 开始计数，所以 8 位的 256 种状态覆盖 0 到 255；若题目问的是能区分多少种不同情况，就应回答 256，而不是最大值 255。第二类陷阱是回答“至少需要几位”时，只找到足够大的位数就停下，没有确认它确实是最小值。正确做法是检查 <span class="arithmatex">\(2^{n-1}&lt;N\le 2^n\)</span>，满足该式的 <span class="arithmatex">\(n\)</span> 才是最少位数；例如 <span class="arithmatex">\(2^4=16&lt;17\le 32=2^5\)</span>，所以答案是 5 位。第三类陷阱是在按位权展开时漏掉中间的 1。把 <code>1011</code> 从右向左对应到位权 1、2、4、8，逐位相乘并相加，比凭记忆猜一个十进制数可靠得多。</p>
+<p>做完四道题后，回看每道题的解释，并试着用自己的话说明“为什么”。如果你能独立写出 <span class="arithmatex">\(n\)</span> 位状态数的公式、用位权展开一个四位二进制数，并把任意“区分 N 种状态至少需要多少位”的问题转成求最小 <span class="arithmatex">\(n\)</span> 的不等式，那么你已经掌握本样题想检查的基础。这些题目故意保持简短和直接，目的是让反馈表单、选项提交与结果入库的路径可被清楚观察，而不是评估复杂的研究能力。</p>
+<h2>参考资料</h2>
+<p>本样题的概念性说明参考了 CS50x 的计算机思维课程笔记<sup class="cite"><a href="#source-src_e588aa862c4d" aria-label="来源 1" rel="noopener noreferrer">[1]</a></sup>以及 Khan Academy 的二进制入门资料<sup class="cite"><a href="#source-src_0ce2ba6138af" aria-label="来源 2" rel="noopener noreferrer">[2]</a></sup>。两处资料仅用于核对基础定义；本文的题目、错误选项、订正说明与学习目标均为本次反馈验收编写的测试内容。</p>
+      </div>
+
+      <section class="article-section" id="concepts" aria-labelledby="concepts-heading">
+        <h2 id="concepts-heading" class="block-title">核心概念 <span class="block-title-en" lang="en">Key concepts</span></h2>
+        <ul class="concept-list">
+          <li>
+            <a class="concept-link" href="/horizons/knowledge/#concept-cpt_7ce0a930d06f">
+              <span class="concept-name">二进制位</span>
+              <span class="concept-id num">cpt_7ce0a930d06f</span>
+              <span class="concept-go" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="concept-link" href="/horizons/knowledge/#concept-cpt_78250bd62dbd">
+              <span class="concept-name">位权</span>
+              <span class="concept-id num">cpt_78250bd62dbd</span>
+              <span class="concept-go" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="concept-link" href="/horizons/knowledge/#concept-cpt_35d586b4c85b">
+              <span class="concept-name">状态数</span>
+              <span class="concept-id num">cpt_35d586b4c85b</span>
+              <span class="concept-go" aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ul>
+        <p class="section-note">概念编号与理论条目统一定义在<a href="/horizons/knowledge/">历史知识索引</a>中。</p>
+      </section>
+
+      <section class="article-section sources" id="sources" aria-labelledby="sources-heading">
+        <h2 id="sources-heading" class="block-title">参考资料 <span class="block-title-en" lang="en">References</span></h2>
+        <p class="section-note">正文中的上标编号指向这里；基础来源用于铺垫，证据来源用于支撑具体论断。外部链接均在新窗口打开。</p>
+
+        <h3 class="sources-group-title">基础来源 <span class="sources-group-note">教材 · 课程 · 百科</span></h3>
+        <ol class="sources-list">
+          <li class="source-item" id="source-src_e588aa862c4d">
+  <span class="source-num num" aria-hidden="true">[1]</span>
+  <div class="source-body">
+    <p class="source-title">CS50x Lecture 0: Computational Thinking (Notes)</p>
+    <p class="source-meta">
+<span class="source-authors">Harvard University</span><span>2026</span><span>CS50x</span>      <span>教材/课程</span>
+      <span>全文</span>
+<span class="source-flag">链接可访问</span>    </p>
+    <p class="source-links">
+<a href="https://cs50.harvard.edu/x/notes/0/" target="_blank" rel="noopener noreferrer">访问来源<span class="ext" aria-hidden="true"> ↗</span></a>    </p>
+  </div>
+</li>
+          <li class="source-item" id="source-src_0ce2ba6138af">
+  <span class="source-num num" aria-hidden="true">[2]</span>
+  <div class="source-body">
+    <p class="source-title">Binary numbers</p>
+    <p class="source-meta">
+<span class="source-authors">Khan Academy</span><span>Digital information</span>      <span>网络文章</span>
+      <span>全文</span>
+<span class="source-flag">链接可访问</span>    </p>
+    <p class="source-links">
+<a href="https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:digital-information/xcae6f4a7ff015e7d:data-representation/a/numbers-in-binary" target="_blank" rel="noopener noreferrer">访问来源<span class="ext" aria-hidden="true"> ↗</span></a>    </p>
+  </div>
+</li>
+        </ol>
+
+
+      </section>
+
+      <section class="article-section quiz-section" id="quiz-root" data-article-id="20261224-feedback-acceptance-sample" aria-labelledby="quiz-heading">
+        <h2 id="quiz-heading" class="block-title">读后自测 <span class="block-title-en" lang="en">Check your model</span><span class="quiz-mode-tag">探索而非考试</span></h2>
+        <p class="quiz-intro">题目完全自愿作答：每题可以只选答案、只声明“完全不会”，或留空。勾选“拿不准 / 完全不会”不计入掌握度提升；答案与逐项解析可随时展开，作答本身不会被判定对错。</p>
+        <p class="quiz-count" id="quiz-count" aria-live="polite"></p>
+
+        <fieldset class="quiz-item" data-question-id="q1">
+  <legend class="quiz-legend">
+    <span class="quiz-number">第 1 题</span>
+    <span class="quiz-type">单选题</span>
+    <span class="quiz-dim">概念理解</span>
+  </legend>
+
+  <p class="quiz-question">一个二进制位（bit）最多能区分多少种不同的基本状态？</p>
+
+  <div class="quiz-options">
+    <label class="quiz-option">
+      <input type="radio" name="answer-q1" value="o1" data-role="option">
+      <span class="quiz-option-key" aria-hidden="true">A</span>
+      <span class="quiz-option-text">1 种</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q1" value="o2" data-role="option">
+      <span class="quiz-option-key" aria-hidden="true">B</span>
+      <span class="quiz-option-text">2 种</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q1" value="o3" data-role="option">
+      <span class="quiz-option-key" aria-hidden="true">C</span>
+      <span class="quiz-option-text">4 种</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q1" value="o4" data-role="option">
+      <span class="quiz-option-key" aria-hidden="true">D</span>
+      <span class="quiz-option-text">10 种</span>
+    </label>
+  </div>
+
+  <div class="confidence">
+    <p class="confidence-title" id="confidence-title-q1">这道题，你的把握程度</p>
+    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q1">
+      <label class="confidence-option"><input type="radio" name="confidence-q1" value="sure" data-role="confidence" checked><span>正常作答</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q1" value="guessing" data-role="confidence"><span>拿不准</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q1" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q1" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
+    </div>
+    <p class="confidence-hint">勾选“拿不准 / 完全不会”时，本题不计入掌握度提升，已选选项会被清空。</p>
+  </div>
+
+  <details class="answer-analysis">
+    <summary>查看答案与逐项解析</summary>
+    <div class="analysis-body">
+      <p class="correct-answer">正确答案：B</p>
+      <ul class="option-note-list">
+        <li class="option-note is-misconception">
+          <span class="option-note-key">A.</span>
+          <span class="option-note-text">错误。一位必须能在两个符号之间切换，记作 0 或 1；只有一种状态无法区分变化。 <span class="misconception">常见误区：把二进制位误解为只能取 0 或只能取 1。</span></span>
+        </li>
+        <li class="option-note is-correct">
+          <span class="option-note-key">B.</span>
+          <span class="option-note-text">正确。一位有两个可能取值，因此能区分 2 种状态；n 位可区分 2^n 种状态。 <strong>（正确）</strong></span>
+        </li>
+        <li class="option-note is-misconception">
+          <span class="option-note-key">C.</span>
+          <span class="option-note-text">错误。4 是两位无符号二进制串的状态数（2^2=4），不是一位的状态数。 <span class="misconception">常见误区：把指数计算错当成线性倍数，或把 4 当成一位的固有可能数。</span></span>
+        </li>
+        <li class="option-note is-misconception">
+          <span class="option-note-key">D.</span>
+          <span class="option-note-text">错误。10 不能由一位的 0/1 两取值得到；这个数字来自十进制数字记号的个数，与二进制位无关。 <span class="misconception">常见误区：把十进制有 10 个数字的直觉套到二进制位上。</span></span>
+        </li>
+      </ul>
+      <p class="analysis-explain"><strong>整题解析：</strong>一位只有 0 与 1 两种取值，因此状态总数是 2。每增加一位，旧串后各可接 0/1，状态数翻倍，所以 n 位共 2^n 种。</p>
+    </div>
+  </details>
+</fieldset>
+        <fieldset class="quiz-item" data-question-id="q2">
+  <legend class="quiz-legend">
+    <span class="quiz-number">第 2 题</span>
+    <span class="quiz-type">单选题</span>
+    <span class="quiz-dim">机制理解</span>
+  </legend>
+
+  <p class="quiz-question">二进制数 1011 对应的十进制数是多少？</p>
+
+  <div class="quiz-options">
+    <label class="quiz-option">
+      <input type="radio" name="answer-q2" value="o1" data-role="option">
+      <span class="quiz-option-key" aria-hidden="true">A</span>
+      <span class="quiz-option-text">9（十进制）</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q2" value="o2" data-role="option">
+      <span class="quiz-option-key" aria-hidden="true">B</span>
+      <span class="quiz-option-text">11</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q2" value="o3" data-role="option">
+      <span class="quiz-option-key" aria-hidden="true">C</span>
+      <span class="quiz-option-text">13</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q2" value="o4" data-role="option">
+      <span class="quiz-option-key" aria-hidden="true">D</span>
+      <span class="quiz-option-text">16</span>
+    </label>
+  </div>
+
+  <div class="confidence">
+    <p class="confidence-title" id="confidence-title-q2">这道题，你的把握程度</p>
+    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q2">
+      <label class="confidence-option"><input type="radio" name="confidence-q2" value="sure" data-role="confidence" checked><span>正常作答</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q2" value="guessing" data-role="confidence"><span>拿不准</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q2" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q2" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
+    </div>
+    <p class="confidence-hint">勾选“拿不准 / 完全不会”时，本题不计入掌握度提升，已选选项会被清空。</p>
+  </div>
+
+  <details class="answer-analysis">
+    <summary>查看答案与逐项解析</summary>
+    <div class="analysis-body">
+      <p class="correct-answer">正确答案：B</p>
+      <ul class="option-note-list">
+        <li class="option-note is-misconception">
+          <span class="option-note-key">A.</span>
+          <span class="option-note-text">错误。9 的二进制是 1001（8+1）；1011 还包含 2 位，即 8+2+1=11。 <span class="misconception">常见误区：只看 8 位与 1 位，漏掉中间取值为 1 的 2 位。</span></span>
+        </li>
+        <li class="option-note is-correct">
+          <span class="option-note-key">B.</span>
+          <span class="option-note-text">正确。按位权 8、4、2、1 展开：1×8 + 0×4 + 1×2 + 1×1 = 11。 <strong>（正确）</strong></span>
+        </li>
+        <li class="option-note is-misconception">
+          <span class="option-note-key">C.</span>
+          <span class="option-note-text">错误。13 的二进制是 1101（8+4+1）；1011 的 4 位是 0，2 位是 1。 <span class="misconception">常见误区：把 1011 中 4 位权的 0 错读成 1。</span></span>
+        </li>
+        <li class="option-note is-misconception">
+          <span class="option-note-key">D.</span>
+          <span class="option-note-text">错误。16 至少需要 5 位（2^4=16）表示为 10000；1011 只有 4 位，最大是 1111=15。 <span class="misconception">常见误区：把四位二进制可能的状态数量 2^4=16 当成某个具体串的值。</span></span>
+        </li>
+      </ul>
+      <p class="analysis-explain"><strong>整题解析：</strong>从右向左的位权是 1、2、4、8，所以 1011 = 1×8 + 0×4 + 1×2 + 1×1 = 11。</p>
+    </div>
+  </details>
+</fieldset>
+        <fieldset class="quiz-item" data-question-id="q3">
+  <legend class="quiz-legend">
+    <span class="quiz-number">第 3 题</span>
+    <span class="quiz-type">单选题</span>
+    <span class="quiz-dim">概念理解</span>
+  </legend>
+
+  <p class="quiz-question">8 位无符号二进制串一共能表示多少种不同的状态？</p>
+
+  <div class="quiz-options">
+    <label class="quiz-option">
+      <input type="radio" name="answer-q3" value="o1" data-role="option">
+      <span class="quiz-option-key" aria-hidden="true">A</span>
+      <span class="quiz-option-text">255 种</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q3" value="o2" data-role="option">
+      <span class="quiz-option-key" aria-hidden="true">B</span>
+      <span class="quiz-option-text">256 种</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q3" value="o3" data-role="option">
+      <span class="quiz-option-key" aria-hidden="true">C</span>
+      <span class="quiz-option-text">128 种</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q3" value="o4" data-role="option">
+      <span class="quiz-option-key" aria-hidden="true">D</span>
+      <span class="quiz-option-text">512 种</span>
+    </label>
+  </div>
+
+  <div class="confidence">
+    <p class="confidence-title" id="confidence-title-q3">这道题，你的把握程度</p>
+    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q3">
+      <label class="confidence-option"><input type="radio" name="confidence-q3" value="sure" data-role="confidence" checked><span>正常作答</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q3" value="guessing" data-role="confidence"><span>拿不准</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q3" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q3" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
+    </div>
+    <p class="confidence-hint">勾选“拿不准 / 完全不会”时，本题不计入掌握度提升，已选选项会被清空。</p>
+  </div>
+
+  <details class="answer-analysis">
+    <summary>查看答案与逐项解析</summary>
+    <div class="analysis-body">
+      <p class="correct-answer">正确答案：B</p>
+      <ul class="option-note-list">
+        <li class="option-note is-misconception">
+          <span class="option-note-key">A.</span>
+          <span class="option-note-text">错误。255 是从 0 起算可表示的最大整数值（11111111），但 0 到 255 共包含 256 个整数。 <span class="misconception">常见误区：把最大可表示整数当成状态总数，犯相差一的错误。</span></span>
+        </li>
+        <li class="option-note is-correct">
+          <span class="option-note-key">B.</span>
+          <span class="option-note-text">正确。8 位共有 2^8=256 个不同串，从 00000000 到 11111111 可按顺序编号为 0 到 255。 <strong>（正确）</strong></span>
+        </li>
+        <li class="option-note is-misconception">
+          <span class="option-note-key">C.</span>
+          <span class="option-note-text">错误。128 是 2^7，对应 7 位具有的状态总数，8 位比它多的那一位会使状态数翻倍。 <span class="misconception">常见误区：把二进制位数与 2 的指数错开一位。</span></span>
+        </li>
+        <li class="option-note is-misconception">
+          <span class="option-note-key">D.</span>
+          <span class="option-note-text">错误。512 是 2^9，对应 9 位；8 位为 2^8=256 种。 <span class="misconception">常见误区：多算了一位，混淆了 8 位和 9 位的状态总数。</span></span>
+        </li>
+      </ul>
+      <p class="analysis-explain"><strong>整题解析：</strong>8 个独立二值位置共有 2^8=256 个串。若把全零解释为 0，最大整数值才是 255；两者不要混淆。</p>
+    </div>
+  </details>
+</fieldset>
+        <fieldset class="quiz-item" data-question-id="q4">
+  <legend class="quiz-legend">
+    <span class="quiz-number">第 4 题</span>
+    <span class="quiz-type">单选题</span>
+    <span class="quiz-dim">迁移应用</span>
+  </legend>
+
+  <p class="quiz-question">若要用等长二进制编码区分 17 种不同状态，至少需要多少位？</p>
+
+  <div class="quiz-options">
+    <label class="quiz-option">
+      <input type="radio" name="answer-q4" value="o1" data-role="option">
+      <span class="quiz-option-key" aria-hidden="true">A</span>
+      <span class="quiz-option-text">4 位</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q4" value="o2" data-role="option">
+      <span class="quiz-option-key" aria-hidden="true">B</span>
+      <span class="quiz-option-text">5 位</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q4" value="o3" data-role="option">
+      <span class="quiz-option-key" aria-hidden="true">C</span>
+      <span class="quiz-option-text">6 位</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q4" value="o4" data-role="option">
+      <span class="quiz-option-key" aria-hidden="true">D</span>
+      <span class="quiz-option-text">17 位</span>
+    </label>
+  </div>
+
+  <div class="confidence">
+    <p class="confidence-title" id="confidence-title-q4">这道题，你的把握程度</p>
+    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q4">
+      <label class="confidence-option"><input type="radio" name="confidence-q4" value="sure" data-role="confidence" checked><span>正常作答</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q4" value="guessing" data-role="confidence"><span>拿不准</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q4" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q4" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
+    </div>
+    <p class="confidence-hint">勾选“拿不准 / 完全不会”时，本题不计入掌握度提升，已选选项会被清空。</p>
+  </div>
+
+  <details class="answer-analysis">
+    <summary>查看答案与逐项解析</summary>
+    <div class="analysis-body">
+      <p class="correct-answer">正确答案：B</p>
+      <ul class="option-note-list">
+        <li class="option-note is-misconception">
+          <span class="option-note-key">A.</span>
+          <span class="option-note-text">错误。4 位只提供 2^4=16 种码字，少于 17，至少会有两种状态无法得到不同编码。 <span class="misconception">常见误区：把状态数量或位数取小，忽略了 16 小于 17。</span></span>
+        </li>
+        <li class="option-note is-correct">
+          <span class="option-note-key">B.</span>
+          <span class="option-note-text">正确。4 位不够（16&lt;17），5 位有 2^5=32≥17，所以最少为 5 位。 <strong>（正确）</strong></span>
+        </li>
+        <li class="option-note is-misconception">
+          <span class="option-note-key">C.</span>
+          <span class="option-note-text">错误。6 位确实足够（64 种），但不是最少，因为 5 位已经可以提供 32 种状态。 <span class="misconception">常见误区：只检验了“是否足够”，没有检验“最少”。</span></span>
+        </li>
+        <li class="option-note is-misconception">
+          <span class="option-note-key">D.</span>
+          <span class="option-note-text">错误。17 位远多于所需；每一位不是只能记一种状态，n 位可组合出 2^n 种状态。 <span class="misconception">常见误区：把位数当成状态种类数的一一线性对应，忽略组合爆炸。</span></span>
+        </li>
+      </ul>
+      <p class="analysis-explain"><strong>整题解析：</strong>寻找最小 n 使 2^n≥17。2^4=16 不足，2^5=32 足够，因此答案至少且恰好是 5 位。</p>
+    </div>
+  </details>
+</fieldset>
+
+        <div class="feedback-export" id="feedback-export">
+          <h3 class="feedback-title">导出本次作答 <span class="feedback-title-en" lang="en">Local export</span></h3>
+          <p class="feedback-note">状态只保存在当前浏览器里，不会自动上传。可以用下面的按钮把作答导出为 FeedbackSubmission JSON（仅包含已作答或已标记不确定的题目），随后在终端提交：</p>
+          <div class="export-actions">
+            <button type="button" class="button" id="export-feedback">下载反馈 JSON</button>
+            <button type="button" class="button button-quiet" id="copy-feedback">复制反馈 JSON</button>
+          </div>
+          <p id="export-status" class="export-status" role="status" aria-live="polite"></p>
+          <p class="terminal-hint"><span class="terminal-prompt" aria-hidden="true">$</span> python -m cognitive_engine feedback submit --file &lt;下载的文件路径&gt;</p>
+        </div>
+
+        <div class="community" id="community-feedback" data-community-feedback aria-labelledby="community-heading">
+          <h3 class="feedback-title" id="community-heading">提交到我的学习档案 <span class="feedback-title-en" lang="en">Community</span></h3>
+          <p class="feedback-note">登录 GitHub 后，可以把上面导出的同一份作答（FeedbackSubmission）提交到你的学习档案，用来调整后续文章的讲解深度与先修桥接。反馈不会改变选题方向；本地导出与复制始终可用。</p>
+          <p class="community-identity" id="community-identity" hidden>
+            <span class="community-dot" aria-hidden="true"></span><span>已登录 </span><strong id="community-login"></strong>
+          </p>
+          <div class="community-actions">
+            <button type="button" class="button" id="community-submit" disabled aria-describedby="community-status">提交到我的学习档案</button>
+            <a class="button button-quiet" id="community-signin" href="https://cee-horizons-feedback.shiki-no-omusubi.workers.dev/api/auth/login" hidden>使用 GitHub 登录</a>
+          </div>
+          <p id="community-status" class="export-status" role="status" aria-live="polite">正在确认登录状态…</p>
+          <p class="community-privacy">页面脚本不读取、不保存任何登录令牌：登录状态由学习档案服务通过浏览器 Cookie 维护。</p>
+          <noscript><p class="feedback-note">登录与提交需要启用 JavaScript；本地导出同样依赖脚本，但文章、公式与解析在停用脚本时仍可完整阅读。</p></noscript>
+        </div>
+      </section>
+
+      <footer class="article-foot">
+        <nav class="article-nav" aria-label="前一篇文章与后一篇文章">
+          <span class="pager pager-empty" aria-hidden="true"></span>
+        </nav>
+
+        <section class="continue" aria-labelledby="continue-heading">
+          <h2 id="continue-heading" class="continue-heading"><span class="kicker-mark" aria-hidden="true"></span>读完之后，继续探索</h2>
+          <div class="continue-links">
+            <a class="continue-link" href="/horizons/disciplines/computer_information/">
+              <span class="continue-no num" aria-hidden="true">01</span>
+              <span class="continue-body"><strong>计算机与信息科学</strong><span>学科里的更多篇目与覆盖</span></span>
+              <span class="continue-go" aria-hidden="true">→</span>
+            </a>
+            <a class="continue-link" href="/horizons/knowledge/">
+              <span class="continue-no num" aria-hidden="true">02</span>
+              <span class="continue-body"><strong>历史知识索引</strong><span>看这篇里的概念如何与其他文章相连</span></span>
+              <span class="continue-go" aria-hidden="true">→</span>
+            </a>
+            <a class="continue-link" href="/horizons/articles/">
+              <span class="continue-no num" aria-hidden="true">03</span>
+              <span class="continue-body"><strong>文章档案</strong><span>按年份翻看已经写下的全部解释</span></span>
+              <span class="continue-go" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </section>
+      </footer>
+    </div>
+  </div>
+</article>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <p class="footer-title">认知演化引擎 <span class="footer-title-en" lang="en">Horizons</span></p>
+          <p class="footer-motto">探索而非考试。</p>
+          <p class="footer-note">每天，向一个值得理解的问题多走一步。阅读与反馈完全自愿，答错不会被“记仇”。</p>
+        </div>
+        <nav class="footer-nav" aria-label="页脚导航">
+          <p class="footer-label">栏目 <span lang="en">Index</span></p>
+          <ul>
+            <li><a href="/horizons/">首页</a></li>
+            <li><a href="/horizons/articles/">文章档案</a></li>
+            <li><a href="/horizons/disciplines/">学科总览</a></li>
+            <li><a href="/horizons/knowledge/">历史知识索引</a></li>
+            <li><a href="/horizons/about/">关于本站</a></li>
+          </ul>
+        </nav>
+        <div class="footer-colophon">
+          <p class="footer-label">版本说明 <span lang="en">Colophon</span></p>
+          <p>纯静态发布：没有追踪脚本、广告或第三方字体。公式由随站分发的本地 KaTeX 排版。</p>
+        </div>
+      </div>
+      <p class="footer-legal">
+        <span>© 2026 Cognitive Evolution Engine</span>
+<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-24T13:20:03Z">2026-12-24</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span class="footer-end" lang="en">END OF PLATE</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="/horizons/static/vendor/katex/katex.min.js" defer></script>
+  <script src="/horizons/static/vendor/katex/contrib/auto-render.min.js" defer></script>
+  <script src="/horizons/static/js/site.js" defer></script>
+  <script src="/horizons/static/js/community.js" defer></script>
+</body>
+</html>

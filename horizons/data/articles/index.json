@@ -1,5 +1,41 @@
 {
-  "articles": [],
+  "articles": [
+    {
+      "article_id": "20261224-feedback-acceptance-sample",
+      "concept_ids": [
+        "cpt_7ce0a930d06f",
+        "cpt_78250bd62dbd",
+        "cpt_35d586b4c85b"
+      ],
+      "discipline_ids": [
+        "computer_information",
+        "mathematics"
+      ],
+      "discipline_weights": {
+        "computer_information": 0.7,
+        "mathematics": 0.3
+      },
+      "exploration_mode": "interdisciplinary",
+      "keywords": [
+        "二进制",
+        "比特",
+        "位权",
+        "状态计数",
+        "反馈验收"
+      ],
+      "publish_date": "2026-12-24",
+      "published_at": "2026-12-24T13:19:42Z",
+      "run_id": "20261224T131942Z-fb0001",
+      "slug": "feedback-acceptance-sample",
+      "subdiscipline_ids": [
+        "computer_architecture_systems",
+        "mathematical_logic"
+      ],
+      "summary": "这是 Horizons 反馈系统验收用的一篇非正式入门样题。它用四道手写单选题检查二进制的基本含义：一位只有两种状态、按位权把 0 与 1 展开成十进制、8 位共有 256 种状态而不是 255 种，以及区分 17 种状态至少需要 5 位。内容只作系统反馈与入库验收，不代表每日研究或自动生成的文章。",
+      "title": "验收样题：用四位二进制读懂计数与信息量",
+      "topic_id": "cand_2c5a90f0d109"
+    }
+  ],
   "schema_version": 1,
-  "updated_at": "2026-12-24T08:10:50Z"
+  "updated_at": "2026-12-24T13:19:42Z"
 }
