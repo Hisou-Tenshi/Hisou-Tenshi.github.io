@@ -406,10 +406,7 @@
       return JSON.stringify(collectFeedbackPayload(), null, 2);
     }
 
-    function copyText(text) {
-      if (navigator.clipboard && window.isSecureContext) {
-        return navigator.clipboard.writeText(text);
-      }
+    function legacyCopyText(text) {
       return new Promise(function (resolve, reject) {
         var area = document.createElement("textarea");
         area.value = text;
@@ -436,6 +433,16 @@
       });
     }
 
+    function copyText(text) {
+      if (navigator.clipboard && window.isSecureContext) {
+        return navigator.clipboard.writeText(text).catch(function () {
+          /* Permission denied or focus restrictions: try the legacy path. */
+          return legacyCopyText(text);
+        });
+      }
+      return legacyCopyText(text);
+    }
+
     if (exportButton) {
       exportButton.addEventListener("click", function () {
         var payload = collectFeedbackPayload();
@@ -453,7 +460,7 @@
         if (total === 0) {
           setStatus(statusEl, "当前还没有作答或标记，已导出空反馈文件（responses 为空）。", "info");
         } else {
-          setStatus(statusEl, "已生成反馈 JSON，共 " + total + " 条作答记录。可交给命令行提交，或在上方登录后提交到学习档案。", "ok");
+          setStatus(statusEl, "已生成反馈 JSON，共 " + total + " 条作答记录。", "ok");
         }
       });
     }
