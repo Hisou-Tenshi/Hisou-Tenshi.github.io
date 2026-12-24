@@ -316,6 +316,11 @@
     var exportButton = document.getElementById("export-feedback");
     var copyButton = document.getElementById("copy-feedback");
     var statusEl = document.getElementById("export-status");
+    var checkButton = document.getElementById("check-answers");
+    var checkResultEl = document.getElementById("check-result");
+    var ratingStatusEl = document.getElementById("difficulty-status");
+    var ratingInputs = [].slice.call(quizRoot.querySelectorAll('input[data-role="difficulty-rating"]'));
+    var checked = false;
 
     function optionInputs(item) {
       return [].slice.call(item.querySelectorAll('input[data-role="option"]'));
@@ -328,8 +333,104 @@
     }
 
     function confidenceState(item) {
-      var checked = item.querySelector('input[data-role="confidence"]:checked');
-      return checked ? checked.value : "sure";
+      var input = item.querySelector('input[data-role="confidence"]:checked');
+      return input ? input.value : "sure";
+    }
+
+    function shuffled(list) {
+      var copy = list.slice();
+      for (var i = copy.length - 1; i > 0; i -= 1) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var tmp = copy[i];
+        copy[i] = copy[j];
+        copy[j] = tmp;
+      }
+      return copy;
+    }
+
+    /* A fresh browser-side shuffle on every page load. option_id and
+       data-correct travel with the input; letters and analyses are re-matched
+       from option_id so the visible ordering stays internally consistent. */
+    function shuffleItemOptions(item) {
+      var optionWrap = item.querySelector(".quiz-options");
+      if (!optionWrap) {
+        return;
+      }
+      var labels = [].slice.call(optionWrap.querySelectorAll(".quiz-option"));
+      if (labels.length < 2) {
+        return;
+      }
+      shuffled(labels).forEach(function (label, index) {
+        var key = label.querySelector(".quiz-option-key");
+        if (key) {
+          key.textContent = String.fromCharCode(65 + index);
+        }
+        optionWrap.appendChild(label);
+      });
+      var noteList = item.querySelector(".option-note-list");
+      if (noteList) {
+        var order = {};
+        optionInputs(item).forEach(function (input, index) {
+          order[input.value] = index;
+        });
+        var notes = [].slice.call(noteList.querySelectorAll(".option-note"));
+        notes.sort(function (a, b) {
+          var ai = order[a.getAttribute("data-option-id")];
+          var bi = order[b.getAttribute("data-option-id")];
+          return (typeof ai === "number" ? ai : 99) - (typeof bi === "number" ? bi : 99);
+        });
+        notes.forEach(function (note, index) {
+          var key = note.querySelector(".option-note-key");
+          if (key) {
+            key.textContent = String.fromCharCode(65 + index) + ".";
+          }
+          noteList.appendChild(note);
+        });
+      }
+    }
+
+    function ratingValue(dimension) {
+      var input = ratingInputs.filter(function (candidate) {
+        return candidate.getAttribute("data-dimension") === dimension && candidate.checked;
+      })[0];
+      return input ? parseInt(input.value, 10) : null;
+    }
+
+    function collectDifficulty() {
+      var knowledge = ratingValue("knowledge");
+      var language = ratingValue("language");
+      var count = (knowledge === null ? 0 : 1) + (language === null ? 0 : 1);
+      return {
+        knowledge: knowledge,
+        language: language,
+        count: count,
+        touched: count > 0,
+        complete: knowledge !== null && language !== null
+      };
+    }
+
+    function updateRatingStatus() {
+      if (!ratingStatusEl) {
+        return;
+      }
+      var state = collectDifficulty();
+      if (!state.touched) {
+        ratingStatusEl.textContent = "尚未填写（可跳过）。";
+        ratingStatusEl.removeAttribute("data-state");
+      } else if (!state.complete) {
+        ratingStatusEl.textContent = "已填 " + state.count + " / 2 项；两项都选后才会随反馈 JSON 提交（不影响本页判卷）。";
+        ratingStatusEl.setAttribute("data-state", "pending");
+      } else {
+        ratingStatusEl.textContent = "已完成 2 / 2 项自评，将随反馈 JSON 提交。";
+        ratingStatusEl.setAttribute("data-state", "ok");
+      }
+    }
+
+    function partialRatingNote() {
+      var state = collectDifficulty();
+      return state.touched && !state.complete
+        ? " 注意：难度自评只填了 " + state.count + " / 2 项，未写入 JSON；补齐两项或清空后再导出。"
+        : "";
     }
 
     function updateCount() {
@@ -362,18 +463,193 @@
       updateCount();
     }
 
+    function hideCheckedView() {
+      checked = false;
+      items.forEach(function (item) {
+        item.querySelectorAll(".quiz-option, .option-note").forEach(function (node) {
+          node.classList.remove("is-correct-answer");
+          node.classList.remove("is-wrong-selected");
+        });
+        var result = item.querySelector('[data-role="item-result"]');
+        if (result) {
+          result.hidden = true;
+          result.textContent = "";
+          result.removeAttribute("data-state");
+        }
+        var analysis = item.querySelector('[data-role="analysis"]');
+        if (analysis) {
+          analysis.hidden = true;
+        }
+      });
+      if (checkResultEl) {
+        checkResultEl.textContent = "";
+        checkResultEl.removeAttribute("data-state");
+      }
+      if (checkButton) {
+        checkButton.textContent = "查看结果与解析（仅本页）";
+      }
+    }
+
+    function gradeItem(item) {
+      var state = confidenceState(item);
+      var unknown = UNKNOWN_STATES.indexOf(state) !== -1;
+      var selected = selectedIds(item);
+      var inputs = optionInputs(item);
+      var letters = {};
+      inputs.forEach(function (input) {
+        var label = input.closest(".quiz-option");
+        var key = label ? label.querySelector(".quiz-option-key") : null;
+        letters[input.value] = key ? key.textContent.trim() : "";
+      });
+      var correctIds = inputs
+        .filter(function (input) { return input.getAttribute("data-correct") === "true"; })
+        .map(function (input) { return input.value; });
+      var attempted = !unknown && selected.length > 0;
+      var exact = attempted && selected.length === correctIds.length &&
+        selected.every(function (id) { return correctIds.indexOf(id) !== -1; });
+
+      var message;
+      if (unknown) {
+        message = "已标记为完全不会（不计入本页得分）。";
+      } else if (!attempted) {
+        message = "未作答（不计入本页得分）。";
+      } else if (exact) {
+        message = "✓ 回答正确。";
+      } else {
+        var allSelectedCorrect = selected.every(function (id) { return correctIds.indexOf(id) !== -1; });
+        var allCorrectSelected = correctIds.every(function (id) { return selected.indexOf(id) !== -1; });
+        if (allSelectedCorrect && selected.length < correctIds.length) {
+          message = "× 少选了正确答案。";
+        } else if (allCorrectSelected && selected.length > correctIds.length) {
+          message = "× 多选了选项。";
+        } else {
+          message = "× 回答错误。";
+        }
+      }
+      if (state === "guessing" && attempted) {
+        message += " 拿不准：不计入学习档案的掌握度提升。";
+      }
+      var result = item.querySelector('[data-role="item-result"]');
+      if (result) {
+        result.hidden = false;
+        result.textContent = message;
+        result.setAttribute("data-state", exact ? "correct" : (attempted ? "wrong" : "neutral"));
+      }
+      inputs.forEach(function (input) {
+        var label = input.closest(".quiz-option");
+        if (!label) {
+          return;
+        }
+        if (input.getAttribute("data-correct") === "true") {
+          label.classList.add("is-correct-answer");
+        } else if (input.checked) {
+          label.classList.add("is-wrong-selected");
+        }
+      });
+      item.querySelectorAll(".option-note").forEach(function (note) {
+        var optionId = note.getAttribute("data-option-id");
+        if (note.getAttribute("data-correct") === "true") {
+          note.classList.add("is-correct-answer");
+        } else if (selected.indexOf(optionId) !== -1) {
+          note.classList.add("is-wrong-selected");
+        }
+      });
+      var lettersEl = item.querySelector('[data-role="correct-letters"]');
+      if (lettersEl) {
+        lettersEl.textContent = correctIds.map(function (id) { return letters[id]; })
+          .filter(Boolean).join("、");
+      }
+      var analysis = item.querySelector('[data-role="analysis"]');
+      if (analysis) {
+        analysis.hidden = false;
+      }
+      return { attempted: attempted, correct: exact, flagged: unknown };
+    }
+
+    function checkAnswers() {
+      if (!checkButton) {
+        return;
+      }
+      if (checked) {
+        hideCheckedView();
+        return;
+      }
+      var touched = 0;
+      items.forEach(function (item) {
+        var state = confidenceState(item);
+        var hasSelection = selectedIds(item).length > 0;
+        if (state !== "sure" || hasSelection) {
+          touched += 1;
+        }
+      });
+      if (touched === 0) {
+        hideCheckedView();
+        if (checkResultEl) {
+          checkResultEl.textContent = "还没有可判卷的作答。请先作答至少一题，或把不会的题标记为完全不会，再点击查看。答案与解析不会提前显示。";
+          checkResultEl.setAttribute("data-state", "info");
+        }
+        return;
+      }
+      /* Once the final check is requested, every question reveals its answer
+         and analysis. Unanswered items are explicitly marked as not counted. */
+      var attempted = 0;
+      var correct = 0;
+      var flagged = 0;
+      items.forEach(function (item) {
+        var graded = gradeItem(item);
+        if (graded.attempted) {
+          attempted += 1;
+          if (graded.correct) {
+            correct += 1;
+          }
+        }
+        if (graded.flagged) {
+          flagged += 1;
+        }
+      });
+      checked = true;
+      checkButton.textContent = "收起结果与解析";
+      if (checkResultEl) {
+        if (attempted === 0) {
+          checkResultEl.textContent = "本页判卷：暂无可判分题目（" + flagged + " 题标记为完全不会）。正确答案与解析已在本页展开；没有上传任何内容。";
+          checkResultEl.setAttribute("data-state", "info");
+        } else {
+          checkResultEl.textContent = "本页判卷：答对 " + correct + " / " + attempted + " 题" +
+            (flagged ? "，另有 " + flagged + " 题标记为完全不会" : "") +
+            "。仅在本页显示，没有上传；修改作答后可重新检查。";
+          checkResultEl.setAttribute("data-state", correct === attempted ? "ok" : "info");
+        }
+      }
+    }
+
     items.forEach(function (item) {
+      shuffleItemOptions(item);
       var confidenceInputs = [].slice.call(item.querySelectorAll('input[data-role="confidence"]'));
       confidenceInputs.forEach(function (input) {
         input.addEventListener("change", function () {
           syncItem(item);
+          if (checked) {
+            hideCheckedView();
+          }
         });
       });
       optionInputs(item).forEach(function (input) {
-        input.addEventListener("change", updateCount);
+        input.addEventListener("change", function () {
+          updateCount();
+          if (checked) {
+            hideCheckedView();
+          }
+        });
       });
       syncItem(item);
     });
+    ratingInputs.forEach(function (input) {
+      input.addEventListener("change", updateRatingStatus);
+    });
+    if (checkButton) {
+      checkButton.addEventListener("click", checkAnswers);
+    }
+    updateRatingStatus();
 
     /* The exact FeedbackSubmission JSON schema shared with the CLI and the
        optional community relay. Only answered or flagged questions are sent. */
@@ -394,16 +670,20 @@
           });
         }
       });
-      return {
+      var payload = {
         format_version: 1,
         article_id: articleId,
         exported_at: new Date().toISOString(),
         responses: responses
       };
-    }
-
-    function payloadText() {
-      return JSON.stringify(collectFeedbackPayload(), null, 2);
+      var ratings = collectDifficulty();
+      if (ratings.complete) {
+        payload.difficulty_ratings = {
+          knowledge_difficulty: ratings.knowledge,
+          language_difficulty: ratings.language
+        };
+      }
+      return payload;
     }
 
     function legacyCopyText(text) {
@@ -457,10 +737,11 @@
         document.body.removeChild(anchor);
         window.setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
         var total = payload.responses.length;
+        var note = partialRatingNote();
         if (total === 0) {
-          setStatus(statusEl, "当前还没有作答或标记，已导出空反馈文件（responses 为空）。", "info");
+          setStatus(statusEl, "当前还没有作答或标记，已导出空反馈文件（responses 为空）。" + note, note ? "info" : "ok");
         } else {
-          setStatus(statusEl, "已生成反馈 JSON，共 " + total + " 条作答记录。", "ok");
+          setStatus(statusEl, "已生成反馈 JSON，共 " + total + " 条作答记录。" + note, note ? "info" : "ok");
         }
       });
     }
@@ -470,9 +751,10 @@
         var payload = collectFeedbackPayload();
         copyText(JSON.stringify(payload, null, 2)).then(function () {
           var total = payload.responses.length;
-          setStatus(statusEl, total === 0
+          var note = partialRatingNote();
+          setStatus(statusEl, (total === 0
             ? "当前还没有作答或标记，已复制空反馈 JSON（responses 为空）。"
-            : "已复制反馈 JSON，共 " + total + " 条作答记录。", "ok");
+            : "已复制反馈 JSON，共 " + total + " 条作答记录。") + note, note ? "info" : "ok");
         }).catch(function () {
           setStatus(statusEl, "浏览器未允许写入剪贴板，请改用“下载反馈 JSON”。", "error");
         });
@@ -486,6 +768,7 @@
     window.CognitiveEngine = {
       version: "2.0.0",
       collectFeedback: collectFeedbackPayload,
+      getDifficultyRatings: collectDifficulty,
       setExportStatus: function (message, state) {
         setStatus(statusEl, message, state);
       }

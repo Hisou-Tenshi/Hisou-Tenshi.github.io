@@ -8,30 +8,38 @@
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f2ede2" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' fill='%23f2ede2'/%3E%3Cpath d='M4 24h28' stroke='%231a1915' stroke-width='3'/%3E%3Cpath d='M10 24a8 8 0 0 1 16 0Z' fill='%23b23a1f'/%3E%3C/svg%3E">
+  <link rel="icon" href="/horizons/static/favicon.svg?v=553208e9" type="image/svg+xml">
   <link rel="stylesheet" href="/horizons/static/vendor/katex/katex.min.css?v=00e0b094">
-  <link rel="stylesheet" href="/horizons/static/css/style.css?v=975c27ef">
+  <link rel="stylesheet" href="/horizons/static/css/style.css?v=d1dce870">
+  <script type="application/json" id="community-config">{"api_base": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev", "enabled": true, "oauth_login_url": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev/api/auth/login", "site_origin": "https://hisoutenshi.uk"}</script>
 </head>
 <body class="page page-article">
   <a class="skip-link" href="#main">跳到正文</a>
 
   <header class="masthead">
     <div class="wrap masthead-inner">
-      <a class="brand" href="/horizons/" aria-label="认知演化引擎 · 返回首页">
-        <svg class="brand-mark" viewBox="0 0 36 36" width="36" height="36" aria-hidden="true" focusable="false">
-          <path d="M3 24h30" fill="none" stroke="currentColor" stroke-width="2.6"/>
-          <path class="brand-sun" d="M9 24a9 9 0 0 1 18 0Z" fill="currentColor"/>
-          <path d="M3 29.5h30" fill="none" stroke="currentColor" stroke-width="1" opacity=".4"/>
-          <path d="M18 5v5M6 8l2.6 2.6M30 8l-2.6 2.6" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".55"/>
-        </svg>
-        <span class="brand-text">
-          <span class="brand-zh">认知演化引擎</span>
-          <span class="brand-en" lang="en">Horizons · Cognitive Evolution Engine</span>
+      <a class="brand" href="/horizons/" aria-label="全人類の緋想天 · 认知演化引擎 Horizons · 返回首页">
+        <span class="brand-origin">
+          <span class="brand-torii" aria-hidden="true"></span>
+          <span class="brand-origin-name" lang="ja">全人類の緋想天</span>
+        </span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-current">
+          <svg class="brand-mark" viewBox="0 0 36 36" width="36" height="36" aria-hidden="true" focusable="false">
+            <path d="M3 24h30" fill="none" stroke="currentColor" stroke-width="2.6"/>
+            <path class="brand-sun" d="M9 24a9 9 0 0 1 18 0Z" fill="currentColor"/>
+            <path d="M3 29.5h30" fill="none" stroke="currentColor" stroke-width="1" opacity=".4"/>
+            <path d="M18 5v5M6 8l2.6 2.6M30 8l-2.6 2.6" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".55"/>
+          </svg>
+          <span class="brand-text">
+            <span class="brand-zh">认知演化引擎</span>
+            <span class="brand-en" lang="en">Horizons · Cognitive Evolution Engine</span>
+          </span>
         </span>
       </a>
       <p class="masthead-note">
         <span class="masthead-edition">每日一刊</span>
-<span class="masthead-date"><time datetime="2026-12-24T14:33:49Z">2026.12.24</time></span>      </p>
+<span class="masthead-date"><time datetime="2026-12-24T15:14:07Z">2026.12.24</time></span>      </p>
     </div>
   </header>
 
@@ -215,8 +223,39 @@
 
       <section class="article-section quiz-section" id="quiz-root" data-article-id="20261224-feedback-acceptance-sample" aria-labelledby="quiz-heading">
         <h2 id="quiz-heading" class="block-title">读后自测 <span class="block-title-en" lang="en">Check your model</span><span class="quiz-mode-tag">探索而非考试</span></h2>
-        <p class="quiz-intro">题目完全自愿作答：每题可以只选答案、只声明“完全不会”，或留空。勾选“拿不准 / 完全不会”不计入掌握度提升；答案与逐项解析可随时展开，作答本身不会被判定对错。</p>
+        <p class="quiz-intro">题目完全自愿作答：每题可以只选答案、只声明“完全不会”，或留空。勾选“拿不准 / 完全不会”不计入掌握度提升。网页内判卷只在本页运行、无需登录、不会上传；点击客观题最后的「查看结果与解析」后，才会在本页显示正确答案与逐项解析。</p>
         <p class="quiz-count" id="quiz-count" aria-live="polite"></p>
+
+        <div class="difficulty-ratings" data-role="difficulty-ratings" role="group" aria-labelledby="difficulty-heading">
+          <h3 class="difficulty-heading" id="difficulty-heading">开始前，先给两个刻度 <span class="difficulty-heading-en" lang="en">Before you start</span></h3>
+          <p class="difficulty-hint">1 = 最容易，5 = 最难。这两项只用于调整后续文章的讲解深度与先修桥接，不参与本页判卷；两项都选后，才会随下方反馈一起提交。</p>
+          <fieldset class="rating-question" data-rating="knowledge">
+            <legend>本文章的选题知识点难度如何？</legend>
+            <div class="rating-scale">
+              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="1" data-role="difficulty-rating" data-dimension="knowledge" data-label="早就学过"><span class="rating-label"><span class="rating-num">1</span>早就学过</span></label>
+              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="2" data-role="difficulty-rating" data-dimension="knowledge" data-label="有一定基础"><span class="rating-label"><span class="rating-num">2</span>有一定基础</span></label>
+              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="3" data-role="difficulty-rating" data-dimension="knowledge" data-label="似懂非懂"><span class="rating-label"><span class="rating-num">3</span>似懂非懂</span></label>
+              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="4" data-role="difficulty-rating" data-dimension="knowledge" data-label="背景较少"><span class="rating-label"><span class="rating-num">4</span>背景较少</span></label>
+              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="5" data-role="difficulty-rating" data-dimension="knowledge" data-label="难如天书"><span class="rating-label"><span class="rating-num">5</span>难如天书</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="rating-question" data-rating="language">
+            <legend>本文章的讲解语言难度如何？</legend>
+            <div class="rating-scale">
+              <label class="rating-option"><input type="radio" name="difficulty-language" value="1" data-role="difficulty-rating" data-dimension="language" data-label="非常轻松"><span class="rating-label"><span class="rating-num">1</span>非常轻松</span></label>
+              <label class="rating-option"><input type="radio" name="difficulty-language" value="2" data-role="difficulty-rating" data-dimension="language" data-label="比较流畅"><span class="rating-label"><span class="rating-num">2</span>比较流畅</span></label>
+              <label class="rating-option"><input type="radio" name="difficulty-language" value="3" data-role="difficulty-rating" data-dimension="language" data-label="难度适中"><span class="rating-label"><span class="rating-num">3</span>难度适中</span></label>
+              <label class="rating-option"><input type="radio" name="difficulty-language" value="4" data-role="difficulty-rating" data-dimension="language" data-label="比较吃力"><span class="rating-label"><span class="rating-num">4</span>比较吃力</span></label>
+              <label class="rating-option"><input type="radio" name="difficulty-language" value="5" data-role="difficulty-rating" data-dimension="language" data-label="晦涩难读"><span class="rating-label"><span class="rating-num">5</span>晦涩难读</span></label>
+            </div>
+          </fieldset>
+          <p class="difficulty-status" id="difficulty-status" role="status" aria-live="polite">尚未填写（可跳过）。</p>
+        </div>
+
+        <div class="quiz-objective-heading">
+          <h3 class="block-title">客观题 <span class="block-title-en" lang="en">Objective check</span></h3>
+          <p class="difficulty-hint">单选题与多选题都会出现；选项在每次打开页面时由本页脚本随机打乱，题面、字母与下方解析顺序保持一致。</p>
+        </div>
 
         <fieldset class="quiz-item" data-question-id="q1">
   <legend class="quiz-legend">
@@ -229,22 +268,22 @@
 
   <div class="quiz-options">
     <label class="quiz-option">
-      <input type="radio" name="answer-q1" value="o1" data-role="option">
+      <input type="radio" name="answer-q1" value="o1" data-role="option" data-correct="false">
       <span class="quiz-option-key" aria-hidden="true">A</span>
       <span class="quiz-option-text">1 种</span>
     </label>
     <label class="quiz-option">
-      <input type="radio" name="answer-q1" value="o2" data-role="option">
+      <input type="radio" name="answer-q1" value="o2" data-role="option" data-correct="true">
       <span class="quiz-option-key" aria-hidden="true">B</span>
       <span class="quiz-option-text">2 种</span>
     </label>
     <label class="quiz-option">
-      <input type="radio" name="answer-q1" value="o3" data-role="option">
+      <input type="radio" name="answer-q1" value="o3" data-role="option" data-correct="false">
       <span class="quiz-option-key" aria-hidden="true">C</span>
       <span class="quiz-option-text">4 种</span>
     </label>
     <label class="quiz-option">
-      <input type="radio" name="answer-q1" value="o4" data-role="option">
+      <input type="radio" name="answer-q1" value="o4" data-role="option" data-correct="false">
       <span class="quiz-option-key" aria-hidden="true">D</span>
       <span class="quiz-option-text">10 种</span>
     </label>
@@ -261,31 +300,32 @@
     <p class="confidence-hint">勾选“拿不准 / 完全不会”时，本题不计入掌握度提升，已选选项会被清空。</p>
   </div>
 
-  <details class="answer-analysis">
-    <summary>查看答案与逐项解析</summary>
+  <p class="quiz-item-check" data-role="item-result" hidden></p>
+
+  <div class="answer-analysis" data-role="analysis" hidden>
     <div class="analysis-body">
-      <p class="correct-answer">正确答案：B</p>
+      <p class="correct-answer">正确答案：<span data-role="correct-letters">B</span></p>
       <ul class="option-note-list">
-        <li class="option-note is-misconception">
-          <span class="option-note-key">A.</span>
+        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">A.</span>
           <span class="option-note-text">错误。一位必须能在两个符号之间切换，记作 0 或 1；只有一种状态无法区分变化。 <span class="misconception">常见误区：把二进制位误解为只能取 0 或只能取 1。</span></span>
         </li>
-        <li class="option-note is-correct">
-          <span class="option-note-key">B.</span>
+        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
+          <span class="option-note-key" data-role="note-letter">B.</span>
           <span class="option-note-text">正确。一位有两个可能取值，因此能区分 2 种状态；n 位可区分 2^n 种状态。 <strong>（正确）</strong></span>
         </li>
-        <li class="option-note is-misconception">
-          <span class="option-note-key">C.</span>
+        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">C.</span>
           <span class="option-note-text">错误。4 是两位无符号二进制串的状态数（2^2=4），不是一位的状态数。 <span class="misconception">常见误区：把指数计算错当成线性倍数，或把 4 当成一位的固有可能数。</span></span>
         </li>
-        <li class="option-note is-misconception">
-          <span class="option-note-key">D.</span>
+        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">D.</span>
           <span class="option-note-text">错误。10 不能由一位的 0/1 两取值得到；这个数字来自十进制数字记号的个数，与二进制位无关。 <span class="misconception">常见误区：把十进制有 10 个数字的直觉套到二进制位上。</span></span>
         </li>
       </ul>
       <p class="analysis-explain"><strong>整题解析：</strong>一位只有 0 与 1 两种取值，因此状态总数是 2。每增加一位，旧串后各可接 0/1，状态数翻倍，所以 n 位共 2^n 种。</p>
     </div>
-  </details>
+  </div>
 </fieldset>
         <fieldset class="quiz-item" data-question-id="q2">
   <legend class="quiz-legend">
@@ -298,22 +338,22 @@
 
   <div class="quiz-options">
     <label class="quiz-option">
-      <input type="radio" name="answer-q2" value="o1" data-role="option">
+      <input type="radio" name="answer-q2" value="o1" data-role="option" data-correct="false">
       <span class="quiz-option-key" aria-hidden="true">A</span>
       <span class="quiz-option-text">9（十进制）</span>
     </label>
     <label class="quiz-option">
-      <input type="radio" name="answer-q2" value="o2" data-role="option">
+      <input type="radio" name="answer-q2" value="o2" data-role="option" data-correct="true">
       <span class="quiz-option-key" aria-hidden="true">B</span>
       <span class="quiz-option-text">11</span>
     </label>
     <label class="quiz-option">
-      <input type="radio" name="answer-q2" value="o3" data-role="option">
+      <input type="radio" name="answer-q2" value="o3" data-role="option" data-correct="false">
       <span class="quiz-option-key" aria-hidden="true">C</span>
       <span class="quiz-option-text">13</span>
     </label>
     <label class="quiz-option">
-      <input type="radio" name="answer-q2" value="o4" data-role="option">
+      <input type="radio" name="answer-q2" value="o4" data-role="option" data-correct="false">
       <span class="quiz-option-key" aria-hidden="true">D</span>
       <span class="quiz-option-text">16</span>
     </label>
@@ -330,31 +370,32 @@
     <p class="confidence-hint">勾选“拿不准 / 完全不会”时，本题不计入掌握度提升，已选选项会被清空。</p>
   </div>
 
-  <details class="answer-analysis">
-    <summary>查看答案与逐项解析</summary>
+  <p class="quiz-item-check" data-role="item-result" hidden></p>
+
+  <div class="answer-analysis" data-role="analysis" hidden>
     <div class="analysis-body">
-      <p class="correct-answer">正确答案：B</p>
+      <p class="correct-answer">正确答案：<span data-role="correct-letters">B</span></p>
       <ul class="option-note-list">
-        <li class="option-note is-misconception">
-          <span class="option-note-key">A.</span>
+        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">A.</span>
           <span class="option-note-text">错误。9 的二进制是 1001（8+1）；1011 还包含 2 位，即 8+2+1=11。 <span class="misconception">常见误区：只看 8 位与 1 位，漏掉中间取值为 1 的 2 位。</span></span>
         </li>
-        <li class="option-note is-correct">
-          <span class="option-note-key">B.</span>
+        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
+          <span class="option-note-key" data-role="note-letter">B.</span>
           <span class="option-note-text">正确。按位权 8、4、2、1 展开：1×8 + 0×4 + 1×2 + 1×1 = 11。 <strong>（正确）</strong></span>
         </li>
-        <li class="option-note is-misconception">
-          <span class="option-note-key">C.</span>
+        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">C.</span>
           <span class="option-note-text">错误。13 的二进制是 1101（8+4+1）；1011 的 4 位是 0，2 位是 1。 <span class="misconception">常见误区：把 1011 中 4 位权的 0 错读成 1。</span></span>
         </li>
-        <li class="option-note is-misconception">
-          <span class="option-note-key">D.</span>
+        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">D.</span>
           <span class="option-note-text">错误。16 至少需要 5 位（2^4=16）表示为 10000；1011 只有 4 位，最大是 1111=15。 <span class="misconception">常见误区：把四位二进制可能的状态数量 2^4=16 当成某个具体串的值。</span></span>
         </li>
       </ul>
       <p class="analysis-explain"><strong>整题解析：</strong>从右向左的位权是 1、2、4、8，所以 1011 = 1×8 + 0×4 + 1×2 + 1×1 = 11。</p>
     </div>
-  </details>
+  </div>
 </fieldset>
         <fieldset class="quiz-item" data-question-id="q3">
   <legend class="quiz-legend">
@@ -367,22 +408,22 @@
 
   <div class="quiz-options">
     <label class="quiz-option">
-      <input type="radio" name="answer-q3" value="o1" data-role="option">
+      <input type="radio" name="answer-q3" value="o1" data-role="option" data-correct="false">
       <span class="quiz-option-key" aria-hidden="true">A</span>
       <span class="quiz-option-text">255 种</span>
     </label>
     <label class="quiz-option">
-      <input type="radio" name="answer-q3" value="o2" data-role="option">
+      <input type="radio" name="answer-q3" value="o2" data-role="option" data-correct="true">
       <span class="quiz-option-key" aria-hidden="true">B</span>
       <span class="quiz-option-text">256 种</span>
     </label>
     <label class="quiz-option">
-      <input type="radio" name="answer-q3" value="o3" data-role="option">
+      <input type="radio" name="answer-q3" value="o3" data-role="option" data-correct="false">
       <span class="quiz-option-key" aria-hidden="true">C</span>
       <span class="quiz-option-text">128 种</span>
     </label>
     <label class="quiz-option">
-      <input type="radio" name="answer-q3" value="o4" data-role="option">
+      <input type="radio" name="answer-q3" value="o4" data-role="option" data-correct="false">
       <span class="quiz-option-key" aria-hidden="true">D</span>
       <span class="quiz-option-text">512 种</span>
     </label>
@@ -399,31 +440,32 @@
     <p class="confidence-hint">勾选“拿不准 / 完全不会”时，本题不计入掌握度提升，已选选项会被清空。</p>
   </div>
 
-  <details class="answer-analysis">
-    <summary>查看答案与逐项解析</summary>
+  <p class="quiz-item-check" data-role="item-result" hidden></p>
+
+  <div class="answer-analysis" data-role="analysis" hidden>
     <div class="analysis-body">
-      <p class="correct-answer">正确答案：B</p>
+      <p class="correct-answer">正确答案：<span data-role="correct-letters">B</span></p>
       <ul class="option-note-list">
-        <li class="option-note is-misconception">
-          <span class="option-note-key">A.</span>
+        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">A.</span>
           <span class="option-note-text">错误。255 是从 0 起算可表示的最大整数值（11111111），但 0 到 255 共包含 256 个整数。 <span class="misconception">常见误区：把最大可表示整数当成状态总数，犯相差一的错误。</span></span>
         </li>
-        <li class="option-note is-correct">
-          <span class="option-note-key">B.</span>
+        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
+          <span class="option-note-key" data-role="note-letter">B.</span>
           <span class="option-note-text">正确。8 位共有 2^8=256 个不同串，从 00000000 到 11111111 可按顺序编号为 0 到 255。 <strong>（正确）</strong></span>
         </li>
-        <li class="option-note is-misconception">
-          <span class="option-note-key">C.</span>
+        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">C.</span>
           <span class="option-note-text">错误。128 是 2^7，对应 7 位具有的状态总数，8 位比它多的那一位会使状态数翻倍。 <span class="misconception">常见误区：把二进制位数与 2 的指数错开一位。</span></span>
         </li>
-        <li class="option-note is-misconception">
-          <span class="option-note-key">D.</span>
+        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">D.</span>
           <span class="option-note-text">错误。512 是 2^9，对应 9 位；8 位为 2^8=256 种。 <span class="misconception">常见误区：多算了一位，混淆了 8 位和 9 位的状态总数。</span></span>
         </li>
       </ul>
       <p class="analysis-explain"><strong>整题解析：</strong>8 个独立二值位置共有 2^8=256 个串。若把全零解释为 0，最大整数值才是 255；两者不要混淆。</p>
     </div>
-  </details>
+  </div>
 </fieldset>
         <fieldset class="quiz-item" data-question-id="q4">
   <legend class="quiz-legend">
@@ -436,22 +478,22 @@
 
   <div class="quiz-options">
     <label class="quiz-option">
-      <input type="radio" name="answer-q4" value="o1" data-role="option">
+      <input type="radio" name="answer-q4" value="o1" data-role="option" data-correct="false">
       <span class="quiz-option-key" aria-hidden="true">A</span>
       <span class="quiz-option-text">4 位</span>
     </label>
     <label class="quiz-option">
-      <input type="radio" name="answer-q4" value="o2" data-role="option">
+      <input type="radio" name="answer-q4" value="o2" data-role="option" data-correct="true">
       <span class="quiz-option-key" aria-hidden="true">B</span>
       <span class="quiz-option-text">5 位</span>
     </label>
     <label class="quiz-option">
-      <input type="radio" name="answer-q4" value="o3" data-role="option">
+      <input type="radio" name="answer-q4" value="o3" data-role="option" data-correct="false">
       <span class="quiz-option-key" aria-hidden="true">C</span>
       <span class="quiz-option-text">6 位</span>
     </label>
     <label class="quiz-option">
-      <input type="radio" name="answer-q4" value="o4" data-role="option">
+      <input type="radio" name="answer-q4" value="o4" data-role="option" data-correct="false">
       <span class="quiz-option-key" aria-hidden="true">D</span>
       <span class="quiz-option-text">17 位</span>
     </label>
@@ -468,36 +510,44 @@
     <p class="confidence-hint">勾选“拿不准 / 完全不会”时，本题不计入掌握度提升，已选选项会被清空。</p>
   </div>
 
-  <details class="answer-analysis">
-    <summary>查看答案与逐项解析</summary>
+  <p class="quiz-item-check" data-role="item-result" hidden></p>
+
+  <div class="answer-analysis" data-role="analysis" hidden>
     <div class="analysis-body">
-      <p class="correct-answer">正确答案：B</p>
+      <p class="correct-answer">正确答案：<span data-role="correct-letters">B</span></p>
       <ul class="option-note-list">
-        <li class="option-note is-misconception">
-          <span class="option-note-key">A.</span>
+        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">A.</span>
           <span class="option-note-text">错误。4 位只提供 2^4=16 种码字，少于 17，至少会有两种状态无法得到不同编码。 <span class="misconception">常见误区：把状态数量或位数取小，忽略了 16 小于 17。</span></span>
         </li>
-        <li class="option-note is-correct">
-          <span class="option-note-key">B.</span>
+        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
+          <span class="option-note-key" data-role="note-letter">B.</span>
           <span class="option-note-text">正确。4 位不够（16&lt;17），5 位有 2^5=32≥17，所以最少为 5 位。 <strong>（正确）</strong></span>
         </li>
-        <li class="option-note is-misconception">
-          <span class="option-note-key">C.</span>
+        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">C.</span>
           <span class="option-note-text">错误。6 位确实足够（64 种），但不是最少，因为 5 位已经可以提供 32 种状态。 <span class="misconception">常见误区：只检验了“是否足够”，没有检验“最少”。</span></span>
         </li>
-        <li class="option-note is-misconception">
-          <span class="option-note-key">D.</span>
+        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">D.</span>
           <span class="option-note-text">错误。17 位远多于所需；每一位不是只能记一种状态，n 位可组合出 2^n 种状态。 <span class="misconception">常见误区：把位数当成状态种类数的一一线性对应，忽略组合爆炸。</span></span>
         </li>
       </ul>
       <p class="analysis-explain"><strong>整题解析：</strong>寻找最小 n 使 2^n≥17。2^4=16 不足，2^5=32 足够，因此答案至少且恰好是 5 位。</p>
     </div>
-  </details>
+  </div>
 </fieldset>
 
+        <div class="quiz-check" aria-labelledby="quiz-check-heading">
+          <h3 class="feedback-title" id="quiz-check-heading">查看结果与解析 <span class="feedback-title-en" lang="en">Local check · 仅本页</span></h3>
+          <p class="quiz-check-note">这一步仅在本页判卷：任何人都可以点，不需要 GitHub 登录，也不会提交或写入任何仓库。点击后展开正确答案与逐项解析；修改答案或把握程度后，结果会重新隐藏，直到再次查看。</p>
+          <button type="button" class="button" id="check-answers">查看结果与解析（仅本页）</button>
+          <p class="check-result" id="check-result" role="status" aria-live="polite"></p>
+        </div>
+
         <div class="feedback-export" id="feedback-export">
-          <h3 class="feedback-title">导出本次作答 <span class="feedback-title-en" lang="en">Local export</span></h3>
-          <p class="feedback-note">状态只保存在当前浏览器里，不会自动上传。可以用下面的按钮把作答导出为 FeedbackSubmission JSON（仅包含已作答或已标记不确定的题目），随后在终端提交：</p>
+          <h3 class="feedback-title">导出本次作答 <span class="feedback-title-en" lang="en">Local export · 用于提交</span></h3>
+          <p class="feedback-note">这一栏与上面的本页判卷不同：只有你主动下载、复制，或登录后点击提交，作答才会离开浏览器。下面导出的 FeedbackSubmission JSON 仅包含已作答或已标记不确定的题目；两项难度自评都填写后，才会一并写入 difficulty_ratings。下载或复制不会上传，随后可在终端提交：</p>
           <div class="export-actions">
             <button type="button" class="button" id="export-feedback">下载反馈 JSON</button>
             <button type="button" class="button button-quiet" id="copy-feedback">复制反馈 JSON</button>
@@ -506,6 +556,20 @@
           <p class="terminal-hint"><span class="terminal-prompt" aria-hidden="true">$</span> python -m cognitive_engine feedback submit --file &lt;下载的文件路径&gt;</p>
         </div>
 
+        <div class="community" id="community-feedback" data-community-feedback aria-labelledby="community-heading">
+          <h3 class="feedback-title" id="community-heading">提交到我的学习档案 <span class="feedback-title-en" lang="en">Community</span></h3>
+          <p class="feedback-note">这是提交到私有学习档案的可选操作，不等于上面的本页判卷：登录 GitHub 并主动点击提交后，才会把同一份 FeedbackSubmission（以及已完整填写的两项难度自评）发送到学习档案，用来调整后续文章的讲解深度与先修桥接。反馈不会改变选题方向；本地导出与复制始终可用。</p>
+          <p class="community-identity" id="community-identity" hidden>
+            <span class="community-dot" aria-hidden="true"></span><span>已登录 </span><strong id="community-login"></strong>
+          </p>
+          <div class="community-actions">
+            <button type="button" class="button" id="community-submit" disabled aria-describedby="community-status">提交到我的学习档案</button>
+            <a class="button button-quiet" id="community-signin" href="https://cee-horizons-feedback.shiki-no-omusubi.workers.dev/api/auth/login" hidden>使用 GitHub 登录</a>
+          </div>
+          <p id="community-status" class="export-status" role="status" aria-live="polite">正在确认登录状态…</p>
+          <p class="community-privacy">页面脚本不读取、不保存任何登录令牌：登录状态由学习档案服务通过浏览器 Cookie 维护。</p>
+          <noscript><p class="feedback-note">登录与提交需要启用 JavaScript；本地导出同样依赖脚本，但文章、公式与解析在停用脚本时仍可完整阅读。</p></noscript>
+        </div>
       </section>
 
       <footer class="article-foot">
@@ -560,18 +624,28 @@
         </nav>
         <div class="footer-colophon">
           <p class="footer-label">版本说明 <span lang="en">Colophon</span></p>
-          <p>纯静态发布：没有追踪脚本、广告或第三方字体。公式由随站分发的本地 KaTeX 排版。</p>
+          <p>纯静态发布：没有追踪脚本、广告或外部请求。公式由随站分发的本地 KaTeX 排版，题字使用随站分发的开源楷体子集。</p>
         </div>
+      </div>
+      <div class="footer-lineage">
+        <a class="lineage-brand" href="https://hisoutenshi.uk/">
+          <span class="lineage-torii" aria-hidden="true"></span>
+          <span class="lineage-name" lang="ja">全人類の緋想天</span>
+          <span class="lineage-kind">主站<span aria-hidden="true"> ↗</span></span>
+        </a>
+        <span class="lineage-motto" lang="ja">有頂天より</span>
+        <a class="lineage-copy" href="https://github.com/Hisou-Tenshi">主站 © 2022–2026 GitHub@Hisou-Tenshi</a>
       </div>
       <p class="footer-legal">
         <span>© 2026 Cognitive Evolution Engine</span>
-<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-24T14:33:49Z">2026-12-24</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span class="footer-end" lang="en">END OF PLATE</span>
+<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-24T15:14:07Z">2026-12-24</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span class="footer-end" lang="en">END OF PLATE</span>
       </p>
     </div>
   </footer>
 
   <script src="/horizons/static/vendor/katex/katex.min.js?v=fa140498" defer></script>
   <script src="/horizons/static/vendor/katex/contrib/auto-render.min.js?v=e5372d19" defer></script>
-  <script src="/horizons/static/js/site.js?v=2a0b83f8" defer></script>
+  <script src="/horizons/static/js/site.js?v=5b8a78a1" defer></script>
+  <script src="/horizons/static/js/community.js?v=b686fe53" defer></script>
 </body>
 </html>

@@ -221,6 +221,13 @@
         return;
       }
       var payload = window.CognitiveEngine.collectFeedback();
+      var ratings = typeof window.CognitiveEngine.getDifficultyRatings === "function"
+        ? window.CognitiveEngine.getDifficultyRatings()
+        : null;
+      if (ratings && ratings.touched && !ratings.complete) {
+        setPanelStatus("两项难度自评只填了 " + ratings.count + " / 2 项。请补齐两项，或清空自评后再提交；你的作答仍在当前页面。", "error");
+        return;
+      }
       busy = true;
       applyPending();
       request("/api/feedback", {
