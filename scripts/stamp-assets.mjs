@@ -20,6 +20,12 @@ import { join, dirname, relative, extname } from 'node:path';
 
 const ROOT = process.cwd();
 const SKIP = new Set(['.git', 'node_modules', '.site-tools']);
+// Horizons is a self-contained publication under /horizons/. Its renderer
+// content-hashes attachments to /horizons/static/* itself; the root stamper
+// only understands homepage /static/* URLs and must not rewrite its CSS/HTML.
+const SKIP_PREFIXES = ['horizons/'];
+const skipFromRootStamping = (file) =>
+	SKIP_PREFIXES.some((prefix) => relative(ROOT, file).replaceAll('\\', '/').startsWith(prefix));
 
 function walk(dir, out = []) {
 	for (const name of readdirSync(dir)) {
@@ -104,7 +110,7 @@ const files = walk(ROOT);
 const targets = [
 	...files.filter((f) => f.endsWith('.css')),
 	...files.filter((f) => f.endsWith('.html')),
-];
+].filter((file) => !skipFromRootStamping(file));
 const check = process.argv.includes('--check');
 let changed = 0;
 const stampReport = [];
