@@ -265,7 +265,7 @@
           return;
         }
         var feedbackId = data.feedback_id ? String(data.feedback_id) : "";
-        var queued = data.status === "queued" ||
+        var queued = data.queued === true || data.status === "queued" ||
           (typeof data.message === "string" && /queue|queued|入队|排队/i.test(data.message));
         var message;
         if (queued) {
