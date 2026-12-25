@@ -10,7 +10,7 @@
   <meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="/horizons/static/favicon.svg?v=553208e9" type="image/svg+xml">
   <link rel="stylesheet" href="/horizons/static/vendor/katex/katex.min.css?v=00e0b094">
-  <link rel="stylesheet" href="/horizons/static/css/style.css?v=306e61dd">
+  <link rel="stylesheet" href="/horizons/static/css/style.css?v=5697efe1">
 </head>
 <body class="page page-home">
   <a class="skip-link" href="#main">跳到正文</a>
@@ -38,7 +38,7 @@
       </div>
       <p class="masthead-note">
         <span class="masthead-edition">每日一刊</span>
-<span class="masthead-date"><time datetime="2026-12-25T13:42:36Z">2026.12.25</time></span>      </p>
+<span class="masthead-date"><time datetime="2026-12-25T13:56:45Z">2026.12.25</time></span>      </p>
     </div>
   </header>
 
@@ -107,7 +107,7 @@
       </div>
     </div>
     <figure class="plate lead-plate">
-      <svg class="plate-svg" viewBox="0 0 560 476" role="img" aria-label="地平观测图：量角天球仪上，朱红半日升于水平基准线，太阳光芒向四周散开；一条朱红虚线轨迹越过天球外圈，指向右上方尚未观测的新地平线；水平线下是刻度与剖面线勾勒的已知地层与铅垂观测原点。">
+      <svg class="plate-svg js-solar-plate" viewBox="0 0 560 476" role="img" data-solar-plate="shanghai" aria-label="地平观测图：面向东方的观测视角，左北 N、右南 S；量角天球仪上朱红半日升于水平基准线；从观测原点沿半径引出一条直虚线，角度按上海坐标与当前日期估算的正午太阳高度角动态绘制。水平线下是剖面线与铅垂观测原点。">
   <defs>
     <pattern id="hp-hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(0)">
       <path d="M0 9L9 0" fill="none" stroke="currentColor" stroke-width="0.8" opacity=".32"/>
@@ -176,16 +176,15 @@
 
   <!-- 水平基准线压顶，向两侧延伸至图幅边界 -->
   <path d="M28 336H532" fill="none" stroke="currentColor" stroke-width="2.6"/>
-  <text x="28" y="328" class="p-mono p-muted" font-size="11" letter-spacing="1" aria-hidden="true">E</text>
-  <text x="532" y="328" text-anchor="end" class="p-mono p-muted" font-size="11" letter-spacing="1" aria-hidden="true">W</text>
+  <text x="28" y="328" class="p-mono p-muted" font-size="11" letter-spacing="1" aria-hidden="true">N</text>
+  <text x="532" y="328" text-anchor="end" class="p-mono p-muted" font-size="11" letter-spacing="1" aria-hidden="true">S</text>
 
-  <!-- 越出当前视界的探索轨迹与目标点 -->
-  <path d="M306 282Q368 250 449 166" fill="none" stroke="var(--paper)" stroke-width="4.6" stroke-linecap="round" aria-hidden="true"/>
-  <path d="M306 282Q368 250 449 166" fill="none" stroke="var(--accent)" stroke-width="1.8" stroke-dasharray="5 4" aria-hidden="true"/>
-  <polygon points="451.8,163.1 445.4,176.4 438.7,170" fill="var(--accent)" stroke="var(--paper)" stroke-width="1.4" paint-order="stroke fill" aria-hidden="true"/>
-  <circle cx="462" cy="153" r="7" class="p-target"/>
-  <text x="466" y="118" text-anchor="middle" class="p-serif p-ink" font-size="14" font-weight="700">下一道地平线</text>
-  <text x="466" y="135" text-anchor="middle" class="p-mono p-muted" font-size="10" letter-spacing=".8">尚未观测 · +1°</text>
+  <!-- 沿半径引出的正午太阳高度角（前端按上海坐标与当前日期动态更新） -->
+  <path class="js-solar-arc" d="M386.0 336.0A118 118 0 0 0 329.2 235.1" fill="none" stroke="var(--accent)" stroke-width="1.5" opacity=".85" aria-hidden="true"/>
+  <line class="js-solar-line" x1="302.2" y1="279.6" x2="375.8" y2="158.1" stroke="var(--accent)" stroke-width="1.8" stroke-dasharray="5 4" aria-hidden="true"/>
+  <circle class="js-solar-target p-target" cx="375.8" cy="158.1" r="6.5" aria-hidden="true"/>
+  <text class="p-serif p-ink p-sky-halo js-solar-title" text-anchor="middle" x="309.3" y="180.8" font-size="13.5" font-weight="700">正午高度角</text>
+  <text class="p-mono p-sky-halo js-solar-value" text-anchor="middle" x="309.3" y="197.8" font-size="11" font-weight="700" fill="var(--accent-dark)">h ≈ 58.8°</text>
   <!-- 铅垂线与观测原点 -->
   <path d="M268 337V392" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" aria-hidden="true"/>
   <polygon points="268,390 262.5,399 268,405 273.5,399" class="p-bob" aria-hidden="true"/>
@@ -202,7 +201,7 @@
     <path d="M28 441H100V447H28Z" fill="none" stroke="currentColor" stroke-width="0.8"/>
   </g>
   <text x="110" y="449" class="p-mono p-muted" font-size="10.5" letter-spacing=".5">步幅标尺 · 每一格都可复核</text>
-  <text x="532" y="449" text-anchor="end" class="p-mono p-muted" font-size="10.5" letter-spacing=".6">视高 +1 · 视界外推</text>
+  <text x="532" y="449" text-anchor="end" class="p-mono p-muted js-solar-meta" font-size="10.5" letter-spacing=".6">上海 31.23°N · 正午高度角</text>
 </svg>
       <figcaption class="plate-caption"><span class="plate-caption-no">图版 01</span><div class="plate-caption-body"><p class="plate-caption-title">站得越高，地平线退得越远。</p><p class="plate-caption-text">红日升处是此刻的理解边界，朱红虚线指向尚未观测的方向；每天读懂一个问题，就是把脚下的立足点抬高一点。</p></div></figcaption>
     </figure>
@@ -622,7 +621,7 @@
       </div>
       <p class="footer-legal">
         <span>© <span data-site-year>2026</span> Cognitive Evolution Engine</span>
-<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-25T13:42:36Z">2026-12-25</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 正文保留所有权利并适用 No Capture</span>
+<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-25T13:56:45Z">2026-12-25</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 正文保留所有权利并适用 No Capture</span>
         <span class="footer-sep" aria-hidden="true">/</span><span>本站政策：<a href="https://hisoutenshi.uk/terms-and-conditions/" target="_blank" rel="noopener noreferrer">服务条款</a> · <a href="https://hisoutenshi.uk/privacy-policy/" target="_blank" rel="noopener noreferrer">隐私政策</a> · <a href="https://hisoutenshi.uk/terms-and-conditions/#content-license" target="_blank" rel="noopener noreferrer">文本许可</a></span>
         <span class="footer-sep" aria-hidden="true">/</span><span class="footer-end" lang="en">END OF PLATE</span>
       </p>
@@ -631,6 +630,6 @@
 
   <script src="/horizons/static/vendor/katex/katex.min.js?v=fa140498" defer></script>
   <script src="/horizons/static/vendor/katex/contrib/auto-render.min.js?v=e5372d19" defer></script>
-  <script src="/horizons/static/js/site.js?v=87deba85" defer></script>
+  <script src="/horizons/static/js/site.js?v=fb38ddc4" defer></script>
 </body>
 </html>

@@ -924,6 +924,13 @@ a.tag:hover {
   stroke-linejoin: round;
 }
 
+.plate-svg .p-sky-halo {
+  paint-order: stroke fill;
+  stroke: var(--paper);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+
 .plate-sun {
   fill: var(--accent);
 }

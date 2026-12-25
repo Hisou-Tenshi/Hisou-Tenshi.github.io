@@ -16,6 +16,83 @@
   }
   paintSiteYear();
 
+  /* --------------------------------------- solar altitude on Plate 01 (local) */
+  // Shanghai: 31.2304° N, 121.4737° E. At local solar noon the sun's altitude is
+  // h = 90° - |φ - δ|, with Cooper's declination approximation δ(N). Pure local
+  // arithmetic; no network requests. View faces East (left N, right S).
+  var SHANGHAI_LAT = 31.2304;
+  var PLATE_CX = 268;
+  var PLATE_CY = 336;
+
+  function solarNoonAltitude(date) {
+    var startOfYear = new Date(date.getFullYear(), 0, 0);
+    var dayIndex = Math.floor((date - startOfYear) / 86400000);
+    var declDeg = 23.44 * Math.sin((2 * Math.PI * (284 + dayIndex)) / 365);
+    var altitude = 90 - Math.abs(SHANGHAI_LAT - declDeg);
+    return Math.max(5, Math.min(89, altitude));
+  }
+
+  function initSolarPlate() {
+    var plates = document.querySelectorAll(".plate-svg[data-solar-plate]");
+    if (!plates.length) {
+      return;
+    }
+    var altitude = solarNoonAltitude(new Date());
+    var rad = (altitude * Math.PI) / 180;
+    var cosA = Math.cos(rad);
+    var sinA = Math.sin(rad);
+    var x0 = PLATE_CX + 66 * cosA;
+    var y0 = PLATE_CY - 66 * sinA;
+    var x1 = PLATE_CX + 208 * cosA;
+    var y1 = PLATE_CY - 208 * sinA;
+    var ax = PLATE_CX + 118 * cosA;
+    var ay = PLATE_CY - 118 * sinA;
+    var arcD = "M" + (PLATE_CX + 118) + " " + PLATE_CY +
+      "A118 118 0 0 0 " + ax.toFixed(1) + " " + ay.toFixed(1);
+
+    [].forEach.call(plates, function (svg) {
+      var line = svg.querySelector(".js-solar-line");
+      var arc = svg.querySelector(".js-solar-arc");
+      var dot = svg.querySelector(".js-solar-target");
+      var title = svg.querySelector(".js-solar-title");
+      var value = svg.querySelector(".js-solar-value");
+      var meta = svg.querySelector(".js-solar-meta");
+      if (line) {
+        line.setAttribute("x1", x0.toFixed(1));
+        line.setAttribute("y1", y0.toFixed(1));
+        line.setAttribute("x2", x1.toFixed(1));
+        line.setAttribute("y2", y1.toFixed(1));
+      }
+      if (arc) {
+        arc.setAttribute("d", arcD);
+      }
+      if (dot) {
+        dot.setAttribute("cx", x1.toFixed(1));
+        dot.setAttribute("cy", y1.toFixed(1));
+      }
+      // Label block sits along a parallel offset of the ray (r=149, +42 normal toward
+      // zenith): solver-verified to stay inside the inner limb and clear of degree labels.
+      var bx = PLATE_CX + 149 * cosA - 42 * sinA;
+      var by = PLATE_CY - 149 * sinA - 42 * cosA;
+      if (title) {
+        title.setAttribute("x", bx.toFixed(1));
+        title.setAttribute("y", (by - 6).toFixed(1));
+      }
+      if (value) {
+        value.setAttribute("x", bx.toFixed(1));
+        value.setAttribute("y", (by + 11).toFixed(1));
+        value.textContent = "h ≈ " + altitude.toFixed(1) + "°";
+      }
+      if (meta) {
+        meta.textContent = "上海 31.23°N · 正午 " + altitude.toFixed(1) + "°";
+      }
+      svg.setAttribute("aria-label",
+        "地平观测图：面向东方的观测视角，左北 N、右南 S；量角天球仪上朱红半日升于水平基准线；" +
+        "沿半径引出的直虚线表示按上海纬度 31.23°N 与今日日期近似计算的正午太阳高度角，约 " +
+        altitude.toFixed(1) + " 度。");
+    });
+  }
+
   /* ------------------------------------------------------------------ utils */
   function pad(value, width) {
     var text = String(value);
@@ -787,6 +864,7 @@
 
   /* --------------------------------------------------------------------- boot */
   function init() {
+    initSolarPlate();
     initToc();
     initReadingTime();
     initReadingProgress();
