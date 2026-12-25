@@ -1,0 +1,281 @@
+{
+  "applied_at": "2026-12-25T11:27:10Z",
+  "applied_concept_ids": [
+    "cpt_1ba1fcb18fed",
+    "cpt_34459e1673e8",
+    "cpt_3b4211be7675",
+    "cpt_493abc8c0466",
+    "cpt_852baa423e95",
+    "cpt_af70bb913532",
+    "cpt_c357c769bbe9",
+    "cpt_c8075aac98af",
+    "cpt_d0eb869af802",
+    "cpt_fe2fcb7c6624"
+  ],
+  "applied_theory_ids": [
+    "thy_1faeea6eca4d",
+    "thy_3596fe39f444",
+    "thy_9470d9f2f66f"
+  ],
+  "article_id": "20261225-ancient-opera-stage-acoustics",
+  "delta": {
+    "concept_mappings": [],
+    "covered_theories": [
+      {
+        "description": "将声源近似为点声源、忽略反射与空气吸收的理想模型：声波沿球面向外摊开，声强按距离平方反比衰减，距离加倍时声强约为四分之一。文章用它说明开阔场地上声音自然变弱的几何原因，并明确实际田野因地面反射等会偏离模型。",
+        "discipline_ids": [
+          "engineering_technology_information"
+        ],
+        "name": "自由场球面扩散模型",
+        "related_concept_names": [
+          "球面扩散与距离衰减"
+        ]
+      },
+      {
+        "description": "听觉处理短延迟相似声音的框架，包含将反射并入同一听觉事件的融合，以及来向判断偏向先到声的定位效应。文章用约1—50毫秒参考范围和信号相似度、相对声级等因素说明其有条件性，并强调不能把融合、定位偏向和响度变化混为一谈。",
+        "discipline_ids": [
+          "engineering_technology_information",
+          "arts_design"
+        ],
+        "name": "优先效应（哈斯效应）理论框架",
+        "related_concept_names": [
+          "优先效应",
+          "听觉融合",
+          "先到声定位偏向",
+          "早期反射声"
+        ]
+      },
+      {
+        "description": "描述空腔在接近固有频率的声波激励下响应增强的频率选择性模型，可用空瓶吹气改变音高作直观说明。文章用它评估台板下缸瓮的可能作用，同时指出腔内共振不等于观众席声压增加，还需耦合、辐射与传播证据。",
+        "discipline_ids": [
+          "engineering_technology_information"
+        ],
+        "name": "空腔共振模型",
+        "related_concept_names": [
+          "声学共振",
+          "台下缸瓮共鸣假说"
+        ]
+      }
+    ],
+    "covered_topic_statement": "本文讲清了亭式戏台低顶与藻井如何通过早期反射改变声能去向，并用优先效应（哈斯效应）说明短延迟相似反射可能被融合为同一听觉事件；同时划定了延迟、信号相似度、声级等条件，指出路径变长、反射面被吸声遮盖、无顶形制会削弱效果，并明确台下缸瓮共鸣仍是未经验证的假说。",
+    "deepened_concepts": [],
+    "future_exploration_leads": [
+      "藻井的曲面几何究竟如何决定哪些座位能收到哪一路反射？可以用缩尺戏台模型或声线追踪比较不同藻井形制下观众席的早期反射路径分布。",
+      "如果在一座复原戏台的台板下实际埋设陶瓮，观众席的脉冲响应和目标唱腔频段是否会出现可测增益？这需要把腔内共振、台板耦合与观众区声压分开测量。",
+      "台上挂满厚织物或布景时，哪些频段的早期反射先被吸收？不同演出场景构件如何改变古戏台关键反射路径的频谱与到达时间？",
+      "对于无顶的露天戏台和院落戏台，室内常用的混响时间指标应如何修正或替代？地面与周围建筑形成的非封闭反射场能否建立更适合的评价参量？"
+    ],
+    "keyword_merges": [],
+    "new_concepts": [
+      {
+        "aliases": [
+          "平方反比衰减",
+          "自由场距离衰减",
+          "球面波距离衰减"
+        ],
+        "description": "点声源在自由场中近似沿球面向外辐射，声能摊到越来越大的球面上；距离加倍时球面面积变为四倍，正对声源的听点声强约为原来的四分之一。这是声音在开阔田野中随距离变弱的基本几何原因，实际户外环境还会受地面反射与空气吸收影响而偏离理想模型。",
+        "discipline_ids": [
+          "engineering_technology_information"
+        ],
+        "name": "球面扩散与距离衰减",
+        "suggested_prerequisite_names": []
+      },
+      {
+        "aliases": [
+          "早期反射",
+          "短延迟反射声"
+        ],
+        "description": "指经天花板、藻井、墙面或地面等界面反射后，比直达声稍晚到达听者的声波。古戏台低顶与藻井可能把本来向上散逸的声波折回观众区或舞台，形成短延迟反射；其能否到达某座位、延迟多大，取决于界面几何、演员与听众位置及路径长度。",
+        "discipline_ids": [
+          "engineering_technology_information",
+          "arts_design"
+        ],
+        "name": "早期反射声",
+        "suggested_prerequisite_names": []
+      },
+      {
+        "aliases": [
+          "哈斯效应",
+          "precedence effect",
+          "Haas effect"
+        ],
+        "description": "听觉系统处理先后到达的两路相似声音时表现出的现象，又称哈斯效应，包括将短延迟反射并入同一听觉事件的融合，以及判断声源方向时偏向先到声的定位效应。文章按相同或几乎相同的复杂信号给出约1—50毫秒的参考范围，但强调这不是固定阈值，还需看信号相似度与相对声级。",
+        "discipline_ids": [
+          "engineering_technology_information",
+          "arts_design"
+        ],
+        "name": "优先效应",
+        "suggested_prerequisite_names": [
+          "早期反射声"
+        ]
+      },
+      {
+        "aliases": [
+          "融合效应",
+          "听觉事件融合"
+        ],
+        "description": "优先效应的一种表现：当反射声与直达声时间差较短、信号高度相似且相对声级适当时，听觉系统倾向于把两路声音认成同一个听觉事件，而不听成独立的第二声。融合不等于反射声不存在，也不等于整体更响或更清楚；需要与定位偏向、响度变化分别判断。",
+        "discipline_ids": [
+          "engineering_technology_information",
+          "arts_design"
+        ],
+        "name": "听觉融合",
+        "suggested_prerequisite_names": [
+          "优先效应"
+        ]
+      },
+      {
+        "aliases": [
+          "定位偏向",
+          "先到声主导定位"
+        ],
+        "description": "听觉判断声源来向时，会倾向于把方向归到最先到达的那路声音，而不是稍后到达的反射声。这是优先效应的另一面，与两路声音是否融合成单一听觉事件可以分开判断；相关证据来自特定耳机短脉冲实验，不能直接等同于戏台观众席上的实测结果。",
+        "discipline_ids": [
+          "engineering_technology_information",
+          "arts_design"
+        ],
+        "name": "先到声定位偏向",
+        "suggested_prerequisite_names": [
+          "优先效应"
+        ]
+      },
+      {
+        "aliases": [
+          "空腔共振",
+          "共振"
+        ],
+        "description": "空腔或结构在受到与其固有频率相近的声波激励时响应增强的现象，具有频率选择性，不会对所有声音一视同仁地放大。空瓶吹气发声是直观例子；台板下空腔理论上可能共振，但从腔内响应增强到观众席声压增加还隔着耦合与传播等环节。",
+        "discipline_ids": [
+          "engineering_technology_information"
+        ],
+        "name": "声学共振",
+        "suggested_prerequisite_names": []
+      },
+      {
+        "aliases": [
+          "亭式舞台"
+        ],
+        "description": "中国传统戏台的一种形制：舞台三面向观众敞开并伸入观众区，上方常有相对低矮的天花板，部分实例设有穹顶状藻井。这种几何使顶部界面有可能拦截向上散逸的声波并折向观众区或舞台，是文章讨论无源声学增强的主要建筑对象；并非每座亭式戏台都配藻井。",
+        "discipline_ids": [
+          "arts_design",
+          "engineering_technology_information"
+        ],
+        "name": "亭式戏台",
+        "suggested_prerequisite_names": []
+      },
+      {
+        "aliases": [
+          "穹顶状藻井",
+          "藻井天花"
+        ],
+        "description": "中国传统建筑中位于顶部的穹顶状或层叠凹入式天花构造。就戏台声学而言，藻井的曲面或凹顶可能把向上传播的声波反射回观众区或舞台，形成早期反射声；但具体能覆盖哪些座位、贡献多大，取决于曲面几何与声源、听点位置，不能一概而论。",
+        "discipline_ids": [
+          "arts_design",
+          "engineering_technology_information"
+        ],
+        "name": "藻井",
+        "suggested_prerequisite_names": []
+      },
+      {
+        "aliases": [
+          "台下瓮共鸣假说",
+          "缸瓮扩音假说"
+        ],
+        "description": "一种关于部分传统戏台在台板下埋设缸瓮、借其空腔共振增强唱腔的待检验说法。空腔共振本身真实存在，但要证明观众席声压或特定频段真的增强，需要耦合、辐射和传播链条的证据；文章所依据的可核对材料没有给出此类测量，因而只能视为假说。",
+        "discipline_ids": [
+          "arts_design",
+          "engineering_technology_information"
+        ],
+        "name": "台下缸瓮共鸣假说",
+        "suggested_prerequisite_names": [
+          "声学共振"
+        ]
+      },
+      {
+        "aliases": [
+          "无源扩音",
+          "被动声学增强"
+        ],
+        "description": "不消耗外部电能、不依赖扩声设备，而通过建筑形体、界面反射或空腔共振等被动方式改变声能分布与到达时序，使特定区域的听感获得改善。古戏台低顶与藻井可能属于此类机制；它不产生新能量，效果受几何、吸声、延迟和听觉条件限制。",
+        "discipline_ids": [
+          "arts_design",
+          "engineering_technology_information"
+        ],
+        "name": "无源声学增强",
+        "suggested_prerequisite_names": [
+          "早期反射声"
+        ]
+      }
+    ],
+    "new_relations": [
+      {
+        "object_concept_name": "早期反射声",
+        "rationale": "",
+        "relation_type": "related_to",
+        "subject_concept_name": "球面扩散与距离衰减"
+      },
+      {
+        "object_concept_name": "无源声学增强",
+        "rationale": "",
+        "relation_type": "part_of",
+        "subject_concept_name": "早期反射声"
+      },
+      {
+        "object_concept_name": "优先效应",
+        "rationale": "",
+        "relation_type": "prerequisite_of",
+        "subject_concept_name": "早期反射声"
+      },
+      {
+        "object_concept_name": "优先效应",
+        "rationale": "",
+        "relation_type": "part_of",
+        "subject_concept_name": "听觉融合"
+      },
+      {
+        "object_concept_name": "优先效应",
+        "rationale": "",
+        "relation_type": "part_of",
+        "subject_concept_name": "先到声定位偏向"
+      },
+      {
+        "object_concept_name": "无源声学增强",
+        "rationale": "",
+        "relation_type": "related_to",
+        "subject_concept_name": "优先效应"
+      },
+      {
+        "object_concept_name": "早期反射声",
+        "rationale": "",
+        "relation_type": "related_to",
+        "subject_concept_name": "亭式戏台"
+      },
+      {
+        "object_concept_name": "亭式戏台",
+        "rationale": "",
+        "relation_type": "part_of",
+        "subject_concept_name": "藻井"
+      },
+      {
+        "object_concept_name": "台下缸瓮共鸣假说",
+        "rationale": "",
+        "relation_type": "prerequisite_of",
+        "subject_concept_name": "声学共振"
+      },
+      {
+        "object_concept_name": "无源声学增强",
+        "rationale": "",
+        "relation_type": "related_to",
+        "subject_concept_name": "台下缸瓮共鸣假说"
+      },
+      {
+        "object_concept_name": "无源声学增强",
+        "rationale": "",
+        "relation_type": "related_to",
+        "subject_concept_name": "声学共振"
+      }
+    ]
+  },
+  "run_id": "20261225T093232Z-1a6bff",
+  "schema_version": 1
+}

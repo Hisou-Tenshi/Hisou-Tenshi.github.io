@@ -1,5 +1,62 @@
 {
   "schema_version": 1,
-  "theories": {},
-  "updated_at": "2026-12-24T08:10:50Z"
+  "theories": {
+    "thy_1faeea6eca4d": {
+      "article_ids": [
+        "20261225-ancient-opera-stage-acoustics"
+      ],
+      "canonical_name": "空腔共振模型",
+      "created_at": "2026-12-25T11:27:10Z",
+      "description": "描述空腔在接近固有频率的声波激励下响应增强的频率选择性模型，可用空瓶吹气改变音高作直观说明。文章用它评估台板下缸瓮的可能作用，同时指出腔内共振不等于观众席声压增加，还需耦合、辐射与传播证据。",
+      "discipline_ids": [
+        "engineering_technology_information"
+      ],
+      "name": "空腔共振模型",
+      "related_concept_ids": [
+        "cpt_3b4211be7675",
+        "cpt_c8075aac98af"
+      ],
+      "theory_id": "thy_1faeea6eca4d",
+      "updated_at": "2026-12-25T11:27:10Z"
+    },
+    "thy_3596fe39f444": {
+      "article_ids": [
+        "20261225-ancient-opera-stage-acoustics"
+      ],
+      "canonical_name": "优先效应(哈斯效应)理论框架",
+      "created_at": "2026-12-25T11:27:10Z",
+      "description": "听觉处理短延迟相似声音的框架，包含将反射并入同一听觉事件的融合，以及来向判断偏向先到声的定位效应。文章用约1—50毫秒参考范围和信号相似度、相对声级等因素说明其有条件性，并强调不能把融合、定位偏向和响度变化混为一谈。",
+      "discipline_ids": [
+        "engineering_technology_information",
+        "arts_design"
+      ],
+      "name": "优先效应（哈斯效应）理论框架",
+      "related_concept_ids": [
+        "cpt_493abc8c0466",
+        "cpt_852baa423e95",
+        "cpt_af70bb913532",
+        "cpt_d0eb869af802"
+      ],
+      "theory_id": "thy_3596fe39f444",
+      "updated_at": "2026-12-25T11:27:10Z"
+    },
+    "thy_9470d9f2f66f": {
+      "article_ids": [
+        "20261225-ancient-opera-stage-acoustics"
+      ],
+      "canonical_name": "自由场球面扩散模型",
+      "created_at": "2026-12-25T11:27:10Z",
+      "description": "将声源近似为点声源、忽略反射与空气吸收的理想模型：声波沿球面向外摊开，声强按距离平方反比衰减，距离加倍时声强约为四分之一。文章用它说明开阔场地上声音自然变弱的几何原因，并明确实际田野因地面反射等会偏离模型。",
+      "discipline_ids": [
+        "engineering_technology_information"
+      ],
+      "name": "自由场球面扩散模型",
+      "related_concept_ids": [
+        "cpt_34459e1673e8"
+      ],
+      "theory_id": "thy_9470d9f2f66f",
+      "updated_at": "2026-12-25T11:27:10Z"
+    }
+  },
+  "updated_at": "2026-12-25T11:27:10Z"
 }

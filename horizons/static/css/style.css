@@ -2169,6 +2169,12 @@ a.entry-link:hover {
   color: var(--ink);
 }
 
+.article-credits dd {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.1rem;
+}
+
 .fact-wide {
   flex: 1 1 100%;
 }

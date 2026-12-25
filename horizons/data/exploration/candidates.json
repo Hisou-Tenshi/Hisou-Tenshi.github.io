@@ -1,5 +1,435 @@
 {
-  "candidates": [],
+  "candidates": [
+    {
+      "candidate_id": "cand_2938ac7f5be5",
+      "created_at": "2026-12-25T09:33:35Z",
+      "dedup_verdict": null,
+      "discipline_ids": [
+        "agriculture_food_veterinary"
+      ],
+      "exploration_mode": "deepening",
+      "exploration_score": 0.801,
+      "keywords": [
+        "酶促褐变",
+        "多酚氧化酶",
+        "抗坏血酸",
+        "酸碱度",
+        "果蔬保鲜"
+      ],
+      "llm_scores": {
+        "interdisciplinary_value": 0.55,
+        "knowledge_value": 0.82,
+        "novelty_value": 0.6,
+        "reasons": "苹果褐变是几乎每个人都见过的现象，但多数人只知道\"柠檬汁有用\"而不知道\"为什么有用\"。这个主题的核心机制链条完整且层次清晰：区隔储存→膜破坏→酶促氧化→醌聚合成黑色素，每一环都可以讲透。柠檬汁\"双管齐下\"的解释（pH抑制酶活 + 抗坏血酸还原醌）尤其有教学价值，能让读者理解同一物质如何通过两条不同路径达到同一效果。边界条件也很清楚：抗坏血酸耗尽后褐变恢复、低多酚品种天然不易褐变，这些限定让机制更可信而非万能。跨学科迁移价值中等——酶促氧化机制在创伤反应、食品加工等场景有类比，但不是特别强的桥接。新颖性上，苹果褐变是科普常见题，但把\"双重抑制机制\"和\"边界条件\"同时讲清楚的版本并不多，角度算是讲透了一个常被讲浅的机制，新颖度适中。"
+      },
+      "primary_discipline_id": "agriculture_food_veterinary",
+      "run_id": "20261225T093232Z-1a6bff",
+      "scoring_features": {
+        "b_mode": 0.5,
+        "n_det": 1.0,
+        "n_llm": 0.6,
+        "u_long": 1.0,
+        "u_recent": 1.0,
+        "v_inter": 0.55,
+        "v_know": 0.82
+      },
+      "slug_hint": "why-cut-apples-turn-brown",
+      "status": "proposed",
+      "subdiscipline_ids": [
+        "food_science",
+        "horticulture"
+      ],
+      "title": "切开的苹果很快变褐，柠檬汁一抹却能留住脆白",
+      "topic_description": "刚切开的苹果片放在桌上，几分钟内就泛起暗褐色，口感也变绵；但如果表面抹一层柠檬汁，或放进淡盐水、焯水后冷却，颜色却能保持很久。奇怪之处在于，真正让苹果变色的并非果肉腐败，而是细胞破裂后的即时化学反应。果肉细胞中原本分开存放的多酚类物质和多酚氧化酶，在刀切破坏膜结构后相遇，借助空气中的氧气把多酚氧化成醌类，再进一步聚合成深色黑色素。柠檬汁既通过降低酸碱度让氧化酶脱离最适活性区间，又靠抗坏血酸把已生成的醌还原回去，双管齐下拖慢褐变。不过这个保护有明确边界：抗坏血酸一旦耗尽，氧气会重新接管反应；而低温冷藏只能放慢速度，不能彻底阻止褐变。此外，如果是低多酚或低酶活性的培育品种，哪怕不抹柠檬汁也不易明显变褐。"
+    },
+    {
+      "candidate_id": "cand_78c74e2addf2",
+      "created_at": "2026-12-25T09:33:35Z",
+      "dedup_verdict": null,
+      "discipline_ids": [
+        "math_natural_sciences"
+      ],
+      "exploration_mode": "deepening",
+      "exploration_score": 0.848,
+      "keywords": [
+        "土臭素",
+        "气溶胶",
+        "液滴溅射",
+        "放线菌",
+        "雨后泥香"
+      ],
+      "llm_scores": {
+        "interdisciplinary_value": 0.72,
+        "knowledge_value": 0.85,
+        "novelty_value": 0.8,
+        "reasons": "雨后土腥香人人闻过，但\"气泡溅射把土臭素抛成气溶胶\"这一机制对绝大多数读者而言是全新的认知。核心因果链高度可讲：液滴撞击多孔干土→界面气泡困留→气泡破裂→微气溶胶→极敏感嗅觉感知，每一步都有物理直觉支撑，且最终解释了\"大雨反而无味\"这个反常观察——反常现象触发追问，机制解释消解困惑，这是好科普的完整结构。跨学科价值较高：涉及流体力学（液滴溅射）、微生物学（放线菌代谢）、气溶胶物理、感官生理（嗅觉阈值），桥接自然、概念迁移空间大。新颖性强：土臭素的来源虽然在专业圈已知，但气泡溅射机制（petrichor的物理细节）在中文科普中被讲透的案例罕见，且雨量大反而气味弱这个反直觉细节有很强的\"让人想弄懂\"的吸引力。"
+      },
+      "primary_discipline_id": "math_natural_sciences",
+      "run_id": "20261225T093232Z-1a6bff",
+      "scoring_features": {
+        "b_mode": 0.5,
+        "n_det": 1.0,
+        "n_llm": 0.8,
+        "u_long": 1.0,
+        "u_recent": 1.0,
+        "v_inter": 0.72,
+        "v_know": 0.85
+      },
+      "slug_hint": "petrichor-aerosol-mechanism",
+      "status": "proposed",
+      "subdiscipline_ids": [
+        "atmospheric_climate_science",
+        "earth_ocean_science",
+        "chemistry"
+      ],
+      "title": "雨后泥土的清香并非来自雨水本身",
+      "topic_description": "久旱初雨时，第一批雨滴刚刚打湿路面和泥土，空气里立刻浮起一股辨识度极高的清冽土腥香；可到了暴雨倾盆阶段，这股气味反而迅速变淡甚至消失。原因在于雨水只是搬运工而非气味来源：干燥土壤中生活着放线菌，会分泌微量土臭素，同时植物在干旱期释放的油脂也会积存在岩石和土粒表面。小雨落到多孔干土上时，液滴会在界面处困住极细小的空气泡，气泡上浮破裂时会像香槟起泡那样把土臭素和油脂分子抛成微小气溶胶，随微风送到鼻腔，人类嗅觉对土臭素又极其敏感，极低浓度即可察觉。一旦雨势过大、土壤完全饱和或温度过低，表面缺少能形成气泡的干孔隙，溅射机制减弱，气味便迅速消散；在长期积水的湿地或刚翻耕的湿泥上，这种标志性清香也明显较弱。"
+    },
+    {
+      "candidate_id": "cand_cc33c8b678ae",
+      "created_at": "2026-12-25T09:33:35Z",
+      "dedup_verdict": null,
+      "discipline_ids": [
+        "arts_design",
+        "engineering_technology_information"
+      ],
+      "exploration_mode": "interdisciplinary",
+      "exploration_score": 0.8624,
+      "keywords": [
+        "古戏台",
+        "早期反射声",
+        "木构共鸣",
+        "建筑声学",
+        "无源扩音"
+      ],
+      "llm_scores": {
+        "interdisciplinary_value": 0.88,
+        "knowledge_value": 0.83,
+        "novelty_value": 0.82,
+        "reasons": "古戏台无扩音却清晰传声，这个现象反常且真实可触，背后的机制涉及建筑声学的核心概念：早期反射声与直达声叠加（Haas效应区间）、腔体共鸣、台板受迫振动。这些机制可以从日常听感直接推进到工程原理，知识迁移性强——读者理解后可以类推到音乐厅、地下室的声音特性，乃至为什么空旷体育场反而听不清楚。跨学科价值突出：同时涉及传统建筑工艺（木构结构、院落几何）、声学物理（波的反射与干涉）、音乐表演（人声频谱）以及文化遗产，是不多见的\"古典工艺暗含精密物理\"类题材。新颖性高：古戏台是中文文化语境特有的场景，建筑声学在中文科普中虽有涉及，但结合戏台无源扩音的完整物理解释较为罕见，且\"无源\"二字制造了很好的反常感，驱动读者追问机制。边界条件（院落太空旷、吸音织物、后墙过远产生回声）也讲得清楚，不会让读者以为古人随便建的都管用。"
+      },
+      "primary_discipline_id": "arts_design",
+      "run_id": "20261225T093232Z-1a6bff",
+      "scoring_features": {
+        "b_mode": 0.5,
+        "n_det": 1.0,
+        "n_llm": 0.82,
+        "u_long": 1.0,
+        "u_recent": 1.0,
+        "v_inter": 0.88,
+        "v_know": 0.83
+      },
+      "slug_hint": "ancient-opera-stage-acoustics",
+      "status": "proposed",
+      "subdiscipline_ids": [
+        "theatre_chinese_opera",
+        "civil_architecture_planning"
+      ],
+      "title": "古戏台没有话筒，唱腔却能稳稳送进百米外",
+      "topic_description": "在空旷田野里扯着嗓子唱戏，声音跑出十几米就发散微弱；可在许多传统木构古戏台里，演员不用任何扩音设备，戏台前院子甚至街尾的听众仍能听清字正腔圆的唱腔。反常之处在于，看似只是“遮风挡雨”的戏台屋顶、山墙与架空台板，实际上构成了一套精密的无源声学系统。三面围合的坚硬墙体与略带倾角的檐顶把原本向后、向上散逸的声波折向观众区，形成与直达声时间差极短的早期反射声，让大脑把两路声音叠加成更响、更清晰的听感；台板下留空的腔体乃至埋设的缸瓮则在特定频段产生共鸣，辅以薄木台板的受迫振动，抬升了人声和伴奏的丰满度。这套增效依赖几何比例与硬质反射面：若院落过于空旷缺乏侧向反射、挂满吸音织物，或横风吹散声波，清晰度就会骤降；如果后墙距离过远，反射声反而会拖成干扰听辨的回声。"
+    },
+    {
+      "candidate_id": "cand_5fd93fbf407b",
+      "created_at": "2026-12-25T09:33:35Z",
+      "dedup_verdict": null,
+      "discipline_ids": [
+        "engineering_technology_information",
+        "math_natural_sciences",
+        "buffer_emerging"
+      ],
+      "exploration_mode": "frontier",
+      "exploration_score": 0.846,
+      "keywords": [
+        "微塑料",
+        "碳酸钙水垢",
+        "共沉淀",
+        "硬水煮沸",
+        "颗粒迁徙"
+      ],
+      "llm_scores": {
+        "interdisciplinary_value": 0.7,
+        "knowledge_value": 0.79,
+        "novelty_value": 0.9,
+        "reasons": "水垢去除微塑料这个命题对读者几乎是完全新鲜的，且带有很强的反转感：一直被视为负面的水垢，居然在另一件事上意外发挥了正向作用。核心机制是碳酸钙成核共沉淀吸附微塑料颗粒，原理可以讲清楚，逻辑链不长但每环都重要。知识价值较高：读者能学到矿物晶体成核的基本逻辑，以及悬浮颗粒的沉降与界面吸附机制，这是可以迁移到净水处理、矿物分选等更大场景的基础认知。跨学科桥接明显：水质化学、环境科学（微塑料污染）、材料科学（晶体成核）三条线交汇。边界条件讲得很好：软水无效、塑料水壶反引入新颗粒，让读者不会简单地以为\"煮沸就能去除微塑料\"。新颖性极高，这是近年研究成果进入科普层面较少的题材，且反转结构天然吸引眼球，属于\"讲了让人眼睛一亮\"的选题。"
+      },
+      "primary_discipline_id": "engineering_technology_information",
+      "run_id": "20261225T093232Z-1a6bff",
+      "scoring_features": {
+        "b_mode": 0.5,
+        "n_det": 1.0,
+        "n_llm": 0.9,
+        "u_long": 1.0,
+        "u_recent": 1.0,
+        "v_inter": 0.7,
+        "v_know": 0.79
+      },
+      "slug_hint": "boiling-hard-water-traps-microplastics",
+      "status": "proposed",
+      "subdiscipline_ids": [
+        "environmental_engineering",
+        "chemistry",
+        "microplastic_transport"
+      ],
+      "title": "烧开水时那层令人厌烦的水垢，竟然顺手网住了微塑料",
+      "topic_description": "水壶底部白花花的水垢向来被视为水质不佳的麻烦，然而在面对饮用水里肉眼看不见的微塑料与纳米塑料颗粒时，煮沸硬水竟能明显减少悬浮进杯子的颗粒数量。奇怪的地方在于，塑料本身不怕沸水温度，为什么煮一煮反而“少了”？核心链条出在水中的钙、镁离子上：水加热至沸腾时，碳酸氢盐分解并析出碳酸钙晶体（即水垢），正在成核生长的矿物颗粒会裹挟、吸附周围悬浮的微塑料，形成密度更高的复合絮体并沉降在壶底或附着于内壁，从而把塑料颗粒从液相中“锁”出来。不过这套意外的净化机制高度依赖水质边界：在矿物质含量极低的软水中，几乎不生成足够碳酸钙，去除率会大幅下降；若水壶本身由易老化脱落的塑料制成，或在饮用时把松散水垢一并搅起倒进杯中，反而可能引入新的颗粒。"
+    },
+    {
+      "candidate_id": "cand_31fd80bbeceb",
+      "created_at": "2026-12-25T09:33:35Z",
+      "dedup_verdict": null,
+      "discipline_ids": [
+        "education_psychology_behavior"
+      ],
+      "exploration_mode": "adjacent",
+      "exploration_score": 0.7944,
+      "keywords": [
+        "非注意盲视",
+        "注意过滤",
+        "中央凹视觉",
+        "变化盲视",
+        "工作记忆"
+      ],
+      "llm_scores": {
+        "interdisciplinary_value": 0.62,
+        "knowledge_value": 0.8,
+        "novelty_value": 0.52,
+        "reasons": "找钥匙看不见、数传球漏掉大猩猩——这类现象（非注意盲视、变化盲视）在认知心理学科普中已是相当经典的题材，大量书籍和视频都有涉及。机制本身（中央凹视角窄、注意过滤、工作记忆带宽有限）确实值得讲透，能让读者理解感知不等于录像，主动注意是资源有限的选择性过滤，这个认知框架有较强的迁移价值（可用于驾驶安全、目击证词可靠性等）。跨学科迁移中等：主要在认知神经科学与心理学内部，向教育学、法学、工效学有延伸，但桥接并非该主题独有。新颖性偏低：大猩猩实验几乎是全球最著名的认知科学演示之一，非注意盲视在中文科普圈曝光率很高，很难说能提供真正\"新的看法\"，除非切入角度有别——但题目描述的框架是经典路径。若能深入讲某个常被讲错的细节（如注意过滤发生的位置之争），新颖度可以提升。"
+      },
+      "primary_discipline_id": "education_psychology_behavior",
+      "run_id": "20261225T093232Z-1a6bff",
+      "scoring_features": {
+        "b_mode": 0.5,
+        "n_det": 1.0,
+        "n_llm": 0.52,
+        "u_long": 1.0,
+        "u_recent": 1.0,
+        "v_inter": 0.62,
+        "v_know": 0.8
+      },
+      "slug_hint": "inattentional-blindness-visual-filter",
+      "status": "proposed",
+      "subdiscipline_ids": [
+        "cognitive_science",
+        "psychology"
+      ],
+      "title": "视线正对着的东西，有时就是“视而不见”",
+      "topic_description": "找钥匙时明明它就摊在桌面中央，眼睛扫过好几遍却完全没看见；盯着屏幕数传球次数时，哪怕一个显眼的异物从画面里晃过去，事后仍可能毫无印象。眼睛不是一直在忠实录像吗，为什么落在视网膜上的信息会被大脑“抹掉”？这是因为人眼真正能看清细节的中央凹视角极窄，且视觉工作记忆带宽有限，大脑必须靠自上而下的注意机制主动筛选任务相关特征，把其余输入在进入意识绑定前提前抑制；加上眼球扫视和眨眼会瞬间切断视觉连续性，场景里的变化如果缺少足够强烈的突然运动信号，就难以触发自下而上的警觉。不过这道过滤门并非铁板一块：当当前任务负荷很低、闯入对象具有高对比度突变，或刚好命中个人高度敏感线索（如熟悉的名字或面孔）时，注意瓶颈就会被瞬间穿透。"
+    },
+    {
+      "candidate_id": "cand_03cf0cd29353",
+      "created_at": "2026-12-25T09:33:35Z",
+      "dedup_verdict": null,
+      "discipline_ids": [
+        "economics_management",
+        "education_psychology_behavior"
+      ],
+      "exploration_mode": "interdisciplinary",
+      "exploration_score": 0.8024,
+      "keywords": [
+        "价格歧视",
+        "票房分成",
+        "自我选择",
+        "锚定效应",
+        "诱饵定价"
+      ],
+      "llm_scores": {
+        "interdisciplinary_value": 0.68,
+        "knowledge_value": 0.75,
+        "novelty_value": 0.62,
+        "reasons": "影院爆米花贵的话题在网络上讨论度很高，但多数解释停留在\"商家垄断\"或简单的\"票房分成\"层面。这个描述把机制讲得更完整：票房分成结构→影院利润洼地→自我选择（价格歧视的隐性执行）→锚定效应推动杯型升级，构成一条完整的经济学推理链。知识价值在于让读者理解\"价格歧视如何在无法直接差异定价时通过商品捆绑实现\"，这是微观经济学中可广泛迁移的机制（机场餐饮、剃须刀与刀片、打印机与墨盒均有类比）。跨学科价值中等偏高：经济学与行为心理学（锚定、诱饵效应）的结合，机制迁移空间较大。新颖性中等：这个话题在财经科普和消费行为类内容中已被多次讨论，\"票房分成+自我选择\"的解释不算冷门，但完整拼图并不常见。边界条件（线上流媒体削弱独家场景、自带外食）也有助于让读者理解结构的脆弱性。整体是一个好讲但竞争激烈的选题。"
+      },
+      "primary_discipline_id": "economics_management",
+      "run_id": "20261225T093232Z-1a6bff",
+      "scoring_features": {
+        "b_mode": 0.5,
+        "n_det": 1.0,
+        "n_llm": 0.62,
+        "u_long": 1.0,
+        "u_recent": 1.0,
+        "v_inter": 0.68,
+        "v_know": 0.75
+      },
+      "slug_hint": "cinema-popcorn-pricing-economics",
+      "status": "proposed",
+      "subdiscipline_ids": [
+        "economics",
+        "marketing",
+        "behavioral_decision_science"
+      ],
+      "title": "影院一桶爆米花贵过电影票，背后并非只是漫天要价",
+      "topic_description": "走进电影院，常常会遇上这样一种反常定价：一场两小时的大片票价尚可接受，但柜台上一桶成本极低的爆米花和可乐却直逼甚至超过票价，而且中杯与大杯常常只差几块钱。这并非简单的商家贪心，而是票房分成契约与筛选定价共同作用的结果。影院往往需要把相当大比例的门票收入分给片方和发行方，留给自身的毛利很薄，而卖品收入基本无需参与票房分成；更重要的是，影院很难直接给不同支付意愿的观众收不同票价，于是借高价零食完成隐性“自我选择”——对价格敏感的人只买票看片，愿意多花钱追求完整观影体验的人则顺手购买爆米花，同时利用小、中、大杯的锚定和诱饵价差，推动顾客升级更大规格。一旦观众能轻易自带外食、周边餐饮竞争激烈，或线上流媒体削弱了影院的独家场景，这套溢价结构就会明显失灵。"
+    },
+    {
+      "candidate_id": "cand_fea493f0a011",
+      "created_at": "2026-12-25T09:33:35Z",
+      "dedup_verdict": null,
+      "discipline_ids": [
+        "history_archaeology_heritage",
+        "math_natural_sciences"
+      ],
+      "exploration_mode": "interdisciplinary",
+      "exploration_score": 0.8496,
+      "keywords": [
+        "纸张酸化",
+        "纤维素水解",
+        "木质素",
+        "碱性缓冲",
+        "古籍保存"
+      ],
+      "llm_scores": {
+        "interdisciplinary_value": 0.74,
+        "knowledge_value": 0.86,
+        "novelty_value": 0.78,
+        "reasons": "百年前手工纸比近代书更耐放，这个反直觉现象很容易在翻旧书时亲身遭遇，驱动力强。核心机制两条线都讲得清楚：木质素光氧化发色（近代纸发黄）和酸性施胶催化纤维素链断裂（近代纸变脆），两者叠加解释了近代纸短命的原因；传统手工纸的长纤维、低木质素、碱性缓冲则形成对照。知识价值高：读者能学到高分子链断裂、酸催化水解和碱性缓冲的基本逻辑，这套机制在皮革老化、彩色照片褪色等场景可以类比迁移。跨学科价值较高：化学（纤维素化学、酸碱反应）、工艺史（造纸工艺变迁）、文化遗产保护三个方向自然交叉。新颖性较高：纸张老化的化学原因在中文科普中少有被讲透，尤其是\"酸性施胶\"这一工艺细节对普通读者几乎完全陌生，能提供一个真正改变认知的\"原来如此\"时刻。边界条件（霉菌酶解、铁胆墨水腐蚀）也阻止了读者产生\"老纸就是好\"的简单结论。"
+      },
+      "primary_discipline_id": "history_archaeology_heritage",
+      "run_id": "20261225T093232Z-1a6bff",
+      "scoring_features": {
+        "b_mode": 0.5,
+        "n_det": 1.0,
+        "n_llm": 0.78,
+        "u_long": 1.0,
+        "u_recent": 1.0,
+        "v_inter": 0.74,
+        "v_know": 0.86
+      },
+      "slug_hint": "why-modern-paper-ages-faster",
+      "status": "proposed",
+      "subdiscipline_ids": [
+        "museums_cultural_heritage",
+        "specialized_history",
+        "chemistry"
+      ],
+      "title": "同样是放进书架，百年前的手工老纸为何比不少近代纸更耐放",
+      "topic_description": "翻看旧书时常会遇到奇特的反差：一些几百年前的古籍纸张依然柔韧洁白，而某些出版不过几十年的近代平装书却已经边缘发黄、一折就碎。决定寿命的关键并不只是年代远近，而是造纸原料与化学工艺的分野。近代大规模生产的廉价机械木浆纸保留了大量木质素，光照和氧化会把它变成吸光发黄的发色团；更致命的是曾经普遍使用的酸性施胶工艺（如明矾—松香体系），它在纸张内部持续释放酸，催化纤维素分子链的酸水解反应，使原本缠绕紧致的长链断裂成短碎片，纸张于是迅速变脆。相比之下，许多传统棉麻或构皮手工纸天然纤维长、木质素少，且在抄造与漂白过程中常带入碳酸钙等碱性缓冲物，能够中和空气中的酸性气体。但这种优势也有边界：如果遇到长期潮湿引发霉菌酶解、强紫外线暴晒，或受铁胆墨水自身腐蚀，老纸同样难逃破损。"
+    },
+    {
+      "candidate_id": "cand_813da610c86f",
+      "created_at": "2026-12-25T09:33:35Z",
+      "dedup_verdict": null,
+      "discipline_ids": [
+        "language_literature_communication"
+      ],
+      "exploration_mode": "adjacent",
+      "exploration_score": 0.773,
+      "keywords": [
+        "语义磨损",
+        "反语",
+        "会话隐涵",
+        "语用推理",
+        "词义反转"
+      ],
+      "llm_scores": {
+        "interdisciplinary_value": 0.55,
+        "knowledge_value": 0.68,
+        "novelty_value": 0.6,
+        "reasons": "词义反转是日常语言中频繁发生且人人经历的现象，切入点有趣。描述中涉及的核心机制是语用推理（会话隐涵）+ 语义磨损，解释了为何字面上的夸奖在特定语境下被解读为讽刺。这个机制有一定的可讲性，能帮助读者理解语言意义不在词典而在使用情境，这是语用学的核心洞见。但知识价值的上限受限于迁移性：这条规律主要适用于语言本身的分析，难以像物理、化学或生物机制那样广泛迁移到其他问题域。跨学科方面，语用学与认知科学、社会学有接触，但桥接并不是这个主题的天然优势。新颖性中等：反语和语义磨损本身在修辞学和语言学科普中有讨论，\"绝了\"类词语的双重用法在网络语境分析文章中也出现过，完全新颖的角度有限。描述中提到的\"纯文字跨圈层误读\"是一个很实用的边界条件，可以成为讲解的亮点，但整体选题在科普竞争力上偏中等。"
+      },
+      "primary_discipline_id": "language_literature_communication",
+      "run_id": "20261225T093232Z-1a6bff",
+      "scoring_features": {
+        "b_mode": 0.5,
+        "n_det": 1.0,
+        "n_llm": 0.6,
+        "u_long": 1.0,
+        "u_recent": 1.0,
+        "v_inter": 0.55,
+        "v_know": 0.68
+      },
+      "slug_hint": "semantic-inversion-and-irony",
+      "status": "proposed",
+      "subdiscipline_ids": [
+        "linguistics",
+        "digital_media_platform_studies"
+      ],
+      "title": "一句“绝了”怎么同时担起极致的夸奖和尖刻的讽刺",
+      "topic_description": "日常聊天和评论区里，很多原本指向极端的词会悄悄裂变成两副面孔：吃到美味可以说“绝了”，遇到离谱失误同样可以甩出一句“绝了”；“你可真行”有时是佩服，有时却比直接指责还刺耳。词义反转并非人们随口乱用，而是交际省力与情绪夸张叠加的常见结果。越强烈的评价词被频繁拿来表达普通感受，字面冲击力就越快钝化，发生语义磨损；此时说话人只需把字面极佳的词语套在明显糟糕的语境里，听者便会借助会话隐涵察觉字面与现场事实的强烈反差，从而把字面赞美翻转解读为反语，既维持了表达的俏皮或缓冲锋芒，又强化了态度鲜明度。不过这种翻转极其脆弱：一旦脱离共同语境，或缺失语音语调、标点与表情提示，在纯文字和跨圈层交流中极易引发完全相反的误读。"
+    },
+    {
+      "candidate_id": "cand_886d97e303f4",
+      "created_at": "2026-12-25T09:33:35Z",
+      "dedup_verdict": null,
+      "discipline_ids": [
+        "sports_leisure_lifestyle_services"
+      ],
+      "exploration_mode": "adjacent",
+      "exploration_score": 0.814,
+      "keywords": [
+        "静止空气层",
+        "导热系数",
+        "毛细塌陷",
+        "表面张力",
+        "羽绒保暖"
+      ],
+      "llm_scores": {
+        "interdisciplinary_value": 0.58,
+        "knowledge_value": 0.84,
+        "novelty_value": 0.65,
+        "reasons": "羽绒服湿透变冷这个现象几乎所有人都有亲身体验，但鲜有人知道背后的完整物理机制。描述把机制讲得非常清楚：干羽绒保暖靠静止空气层（低导热系数 + 抑制对流）→湿水后毛细作用塌陷绒朵挤走空气→水的导热系数约是空气的25倍→导热大幅上升。这是一条从宏观现象到微观结构到物理参数的完整因果链，读者理解后可以迁移到\"为什么棉衣湿透更冷\"\"为什么潜水服能保温\"等类似场景，机制的迁移价值较高。知识价值高，但跨学科桥接相对局限，主要在材料物理和热力学内部，向其他学科的桥接不够突出。新颖性中等偏上：湿羽绒失效在户外装备科普中有涉及，但系统解释毛细塌陷与导热系数数量级差距的中文科普内容不多，能提供真正量化的\"尺度感\"（水的导热是空气的二十多倍）是难得的加分点。若进一步纳入拒水处理材料的对比机制，可进一步提升深度。"
+      },
+      "primary_discipline_id": "sports_leisure_lifestyle_services",
+      "run_id": "20261225T093232Z-1a6bff",
+      "scoring_features": {
+        "b_mode": 0.5,
+        "n_det": 1.0,
+        "n_llm": 0.65,
+        "u_long": 1.0,
+        "u_recent": 1.0,
+        "v_inter": 0.58,
+        "v_know": 0.84
+      },
+      "slug_hint": "why-wet-down-loses-warmth",
+      "status": "proposed",
+      "subdiscipline_ids": [
+        "leisure_recreation_outdoor",
+        "fashion_apparel"
+      ],
+      "title": "干羽绒服蓬松暖和，一旦湿透却瞬间贴身发冷",
+      "topic_description": "在干冷天气里，轻若无物的羽绒服能把体温稳稳锁在衣内；可一旦遇上雨雪浸透，羽绒却会迅速塌成一坨湿沉硬块，保暖能力断崖式下跌，体感甚至比单层化纤外套更冰凉。这是因为羽绒本身并不产热，角蛋白纤维也不是绝热神物，真正挡住散热的是无数绒朵微小羽枝撑开的“静止空气层”——静止空气的导热系数极低，同时被细密结构抑制了空气对流。当液态水侵入后，一方面水分子的表面张力和毛细作用把纤细绒枝紧紧拽在一起，使蓬松结构塌陷并挤走空气；另一方面水的导热系数约为空气的二十多倍，原本的隔热气垫瞬间变成高效导热的水膜，持续把体表热量抽走。经过拒水处理的羽绒能延缓表面润湿，但只要面临长时间浸泡，或被背包肩带、外力重压挤扁失去蓬松空间，它的保暖机制同样会失灵。"
+    },
+    {
+      "candidate_id": "cand_85e294f45664",
+      "created_at": "2026-12-25T09:33:35Z",
+      "dedup_verdict": null,
+      "discipline_ids": [
+        "buffer_emerging"
+      ],
+      "exploration_mode": "frontier",
+      "exploration_score": 0.8554,
+      "keywords": [
+        "扩散模型",
+        "潜在空间",
+        "局部统计规律",
+        "拓扑约束",
+        "生成伪影"
+      ],
+      "llm_scores": {
+        "interdisciplinary_value": 0.75,
+        "knowledge_value": 0.86,
+        "novelty_value": 0.82,
+        "reasons": "AI生成图像中手指出错、文字乱码这个现象极具当下辨识度，几乎每个用过相关工具的人都见过，驱动力极强。核心机制的讲解价值在于揭示\"统计相似≠结构理解\"这一根本差异：扩散模型学的是高维潜在空间的概率分布，对局部纹理容错度高，但对数量守恒、拓扑连续性等硬约束无从直接建模。这条因果链能让读者真正理解为什么AI\"看起来懂其实不懂\"，是一个可以广泛迁移的洞见（延伸到语言模型为何会计算出错、AI难以推理物理因果等更大问题）。跨学科桥接较好：计算机视觉、概率统计、认知科学（人类vs模型的\"理解\"差异）自然交汇，对非专业读者来说这种对比视角尤其有启发。新颖性较高：AI图像质量问题虽然是热门话题，但多数科普停留在\"数据量不够\"或\"训练不足\"的肤浅解释，从潜在空间统计学习vs显式结构约束这一层面讲清楚的中文科普不多，提供了真正新颖的解释框架。边界条件（骨骼引导改善手指、物理破绽仍在）也让结论有分寸感。"
+      },
+      "primary_discipline_id": "buffer_emerging",
+      "run_id": "20261225T093232Z-1a6bff",
+      "scoring_features": {
+        "b_mode": 0.5,
+        "n_det": 1.0,
+        "n_llm": 0.82,
+        "u_long": 1.0,
+        "u_recent": 1.0,
+        "v_inter": 0.75,
+        "v_know": 0.86
+      },
+      "slug_hint": "ai-image-hands-and-text-glitches",
+      "status": "proposed",
+      "subdiscipline_ids": [
+        "generative_image_artifacts",
+        "visual_topology_constraints"
+      ],
+      "title": "能画出毛孔和逆光的生成式图像，偏偏总在手指和文字上露馅",
+      "topic_description": "如今许多生成式图像一眼看去真假难辨，光影、肤质和衣褶细节逼真得像实拍，但放大细看，却时常出现六根手指、关节错位的筷子，或招牌上一串笔画似是而非的“外星文字”。这种反差揭示了模型画画与人类理解世界的根本差异：主流扩散模型是在高维潜在空间里学习局部纹理和全局构图的统计概率，而不是先搭一副骨骼、再按三维遮挡和字形规则逐笔绘制。皮肤毛孔和自然散景容错度极高，略有偏差人眼仍觉真实；但人手精确数量、手指前后遮挡关系以及可读文字的拓扑笔画属于严苛的“硬约束”，在训练数据里姿态变化极多且常被局部遮挡，去噪采样很容易滑向概率上看着顺眼、结构上却自相矛盾的局部平均。一旦引入显式骨骼姿态引导或独立排版文字条件，手指和字符错误会显著收敛，但镜像反射、阴影方向等隐蔽的物理破绽仍可能继续露出马脚。"
+    }
+  ],
   "schema_version": 1,
-  "updated_at": "2026-12-24T08:10:50Z"
+  "updated_at": "2026-12-25T12:32:06Z"
 }

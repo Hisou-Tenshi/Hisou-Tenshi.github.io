@@ -1,5 +1,51 @@
 {
-  "keywords": {},
+  "keywords": {
+    "古戏台": {
+      "aliases": [],
+      "article_ids": [
+        "20261225-ancient-opera-stage-acoustics"
+      ],
+      "canonical": "古戏台",
+      "created_from_article_id": "20261225-ancient-opera-stage-acoustics",
+      "keyword_id": "kw_d83aec1800"
+    },
+    "建筑声学": {
+      "aliases": [],
+      "article_ids": [
+        "20261225-ancient-opera-stage-acoustics"
+      ],
+      "canonical": "建筑声学",
+      "created_from_article_id": "20261225-ancient-opera-stage-acoustics",
+      "keyword_id": "kw_b454c6604b"
+    },
+    "无源扩音": {
+      "aliases": [],
+      "article_ids": [
+        "20261225-ancient-opera-stage-acoustics"
+      ],
+      "canonical": "无源扩音",
+      "created_from_article_id": "20261225-ancient-opera-stage-acoustics",
+      "keyword_id": "kw_a13c764b6d"
+    },
+    "早期反射声": {
+      "aliases": [],
+      "article_ids": [
+        "20261225-ancient-opera-stage-acoustics"
+      ],
+      "canonical": "早期反射声",
+      "created_from_article_id": "20261225-ancient-opera-stage-acoustics",
+      "keyword_id": "kw_d0eb869af8"
+    },
+    "木构共鸣": {
+      "aliases": [],
+      "article_ids": [
+        "20261225-ancient-opera-stage-acoustics"
+      ],
+      "canonical": "木构共鸣",
+      "created_from_article_id": "20261225-ancient-opera-stage-acoustics",
+      "keyword_id": "kw_2039f5cec8"
+    }
+  },
   "schema_version": 1,
-  "updated_at": "2026-12-24T08:10:50Z"
+  "updated_at": "2026-12-25T11:27:10Z"
 }

@@ -1,59 +1,323 @@
 {
   "concepts": {
-    "cpt_35d586b4c85b": {
-      "aliases": [],
-      "article_ids": [
-        "20261224-feedback-acceptance-sample"
-      ],
-      "canonical_name": "状态数",
-      "concept_id": "cpt_35d586b4c85b",
-      "deepening_notes": [],
-      "description": "状态数指一组等长二进制串能区分的情况总数，也等于无通用约束时可能码字的数量；n 位共有 2^n 种状态。",
-      "discipline_ids": [
-        "engineering_technology_information"
-      ],
-      "first_seen_at": "2026-12-24T13:19:42Z",
-      "name": "状态数",
-      "relations": [],
-      "updated_at": "2026-12-24T13:19:42Z"
-    },
-    "cpt_78250bd62dbd": {
-      "aliases": [],
-      "article_ids": [
-        "20261224-feedback-acceptance-sample"
-      ],
-      "canonical_name": "位权",
-      "concept_id": "cpt_78250bd62dbd",
-      "deepening_notes": [],
-      "description": "位权是进位计数制中每个数字位置所代表的权重。二进制从右向左的位权依次为 2 的幂，把非零位的权相加即得十进制值。",
-      "discipline_ids": [
-        "engineering_technology_information"
-      ],
-      "first_seen_at": "2026-12-24T13:19:42Z",
-      "name": "位权",
-      "relations": [],
-      "updated_at": "2026-12-24T13:19:42Z"
-    },
-    "cpt_7ce0a930d06f": {
+    "cpt_1ba1fcb18fed": {
       "aliases": [
-        "比特"
+        "穹顶状藻井",
+        "藻井天花"
       ],
       "article_ids": [
-        "20261224-feedback-acceptance-sample"
+        "20261225-ancient-opera-stage-acoustics"
       ],
-      "canonical_name": "二进制位",
-      "concept_id": "cpt_7ce0a930d06f",
+      "canonical_name": "藻井",
+      "concept_id": "cpt_1ba1fcb18fed",
       "deepening_notes": [],
-      "description": "二进制位（bit）是二进制计数中的一个二值位置，只有 0 与 1 两种基本状态；n 位组成 2^n 个可能串。",
+      "description": "中国传统建筑中位于顶部的穹顶状或层叠凹入式天花构造。就戏台声学而言，藻井的曲面或凹顶可能把向上传播的声波反射回观众区或舞台，形成早期反射声；但具体能覆盖哪些座位、贡献多大，取决于曲面几何与声源、听点位置，不能一概而论。",
+      "discipline_ids": [
+        "arts_design",
+        "engineering_technology_information"
+      ],
+      "first_seen_at": "2026-12-25T11:27:10Z",
+      "name": "藻井",
+      "relations": [
+        {
+          "created_at": "2026-12-25T11:27:10Z",
+          "note": "",
+          "relation_type": "part_of",
+          "source_article_id": "20261225-ancient-opera-stage-acoustics",
+          "target_concept_id": "cpt_fe2fcb7c6624"
+        }
+      ],
+      "updated_at": "2026-12-25T11:27:10Z"
+    },
+    "cpt_34459e1673e8": {
+      "aliases": [
+        "平方反比衰减",
+        "球面波距离衰减",
+        "自由场距离衰减"
+      ],
+      "article_ids": [
+        "20261225-ancient-opera-stage-acoustics"
+      ],
+      "canonical_name": "球面扩散与距离衰减",
+      "concept_id": "cpt_34459e1673e8",
+      "deepening_notes": [],
+      "description": "点声源在自由场中近似沿球面向外辐射，声能摊到越来越大的球面上；距离加倍时球面面积变为四倍，正对声源的听点声强约为原来的四分之一。这是声音在开阔田野中随距离变弱的基本几何原因，实际户外环境还会受地面反射与空气吸收影响而偏离理想模型。",
       "discipline_ids": [
         "engineering_technology_information"
       ],
-      "first_seen_at": "2026-12-24T13:19:42Z",
-      "name": "二进制位",
-      "relations": [],
-      "updated_at": "2026-12-24T13:19:42Z"
+      "first_seen_at": "2026-12-25T11:27:10Z",
+      "name": "球面扩散与距离衰减",
+      "relations": [
+        {
+          "created_at": "2026-12-25T11:27:10Z",
+          "note": "",
+          "relation_type": "related_to",
+          "source_article_id": "20261225-ancient-opera-stage-acoustics",
+          "target_concept_id": "cpt_d0eb869af802"
+        }
+      ],
+      "updated_at": "2026-12-25T11:27:10Z"
+    },
+    "cpt_3b4211be7675": {
+      "aliases": [
+        "共振",
+        "空腔共振"
+      ],
+      "article_ids": [
+        "20261225-ancient-opera-stage-acoustics"
+      ],
+      "canonical_name": "声学共振",
+      "concept_id": "cpt_3b4211be7675",
+      "deepening_notes": [],
+      "description": "空腔或结构在受到与其固有频率相近的声波激励时响应增强的现象，具有频率选择性，不会对所有声音一视同仁地放大。空瓶吹气发声是直观例子；台板下空腔理论上可能共振，但从腔内响应增强到观众席声压增加还隔着耦合与传播等环节。",
+      "discipline_ids": [
+        "engineering_technology_information"
+      ],
+      "first_seen_at": "2026-12-25T11:27:10Z",
+      "name": "声学共振",
+      "relations": [
+        {
+          "created_at": "2026-12-25T11:27:10Z",
+          "note": "",
+          "relation_type": "related_to",
+          "source_article_id": "20261225-ancient-opera-stage-acoustics",
+          "target_concept_id": "cpt_c357c769bbe9"
+        }
+      ],
+      "updated_at": "2026-12-25T11:27:10Z"
+    },
+    "cpt_493abc8c0466": {
+      "aliases": [
+        "haas effect",
+        "precedence effect",
+        "哈斯效应"
+      ],
+      "article_ids": [
+        "20261225-ancient-opera-stage-acoustics"
+      ],
+      "canonical_name": "优先效应",
+      "concept_id": "cpt_493abc8c0466",
+      "deepening_notes": [],
+      "description": "听觉系统处理先后到达的两路相似声音时表现出的现象，又称哈斯效应，包括将短延迟反射并入同一听觉事件的融合，以及判断声源方向时偏向先到声的定位效应。文章按相同或几乎相同的复杂信号给出约1—50毫秒的参考范围，但强调这不是固定阈值，还需看信号相似度与相对声级。",
+      "discipline_ids": [
+        "engineering_technology_information",
+        "arts_design"
+      ],
+      "first_seen_at": "2026-12-25T11:27:10Z",
+      "name": "优先效应",
+      "relations": [
+        {
+          "created_at": "2026-12-25T11:27:10Z",
+          "note": "Suggested prerequisite of 优先效应",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261225-ancient-opera-stage-acoustics",
+          "target_concept_id": "cpt_d0eb869af802"
+        },
+        {
+          "created_at": "2026-12-25T11:27:10Z",
+          "note": "",
+          "relation_type": "related_to",
+          "source_article_id": "20261225-ancient-opera-stage-acoustics",
+          "target_concept_id": "cpt_c357c769bbe9"
+        }
+      ],
+      "updated_at": "2026-12-25T11:27:10Z"
+    },
+    "cpt_852baa423e95": {
+      "aliases": [
+        "听觉事件融合",
+        "融合效应"
+      ],
+      "article_ids": [
+        "20261225-ancient-opera-stage-acoustics"
+      ],
+      "canonical_name": "听觉融合",
+      "concept_id": "cpt_852baa423e95",
+      "deepening_notes": [],
+      "description": "优先效应的一种表现：当反射声与直达声时间差较短、信号高度相似且相对声级适当时，听觉系统倾向于把两路声音认成同一个听觉事件，而不听成独立的第二声。融合不等于反射声不存在，也不等于整体更响或更清楚；需要与定位偏向、响度变化分别判断。",
+      "discipline_ids": [
+        "engineering_technology_information",
+        "arts_design"
+      ],
+      "first_seen_at": "2026-12-25T11:27:10Z",
+      "name": "听觉融合",
+      "relations": [
+        {
+          "created_at": "2026-12-25T11:27:10Z",
+          "note": "Suggested prerequisite of 听觉融合",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261225-ancient-opera-stage-acoustics",
+          "target_concept_id": "cpt_493abc8c0466"
+        },
+        {
+          "created_at": "2026-12-25T11:27:10Z",
+          "note": "",
+          "relation_type": "part_of",
+          "source_article_id": "20261225-ancient-opera-stage-acoustics",
+          "target_concept_id": "cpt_493abc8c0466"
+        }
+      ],
+      "updated_at": "2026-12-25T11:27:10Z"
+    },
+    "cpt_af70bb913532": {
+      "aliases": [
+        "先到声主导定位",
+        "定位偏向"
+      ],
+      "article_ids": [
+        "20261225-ancient-opera-stage-acoustics"
+      ],
+      "canonical_name": "先到声定位偏向",
+      "concept_id": "cpt_af70bb913532",
+      "deepening_notes": [],
+      "description": "听觉判断声源来向时，会倾向于把方向归到最先到达的那路声音，而不是稍后到达的反射声。这是优先效应的另一面，与两路声音是否融合成单一听觉事件可以分开判断；相关证据来自特定耳机短脉冲实验，不能直接等同于戏台观众席上的实测结果。",
+      "discipline_ids": [
+        "engineering_technology_information",
+        "arts_design"
+      ],
+      "first_seen_at": "2026-12-25T11:27:10Z",
+      "name": "先到声定位偏向",
+      "relations": [
+        {
+          "created_at": "2026-12-25T11:27:10Z",
+          "note": "Suggested prerequisite of 先到声定位偏向",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261225-ancient-opera-stage-acoustics",
+          "target_concept_id": "cpt_493abc8c0466"
+        },
+        {
+          "created_at": "2026-12-25T11:27:10Z",
+          "note": "",
+          "relation_type": "part_of",
+          "source_article_id": "20261225-ancient-opera-stage-acoustics",
+          "target_concept_id": "cpt_493abc8c0466"
+        }
+      ],
+      "updated_at": "2026-12-25T11:27:10Z"
+    },
+    "cpt_c357c769bbe9": {
+      "aliases": [
+        "无源扩音",
+        "被动声学增强"
+      ],
+      "article_ids": [
+        "20261225-ancient-opera-stage-acoustics"
+      ],
+      "canonical_name": "无源声学增强",
+      "concept_id": "cpt_c357c769bbe9",
+      "deepening_notes": [],
+      "description": "不消耗外部电能、不依赖扩声设备，而通过建筑形体、界面反射或空腔共振等被动方式改变声能分布与到达时序，使特定区域的听感获得改善。古戏台低顶与藻井可能属于此类机制；它不产生新能量，效果受几何、吸声、延迟和听觉条件限制。",
+      "discipline_ids": [
+        "arts_design",
+        "engineering_technology_information"
+      ],
+      "first_seen_at": "2026-12-25T11:27:10Z",
+      "name": "无源声学增强",
+      "relations": [
+        {
+          "created_at": "2026-12-25T11:27:10Z",
+          "note": "Suggested prerequisite of 无源声学增强",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261225-ancient-opera-stage-acoustics",
+          "target_concept_id": "cpt_d0eb869af802"
+        }
+      ],
+      "updated_at": "2026-12-25T11:27:10Z"
+    },
+    "cpt_c8075aac98af": {
+      "aliases": [
+        "台下瓮共鸣假说",
+        "缸瓮扩音假说"
+      ],
+      "article_ids": [
+        "20261225-ancient-opera-stage-acoustics"
+      ],
+      "canonical_name": "台下缸瓮共鸣假说",
+      "concept_id": "cpt_c8075aac98af",
+      "deepening_notes": [],
+      "description": "一种关于部分传统戏台在台板下埋设缸瓮、借其空腔共振增强唱腔的待检验说法。空腔共振本身真实存在，但要证明观众席声压或特定频段真的增强，需要耦合、辐射和传播链条的证据；文章所依据的可核对材料没有给出此类测量，因而只能视为假说。",
+      "discipline_ids": [
+        "arts_design",
+        "engineering_technology_information"
+      ],
+      "first_seen_at": "2026-12-25T11:27:10Z",
+      "name": "台下缸瓮共鸣假说",
+      "relations": [
+        {
+          "created_at": "2026-12-25T11:27:10Z",
+          "note": "Suggested prerequisite of 台下缸瓮共鸣假说",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261225-ancient-opera-stage-acoustics",
+          "target_concept_id": "cpt_3b4211be7675"
+        },
+        {
+          "created_at": "2026-12-25T11:27:10Z",
+          "note": "",
+          "relation_type": "related_to",
+          "source_article_id": "20261225-ancient-opera-stage-acoustics",
+          "target_concept_id": "cpt_c357c769bbe9"
+        }
+      ],
+      "updated_at": "2026-12-25T11:27:10Z"
+    },
+    "cpt_d0eb869af802": {
+      "aliases": [
+        "早期反射",
+        "短延迟反射声"
+      ],
+      "article_ids": [
+        "20261225-ancient-opera-stage-acoustics"
+      ],
+      "canonical_name": "早期反射声",
+      "concept_id": "cpt_d0eb869af802",
+      "deepening_notes": [],
+      "description": "指经天花板、藻井、墙面或地面等界面反射后，比直达声稍晚到达听者的声波。古戏台低顶与藻井可能把本来向上散逸的声波折回观众区或舞台，形成短延迟反射；其能否到达某座位、延迟多大，取决于界面几何、演员与听众位置及路径长度。",
+      "discipline_ids": [
+        "engineering_technology_information",
+        "arts_design"
+      ],
+      "first_seen_at": "2026-12-25T11:27:10Z",
+      "name": "早期反射声",
+      "relations": [
+        {
+          "created_at": "2026-12-25T11:27:10Z",
+          "note": "",
+          "relation_type": "part_of",
+          "source_article_id": "20261225-ancient-opera-stage-acoustics",
+          "target_concept_id": "cpt_c357c769bbe9"
+        }
+      ],
+      "updated_at": "2026-12-25T11:27:10Z"
+    },
+    "cpt_fe2fcb7c6624": {
+      "aliases": [
+        "亭式舞台"
+      ],
+      "article_ids": [
+        "20261225-ancient-opera-stage-acoustics"
+      ],
+      "canonical_name": "亭式戏台",
+      "concept_id": "cpt_fe2fcb7c6624",
+      "deepening_notes": [],
+      "description": "中国传统戏台的一种形制：舞台三面向观众敞开并伸入观众区，上方常有相对低矮的天花板，部分实例设有穹顶状藻井。这种几何使顶部界面有可能拦截向上散逸的声波并折向观众区或舞台，是文章讨论无源声学增强的主要建筑对象；并非每座亭式戏台都配藻井。",
+      "discipline_ids": [
+        "arts_design",
+        "engineering_technology_information"
+      ],
+      "first_seen_at": "2026-12-25T11:27:10Z",
+      "name": "亭式戏台",
+      "relations": [
+        {
+          "created_at": "2026-12-25T11:27:10Z",
+          "note": "",
+          "relation_type": "related_to",
+          "source_article_id": "20261225-ancient-opera-stage-acoustics",
+          "target_concept_id": "cpt_d0eb869af802"
+        }
+      ],
+      "updated_at": "2026-12-25T11:27:10Z"
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-24T14:33:31Z"
+  "updated_at": "2026-12-25T11:27:10Z"
 }

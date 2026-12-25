@@ -10,8 +10,7 @@
   <meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="/horizons/static/favicon.svg?v=553208e9" type="image/svg+xml">
   <link rel="stylesheet" href="/horizons/static/vendor/katex/katex.min.css?v=00e0b094">
-  <link rel="stylesheet" href="/horizons/static/css/style.css?v=d1dce870">
-  <script type="application/json" id="community-config">{"api_base": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev", "enabled": true, "oauth_login_url": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev/api/auth/login", "site_origin": "https://hisoutenshi.uk"}</script>
+  <link rel="stylesheet" href="/horizons/static/css/style.css?v=be0599a5">
 </head>
 <body class="page page-about">
   <a class="skip-link" href="#main">跳到正文</a>
@@ -39,7 +38,7 @@
       </a>
       <p class="masthead-note">
         <span class="masthead-edition">每日一刊</span>
-<span class="masthead-date"><time datetime="2026-12-24T15:14:07Z">2026.12.24</time></span>      </p>
+<span class="masthead-date"><time datetime="2026-12-25T12:32:06Z">2026.12.25</time></span>      </p>
     </div>
   </header>
 
@@ -134,7 +133,7 @@
         </div>
         <div class="principle">
           <dt>本地优先，无追踪</dt>
-          <dd>本站是纯静态页面，没有追踪脚本、广告或第三方字体。阅读进度与作答状态只保存在你的浏览器里；只有你在文章页主动点击“提交到我的学习档案”时，才会把已作答的问卷发送到学习档案服务。</dd>
+          <dd>本站是纯静态页面，没有追踪脚本、广告或第三方字体。阅读进度与作答状态只保存在你的浏览器里。</dd>
         </div>
       </dl>
     </section>
@@ -144,9 +143,7 @@
       <p>文章末尾的自测题下方有“导出本次作答”。下载或复制得到的是同一份 FeedbackSubmission JSON，只包含你已作答或已标记不确定的题目。你可以用命令行提交：</p>
       <p class="terminal-hint"><span class="terminal-prompt" aria-hidden="true">$</span> python -m cognitive_engine feedback submit --file &lt;下载的文件路径&gt;</p>
 
-      <h3 class="feedback-title">在线提交到学习档案</h3>
-      <p>在任意文章的自测题下方，登录 GitHub 后可以点击“提交到我的学习档案”，把同一份作答直接提交给学习档案服务。服务返回“已安全入队”表示反馈已经写入待处理队列，会在后续管线中被整合；网络出错时，本地导出始终可以重试。</p>
-      <p>登录由学习档案服务通过浏览器 Cookie 维护。页面脚本不读取、不保存任何令牌，也不会把完整问卷、正文或阅读记录写入浏览器存储；除你已作答或已标记不确定的题目之外，不会提交任何额外内容。</p>
+      <p>当前站点未启用在线学习档案提交，所有反馈都通过上面的本地导出与命令行处理。若之后启用，文章末尾会出现“提交到我的学习档案”与 GitHub 登录入口。</p>
 
       <h3 class="feedback-title">这个站点不做什么</h3>
       <ul class="not-doing">
@@ -158,7 +155,7 @@
 
     <section class="article-section about-section" aria-labelledby="colophon-heading">
       <h2 id="colophon-heading" class="block-title">版本说明 <span class="block-title-en" lang="en">Colophon</span></h2>
-      <p>本站以静态 HTML 发布，公式由随站分发的本地 KaTeX 排版；页面只用系统与本地字体，支持浅色与深色两种纸面。当前版本生成于 <time datetime="2026-12-24T15:14:07Z">2026-12-24</time>。</p>
+      <p>本站以静态 HTML 发布，公式由随站分发的本地 KaTeX 排版；页面只用系统与本地字体，支持浅色与深色两种纸面。当前版本生成于 <time datetime="2026-12-25T12:32:06Z">2026-12-25</time>。</p>
       <p class="about-sign"><span class="kicker-mark" aria-hidden="true"></span>认知演化引擎 · <span lang="en">Horizons</span> · 结束即新的起点</p>
     </section>
   </div>
@@ -169,7 +166,7 @@
       <dl class="rail-facts">
         <div><dt>文章</dt><dd><a href="/horizons/articles/">按年份翻阅档案</a></dd></div>
         <div><dt>学科</dt><dd><a href="/horizons/disciplines/">查看学科地图</a></dd></div>
-        <div><dt>更新</dt><dd>每日一刊 · 2026-12-24</dd></div>
+        <div><dt>更新</dt><dd>每日一刊 · 2026-12-25</dd></div>
         <div><dt>技术</dt><dd>静态页面 · 本地字体 · 本地 KaTeX</dd></div>
       </dl>
       <a class="sec-more" href="/horizons/articles/">从文章档案开始读 <span aria-hidden="true">→</span></a>
@@ -213,7 +210,7 @@
       </div>
       <p class="footer-legal">
         <span>© 2026 Cognitive Evolution Engine</span>
-<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-24T15:14:07Z">2026-12-24</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 正文保留所有权利并适用 No Capture</span>
+<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-25T12:32:06Z">2026-12-25</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 正文保留所有权利并适用 No Capture</span>
         <span class="footer-sep" aria-hidden="true">/</span><span>本站政策：<a href="https://hisoutenshi.uk/terms-and-conditions/" target="_blank" rel="noopener noreferrer">服务条款</a> · <a href="https://hisoutenshi.uk/privacy-policy/" target="_blank" rel="noopener noreferrer">隐私政策</a> · <a href="https://hisoutenshi.uk/terms-and-conditions/#content-license" target="_blank" rel="noopener noreferrer">文本许可</a></span>
         <span class="footer-sep" aria-hidden="true">/</span><span class="footer-end" lang="en">END OF PLATE</span>
       </p>
@@ -223,6 +220,5 @@
   <script src="/horizons/static/vendor/katex/katex.min.js?v=fa140498" defer></script>
   <script src="/horizons/static/vendor/katex/contrib/auto-render.min.js?v=e5372d19" defer></script>
   <script src="/horizons/static/js/site.js?v=5b8a78a1" defer></script>
-  <script src="/horizons/static/js/community.js?v=b686fe53" defer></script>
 </body>
 </html>

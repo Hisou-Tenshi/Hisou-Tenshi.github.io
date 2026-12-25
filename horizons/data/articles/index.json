@@ -1,41 +1,48 @@
 {
   "articles": [
     {
-      "article_id": "20261224-feedback-acceptance-sample",
+      "article_id": "20261225-ancient-opera-stage-acoustics",
       "concept_ids": [
-        "cpt_7ce0a930d06f",
-        "cpt_78250bd62dbd",
-        "cpt_35d586b4c85b"
+        "cpt_1ba1fcb18fed",
+        "cpt_34459e1673e8",
+        "cpt_3b4211be7675",
+        "cpt_493abc8c0466",
+        "cpt_852baa423e95",
+        "cpt_af70bb913532",
+        "cpt_c357c769bbe9",
+        "cpt_c8075aac98af",
+        "cpt_d0eb869af802",
+        "cpt_fe2fcb7c6624"
       ],
       "discipline_ids": [
-        "engineering_technology_information",
-        "math_natural_sciences"
+        "arts_design",
+        "engineering_technology_information"
       ],
       "discipline_weights": {
-        "engineering_technology_information": 0.7,
-        "math_natural_sciences": 0.3
+        "arts_design": 0.5,
+        "engineering_technology_information": 0.5
       },
       "exploration_mode": "interdisciplinary",
       "keywords": [
-        "二进制",
-        "比特",
-        "位权",
-        "状态计数",
-        "反馈验收"
+        "古戏台",
+        "早期反射声",
+        "木构共鸣",
+        "建筑声学",
+        "无源扩音"
       ],
-      "publish_date": "2026-12-24",
-      "published_at": "2026-12-24T13:19:42Z",
-      "run_id": "20261224T131942Z-fb0001",
-      "slug": "feedback-acceptance-sample",
+      "publish_date": "2026-12-25",
+      "published_at": "2026-12-25T11:27:10Z",
+      "run_id": "20261225T093232Z-1a6bff",
+      "slug": "ancient-opera-stage-acoustics",
       "subdiscipline_ids": [
-        "computer_information",
-        "mathematics"
+        "theatre_chinese_opera",
+        "civil_architecture_planning"
       ],
-      "summary": "这是 Horizons 反馈系统验收用的一篇非正式入门样题。它用四道手写单选题检查二进制的基本含义：一位只有两种状态、按位权把 0 与 1 展开成十进制、8 位共有 256 种状态而不是 255 种，以及区分 17 种状态至少需要 5 位。内容只作系统反馈与入库验收，不代表每日研究或自动生成的文章。",
-      "title": "验收样题：用四位二进制读懂计数与信息量",
-      "topic_id": "cand_2c5a90f0d109"
+      "summary": "读完这篇，你会明白某些有顶亭式戏台的低矮天花与藻井为什么可能让唱腔听起来不那么容易散逸——不是靠魔法，而是靠声波反射与听觉的一种特性配合；你也会知道这套效果在哪些条件下可能失效，以及为什么现有可核查材料还不足以确认台板下那些传说中的缸瓮能否让观众听得更响。",
+      "title": "古戏台的低顶与藻井：一套可能的无源扩音逻辑",
+      "topic_id": "cand_cc33c8b678ae"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-24T14:33:31Z"
+  "updated_at": "2026-12-25T12:32:06Z"
 }
