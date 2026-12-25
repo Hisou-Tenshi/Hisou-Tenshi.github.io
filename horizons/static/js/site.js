@@ -6,6 +6,16 @@
 (function () {
   "use strict";
 
+  /* ------------------------------------------------ copyright year (runtime) */
+  function paintSiteYear() {
+    var current = new Date().getFullYear();
+    [].forEach.call(document.querySelectorAll("[data-site-year]"), function (el) {
+      var start = parseInt(el.getAttribute("data-year-start") || "", 10);
+      el.textContent = start && start < current ? start + "\u2013" + current : String(current);
+    });
+  }
+  paintSiteYear();
+
   /* ------------------------------------------------------------------ utils */
   function pad(value, width) {
     var text = String(value);
