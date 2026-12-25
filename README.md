@@ -85,7 +85,7 @@ node scripts/stamp-assets.mjs --check
 - `static/js/script.js`：主题切换（cookie `themeMode`/`themeState`，首屏前由 `<head>` 内联脚本上色，无闪白）、`[data-rv]` 滚动入场、导航滚动态/移动端抽屉、页脚年份、标签页标题彩蛋、角色立绘图灯箱、自绘 BGM 播放器（`preload="none"`，首帧不下载 mp3；歌名按命名约定拆成「标签 + 曲名」，超长时在播放位跑马灯）。**不再有** `worldtimeapi` 请求、FPS 覆盖层、加载遮罩。
 - `static/js/vault.js`：页面内「就地解锁」逻辑（见下文“私密内容”一节）。
 - 图片：所有位图都在 `static/img/opt/`，来源是 `static/img/` 下的原图。角色缩略图为 `opt/th/thNN.webp`（约 18 KB/张，原图 200 KB–1.6 MB）。
-- 字体：`static/fonts/display-900.woff2` 是 **Noto Sans SC Black（SIL OFL 1.1）子集化**后的 43.5 KB 字体，覆盖 ASCII 全量、0–9、常用中日标点与全站标题里出现过的字（`static/fonts/subset-chars.txt`），给 `.mega` / `.sec__title` / `.pagehead__title` / `.nf__code` 使用。标题文案增删字后要重新子集化（命令见 `static/fonts/README.txt`；**不要加 `--no-hinting`**，去掉 CFF 微调数据会让 FreeType 自动 hint，在 1x 屏上把字形交叉处的笔画啃出洞）。
+- 字体：`static/fonts/display-900.woff2` 是 **Noto Sans SC Black（SIL OFL 1.1）子集化**后的 90.3 KB 字体（2026-12-25 重建，576 字），覆盖 ASCII 全量、0–9、常用中日标点与全站标题里出现过的字（`static/fonts/subset-chars.txt`），给 `.mega` / `.sec__title` / `.pagehead__title` / `.nf__code` 使用。标题文案增删字后要重新子集化（命令见 `static/fonts/README.txt`；**不要加 `--no-hinting`**，去掉 CFF 微调数据会让 FreeType 自动 hint，在 1x 屏上把字形交叉处的笔画啃出洞）。
 - 路径：新页面统一使用**站点根绝对路径**（`/static/css/style.css`），因此子目录页面无需 `../` 前缀。
 - 旧文件名 `head.PNG`、`title.png`、`background.PNG`、`mobile-bg.jpg` **仍然保留**：`download/` 页把两张背景图作为公开壁纸直接提供下载，Staticrypt 模板（`template/my_template.html`）也还在引用它们，请不要删除。
 

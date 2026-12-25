@@ -13,34 +13,42 @@ Windows a 900-weight CJK headline otherwise falls back to Microsoft YaHei
 Bold (a fake-bold ~700), which is nowhere near heavy enough for the
 "雷霆大字" look.
 
-CHARACTER SET: 359 characters. This is the union of
+CHARACTER SET: 576 characters. This is the union of
 
-  * every character that occurs in display-size text on the site (77 unique
-    characters extracted from the live pages today; see "HOW subset-chars.txt
-    WAS DERIVED"), plus everything the previous 346-character build already
-    covered, so a page edit can never silently drop a glyph,
+  * every character that occurs in display-size text on the site today (441
+    unique characters incl. spaces, extracted from all non-horizons pages;
+    see "HOW subset-chars.txt WAS DERIVED"), plus everything the previous
+    359-character build already covered, so a page edit can never silently
+    drop a glyph,
   * the full ASCII printable range U+0020-U+007E,
   * ". , : % – — · × →" and the CJK punctuation used on the site
     （，。、；：？！「」『』【】〔〕（）［］｛｝《》〈〉…‥～￥＄％＆＊＋－＝＜＞｜＠＾＿｀＃）,
-  * the strings 緋想天Tools, 404, Hisou Tenshi, 比那名居天子, 下载, 关于.
+  * the strings 緋想天Tools, 404, Hisou Tenshi, 比那名居天子, 下载, 关于,
+    資源, 手机背景, PC.
 
 All ten digits 0-9 are included, including 8 and 9 — the homepage stats row
-uses 8 (e.g. "8 部 玩过游戏") and 19.4k-style numbers, and before this rebuild
-the subset only had 0-7, so 8 and 9 fell back to the system font and rendered
-visibly thinner and smaller than their neighbours. If you add a new heading
-with a character that is not in subset-chars.txt, that ONE glyph falls back
-to the next family in --font-display (see "TO EXTEND THE SET" below).
+uses 8 (e.g. "8 部 玩过游戏") and 19.4k-style numbers, and before the
+2026-11-12 rebuild the subset only had 0-7, so 8 and 9 fell back to the system
+font and rendered visibly thinner and smaller than their neighbours. If you
+add a new heading with a character that is not in subset-chars.txt, that ONE
+glyph falls back to the next family in --font-display (see "TO EXTEND THE SET"
+below).
 
-The 13 characters added by the 2026-11-12 rebuild are
-传 平 折 施 时 痕 腾 藏 轮 迹 送 造 门. They were missing from the previous
-subset, so on macOS (and any platform without a 900-weight CJK fallback) those
-glyphs silently dropped to PingFang SC Semibold while the rest of the same
-heading stayed Noto Sans SC Black — the heading looked half-bold, half-light.
-That was the "部分文字字体出错" bug reported for Chrome and Safari on macOS.
-Now a full-coverage check over all nine pages reports every display glyph
-as the custom face (see VERIFICATION below). Because pages keep changing,
-extract2-style tooling UNIONS its output with the existing subset-chars.txt
-instead of replacing it (see "HOW subset-chars.txt WAS DERIVED").
+The 217 characters added by the 2026-12-25 rebuild are
+こじたとびへよりれろスペル・七不世两主之乎九事五低你保信修借值側共内决几创初别
+前務区单博印却卷収口另只可各同后启呈告味善回均域填境墨夏外夢如妥字存季守封小层履
+巡巧差布帜帳幻库庫庭式往得御息情意愿房所找把护拾拿按换收故数文旧明易春晤書最月
+朱条来构果枢架样案档楚楼此殿气沿法涯添清焕物特琉璃界百相着破示礼社神种突筑篇类
+約結约级线组细结绘给缘缮翻蔵蕴衣裁装規见规览記護评语说谁谈貌质跃距跳身远遇遍遗
+郷量鉴録长間间阅难雲霊音韵頂页马高鸣麗.
+They were missing from the previous subset, so on macOS (and any platform
+without a 900-weight CJK fallback) those glyphs silently dropped to PingFang
+SC Semibold while the rest of the same heading stayed Noto Sans SC Black —
+the heading looked half-bold, half-light. That was the "部分文字字体出错" bug
+reported for Chrome and Safari on macOS, and it recurred as pages changed.
+Because pages keep changing, the extractor UNIONS its output with the existing
+subset-chars.txt instead of replacing it (see "HOW subset-chars.txt WAS
+DERIVED").
 
 FONT
 ----
@@ -70,34 +78,32 @@ LICENCE
   name "Noto" without permission. "Noto Sans SC Black" here is unmodified
   glyph data, subset only.
 
-SUBSET
-------
-  Characters          359 (203 CJK ideographs + 12 kana + 95 ASCII printable
-                      + 49 punctuation/symbols; 346 of them are shared with
-                      the previous build, 13 are new)
-  Glyphs in file      367 (359 mapped CFF ids + .notdef + 7 unmapped side
-                      glyphs the subsetter keeps for the kept name/GSUB data)
-  cmap entries        359
+SUBSET (current 2026-12-25 build)
+---------------------------------
+  Characters          576 (406 CJK ideographs + 26 kana + 95 ASCII printable
+                      + 49 punctuation/symbols; 359 shared with the previous
+                      build, 217 new)
+  Glyphs in file      576 (.notdef + 575 mapped glyphs; 576 cmap entries
+                      because one glyph serves two code points)
+  cmap entries        576
   Byte size before    8,855,916 bytes  (source OTF, 31,036 glyphs)
-  Byte size after        50,972 bytes  (49.78 KiB)  = 82.9% of the 60 KB budget
-                      (10,468 bytes of headroom left)
-  SHA-256 (woff2)      3402f296b4fed34b6300009bfdbee1f158fa01504b3ee4a4c58b6e9a160c19ff
-  SHA-256 (chars)      be506811a290100b3d31bca4b78d6cd35993e7b6abdd4c2a7c43e3ce309cb201
+  Byte size after        92,444 bytes  (90.28 KiB)  = 154.1% of the old 60 KB
+                      target (coverage was prioritised over the old budget)
+  SHA-256 (woff2)      9c7fb65df96891f53b69c97e33cb09cd8058cab5ed0e5ad7c8a0987076dd0b94
+  SHA-256 (chars)      cb810992c5e23ff8bf932d1faa2ffed6e6d71037dece058eecf0fe4852792884
   Font tables kept     BASE CFF GPOS GSUB OS/2 VORG cmap head hhea hmtx
                        maxp name post vhea vmtx
 
-  The previous shipped file was the 346-character build (47,896 B, SHA-256
-  e4c59ec4b170e2733e8e08eb4a69ef817b2e96ba1ff9ac029a9d0f29b6070119). It is
-  superseded because it was missing 13 glyphs that are on the site today; it
-  also caused the mixed-weight heading reported on macOS. Before that shipped
-  the 329-character build (44,524 B, SHA-256
-  51c6f53c08845d81f09b2ae88113d0a1b7a96c876d10af02637890e48cf3fe91).
-  Before that came an 118-character build (17,844 B), and before that a build
-  with --no-hinting that rendered broken at 1x (see KEEP THE HINTS below).
+  History: the previous shipped file was the 359-character build (50,972 B,
+  SHA-256 3402f296b4fed34b6300009bfdbee1f158fa01504b3ee4a4c58b6e9a160c19ff),
+  itself following the 346-character build (47,896 B, SHA-256
+  e4c59ec4b170e2733e8e08eb4a69ef817b2e96ba1ff9ac029a9d0f29b6070119), the
+  329-character build (44,524 B), an 118-character build (17,844 B), and a
+  --no-hinting build that rendered broken at 1x (see KEEP THE HINTS below).
 
-COMMAND USED (fontTools 4.51.0 for this rebuild, 4.66.0 for the previous one;
-any 4.x works. brotli is required for --flavor=woff2; brotli is what actually
-compresses the CFF data to ~200x smaller)
+COMMAND USED (fontTools 4.51.0 for the 2026-11-12 rebuild, 4.66.0 for the
+2026-10-31 one; any 4.x works. brotli is required for --flavor=woff2; brotli
+is what actually compresses the CFF data to ~100x smaller)
 
   python -m fontTools.subset NotoSansSC-Black.otf \
       --text-file=subset-chars.txt \
@@ -251,6 +257,29 @@ USAGE (already wired in this repo — static/css/root.css:182-197)
   900 face, a rule saying font-weight: 700 (as .stat__num does) still gets the
   900 face, because style.css sets font-synthesis-weight: none — that is why
   the stat numbers are heavy.
+
+VERIFICATION OF THIS BUILD (2026-12-25, macOS, fontTools 4.x)
+-------------------------------------------------------------
+  Source: NotoSansSC-Black.otf (8,855,916 B, 31,036 glyphs, name ID 4
+  "Noto Sans SC Black", usWeightClass 900) freshly downloaded from the
+  Source URL above. LXGW WenKai v1.530 (LXGWWenKai-Regular.ttf, 25,928,940 B)
+  was freshly downloaded from the lxgw/LxgwWenKai v1.530 release and used to
+  rebuild static/fonts/shrine-hand.woff2 (2,033 characters, 450,384 B) and
+  its copy under horizons/static/fonts/.
+  * display-900.woff2: 576 cmap entries, 576 glyphs, weight 900, name ID 4
+    "Noto Sans SC Black"; name IDs 13/14 still contain the OFL text; all
+    576 characters of subset-chars.txt resolve; 0 missing display glyphs
+    across all non-horizons HTML pages.
+  * Hints kept: every subset glyph still carries its hintmask skeleton
+    (1,609 hintmask ops across the 576 glyphs; --no-hinting was NOT used).
+  * ShrineHand: scripts/subset-shrine-font.py --check reports 2,031 required
+    characters covered; 0 missing ideographs/kana across the current site
+    copy (root pages + horizons).
+  * Cache busting: node scripts/stamp-assets.mjs rewrote the ?v= on every
+    root-site reference (shrine-hand -> ?v=0da780c2, display-900 ->
+    ?v=9c7fb65d); blogs/2026-yearbook/index.html carries its inline
+    @font-face hash updated by hand because the stamper only rewrites HTML
+    attributes, not inline <style> text.
 
 VERIFICATION OF THIS BUILD (2026-11-12, macOS 26.7.3, headless Chrome
 157.0.8103.51, fontTools 4.51.0)
