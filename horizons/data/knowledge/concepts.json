@@ -11,7 +11,7 @@
       "canonical_name": "藻井",
       "concept_id": "cpt_1ba1fcb18fed",
       "deepening_notes": [],
-      "description": "中国传统建筑中位于顶部的穹顶状或层叠凹入式天花构造。就戏台声学而言，藻井的曲面或凹顶可能把向上传播的声波反射回观众区或舞台，形成早期反射声；但具体能覆盖哪些座位、贡献多大，取决于曲面几何与声源、听点位置，不能一概而论。",
+      "description": "中国传统建筑中位于顶部的穹顶状或层叠凹入式天花构造。在戏台里，藻井曲面与低矮天花共同充当“声音外壳”，把向上传播的声波反射回观众区与舞台，为唱腔提供有益反射。",
       "discipline_ids": [
         "arts_design",
         "engineering_technology_information"
@@ -41,7 +41,7 @@
       "canonical_name": "球面扩散与距离衰减",
       "concept_id": "cpt_34459e1673e8",
       "deepening_notes": [],
-      "description": "点声源在自由场中近似沿球面向外辐射，声能摊到越来越大的球面上；距离加倍时球面面积变为四倍，正对声源的听点声强约为原来的四分之一。这是声音在开阔田野中随距离变弱的基本几何原因，实际户外环境还会受地面反射与空气吸收影响而偏离理想模型。",
+      "description": "点声源在自由场中近似沿球面向外辐射，声能摊到越来越大的球面上；距离加倍时球面面积变为四倍，正对声源的听点声强约为原来的四分之一。这是声音在开阔田野中随距离变弱的几何根源。",
       "discipline_ids": [
         "engineering_technology_information"
       ],
@@ -69,7 +69,7 @@
       "canonical_name": "声学共振",
       "concept_id": "cpt_3b4211be7675",
       "deepening_notes": [],
-      "description": "空腔或结构在受到与其固有频率相近的声波激励时响应增强的现象，具有频率选择性，不会对所有声音一视同仁地放大。空瓶吹气发声是直观例子；台板下空腔理论上可能共振，但从腔内响应增强到观众席声压增加还隔着耦合与传播等环节。",
+      "description": "空腔或结构在受到与其固有频率相近的声波激励时响应增强的现象，具有频率选择性，只对特定频段强烈放大。空瓶吹气发声是直观例子；台板下空腔虽有共振条件，转化为观众席增益还需耦合与辐射环节。",
       "discipline_ids": [
         "engineering_technology_information"
       ],
@@ -98,7 +98,7 @@
       "canonical_name": "优先效应",
       "concept_id": "cpt_493abc8c0466",
       "deepening_notes": [],
-      "description": "听觉系统处理先后到达的两路相似声音时表现出的现象，又称哈斯效应，包括将短延迟反射并入同一听觉事件的融合，以及判断声源方向时偏向先到声的定位效应。文章按相同或几乎相同的复杂信号给出约1—50毫秒的参考范围，但强调这不是固定阈值，还需看信号相似度与相对声级。",
+      "description": "听觉系统处理先后到达的两路相似声音时表现出的现象，又称哈斯效应。它既包括把约 1–50 毫秒内的短延迟反射并入单一听觉事件的融合，也包括判断声源方向时偏向先到声的定位效应。",
       "discipline_ids": [
         "engineering_technology_information",
         "arts_design"
@@ -134,7 +134,7 @@
       "canonical_name": "听觉融合",
       "concept_id": "cpt_852baa423e95",
       "deepening_notes": [],
-      "description": "优先效应的一种表现：当反射声与直达声时间差较短、信号高度相似且相对声级适当时，听觉系统倾向于把两路声音认成同一个听觉事件，而不听成独立的第二声。融合不等于反射声不存在，也不等于整体更响或更清楚；需要与定位偏向、响度变化分别判断。",
+      "description": "优先效应的核心表现之一：当反射声与直达声延迟约在 1–50 毫秒、信号内容相近且声级配合适当时，听觉系统把两路声音合并成一个听觉事件，让短延迟反射融入直达声而不被听成独立的回声。",
       "discipline_ids": [
         "engineering_technology_information",
         "arts_design"
@@ -170,7 +170,7 @@
       "canonical_name": "先到声定位偏向",
       "concept_id": "cpt_af70bb913532",
       "deepening_notes": [],
-      "description": "听觉判断声源来向时，会倾向于把方向归到最先到达的那路声音，而不是稍后到达的反射声。这是优先效应的另一面，与两路声音是否融合成单一听觉事件可以分开判断；相关证据来自特定耳机短脉冲实验，不能直接等同于戏台观众席上的实测结果。",
+      "description": "听觉判断声源来向时，倾向于把方向归到最先到达的那路声音，而不是稍后到达的反射声。耳机实验表明它与两路声音能否融合成同一事件可以分离，说明归并声音与判断来向各有规律。",
       "discipline_ids": [
         "engineering_technology_information",
         "arts_design"
@@ -206,7 +206,7 @@
       "canonical_name": "无源声学增强",
       "concept_id": "cpt_c357c769bbe9",
       "deepening_notes": [],
-      "description": "不消耗外部电能、不依赖扩声设备，而通过建筑形体、界面反射或空腔共振等被动方式改变声能分布与到达时序，使特定区域的听感获得改善。古戏台低顶与藻井可能属于此类机制；它不产生新能量，效果受几何、吸声、延迟和听觉条件限制。",
+      "description": "不消耗外部电能、不依赖扩声设备，而通过建筑形体、界面反射等被动方式改变声能分布与到达时序，改善听众席听感的声学思路。古戏台低顶与藻井的“声音外壳”正是典型例子：不产生新能量，只调度声能去向。",
       "discipline_ids": [
         "arts_design",
         "engineering_technology_information"
@@ -235,7 +235,7 @@
       "canonical_name": "台下缸瓮共鸣假说",
       "concept_id": "cpt_c8075aac98af",
       "deepening_notes": [],
-      "description": "一种关于部分传统戏台在台板下埋设缸瓮、借其空腔共振增强唱腔的待检验说法。空腔共振本身真实存在，但要证明观众席声压或特定频段真的增强，需要耦合、辐射和传播链条的证据；文章所依据的可核对材料没有给出此类测量，因而只能视为假说。",
+      "description": "关于部分传统戏台在台板下埋设缸瓮、借空腔共振增强唱腔的说法。历史文献有埋瓮记载，但现代声学调查仍把它列为谜题：从腔内频率选择性共振到观众席可测的声压增益之间，还缺关键的实测证据。",
       "discipline_ids": [
         "arts_design",
         "engineering_technology_information"
@@ -271,7 +271,7 @@
       "canonical_name": "早期反射声",
       "concept_id": "cpt_d0eb869af802",
       "deepening_notes": [],
-      "description": "指经天花板、藻井、墙面或地面等界面反射后，比直达声稍晚到达听者的声波。古戏台低顶与藻井可能把本来向上散逸的声波折回观众区或舞台，形成短延迟反射；其能否到达某座位、延迟多大，取决于界面几何、演员与听众位置及路径长度。",
+      "description": "经天花板、藻井、墙面等界面反射后，比直达声稍晚到达听者的声波。在古戏台里，低顶与藻井把向上散逸的声能折回观众席形成早期反射；延迟短且声级合适时，这些反射能并入直达声声像。",
       "discipline_ids": [
         "engineering_technology_information",
         "arts_design"
@@ -299,7 +299,7 @@
       "canonical_name": "亭式戏台",
       "concept_id": "cpt_fe2fcb7c6624",
       "deepening_notes": [],
-      "description": "中国传统戏台的一种形制：舞台三面向观众敞开并伸入观众区，上方常有相对低矮的天花板，部分实例设有穹顶状藻井。这种几何使顶部界面有可能拦截向上散逸的声波并折向观众区或舞台，是文章讨论无源声学增强的主要建筑对象；并非每座亭式戏台都配藻井。",
+      "description": "中国传统戏台的一种常见形制：舞台三面向观众敞开并伸入观众区，上方有相对低矮的天花板，常配穹顶状藻井。低顶与藻井共同构成文献明确描述的“声音外壳”，是讨论戏台无源声学增强的主要对象。",
       "discipline_ids": [
         "arts_design",
         "engineering_technology_information"
