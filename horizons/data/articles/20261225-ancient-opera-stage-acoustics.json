@@ -18,7 +18,7 @@
     "editors": [
       "gpt-6.2-sol",
       "deepseek-v4-pro",
-      "kimi3.2flash"
+      "kimi-k3.2-flash"
     ],
     "planners": [
       "gemini-helium",
