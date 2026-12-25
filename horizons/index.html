@@ -10,7 +10,7 @@
   <meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="/horizons/static/favicon.svg?v=553208e9" type="image/svg+xml">
   <link rel="stylesheet" href="/horizons/static/vendor/katex/katex.min.css?v=00e0b094">
-  <link rel="stylesheet" href="/horizons/static/css/style.css?v=6f5f65ac">
+  <link rel="stylesheet" href="/horizons/static/css/style.css?v=306e61dd">
 </head>
 <body class="page page-home">
   <a class="skip-link" href="#main">跳到正文</a>
@@ -38,7 +38,7 @@
       </div>
       <p class="masthead-note">
         <span class="masthead-edition">每日一刊</span>
-<span class="masthead-date"><time datetime="2026-12-25T12:58:44Z">2026.12.25</time></span>      </p>
+<span class="masthead-date"><time datetime="2026-12-25T13:42:36Z">2026.12.25</time></span>      </p>
     </div>
   </header>
 
@@ -60,7 +60,10 @@
   <div class="wrap">
     <div class="front-top">
       <p class="kicker"><span class="kicker-mark" aria-hidden="true"></span>地平线 <span lang="en">/ HORIZONS</span><span class="kicker-dot" aria-hidden="true">·</span>一份关于“如何理解”的每日刊物</p>
-      <p class="front-coords num" aria-hidden="true">N 00°00′ · E 00°00′ · 观测站</p>
+      <p class="front-coords">
+        <span class="hero-seal" aria-hidden="true"><span>探索</span><span>日新</span></span>
+        <span class="front-coords-text"><span lang="ja">有頂天より</span><span class="front-coords-en" lang="en">HISOU TENSHI · DAILY</span></span>
+      </p>
     </div>
     <h1 id="front-title" class="front-title">
       <span class="front-title-zh">认知演化<span class="front-title-tail">引擎</span></span>
@@ -70,6 +73,18 @@
       <p class="front-lead">每天，向一个值得理解的问题多走一步。</p>
       <p class="front-note">用解释型中文长文，讲清原理、机制与因果。阅读与反馈完全自愿——答错不会“记仇”，它只告诉我们，下一篇该从哪里讲起。</p>
     </div>
+    <svg class="hero-emblem" viewBox="0 0 240 180" aria-hidden="true" focusable="false">
+      <g fill="none" stroke="currentColor">
+        <path d="M14 162A106 106 0 0 1 226 162" stroke-width="1.2" opacity=".65"/>
+        <path d="M32 162A88 88 0 0 1 208 162" stroke-width="0.9" opacity=".3" stroke-dasharray="3 5"/>
+        <path d="M176 147L187.6 143.9 M170.2 133L180.6 127 M161 121L169.5 112.5 M149 111.8L155 101.4 M135 106L138.1 94.4 M105 106L101.9 94.4 M91 111.8L85 101.4 M79 121L70.5 112.5 M69.8 133L59.4 127 M64 147L52.4 143.9" stroke="var(--accent)" stroke-width="1.2" opacity=".8"/>
+        <path d="M226 162L237 162 M211.8 109L221.3 103.5 M173 70.2L178.5 60.7 M120 56L120 45 M67 70.2L61.5 60.7 M28.2 109L18.7 103.5 M14 162L3 162" stroke-width="1.3" opacity=".7"/>
+        <path d="M226.4 143.2L232.3 142.2 M221.5 125.1L227.1 123 M202.7 92.6L207.3 88.7 M189.4 79.3L193.3 74.7 M156.9 60.5L159 54.9 M138.8 55.6L139.8 49.7 M101.2 55.6L100.2 49.7 M83.1 60.5L81 54.9 M50.6 79.3L46.7 74.7 M37.3 92.6L32.7 88.7 M18.5 125.1L12.9 123 M13.6 143.2L7.7 142.2" stroke-width="1" opacity=".45"/>
+      </g>
+      <path d="M80 162A40 40 0 0 1 160 162Z" class="plate-sun"/>
+      <path d="M70 162A50 50 0 0 1 170 162" fill="none" stroke="var(--accent)" stroke-width="1" opacity=".5"/>
+      <path d="M4 162H236" stroke="currentColor" stroke-width="2.2"/>
+    </svg>
     <div class="tick-rule" aria-hidden="true"></div>
   </div>
 </section>
@@ -92,33 +107,104 @@
       </div>
     </div>
     <figure class="plate lead-plate">
-      <svg class="plate-svg" viewBox="0 0 420 330" role="img" aria-label="地平线图版：一枚半升的太阳停在水平线上，上方是网格与同心弧线">
-  <g fill="none" stroke="currentColor" stroke-width="1" opacity=".16" aria-hidden="true">
-    <path d="M30 40h360M30 68h360M30 96h360M30 124h360M30 152h360M30 180h360M30 204h360"/>
-    <path d="M60 24v206M150 24v206M270 24v206M360 24v206" opacity=".6"/>
+      <svg class="plate-svg" viewBox="0 0 560 476" role="img" aria-label="地平观测图：量角天球仪上，朱红半日升于水平基准线，太阳光芒向四周散开；一条朱红虚线轨迹越过天球外圈，指向右上方尚未观测的新地平线；水平线下是刻度与剖面线勾勒的已知地层与铅垂观测原点。">
+  <defs>
+    <pattern id="hp-hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(0)">
+      <path d="M0 9L9 0" fill="none" stroke="currentColor" stroke-width="0.8" opacity=".32"/>
+    </pattern>
+  </defs>
+
+  <!-- 图版纸面与双线内框 -->
+  <rect class="p-panel" x="10" y="10" width="540" height="456"/>
+  <rect x="14.5" y="14.5" width="531" height="447" fill="none" stroke="var(--rule)" stroke-width="0.7" aria-hidden="true"/>
+
+  <!-- 图版题头：双细线版式 -->
+  <rect x="28" y="28" width="9" height="9" class="plate-sun"/>
+  <text x="45" y="37" class="p-mono p-muted" font-size="11" letter-spacing="1.8">HORIZONS OBSERVATORY · 地平观测</text>
+  <text x="28" y="59" class="p-serif p-ink" font-size="20" font-weight="700" letter-spacing="1">地平观测图</text>
+  <path d="M144 43V61" stroke="currentColor" stroke-width="0.8" opacity=".4" aria-hidden="true"/>
+  <text x="153" y="57" class="p-mono p-muted" font-size="10.5" letter-spacing="1.3">ALTITUDE · HORIZON · ASCENT</text>
+  <text x="532" y="37" text-anchor="end" class="p-mono p-ink" font-size="12" font-weight="700" letter-spacing="1.2">FIG. 01</text>
+  <text x="532" y="56" text-anchor="end" class="p-mono p-muted" font-size="10" letter-spacing="1">基准面 0°00′</text>
+  <path d="M28 69H532" stroke="currentColor" stroke-width="1.3"/>
+  <path d="M28 72.5H532" stroke="currentColor" stroke-width="0.6" opacity=".45"/>
+
+  <!-- 天球外圈（量角肢）与分度刻度 -->
+  <g aria-hidden="true">
+    <path class="p-limb" d="M35 336A233 233 0 0 1 501 336" stroke-width="1" opacity=".7"/>
+    <path class="p-limb" d="M49 336A219 219 0 0 1 487 336" stroke-width="1.4"/>
+    <path class="p-tick" d="M486.7 324.5L493.7 324.2 M485.8 313.1L492.8 312.4 M484.3 301.7L491.2 300.6 M482.2 290.5L489.1 289 M476.3 268.3L482.9 266.2 M472.5 257.5L479 255 M468.1 246.9L474.5 244.1 M463.1 236.6L469.4 233.4 M451.7 216.7L457.5 212.9 M445.2 207.3L450.8 203.2 M438.2 198.2L443.6 193.8 M430.7 189.5L436 184.8 M414.5 173.3L419.2 168 M405.8 165.8L410.2 160.4 M396.7 158.8L400.8 153.2 M387.3 152.3L391.1 146.5 M367.4 140.9L370.6 134.6 M357.1 135.9L359.9 129.5 M346.5 131.5L349 125 M335.7 127.7L337.8 121.1 M313.5 121.8L315 114.9 M302.3 119.7L303.4 112.8 M290.9 118.2L291.6 111.2 M279.5 117.3L279.8 110.3 M256.5 117.3L256.2 110.3 M245.1 118.2L244.4 111.2 M233.7 119.7L232.6 112.8 M222.5 121.8L221 114.9 M200.3 127.7L198.2 121.1 M189.5 131.5L187 125 M178.9 135.9L176.1 129.5 M168.6 140.9L165.4 134.6 M148.7 152.3L144.9 146.5 M139.3 158.8L135.2 153.2 M130.2 165.8L125.8 160.4 M121.5 173.3L116.8 168 M105.3 189.5L100 184.8 M97.8 198.2L92.4 193.8 M90.8 207.3L85.2 203.2 M84.3 216.7L78.5 212.9 M72.9 236.6L66.6 233.4 M67.9 246.9L61.5 244.1 M63.5 257.5L57 255 M59.7 268.3L53.1 266.2 M53.8 290.5L46.9 289 M51.7 301.7L44.8 300.6 M50.2 313.1L43.2 312.4 M49.3 324.5L42.3 324.2"/>
+    <path class="p-tick" d="M479.5 279.3L491.1 276.2 M422.9 181.1L431.3 172.7 M324.7 124.5L327.8 112.9 M211.3 124.5L208.2 112.9 M113.1 181.1L104.7 172.7 M56.5 279.3L44.9 276.2" stroke-width="1.3" opacity=".85"/>
   </g>
+
+  <!-- 辐线、等高弧与子午线 -->
   <g fill="none" stroke="currentColor" aria-hidden="true">
-    <path d="M40 230a170 170 0 0 1 340 0" stroke-width="1.4" opacity=".8"/>
-    <path d="M90 230a120 120 0 0 1 240 0" stroke-width="1" opacity=".38" stroke-dasharray="2 6"/>
-    <path d="M140 230a70 70 0 0 1 140 0" stroke-width="1" opacity=".3"/>
+    <path d="M297 328.2L474.7 280.6 M294 321L453.3 229 M289.2 314.8L419.3 184.7 M283 310L375 150.7 M275.8 307L323.4 129.3 M260.2 307L212.6 129.3 M253 310L161 150.7 M246.8 314.8L116.7 184.7 M242 321L82.7 229 M239 328.2L61.3 280.6" stroke-width="0.75" opacity=".14"/>
+    <path d="M188 336A80 80 0 0 1 348 336" stroke-width="0.9" opacity=".26" stroke-dasharray="3 5"/>
+    <path d="M118 336A150 150 0 0 1 418 336" stroke-width="0.9" opacity=".26" stroke-dasharray="3 5"/>
+    <path d="M268 336V154" stroke-width="0.85" opacity=".32" stroke-dasharray="6 4"/>
   </g>
-  <path class="plate-sun" d="M166 230a44 44 0 0 1 88 0Z" aria-hidden="true"/>
-  <path class="plate-sun-line" d="M166 230a44 44 0 0 1 88 0" fill="none" stroke="currentColor" stroke-width="1" opacity=".5" aria-hidden="true"/>
-  <g class="plate-horizon" aria-hidden="true">
-    <path d="M14 230h392" fill="none" stroke="currentColor" stroke-width="2.5"/>
-    <path d="M14 238h392" fill="none" stroke="currentColor" stroke-width="1" opacity=".35"/>
-    <g stroke="currentColor" stroke-width="1.2" opacity=".65">
-      <path d="M30 230v5M60 230v5M90 230v5M120 230v5M150 230v5M180 230v5M210 230v5M240 230v5M270 230v5M300 230v5M330 230v5M360 230v5M390 230v5"/>
-    </g>
+
+  <!-- 角度读数与天顶注记 -->
+  <g class="p-mono p-muted" font-size="11" text-anchor="middle" aria-hidden="true">
+    <text x="96.5" y="241">30°</text>
+    <text x="169" y="168.5">60°</text>
+    <text x="268" y="141">90°</text>
+    <text x="367" y="168.5">60°</text>
+    <text x="439.5" y="241">30°</text>
   </g>
-  <g class="plate-labels" fill="currentColor" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4" aria-hidden="true">
-    <text x="30" y="20">FIG. 01 · 地平线图版</text>
-    <text x="390" y="20" text-anchor="end">HORIZONS</text>
-    <text x="30" y="314">0° — 90°</text>
-    <text x="390" y="314" text-anchor="end">REFERENCE PLATE</text>
+  <text x="268" y="95" text-anchor="middle" class="p-mono p-muted" font-size="11" letter-spacing="1.6">天顶 · ZENITH</text>
+
+  <!-- 地平线下的地层剖面与刻度（先画，让地平线压在前景） -->
+  <rect x="28" y="337" width="504" height="75" class="p-earth"/>
+  <rect x="28" y="337" width="504" height="75" fill="url(#hp-hatch)" style="color: var(--rule-strong)" aria-hidden="true"/>
+  <g fill="none" stroke="currentColor" aria-hidden="true">
+    <path d="M28 362Q96 359 162 362T296 361T430 363T532 361" stroke-width="0.8" opacity=".2"/>
+    <path d="M28 392Q110 395 188 391T340 393T532 391" stroke-width="0.8" opacity=".2"/>
+    <path d="M46 337V341.5 M58 337V341.5 M70 337V341.5 M94 337V341.5 M106 337V341.5 M118 337V341.5 M142 337V341.5 M154 337V341.5 M166 337V341.5 M190 337V341.5 M202 337V341.5 M214 337V341.5 M238 337V341.5 M250 337V341.5 M262 337V341.5 M286 337V341.5 M298 337V341.5 M310 337V341.5 M334 337V341.5 M346 337V341.5 M358 337V341.5 M382 337V341.5 M394 337V341.5 M406 337V341.5 M430 337V341.5 M442 337V341.5 M454 337V341.5 M478 337V341.5 M490 337V341.5 M502 337V341.5" stroke-width="0.85" opacity=".5"/>
+    <path d="M34 337V345 M82 337V345 M130 337V345 M178 337V345 M226 337V345 M274 337V345 M322 337V345 M370 337V345 M418 337V345 M466 337V345" stroke-width="1" opacity=".7"/>
+    <path d="M28 358H34M28 376H34M28 394H34M526 358H532M526 376H532M526 394H532" stroke-width="1" opacity=".6"/>
   </g>
+  <path d="M28 412H532" stroke="currentColor" stroke-width="1.2"/>
+
+  <!-- 半升红日与光芒 -->
+  <g fill="none" stroke="var(--accent)" aria-hidden="true">
+    <path d="M268 264L268 248 M280.5 265.1L283.3 249.3 M292.6 268.3L298.1 253.3 M304 273.6L312 259.8 M314.3 280.8L324.6 268.6 M323.2 289.7L335.4 279.4 M330.4 300L344.2 292 M335.7 311.4L350.7 305.9 M338.9 323.5L354.7 320.7 M255.5 265.1L252.7 249.3 M243.4 268.3L237.9 253.3 M232 273.6L224 259.8 M221.7 280.8L211.4 268.6 M212.8 289.7L200.6 279.4 M205.6 300L191.8 292 M200.3 311.4L185.3 305.9 M197.1 323.5L181.3 320.7" stroke-width="1.15" opacity=".85"/>
+    <path d="M204 336A64 64 0 0 1 332 336" stroke-width="1" opacity=".45"/>
+  </g>
+  <path class="plate-sun" d="M216 336A52 52 0 0 1 320 336Z"/>
+
+  <!-- 水平基准线压顶，向两侧延伸至图幅边界 -->
+  <path d="M28 336H532" fill="none" stroke="currentColor" stroke-width="2.6"/>
+  <text x="28" y="328" class="p-mono p-muted" font-size="11" letter-spacing="1" aria-hidden="true">E</text>
+  <text x="532" y="328" text-anchor="end" class="p-mono p-muted" font-size="11" letter-spacing="1" aria-hidden="true">W</text>
+
+  <!-- 越出当前视界的探索轨迹与目标点 -->
+  <path d="M306 282Q368 250 449 166" fill="none" stroke="var(--paper)" stroke-width="4.6" stroke-linecap="round" aria-hidden="true"/>
+  <path d="M306 282Q368 250 449 166" fill="none" stroke="var(--accent)" stroke-width="1.8" stroke-dasharray="5 4" aria-hidden="true"/>
+  <polygon points="451.8,163.1 445.4,176.4 438.7,170" fill="var(--accent)" stroke="var(--paper)" stroke-width="1.4" paint-order="stroke fill" aria-hidden="true"/>
+  <circle cx="462" cy="153" r="7" class="p-target"/>
+  <text x="466" y="118" text-anchor="middle" class="p-serif p-ink" font-size="14" font-weight="700">下一道地平线</text>
+  <text x="466" y="135" text-anchor="middle" class="p-mono p-muted" font-size="10" letter-spacing=".8">尚未观测 · +1°</text>
+  <!-- 铅垂线与观测原点 -->
+  <path d="M268 337V392" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" aria-hidden="true"/>
+  <polygon points="268,390 262.5,399 268,405 273.5,399" class="p-bob" aria-hidden="true"/>
+  <text x="284" y="403" class="p-mono p-ink p-halo" font-size="11">观测原点 · 立足之处</text>
+  <text x="36" y="403" class="p-serif p-ink p-halo" font-size="12.5">已知的厚度</text>
+
+  <!-- 图版底注：比例尺与观测原则 -->
+  <path d="M28 428H532" stroke="currentColor" stroke-width="0.8" opacity=".45"/>
+  <g aria-hidden="true">
+    <rect x="28" y="441" width="18" height="6" class="p-scale-dark"/>
+    <rect x="46" y="441" width="18" height="6" class="p-scale-light"/>
+    <rect x="64" y="441" width="18" height="6" class="p-scale-dark"/>
+    <rect x="82" y="441" width="18" height="6" class="p-scale-light"/>
+    <path d="M28 441H100V447H28Z" fill="none" stroke="currentColor" stroke-width="0.8"/>
+  </g>
+  <text x="110" y="449" class="p-mono p-muted" font-size="10.5" letter-spacing=".5">步幅标尺 · 每一格都可复核</text>
+  <text x="532" y="449" text-anchor="end" class="p-mono p-muted" font-size="10.5" letter-spacing=".6">视高 +1 · 视界外推</text>
 </svg>
-      <figcaption class="plate-caption"><span class="plate-caption-no">图版 01</span>每一个答案，都只是下一道地平线的起点。</figcaption>
+      <figcaption class="plate-caption"><span class="plate-caption-no">图版 01</span><div class="plate-caption-body"><p class="plate-caption-title">站得越高，地平线退得越远。</p><p class="plate-caption-text">红日升处是此刻的理解边界，朱红虚线指向尚未观测的方向；每天读懂一个问题，就是把脚下的立足点抬高一点。</p></div></figcaption>
     </figure>
   </div>
 </section>
@@ -127,7 +213,7 @@
 <section class="section" id="recent" aria-labelledby="recent-heading">
   <div class="wrap">
     <div class="section-bar">
-      <h2 class="section-title" id="recent-heading"><span class="sec-no num" aria-hidden="true">02</span><span class="sec-label">最近文章</span><span class="sec-en" lang="en">Contents</span></h2>
+      <h2 class="section-title" id="recent-heading"><span class="sec-no num" aria-hidden="true">01</span><span class="sec-label">最近文章</span><span class="sec-en" lang="en">Contents</span></h2>
       <a class="sec-more" href="/horizons/articles/">全部 1 篇 <span class="arrow" aria-hidden="true">→</span></a>
     </div>
     <ol class="issue-list">
@@ -151,7 +237,7 @@
 <section class="section section-coverage" aria-labelledby="coverage-heading">
   <div class="wrap">
     <div class="section-bar">
-      <h2 class="section-title" id="coverage-heading"><span class="sec-no num" aria-hidden="true">03</span><span class="sec-label">学科覆盖概览</span><span class="sec-en" lang="en">The map</span></h2>
+      <h2 class="section-title" id="coverage-heading"><span class="sec-no num" aria-hidden="true">02</span><span class="sec-label">学科覆盖概览</span><span class="sec-en" lang="en">The map</span></h2>
       <a class="sec-more" href="/horizons/disciplines/">打开完整地图 <span class="arrow" aria-hidden="true">→</span></a>
     </div>
     <p class="section-note">共 1 篇文章。多学科交叉文章按权重分摊计入长期与近期窗口，合计守恒——地图不重复计数。</p>
@@ -472,7 +558,7 @@
 <section class="section" aria-labelledby="explore-heading">
   <div class="wrap">
     <div class="section-bar">
-      <h2 class="section-title" id="explore-heading"><span class="sec-no num" aria-hidden="true">04</span><span class="sec-label">探索入口</span><span class="sec-en" lang="en">Ways in</span></h2>
+      <h2 class="section-title" id="explore-heading"><span class="sec-no num" aria-hidden="true">03</span><span class="sec-label">探索入口</span><span class="sec-en" lang="en">Ways in</span></h2>
       <span class="sec-aside">三条路线，任选其一</span>
     </div>
     <nav class="explore-grid" aria-label="探索入口">
@@ -536,7 +622,7 @@
       </div>
       <p class="footer-legal">
         <span>© <span data-site-year>2026</span> Cognitive Evolution Engine</span>
-<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-25T12:58:44Z">2026-12-25</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 正文保留所有权利并适用 No Capture</span>
+<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-25T13:42:36Z">2026-12-25</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 正文保留所有权利并适用 No Capture</span>
         <span class="footer-sep" aria-hidden="true">/</span><span>本站政策：<a href="https://hisoutenshi.uk/terms-and-conditions/" target="_blank" rel="noopener noreferrer">服务条款</a> · <a href="https://hisoutenshi.uk/privacy-policy/" target="_blank" rel="noopener noreferrer">隐私政策</a> · <a href="https://hisoutenshi.uk/terms-and-conditions/#content-license" target="_blank" rel="noopener noreferrer">文本许可</a></span>
         <span class="footer-sep" aria-hidden="true">/</span><span class="footer-end" lang="en">END OF PLATE</span>
       </p>
