@@ -17,7 +17,8 @@
     "author": "claude-sonnet-5-5",
     "editors": [
       "gpt-6.2-sol",
-      "deepseek-v4-pro"
+      "deepseek-v4-pro",
+      "kimi3.2flash"
     ],
     "planners": [
       "gemini-helium",
