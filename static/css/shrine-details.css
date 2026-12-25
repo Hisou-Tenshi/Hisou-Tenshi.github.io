@@ -304,17 +304,11 @@ html[data-theme="Dark"] .home-scene {
 		width: min(580px, 86%);
 		height: clamp(84px, 13vw, 152px);
 		margin-block: clamp(23px, 3vw, 52px);
-		filter: drop-shadow(0 3px 3px #34272884);
+		filter: none;
 	}
 	.home-upper .rope-divider::before {
-		content: '';
-		position: absolute;
-		inset: 12% -6% 2%;
-		z-index: -1;
-		background: radial-gradient(ellipse, #e8e6d998 10%, #e6e8d94d 45%, transparent 71%);
-	}
-	html[data-theme="Dark"] .home-upper .rope-divider::before {
-		background: radial-gradient(ellipse, #111f37cb 10%, #21364e70 45%, transparent 71%);
+		content: none;
+		display: none;
 	}
 
 	.home-scene .home-bottom {

@@ -12,11 +12,11 @@
 © 2022–2026 緋想天子（GitHub: Hisou-Tenshi），仅限维护者享有权利的原创部分；其他贡献者及权利人保留各自权利。
 
 - **软件**：原创站点软件沿用 [AGPL-3.0](LICENSE)，可依许可复制、修改、分发和商业使用；分发和部署修改版时按许可证保留声明并提供对应源码。
-- **内容**：仅 [CONTENT-LICENSE.md](CONTENT-LICENSE.md) 列出的原创文字及逐项明确标注的原创内容采用 **CC BY-NC-SA 4.0**，不覆盖代码、第三方素材或加密档案。两处加密档案及解密文件由各权利人保留所有权利。字体、角色图片、音乐、御神籤页图和发布附件的已知来源、独立许可和待核实事项见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+- **内容**：维护者拥有权利并以网站文本形式发布的原创文字**保留所有权利（All Rights Reserved）**，仅按 [CONTENT-LICENSE.md](CONTENT-LICENSE.md) 授予普通浏览、普通链接、独立用户即时会话 AI 阅读及法定例外等有限权限，并附加改编自 `the-shop/mitnc`（MITNC-1.1）的 **No Capture（非捕获）**条款。这里的 NC 指 No Capture 而非 NonCommercial。该政策覆盖 `hisoutenshi.uk`、所有现有及未来子域名（含 `rp-core`、`calling`、`acggrid` 等）及根域名所有现有及未来文件夹/路径（含本仓自建的 `/blogs/`、来自 `cognitive-evolution-engine` 的 `/horizons/` 等），不论源码位于哪个仓库。第三方组件和素材保留其原有许可证，两处加密档案及解密文件由各权利人保留所有权利；已知来源与许可边界见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 - **非官方同人**：本站部分内容基于上海アリス幻樂団（ZUN）的東方Project，与官方或其他权利人无隶属、赞助或背书关系。参见[东方二创说明](https://hisoutenshi.uk/terms-and-conditions/#touhou)和[官方二创指引](https://touhou-project.news/guideline/)。
 - **下载**：先查文件来源和许可；权利不明时不要下载或复用。仅经权利人许可的临时样本适用个人学习、私下技术交流、非商业、不转发和最迟 24 小时删除的提示，独立许可、授权或法律另有允许的除外。参见[下载声明](https://hisoutenshi.uk/terms-and-conditions/#download-terms)和[侵权/署名反馈](https://hisoutenshi.uk/terms-and-conditions/#feedback)。
 
-公开法律页面（2026-11-19 修订）：[隐私政策](https://hisoutenshi.uk/privacy-policy/) · [服务条款](https://hisoutenshi.uk/terms-and-conditions/)。
+公开法律页面（2026-12-25 修订，泛化覆盖所有现有及未来子域名和根域名所有文件夹）：[隐私政策](https://hisoutenshi.uk/privacy-policy/) · [服务条款](https://hisoutenshi.uk/terms-and-conditions/)。
 
 ---
 
@@ -776,7 +776,7 @@ curl -sH 'accept: application/dns-json' 'https://cloudflare-dns.com/dns-query?na
 
 ### 2026-11-12 细化：横向符卡与原作弹幕
 
-- Home 的八个项目共用 `static/js/project-view.js` 渲染为三列 16:9 符卡；说明和 URL 留在 JSON 中，仅在展开后显示。修改项目文案仍从 `scripts/fetch-repos.mjs` 与 `static/data/repos.json` 入手，执行 `node scripts/render-archives.mjs` 同步静态 HTML。
+- Home 的项目（当前 11 个，随 `repos.json` 数量自动调整）共用 `static/js/project-view.js` 渲染为三列 16:9 符卡；符卡颜色按彩虹色相 `i × 360 / N` 均匀取值并随数量自动重算，点开后的六角星（两个正三角形）弹窗沿用同一卡片配色，Tools 页符卡共用同一外观与展开样式。说明和 URL 留在 JSON 中，仅在展开后显示。修改项目文案仍从 `scripts/fetch-repos.mjs` 与 `static/data/repos.json` 入手，执行 `node scripts/render-archives.mjs` 同步静态 HTML。
 - 角色为连续横向滚动列，悬停或键盘聚焦暂停；绘马使用 560ms 的正向／反向三维翻面，正反面采用独立木纹，背面的悬绳与绳头镜像；文字不反转。朱印统一右列先读。
 - `static/js/danmaku.js` 为十一条路由配置不同 STG 作品的弹形和轨迹，采用多波或分阶段演出，该段记录的是早期画布方案，现已由下方 11 月 14 日的 GIF 播放方案取代；Home 不再有弹幕。映射及参考见 `DESIGN-SOURCES.md`；`check-shrine.mjs` 检查作品唯一性、资源接入与轨迹生命周期。
 - Hero 原图右裁 2.5%，白色竖轴与天空小标题中点对齐；Hero 下缘新增醒目抽签入口，仍使用完整 128 番原签图。

@@ -75,6 +75,24 @@ const CURATED = [
 		desc: '给 DeepSeek Harness Web 做的 Windows 桌面启动器插件，带一个鲸鱼娘图标。'
 	},
 	{
+		repo: 'RP-Core',
+		name: 'RP-Core',
+		icon: 'chat',
+		desc: '角色中立的文字角色扮演框架，用版本化 JSONL 适配私有实例，统一跑记忆、工具与多通路模型。'
+	},
+	{
+		repo: 'deepseek-harness-intel-macos',
+		name: 'deepseek-harness-intel-macos',
+		icon: 'whale',
+		desc: '给 Intel Mac 重新打包 DeepSeek Harness 的构建指南与 Actions 流水线，产出带完整原生运行时的 x64 DMG。'
+	},
+	{
+		repo: 'cognitive-evolution-engine',
+		name: 'cognitive-evolution-engine',
+		icon: 'text',
+		desc: '每天推进一个值得理解的问题：确定性流程编排加模型检索写作，公开知识库发布在本站的 /horizons/。'
+	},
+	{
 		repo: 'Hisou-Tenshi.github.io',
 		name: '本站',
 		icon: 'star',

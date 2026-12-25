@@ -422,45 +422,46 @@ html[data-theme=Dark] .shrine-site .vault__label,html[data-theme=Dark] .shrine-s
   .strip__item:not(:hover, :focus-within) { transform: scale(.96); }
 }
 
-/* The card backgrounds and their sigils are keyed to project identity. */
-.home-projects [data-project-spell="SenrenBanka-CN-Text-Extractor"] {
-  --spell-ink: #542c40; --spell-shade: #251a32; --foil: #f6bbab;
+/* Sigil motifs vary by project; colours come from each card's spectrum hue. */
+.spell-collection [data-project-spell="SenrenBanka-CN-Text-Extractor"] .spell {
   --sigil: repeating-conic-gradient(from 22.5deg, currentColor 0 1deg, transparent 1deg 45deg);
   --sigil-shape: polygon(50% 0, 67% 33%, 100% 50%, 67% 67%, 50% 100%, 33% 67%, 0 50%, 33% 33%);
 }
-.home-projects [data-project-spell="bangumi-sync"] {
-  --spell-ink: #533752; --spell-shade: #272039; --foil: #f4bbd4;
+.spell-collection [data-project-spell="bangumi-sync"] .spell {
   --sigil: repeating-radial-gradient(circle at 28% 60%, transparent 0 13px, currentColor 14px 15px);
   --sigil-shape: ellipse(48% 29% at 50% 50%);
 }
-.home-projects [data-project-spell="ACGMN-Grid"] {
-  --spell-ink: #244860; --spell-shade: #18253b; --foil: #aee2e6;
+.spell-collection [data-project-spell="ACGMN-Grid"] .spell {
   --sigil: repeating-linear-gradient(90deg, transparent 0 17px, currentColor 17px 18px),
     repeating-linear-gradient(0deg, transparent 0 17px, currentColor 17px 18px);
   --sigil-shape: polygon(50% 1%, 99% 50%, 50% 99%, 1% 50%);
 }
-.home-projects [data-project-spell="weekly-info"] {
-  --spell-ink: #523620; --spell-shade: #2c252b; --foil: #f6d59a;
+.spell-collection [data-project-spell="weekly-info"] .spell {
   --sigil: repeating-linear-gradient(90deg, currentColor 0 1px, transparent 1px 12px);
   --sigil-shape: polygon(12% 24%, 87% 24%, 99% 50%, 87% 76%, 12% 76%, 1% 50%);
 }
-.home-projects [data-project-spell="ipsc-video-analysis"] {
-  --spell-ink: #264b43; --spell-shade: #142c28; --foil: #c4e3ba;
+.spell-collection [data-project-spell="ipsc-video-analysis"] .spell {
   --sigil: repeating-conic-gradient(from 30deg, transparent 0 19deg, currentColor 19deg 21deg);
   --sigil-shape: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
 }
-.home-projects [data-project-spell="Calling"] {
-  --spell-ink: #493b66; --spell-shade: #231f3d; --foil: #d6caf8;
+.spell-collection [data-project-spell="Calling"] .spell {
   --sigil: repeating-linear-gradient(-40deg, transparent 0 11px, currentColor 12px 13px);
   --sigil-shape: polygon(50% 0, 97% 83%, 3% 83%);
 }
-.home-projects [data-project-spell="dsh-whale-desktop-launcher"] {
-  --spell-ink: #255053; --spell-shade: #182a37; --foil: #a1e2d2;
+.spell-collection [data-project-spell="dsh-whale-desktop-launcher"] .spell,
+.spell-collection [data-project-spell="deepseek-harness-intel-macos"] .spell {
   --sigil: repeating-radial-gradient(ellipse at 42% 78%, transparent 0 8px, currentColor 9px 10px);
   --sigil-shape: ellipse(47% 39% at 50% 47%);
 }
-.home-projects [data-project-spell="Hisou-Tenshi.github.io"] {
-  --spell-ink: #60332e; --spell-shade: #331f32; --foil: #f3c09c;
+.spell-collection [data-project-spell="RP-Core"] .spell {
+  --sigil: repeating-radial-gradient(circle, transparent 0 10px, currentColor 11px 12px);
+  --sigil-shape: polygon(50% 0, 65% 20%, 88% 12%, 90% 38%, 100% 50%, 90% 62%, 88% 88%, 65% 80%, 50% 100%, 35% 80%, 12% 88%, 10% 62%, 0 50%, 10% 38%, 12% 12%, 35% 20%);
+}
+.spell-collection [data-project-spell="cognitive-evolution-engine"] .spell {
+  --sigil: repeating-conic-gradient(from 0deg, currentColor 0 1.5deg, transparent 1.5deg 30deg);
+  --sigil-shape: polygon(50% 0, 61% 35%, 98% 35%, 68% 57%, 79% 93%, 50% 71%, 21% 93%, 32% 57%, 2% 35%, 39% 35%);
+}
+.spell-collection [data-project-spell="Hisou-Tenshi.github.io"] .spell {
   --sigil: repeating-conic-gradient(from 7.5deg, currentColor 0 2deg, transparent 2deg 15deg);
   --sigil-shape: polygon(0 25%, 34% 25%, 50% 0, 66% 25%, 100% 25%, 82% 50%, 100% 75%, 66% 75%, 50% 100%, 34% 75%, 0 75%, 18% 50%);
 }
@@ -603,4 +604,197 @@ html[data-theme=Dark] .shrine-site .vault__label,html[data-theme=Dark] .shrine-s
 }
 @media (max-width: 620px) and (prefers-reduced-motion: reduce) {
   .hero-oracle:hover, .hero-oracle:focus-visible { transform: translateX(-50%); }
+}
+
+/* Shared spell-card design for Home and Tools: spectrum colours keyed to count. */
+.spell-collection .project-spell { min-width: 0; perspective: 850px; }
+.spell-collection .project-spell .spell,
+.spell-collection .project-spell:first-child .spell {
+  --spell-ink: hsl(var(--spell-h, 0), 46%, 31%);
+  --spell-shade: hsl(var(--spell-h, 0), 48%, 18%);
+  --foil: hsl(var(--spell-h, 0), 78%, 83%);
+  --sigil: repeating-conic-gradient(from 30deg, transparent 0 28deg, currentColor 29deg 30deg);
+  --sigil-shape: polygon(50% 0, 74.5% 31.5%, 100% 50%, 74.5% 68.5%, 50% 100%, 25.5% 68.5%, 0 50%, 25.5% 31.5%);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 0;
+  width: 100%;
+  min-height: 0;
+  aspect-ratio: 16 / 9;
+  padding: 20px 22px 17px;
+  background: linear-gradient(115deg, var(--spell-shade) 8%, var(--spell-ink));
+  color: #fff5e5;
+  clip-path: none;
+  border: 0;
+  border-radius: 15px 2px;
+  box-shadow: 8px 9px 0 -5px color-mix(in srgb, var(--foil) 35%, transparent), 0 16px 32px -24px var(--spell-shade);
+  transform: none;
+  transition: transform .24s ease;
+}
+.spell-collection .project-spell .spell::before {
+  border-color: color-mix(in srgb, var(--foil) 62%, transparent);
+  border-radius: 10px 1px;
+  background: linear-gradient(135deg, var(--foil) 0, color-mix(in srgb, var(--foil) 55%, transparent) 11px, transparent 12px) top left / 20px 20px no-repeat,
+    linear-gradient(-45deg, var(--foil) 0, color-mix(in srgb, var(--foil) 55%, transparent) 11px, transparent 12px) bottom right / 20px 20px no-repeat;
+}
+.spell-collection .project-spell .spell::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .32;
+  background: linear-gradient(122deg, transparent 56%, color-mix(in srgb, var(--foil) 28%, transparent) 67%, transparent 77%);
+  transition: opacity .22s ease, transform .4s ease;
+}
+.spell-collection .project-spell .spell .card-circle {
+  width: 220px;
+  height: 220px;
+  right: -60px;
+  top: -70px;
+  color: var(--foil);
+  border-color: currentColor;
+  opacity: .38;
+  transform: rotate(-13deg);
+}
+.spell-collection .project-spell .spell .card-circle::after {
+  content: '';
+  inset: 15%;
+  background: var(--sigil);
+  clip-path: var(--sigil-shape);
+  opacity: .8;
+}
+.spell-collection .project-spell .spell-name {
+  font: clamp(18px, 1.55vw, 24px)/1.4 ShrineHand, 'Songti SC', serif;
+  max-width: 100%;
+  width: 100%;
+  margin-top: 22px;
+  letter-spacing: 0;
+  word-break: keep-all;
+  overflow-wrap: normal;
+  color: inherit;
+}
+.spell-collection .project-spell .spell-project {
+  font: 11px/1.6 var(--font-sans, -apple-system, 'PingFang SC', sans-serif);
+  display: block;
+  max-width: 100%;
+  width: 100%;
+  margin-top: 9px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  opacity: 1;
+  color: inherit;
+}
+.spell-collection .project-spell .spell-order {
+  width: 100%;
+  font-size: 9px;
+  letter-spacing: .1em;
+  opacity: 1;
+  color: var(--foil);
+}
+.spell-collection .project-spell .spell-order::after { color: var(--foil); }
+.spell-collection .project-spell .spell-open {
+  margin-top: auto;
+  padding-top: 12px;
+  font-size: 9px;
+  letter-spacing: .13em;
+  color: var(--foil);
+}
+.spell-collection .project-spell .spell:is(:focus-visible, :active)::after { opacity: .55; }
+
+.tools-secondary .spell-grid.spell-collection {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+  margin: 0;
+}
+.tools-secondary .spell-grid.spell-collection .project-spell .spell { min-height: 0; }
+
+@media (max-width: 1100px) and (min-width: 621px) {
+  .spell-collection .project-spell .spell { aspect-ratio: 1.7; min-height: 175px; padding: 16px; }
+  .spell-collection .project-spell .spell-name { font-size: 19px; margin-top: 16px; }
+  .spell-collection .project-spell .spell-project { font-size: 10px; }
+  .spell-collection .project-spell .spell-order { font-size: 8px; }
+}
+@media (max-width: 900px) {
+  .tools-secondary .spell-grid.spell-collection { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  .tools-secondary .spell-grid.spell-collection { grid-template-columns: 1fr; gap: 20px; }
+  .spell-collection .project-spell .spell { min-height: 0; aspect-ratio: 16 / 9; padding: 20px; }
+  .spell-collection .project-spell .spell-name { font-size: 23px; margin-top: 20px; }
+  .spell-collection .project-spell .spell-project { font-size: 11px; }
+}
+@media (max-width: 370px) {
+  .spell-collection .project-spell .spell-name { font-size: 21px; }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .spell-collection .project-spell .spell.is-tilting {
+    transform: rotateX(var(--rx)) rotateY(var(--ry)) translateY(-3px);
+    transition-duration: .11s;
+  }
+  .spell-collection .project-spell .spell.is-tilting::after {
+    opacity: .55;
+    transform: scale(1.05);
+    background: radial-gradient(ellipse at var(--mx) var(--my), color-mix(in srgb, var(--foil) 35%, transparent), transparent 60%);
+  }
+}
+@media (hover: none), (pointer: coarse) {
+  .spell-collection .project-spell .spell.is-tilting { transform: none; }
+}
+
+/* Opened spell: same palette as its card, hexagram built from two equilateral triangles. */
+.ritual-hexagram { display: none; }
+.ritual-overlay:has(.spell-dialog) {
+  overflow: clip;
+  --spell-ink: hsl(var(--spell-h, 0), 46%, 31%);
+  --spell-shade: hsl(var(--spell-h, 0), 48%, 18%);
+  --foil: hsl(var(--spell-h, 0), 78%, 83%);
+  background: radial-gradient(circle at 50% 50%, transparent 28%, #0006 100%),
+    linear-gradient(115deg, var(--spell-shade) 8%, var(--spell-ink));
+  color: #fff5e5;
+}
+.ritual-overlay:has(.spell-dialog) .ritual-circle {
+  width: min(700px, 94vw);
+  height: auto;
+  aspect-ratio: 1;
+  border-color: color-mix(in srgb, var(--foil) 52%, transparent);
+  box-shadow: 0 0 0 35px color-mix(in srgb, var(--foil) 6%, transparent),
+    0 0 0 36px color-mix(in srgb, var(--foil) 24%, transparent),
+    0 0 90px color-mix(in srgb, var(--spell-ink) 55%, transparent);
+}
+.ritual-overlay:has(.spell-dialog) .ritual-circle::before {
+  content: none;
+  display: none;
+}
+.ritual-overlay:has(.spell-dialog) .ritual-circle::after {
+  border-color: color-mix(in srgb, var(--foil) 60%, transparent);
+}
+.ritual-overlay:has(.spell-dialog) .ritual-circle .ritual-hexagram {
+  display: block;
+  position: absolute;
+  inset: 11%;
+  width: 78%;
+  height: 78%;
+  fill: none;
+  stroke: var(--foil);
+  stroke-width: 1.15;
+  stroke-linejoin: round;
+  opacity: .72;
+  animation: spell-ring 32s linear infinite;
+}
+.ritual-dialog.spell-dialog h2 { color: #fff5e5; }
+.ritual-dialog.spell-dialog h3 { color: color-mix(in srgb, var(--foil) 72%, #ffffff); }
+.ritual-dialog.spell-dialog p { color: #fff5e5; }
+.spell-dialog .eyebrow { color: var(--foil); }
+.ritual-dialog.spell-dialog .ink-button {
+  background: var(--foil);
+  color: var(--spell-shade);
+}
+@media (prefers-reduced-motion: reduce) {
+  .ritual-overlay:has(.spell-dialog) .ritual-circle .ritual-hexagram { animation: none; }
 }

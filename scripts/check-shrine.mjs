@@ -91,4 +91,5 @@ execFileSync(process.execPath, [path.join(root, 'scripts/render-archives.mjs'), 
 execFileSync(process.execPath, [path.join(root, 'scripts/check-assets.mjs')], { stdio: 'inherit' });
 execFileSync(process.execPath, [path.join(root, 'scripts/check-repos.mjs')], { stdio: 'inherit' });
 execFileSync(process.execPath, [path.join(root, 'scripts/check-danmaku.mjs')], { stdio: 'inherit' });
+execFileSync(process.execPath, [path.join(root, 'scripts/check-policies.mjs')], { stdio: 'inherit' });
 console.log(`Shrine verified: ${routes.length} routes, local links and anchors, 32 tags, 24 characters, 128 mapped oracles.`);
