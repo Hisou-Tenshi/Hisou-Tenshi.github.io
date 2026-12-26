@@ -27,7 +27,7 @@
       "created_at": "2026-12-26T07:47:15Z",
       "description": "以给定词序列预测下一词的概率分布、并最小化预测误差为训练目标的语言建模框架。文章用它解释模型为何优化语言合理性而非事实可核实性，以及长尾信息上为何出现过度补全与幻觉。",
       "discipline_ids": [
-        "buffer_emerging",
+        "engineering_technology_information",
         "education_psychology_behavior"
       ],
       "name": "下一词预测训练框架",

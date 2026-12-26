@@ -14,7 +14,7 @@
       "deepening_notes": [],
       "description": "语言模型通过给定前文预测下一个词的概率分布、并最小化预测误差来训练的目标。训练信号来自海量语料中词与词的共现统计，而非对现实事实的直接核验，因此它优化的是语言上合理，而不是事实上正确。这一目标是理解幻觉与过度补全的根源。",
       "discipline_ids": [
-        "buffer_emerging",
+        "engineering_technology_information",
         "education_psychology_behavior"
       ],
       "first_seen_at": "2026-12-26T07:47:15Z",
@@ -63,7 +63,7 @@
       "deepening_notes": [],
       "description": "模型输出无法被外部事实核实的一类幻觉，例如编造一篇查无此文的论文。它与训练数据覆盖密度直接相关，越是长尾、越稀少的信息风险越高；检索增强生成可作为降低此类幻觉的手段但非万能。",
       "discipline_ids": [
-        "buffer_emerging",
+        "engineering_technology_information",
         "education_psychology_behavior"
       ],
       "first_seen_at": "2026-12-26T07:47:15Z",
@@ -107,7 +107,7 @@
       "deepening_notes": [],
       "description": "语言模型生成流畅但缺乏事实依据或与上下文矛盾的内容的现象。它并非感知故障或故意编造，而是源于训练目标只优化下一词预测的语言合理性、不核验外部事实；输出与正确内容同样流利自信，难以从外观区分。可按是否与用户提供信息矛盾分为内在幻觉与外在幻觉。",
       "discipline_ids": [
-        "buffer_emerging",
+        "engineering_technology_information",
         "education_psychology_behavior"
       ],
       "first_seen_at": "2026-12-26T07:47:15Z",
@@ -200,7 +200,7 @@
       "deepening_notes": [],
       "description": "在生成回答前先从外部文档库检索相关片段，再让模型基于检索内容作答的方法，相当于把闭卷默写改为开卷考试。外部事实锚点可约束模型补全空间、显著降低外在幻觉，但检索可能召回错误文档，整合环节仍依赖同一预测机制，不能消除全部错误。",
       "discipline_ids": [
-        "buffer_emerging",
+        "engineering_technology_information",
         "education_psychology_behavior"
       ],
       "first_seen_at": "2026-12-26T07:47:15Z",
@@ -280,7 +280,7 @@
       "deepening_notes": [],
       "description": "模型在统计支撑薄弱或输入本身模糊时，仍按训练分布里最符合语境的模式补出内容的倾向。例如把论文引用语境中最常见的作者、期刊、年份和页码格式组合成一条不存在的引用；它使模型在长尾信息上生成语言通顺却事实无据的内容。",
       "discipline_ids": [
-        "buffer_emerging",
+        "engineering_technology_information",
         "education_psychology_behavior"
       ],
       "first_seen_at": "2026-12-26T07:47:15Z",
@@ -345,7 +345,7 @@
       "deepening_notes": [],
       "description": "在训练数据中只出现过极少次数的事实，如冷门学者的某篇论文发表卷期、小城市历史细节或具体统计数字；其统计支撑极薄，模型难以靠共现记忆稳定复现。与高频事实相比，长尾事实是外在幻觉的高风险区，需要独立核实。",
       "discipline_ids": [
-        "buffer_emerging",
+        "engineering_technology_information",
         "education_psychology_behavior"
       ],
       "first_seen_at": "2026-12-26T07:47:15Z",
@@ -408,7 +408,7 @@
       "deepening_notes": [],
       "description": "模型输出与用户在对话中明确提供的信息相矛盾的一类幻觉。常在长文本、多轮对话中模型丢失或混淆上文信息时出现，属于大语言模型幻觉的内外分类之一，另一类是无法被外部事实核实的外在幻觉。",
       "discipline_ids": [
-        "buffer_emerging",
+        "engineering_technology_information",
         "education_psychology_behavior"
       ],
       "first_seen_at": "2026-12-26T07:47:15Z",
@@ -480,7 +480,7 @@
       "deepening_notes": [],
       "description": "模型输出在语言形式上流畅、自信，却可能与事实准确与否脱钩的现象。因生成过程与外部事实核验、拒答机制分离，错误输出与正确输出外观几乎无法区分；模型表示不确定的语句同样由预测机制生成，并非真实检测到知识边界。",
       "discipline_ids": [
-        "buffer_emerging",
+        "engineering_technology_information",
         "education_psychology_behavior"
       ],
       "first_seen_at": "2026-12-26T07:47:15Z",
@@ -611,7 +611,7 @@
       "description": "人类独立于初级认知过程的自我监控能力，能察觉“我好像记错了”“我在猜”“话到嘴边说不准”。它使人类可事后审查记忆或判断的可靠性；当前语言模型缺少独立于生成过程的元认知层，这是人类记忆错误与模型幻觉的根本区别之一。",
       "discipline_ids": [
         "education_psychology_behavior",
-        "buffer_emerging"
+        "engineering_technology_information"
       ],
       "first_seen_at": "2026-12-26T07:47:15Z",
       "name": "元认知",

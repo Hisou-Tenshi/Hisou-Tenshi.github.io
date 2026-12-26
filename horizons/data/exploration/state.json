@@ -2,10 +2,10 @@
   "long_term_discipline_counts": {
     "agriculture_food_veterinary": 0.0,
     "arts_design": 0.5,
-    "buffer_emerging": 0.5,
+    "buffer_emerging": 0.0,
     "economics_management": 0.0,
     "education_psychology_behavior": 0.5,
-    "engineering_technology_information": 0.5,
+    "engineering_technology_information": 1.0,
     "history_archaeology_heritage": 0.0,
     "language_literature_communication": 0.0,
     "math_natural_sciences": 0.0,
@@ -18,10 +18,10 @@
   "long_term_discipline_shares": {
     "agriculture_food_veterinary": 0.0,
     "arts_design": 0.25,
-    "buffer_emerging": 0.25,
+    "buffer_emerging": 0.0,
     "economics_management": 0.0,
     "education_psychology_behavior": 0.25,
-    "engineering_technology_information": 0.25,
+    "engineering_technology_information": 0.5,
     "history_archaeology_heritage": 0.0,
     "language_literature_communication": 0.0,
     "math_natural_sciences": 0.0,
@@ -40,10 +40,10 @@
   "recent_discipline_shares": {
     "agriculture_food_veterinary": 0.0,
     "arts_design": 0.25,
-    "buffer_emerging": 0.25,
+    "buffer_emerging": 0.0,
     "economics_management": 0.0,
     "education_psychology_behavior": 0.25,
-    "engineering_technology_information": 0.25,
+    "engineering_technology_information": 0.5,
     "history_archaeology_heritage": 0.0,
     "language_literature_communication": 0.0,
     "math_natural_sciences": 0.0,
@@ -56,5 +56,5 @@
   "recent_window": 30,
   "schema_version": 1,
   "total_articles": 2,
-  "updated_at": "2026-12-26T07:47:15Z"
+  "updated_at": "2026-12-26T22:50:00Z"
 }

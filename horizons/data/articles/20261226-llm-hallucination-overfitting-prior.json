@@ -24,12 +24,12 @@
     ]
   },
   "discipline_ids": [
-    "buffer_emerging",
+    "engineering_technology_information",
     "education_psychology_behavior"
   ],
   "discipline_weights": {
-    "buffer_emerging": 0.5,
-    "education_psychology_behavior": 0.5
+    "education_psychology_behavior": 0.5,
+    "engineering_technology_information": 0.5
   },
   "evidence_source_ids": [
     "src_9110c125b73e",
@@ -574,7 +574,7 @@
     }
   ],
   "subdiscipline_ids": [
-    "llm_hallucination",
+    "artificial_intelligence_llm",
     "cognitive_science"
   ],
   "summary": "读完这篇，你会弄懂语言模型「编造」内容的根本原因：它从来不是在查询事实，而是在按统计规律填空；你也会明白为什么人类能说「我好像记错了」，而模型却不能——以及这个差异对你使用 AI 时的判断有什么实际意义。",
@@ -632,7 +632,7 @@
     "dedup_category": "brand_new",
     "exploration_mode": "frontier",
     "origin_candidate_id": "cand_22de909998e0",
-    "primary_discipline_id": "buffer_emerging",
+    "primary_discipline_id": "engineering_technology_information",
     "selected_run_id": "20261226T070926Z-57b7db",
     "selection_score": 0.94681068,
     "title": "AI为什么会一本正经地\"编造\"——模型幻觉的过度补全机制",

@@ -399,7 +399,7 @@
       "created_at": "2026-12-26T07:09:59Z",
       "dedup_verdict": null,
       "discipline_ids": [
-        "buffer_emerging",
+        "engineering_technology_information",
         "education_psychology_behavior"
       ],
       "exploration_mode": "frontier",
@@ -419,7 +419,7 @@
         "novelty_value": 0.95,
         "reasons": "将AI幻觉定义为‘过度补全’而非欺骗，指出其源于‘必须输出’的预测架构，与人类视觉错觉同构（先验填补），仅缺元认知监控。跨AI、认知科学与哲学，直击当前AI可靠性核心困惑。破除‘模型故意撒谎’误解，为可解释性提供扎实起点。"
       },
-      "primary_discipline_id": "buffer_emerging",
+      "primary_discipline_id": "engineering_technology_information",
       "run_id": "20261226T070926Z-57b7db",
       "scoring_features": {
         "b_mode": 1.0,
@@ -433,7 +433,7 @@
       "slug_hint": "llm-hallucination-overfitting-prior",
       "status": "proposed",
       "subdiscipline_ids": [
-        "llm_hallucination",
+        "artificial_intelligence_llm",
         "cognitive_science"
       ],
       "title": "AI为什么会一本正经地\"编造\"——模型幻觉的过度补全机制",

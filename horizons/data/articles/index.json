@@ -57,12 +57,12 @@
         "cpt_d971553bea99"
       ],
       "discipline_ids": [
-        "buffer_emerging",
+        "engineering_technology_information",
         "education_psychology_behavior"
       ],
       "discipline_weights": {
-        "buffer_emerging": 0.5,
-        "education_psychology_behavior": 0.5
+        "education_psychology_behavior": 0.5,
+        "engineering_technology_information": 0.5
       },
       "exploration_mode": "frontier",
       "keywords": [
@@ -79,7 +79,7 @@
       "run_id": "20261226T070926Z-57b7db",
       "slug": "llm-hallucination-overfitting-prior",
       "subdiscipline_ids": [
-        "llm_hallucination",
+        "artificial_intelligence_llm",
         "cognitive_science"
       ],
       "summary": "读完这篇，你会弄懂语言模型「编造」内容的根本原因：它从来不是在查询事实，而是在按统计规律填空；你也会明白为什么人类能说「我好像记错了」，而模型却不能——以及这个差异对你使用 AI 时的判断有什么实际意义。",
@@ -88,5 +88,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-26T07:47:15Z"
+  "updated_at": "2026-12-26T22:50:00Z"
 }
