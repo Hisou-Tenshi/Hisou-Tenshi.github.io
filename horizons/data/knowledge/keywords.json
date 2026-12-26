@@ -1,5 +1,23 @@
 {
   "keywords": {
+    "ai可靠性": {
+      "aliases": [],
+      "article_ids": [
+        "20261226-llm-hallucination-overfitting-prior"
+      ],
+      "canonical": "ai可靠性",
+      "created_from_article_id": "20261226-llm-hallucination-overfitting-prior",
+      "keyword_id": "kw_f4a8a5b757"
+    },
+    "元认知": {
+      "aliases": [],
+      "article_ids": [
+        "20261226-llm-hallucination-overfitting-prior"
+      ],
+      "canonical": "元认知",
+      "created_from_article_id": "20261226-llm-hallucination-overfitting-prior",
+      "keyword_id": "kw_d971553bea"
+    },
     "古戏台": {
       "aliases": [],
       "article_ids": [
@@ -8,6 +26,15 @@
       "canonical": "古戏台",
       "created_from_article_id": "20261225-ancient-opera-stage-acoustics",
       "keyword_id": "kw_d83aec1800"
+    },
+    "大语言模型": {
+      "aliases": [],
+      "article_ids": [
+        "20261226-llm-hallucination-overfitting-prior"
+      ],
+      "canonical": "大语言模型",
+      "created_from_article_id": "20261226-llm-hallucination-overfitting-prior",
+      "keyword_id": "kw_94b8d2ab62"
     },
     "建筑声学": {
       "aliases": [],
@@ -44,8 +71,44 @@
       "canonical": "木构共鸣",
       "created_from_article_id": "20261225-ancient-opera-stage-acoustics",
       "keyword_id": "kw_2039f5cec8"
+    },
+    "模型幻觉": {
+      "aliases": [],
+      "article_ids": [
+        "20261226-llm-hallucination-overfitting-prior"
+      ],
+      "canonical": "模型幻觉",
+      "created_from_article_id": "20261226-llm-hallucination-overfitting-prior",
+      "keyword_id": "kw_d8c88f1759"
+    },
+    "统计预测": {
+      "aliases": [],
+      "article_ids": [
+        "20261226-llm-hallucination-overfitting-prior"
+      ],
+      "canonical": "统计预测",
+      "created_from_article_id": "20261226-llm-hallucination-overfitting-prior",
+      "keyword_id": "kw_3043ee7ba1"
+    },
+    "视觉错觉": {
+      "aliases": [],
+      "article_ids": [
+        "20261226-llm-hallucination-overfitting-prior"
+      ],
+      "canonical": "视觉错觉",
+      "created_from_article_id": "20261226-llm-hallucination-overfitting-prior",
+      "keyword_id": "kw_013ddc0b01"
+    },
+    "过度补全": {
+      "aliases": [],
+      "article_ids": [
+        "20261226-llm-hallucination-overfitting-prior"
+      ],
+      "canonical": "过度补全",
+      "created_from_article_id": "20261226-llm-hallucination-overfitting-prior",
+      "keyword_id": "kw_5746c3512e"
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-25T11:27:10Z"
+  "updated_at": "2026-12-26T07:47:15Z"
 }

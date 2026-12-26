@@ -41,8 +41,52 @@
       "summary": "古戏台不用话筒，靠的是低矮天花与藻井把散逸的声能折回观众席，再配合人耳的优先效应把短延迟反射并进唱腔里。本文拆解这套无源扩音系统的声学逻辑：亭式戏台的“声音外壳”怎样向观众和演员提供有益反射，约 1–50 毫秒的反射为什么听起来浑然一体，台板下埋瓮的传说卡在哪一环，以及哪些改动会让这套系统失效。",
       "title": "古戏台的无声设计：一套没有话筒的扩音系统",
       "topic_id": "cand_cc33c8b678ae"
+    },
+    {
+      "article_id": "20261226-llm-hallucination-overfitting-prior",
+      "concept_ids": [
+        "cpt_00acf6f081d9",
+        "cpt_224198308960",
+        "cpt_306dc31d20c6",
+        "cpt_47beed6e49e0",
+        "cpt_5746c3512e8c",
+        "cpt_8b2ccd44a6e8",
+        "cpt_9258c50883c4",
+        "cpt_a1920c5cb100",
+        "cpt_b3b4f1aac1e8",
+        "cpt_d971553bea99"
+      ],
+      "discipline_ids": [
+        "buffer_emerging",
+        "education_psychology_behavior"
+      ],
+      "discipline_weights": {
+        "buffer_emerging": 0.5,
+        "education_psychology_behavior": 0.5
+      },
+      "exploration_mode": "frontier",
+      "keywords": [
+        "模型幻觉",
+        "过度补全",
+        "大语言模型",
+        "视觉错觉",
+        "元认知",
+        "统计预测",
+        "ai可靠性"
+      ],
+      "publish_date": "2026-12-26",
+      "published_at": "2026-12-26T07:47:15Z",
+      "run_id": "20261226T070926Z-57b7db",
+      "slug": "llm-hallucination-overfitting-prior",
+      "subdiscipline_ids": [
+        "llm_hallucination",
+        "cognitive_science"
+      ],
+      "summary": "读完这篇，你会弄懂语言模型「编造」内容的根本原因：它从来不是在查询事实，而是在按统计规律填空；你也会明白为什么人类能说「我好像记错了」，而模型却不能——以及这个差异对你使用 AI 时的判断有什么实际意义。",
+      "title": "一本正经的填空——语言模型为什么会编造一篇查无此文的论文",
+      "topic_id": "cand_22de909998e0"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-25T14:57:06Z"
+  "updated_at": "2026-12-26T07:47:15Z"
 }

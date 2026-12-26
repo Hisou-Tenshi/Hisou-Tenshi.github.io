@@ -19,6 +19,26 @@
       "theory_id": "thy_1faeea6eca4d",
       "updated_at": "2026-12-25T11:27:10Z"
     },
+    "thy_26e2b04d5c31": {
+      "article_ids": [
+        "20261226-llm-hallucination-overfitting-prior"
+      ],
+      "canonical_name": "下一词预测训练框架",
+      "created_at": "2026-12-26T07:47:15Z",
+      "description": "以给定词序列预测下一词的概率分布、并最小化预测误差为训练目标的语言建模框架。文章用它解释模型为何优化语言合理性而非事实可核实性，以及长尾信息上为何出现过度补全与幻觉。",
+      "discipline_ids": [
+        "buffer_emerging",
+        "education_psychology_behavior"
+      ],
+      "name": "下一词预测训练框架",
+      "related_concept_ids": [
+        "cpt_00acf6f081d9",
+        "cpt_306dc31d20c6",
+        "cpt_5746c3512e8c"
+      ],
+      "theory_id": "thy_26e2b04d5c31",
+      "updated_at": "2026-12-26T07:47:15Z"
+    },
     "thy_3596fe39f444": {
       "article_ids": [
         "20261225-ancient-opera-stage-acoustics"
@@ -58,5 +78,5 @@
       "updated_at": "2026-12-25T11:27:10Z"
     }
   },
-  "updated_at": "2026-12-25T11:27:10Z"
+  "updated_at": "2026-12-26T07:47:15Z"
 }

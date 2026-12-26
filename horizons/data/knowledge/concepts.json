@@ -1,5 +1,27 @@
 {
   "concepts": {
+    "cpt_00acf6f081d9": {
+      "aliases": [
+        "下一词预测训练目标",
+        "自回归预测",
+        "语言建模目标"
+      ],
+      "article_ids": [
+        "20261226-llm-hallucination-overfitting-prior"
+      ],
+      "canonical_name": "下一词预测",
+      "concept_id": "cpt_00acf6f081d9",
+      "deepening_notes": [],
+      "description": "语言模型通过给定前文预测下一个词的概率分布、并最小化预测误差来训练的目标。训练信号来自海量语料中词与词的共现统计，而非对现实事实的直接核验，因此它优化的是语言上合理，而不是事实上正确。这一目标是理解幻觉与过度补全的根源。",
+      "discipline_ids": [
+        "buffer_emerging",
+        "education_psychology_behavior"
+      ],
+      "first_seen_at": "2026-12-26T07:47:15Z",
+      "name": "下一词预测",
+      "relations": [],
+      "updated_at": "2026-12-26T07:47:15Z"
+    },
     "cpt_1ba1fcb18fed": {
       "aliases": [
         "穹顶状藻井",
@@ -28,6 +50,85 @@
         }
       ],
       "updated_at": "2026-12-25T11:27:10Z"
+    },
+    "cpt_224198308960": {
+      "aliases": [
+        "extrinsic hallucination"
+      ],
+      "article_ids": [
+        "20261226-llm-hallucination-overfitting-prior"
+      ],
+      "canonical_name": "外在幻觉",
+      "concept_id": "cpt_224198308960",
+      "deepening_notes": [],
+      "description": "模型输出无法被外部事实核实的一类幻觉，例如编造一篇查无此文的论文。它与训练数据覆盖密度直接相关，越是长尾、越稀少的信息风险越高；检索增强生成可作为降低此类幻觉的手段但非万能。",
+      "discipline_ids": [
+        "buffer_emerging",
+        "education_psychology_behavior"
+      ],
+      "first_seen_at": "2026-12-26T07:47:15Z",
+      "name": "外在幻觉",
+      "relations": [
+        {
+          "created_at": "2026-12-26T07:47:15Z",
+          "note": "Suggested prerequisite of 外在幻觉",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261226-llm-hallucination-overfitting-prior",
+          "target_concept_id": "cpt_306dc31d20c6"
+        },
+        {
+          "created_at": "2026-12-26T07:47:15Z",
+          "note": "Suggested prerequisite of 外在幻觉",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261226-llm-hallucination-overfitting-prior",
+          "target_concept_id": "cpt_8b2ccd44a6e8"
+        },
+        {
+          "created_at": "2026-12-26T07:47:15Z",
+          "note": "",
+          "relation_type": "part_of",
+          "source_article_id": "20261226-llm-hallucination-overfitting-prior",
+          "target_concept_id": "cpt_306dc31d20c6"
+        }
+      ],
+      "updated_at": "2026-12-26T07:47:15Z"
+    },
+    "cpt_306dc31d20c6": {
+      "aliases": [
+        "hallucination",
+        "幻觉",
+        "模型幻觉"
+      ],
+      "article_ids": [
+        "20261226-llm-hallucination-overfitting-prior"
+      ],
+      "canonical_name": "大语言模型幻觉",
+      "concept_id": "cpt_306dc31d20c6",
+      "deepening_notes": [],
+      "description": "语言模型生成流畅但缺乏事实依据或与上下文矛盾的内容的现象。它并非感知故障或故意编造，而是源于训练目标只优化下一词预测的语言合理性、不核验外部事实；输出与正确内容同样流利自信，难以从外观区分。可按是否与用户提供信息矛盾分为内在幻觉与外在幻觉。",
+      "discipline_ids": [
+        "buffer_emerging",
+        "education_psychology_behavior"
+      ],
+      "first_seen_at": "2026-12-26T07:47:15Z",
+      "name": "大语言模型幻觉",
+      "relations": [
+        {
+          "created_at": "2026-12-26T07:47:15Z",
+          "note": "Suggested prerequisite of 大语言模型幻觉",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261226-llm-hallucination-overfitting-prior",
+          "target_concept_id": "cpt_00acf6f081d9"
+        },
+        {
+          "created_at": "2026-12-26T07:47:15Z",
+          "note": "Suggested prerequisite of 大语言模型幻觉",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261226-llm-hallucination-overfitting-prior",
+          "target_concept_id": "cpt_5746c3512e8c"
+        }
+      ],
+      "updated_at": "2026-12-26T07:47:15Z"
     },
     "cpt_34459e1673e8": {
       "aliases": [
@@ -86,6 +187,49 @@
       ],
       "updated_at": "2026-12-25T11:27:10Z"
     },
+    "cpt_47beed6e49e0": {
+      "aliases": [
+        "rag",
+        "retrieval-augmented generation"
+      ],
+      "article_ids": [
+        "20261226-llm-hallucination-overfitting-prior"
+      ],
+      "canonical_name": "检索增强生成",
+      "concept_id": "cpt_47beed6e49e0",
+      "deepening_notes": [],
+      "description": "在生成回答前先从外部文档库检索相关片段，再让模型基于检索内容作答的方法，相当于把闭卷默写改为开卷考试。外部事实锚点可约束模型补全空间、显著降低外在幻觉，但检索可能召回错误文档，整合环节仍依赖同一预测机制，不能消除全部错误。",
+      "discipline_ids": [
+        "buffer_emerging",
+        "education_psychology_behavior"
+      ],
+      "first_seen_at": "2026-12-26T07:47:15Z",
+      "name": "检索增强生成",
+      "relations": [
+        {
+          "created_at": "2026-12-26T07:47:15Z",
+          "note": "Suggested prerequisite of 检索增强生成",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261226-llm-hallucination-overfitting-prior",
+          "target_concept_id": "cpt_306dc31d20c6"
+        },
+        {
+          "created_at": "2026-12-26T07:47:15Z",
+          "note": "Suggested prerequisite of 检索增强生成",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261226-llm-hallucination-overfitting-prior",
+          "target_concept_id": "cpt_224198308960"
+        },
+        {
+          "created_at": "2026-12-26T07:47:15Z",
+          "note": "",
+          "relation_type": "applies_to",
+          "source_article_id": "20261226-llm-hallucination-overfitting-prior",
+          "target_concept_id": "cpt_224198308960"
+        }
+      ],
+      "updated_at": "2026-12-26T07:47:15Z"
+    },
     "cpt_493abc8c0466": {
       "aliases": [
         "haas effect",
@@ -123,6 +267,35 @@
       ],
       "updated_at": "2026-12-25T11:27:10Z"
     },
+    "cpt_5746c3512e8c": {
+      "aliases": [
+        "over-completion",
+        "统计性补全"
+      ],
+      "article_ids": [
+        "20261226-llm-hallucination-overfitting-prior"
+      ],
+      "canonical_name": "过度补全",
+      "concept_id": "cpt_5746c3512e8c",
+      "deepening_notes": [],
+      "description": "模型在统计支撑薄弱或输入本身模糊时，仍按训练分布里最符合语境的模式补出内容的倾向。例如把论文引用语境中最常见的作者、期刊、年份和页码格式组合成一条不存在的引用；它使模型在长尾信息上生成语言通顺却事实无据的内容。",
+      "discipline_ids": [
+        "buffer_emerging",
+        "education_psychology_behavior"
+      ],
+      "first_seen_at": "2026-12-26T07:47:15Z",
+      "name": "过度补全",
+      "relations": [
+        {
+          "created_at": "2026-12-26T07:47:15Z",
+          "note": "Suggested prerequisite of 过度补全",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261226-llm-hallucination-overfitting-prior",
+          "target_concept_id": "cpt_00acf6f081d9"
+        }
+      ],
+      "updated_at": "2026-12-26T07:47:15Z"
+    },
     "cpt_852baa423e95": {
       "aliases": [
         "听觉事件融合",
@@ -159,6 +332,105 @@
       ],
       "updated_at": "2026-12-25T11:27:10Z"
     },
+    "cpt_8b2ccd44a6e8": {
+      "aliases": [
+        "稀疏事实",
+        "长尾信息"
+      ],
+      "article_ids": [
+        "20261226-llm-hallucination-overfitting-prior"
+      ],
+      "canonical_name": "长尾事实",
+      "concept_id": "cpt_8b2ccd44a6e8",
+      "deepening_notes": [],
+      "description": "在训练数据中只出现过极少次数的事实，如冷门学者的某篇论文发表卷期、小城市历史细节或具体统计数字；其统计支撑极薄，模型难以靠共现记忆稳定复现。与高频事实相比，长尾事实是外在幻觉的高风险区，需要独立核实。",
+      "discipline_ids": [
+        "buffer_emerging",
+        "education_psychology_behavior"
+      ],
+      "first_seen_at": "2026-12-26T07:47:15Z",
+      "name": "长尾事实",
+      "relations": [
+        {
+          "created_at": "2026-12-26T07:47:15Z",
+          "note": "Suggested prerequisite of 长尾事实",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261226-llm-hallucination-overfitting-prior",
+          "target_concept_id": "cpt_00acf6f081d9"
+        }
+      ],
+      "updated_at": "2026-12-26T07:47:15Z"
+    },
+    "cpt_9258c50883c4": {
+      "aliases": [
+        "deese-roediger-mcdermott 范式",
+        "错误记忆范式"
+      ],
+      "article_ids": [
+        "20261226-llm-hallucination-overfitting-prior"
+      ],
+      "canonical_name": "drm范式",
+      "concept_id": "cpt_9258c50883c4",
+      "deepening_notes": [],
+      "description": "心理学研究错误记忆的实验设计：向被试呈现一组语义相关词（如床、休息、疲倦、夜晚）而不呈现关键词“睡眠”，事后相当比例被试会高置信度地记起“睡眠”出现过。它说明人类会把语义激活误认为真实编码经历，可用于与模型补全作类比。",
+      "discipline_ids": [
+        "education_psychology_behavior"
+      ],
+      "first_seen_at": "2026-12-26T07:47:15Z",
+      "name": "DRM范式",
+      "relations": [
+        {
+          "created_at": "2026-12-26T07:47:15Z",
+          "note": "",
+          "relation_type": "related_to",
+          "source_article_id": "20261226-llm-hallucination-overfitting-prior",
+          "target_concept_id": "cpt_d971553bea99"
+        },
+        {
+          "created_at": "2026-12-26T07:47:15Z",
+          "note": "",
+          "relation_type": "related_to",
+          "source_article_id": "20261226-llm-hallucination-overfitting-prior",
+          "target_concept_id": "cpt_5746c3512e8c"
+        }
+      ],
+      "updated_at": "2026-12-26T07:47:15Z"
+    },
+    "cpt_a1920c5cb100": {
+      "aliases": [
+        "intrinsic hallucination"
+      ],
+      "article_ids": [
+        "20261226-llm-hallucination-overfitting-prior"
+      ],
+      "canonical_name": "内在幻觉",
+      "concept_id": "cpt_a1920c5cb100",
+      "deepening_notes": [],
+      "description": "模型输出与用户在对话中明确提供的信息相矛盾的一类幻觉。常在长文本、多轮对话中模型丢失或混淆上文信息时出现，属于大语言模型幻觉的内外分类之一，另一类是无法被外部事实核实的外在幻觉。",
+      "discipline_ids": [
+        "buffer_emerging",
+        "education_psychology_behavior"
+      ],
+      "first_seen_at": "2026-12-26T07:47:15Z",
+      "name": "内在幻觉",
+      "relations": [
+        {
+          "created_at": "2026-12-26T07:47:15Z",
+          "note": "Suggested prerequisite of 内在幻觉",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261226-llm-hallucination-overfitting-prior",
+          "target_concept_id": "cpt_306dc31d20c6"
+        },
+        {
+          "created_at": "2026-12-26T07:47:15Z",
+          "note": "",
+          "relation_type": "part_of",
+          "source_article_id": "20261226-llm-hallucination-overfitting-prior",
+          "target_concept_id": "cpt_306dc31d20c6"
+        }
+      ],
+      "updated_at": "2026-12-26T07:47:15Z"
+    },
     "cpt_af70bb913532": {
       "aliases": [
         "先到声主导定位",
@@ -194,6 +466,42 @@
         }
       ],
       "updated_at": "2026-12-25T11:27:10Z"
+    },
+    "cpt_b3b4f1aac1e8": {
+      "aliases": [
+        "功能性解耦",
+        "流利度与准确率解耦"
+      ],
+      "article_ids": [
+        "20261226-llm-hallucination-overfitting-prior"
+      ],
+      "canonical_name": "语言流利度与事实准确率的功能性解耦",
+      "concept_id": "cpt_b3b4f1aac1e8",
+      "deepening_notes": [],
+      "description": "模型输出在语言形式上流畅、自信，却可能与事实准确与否脱钩的现象。因生成过程与外部事实核验、拒答机制分离，错误输出与正确输出外观几乎无法区分；模型表示不确定的语句同样由预测机制生成，并非真实检测到知识边界。",
+      "discipline_ids": [
+        "buffer_emerging",
+        "education_psychology_behavior"
+      ],
+      "first_seen_at": "2026-12-26T07:47:15Z",
+      "name": "语言流利度与事实准确率的功能性解耦",
+      "relations": [
+        {
+          "created_at": "2026-12-26T07:47:15Z",
+          "note": "Suggested prerequisite of 语言流利度与事实准确率的功能性解耦",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261226-llm-hallucination-overfitting-prior",
+          "target_concept_id": "cpt_306dc31d20c6"
+        },
+        {
+          "created_at": "2026-12-26T07:47:15Z",
+          "note": "",
+          "relation_type": "related_to",
+          "source_article_id": "20261226-llm-hallucination-overfitting-prior",
+          "target_concept_id": "cpt_306dc31d20c6"
+        }
+      ],
+      "updated_at": "2026-12-26T07:47:15Z"
     },
     "cpt_c357c769bbe9": {
       "aliases": [
@@ -289,6 +597,27 @@
       ],
       "updated_at": "2026-12-25T11:27:10Z"
     },
+    "cpt_d971553bea99": {
+      "aliases": [
+        "metacognition",
+        "自我监控"
+      ],
+      "article_ids": [
+        "20261226-llm-hallucination-overfitting-prior"
+      ],
+      "canonical_name": "元认知",
+      "concept_id": "cpt_d971553bea99",
+      "deepening_notes": [],
+      "description": "人类独立于初级认知过程的自我监控能力，能察觉“我好像记错了”“我在猜”“话到嘴边说不准”。它使人类可事后审查记忆或判断的可靠性；当前语言模型缺少独立于生成过程的元认知层，这是人类记忆错误与模型幻觉的根本区别之一。",
+      "discipline_ids": [
+        "education_psychology_behavior",
+        "buffer_emerging"
+      ],
+      "first_seen_at": "2026-12-26T07:47:15Z",
+      "name": "元认知",
+      "relations": [],
+      "updated_at": "2026-12-26T07:47:15Z"
+    },
     "cpt_fe2fcb7c6624": {
       "aliases": [
         "亭式舞台"
@@ -319,5 +648,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-25T11:27:10Z"
+  "updated_at": "2026-12-26T07:47:15Z"
 }

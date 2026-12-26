@@ -1,0 +1,643 @@
+{
+  "article_id": "20261226-llm-hallucination-overfitting-prior",
+  "body_markdown": "## 一篇查无此文的论文\n\n假设你让一个语言模型帮你找一篇关于记忆重构的经典文献。它给出了作者姓名、期刊名称、发表年份、卷期页码，格式一丝不苟。你拿去数据库一搜——这篇文章根本不存在。\n\n这不是个例。这类现象被统称为「幻觉」（hallucination），但这个词容易让人想到感知系统的某种故障，或者机器在故意捏造。两种想象都偏了。要弄清楚模型到底在做什么，得先把「它在查找事实」这个直觉放下来。\n\n---\n\n## 它不是在查，它是在填\n\n把手机输入法的联想补全放大几百倍，就非常接近语言模型实际在做的事。你输入「我今天去了」，输入法会建议「医院」「学校」「超市」——它判断的依据是：在海量短信和聊天记录里，这几个词跟这个上下文最常共现。它没有在核实你昨天的行程。\n\n语言模型的训练目标是同一件事，只是规模大得多：给定已有的词序列，预测下一个词的概率分布，并最小化预测误差。[^src_171ccb8fd33c] 整个训练过程优化的是**语言的合理性**，而不是**事实的可核实性**。训练信号来自语料库里词与词的共现统计，来自无数文章、书籍、网页里语言的规律——而不是来自对现实的直接核验。\n\n这个区别非常关键，值得停一下：「语言上合理」和「事实上正确」是两件完全不同的事。「爱因斯坦于1921年获得诺贝尔物理学奖」在语言上合理，在事实上也正确。「某位冷门学者在2003年在某期刊发表了一篇关于记忆的论文」在语言上同样合理，但这件事究竟有没有发生，训练信号从不要求模型知道。[^src_35de7b27572d]\n\n---\n\n## 高频与长尾：统计支撑的厚薄\n\n这个机制在面对不同类型信息时，表现出天壤之别。\n\n对于在训练数据里反复出现的事实——大国首都、著名历史事件、经典语法结构——统计支撑极为充足。模型见过这些内容数以万计次，输出正确的概率很高。\n\n但换一件事：某位只在小众领域发了几篇论文的研究者，他的第三篇文章发表于哪个期刊第几卷？这类「长尾事实」在训练数据里可能只出现过一两次，统计支撑极薄。模型此时能做的，是把「论文引用」这个语境里最常出现的语言模式——作者姓名的格式、期刊名的写法、年份和页码的排布方式——按高概率组合出来。这个组合在语言上非常像一条真实引用，但它对应的那篇文章很可能从未存在。[^src_171ccb8fd33c]\n\n这就是「过度补全」：模型把上下文填补成训练分布里最符合语境的样子，哪怕输入信号本身就是模糊的，或者根本没有对应的正确事实。\n\n---\n\n## 它为什么不说「我不知道」\n\n遇到这里，很多人会问：既然不确定，模型为什么不直接说「这我不清楚」？\n\n有两个相互叠加的原因。\n\n第一个是结构性的。在解码阶段，模型按概率分布依次输出每一个词，没有一个内置的「拒绝输出」选项。[^src_35de7b27572d] 它没有旁路开关来检测「当前输入超出我的可靠范围」并停止生成。生成就是它全部的操作模式。\n\n第二个是激励性的。常见的准确率指标在系统性地奖励猜测而非拒绝回答：猜对得分，拒绝回答得零分，猜错顶多扣少量分。[^src_171ccb8fd33c] 在这种评估结构下，模型在训练中不断被强化「给出答案」的行为。面对超出训练分布的输入，它不会降低置信度，而是继续给出听起来一样流利的输出——只是这次事实准确率可能已经大幅下滑。\n\n两者合在一起的结果是：错误输出和正确输出在外观上几乎无法区分。两者都同样流利，都同样「自信」。研究者把这称为语言流利度与事实准确率的**功能性解耦**——说话好听和说的是真的，根本是两回事。[^src_9110c125b73e]\n\n还有一个常见的误解需要在这里辨析：模型说「我不确定」，是不是就意味着它真的检测到了自己的知识边界？并不是。这句话本身也是通过同一套预测机制生成的——它出现，是因为训练数据里存在类似的上下文语境，是模式匹配的结果，而不是某个独立的不确定性探测器发出的信号。[^src_753b7636009b]\n\n---\n\n## 大脑也会填空\n\n这个机制并不完全陌生。人类大脑在记忆与感知中做着类似的事。\n\n视觉上最直接的例子：Kanizsa 三角。图上只有三个缺角的黑色圆盘，你却清晰地「看见」一个白色三角形的轮廓——尽管那些线根本没有画出来。大脑用先验期待补出了并不存在的边缘。这不是故障，而是一套在进化上非常有用的机制：用已有的统计规律快速补全不完整的感知信号。\n\n记忆里有一个更接近模型行为的例子。心理学里有个叫做 DRM 范式（Deese-Roediger-McDermott）的实验设计：给被试看一组语义相关的词——「床」「休息」「疲倦」「做梦」「夜晚」——但不包含「睡眠」这个词。事后让他们回忆，很大比例的被试会高置信度地「记起」「睡眠」出现过——尽管它从未出现。[^src_b6621cc803fb] 大脑在语义网络中激活了相关概念，然后把这种激活误识为真实的编码经历。\n\n结构上的相似很清楚：都是系统用已有的统计关联填补缺口，把「统计上应该在这里」的东西当成「真实发生过的」东西。[^src_8a870a8cc79b]\n\n---\n\n## 一个关键的差异：元认知\n\n但这个类比有一条重要的边界，把它说清楚比指出相似之处更重要。\n\n人类有**元认知**——一套独立于初级认知过程的自我监控回路。它让我们能在事后察觉：「这个记忆感觉不太对」「我好像在猜」「话到嘴边但说不准」。这不是高深的哲学能力，而是日常里随时在运作的「意识到自己可能错了」。\n\n当前的语言模型缺乏这样一个独立于生成过程的自我监控层。模型没有办法在生成一句话的同时，从另一个角度审查「这句话有多可靠」。[^src_753b7636009b] 它唯一拥有的操作是继续生成——而生成本身感知不到自身的准确与否。\n\n这是人类记忆错误和模型幻觉在机制上最根本的不同。人类的元认知也会失效——DRM 实验里，被试有时对虚假记忆抱有极高的置信度，觉得「就是记得」。但即便如此，失效方式和频率与模型都很不同，而且人类不同类型的记忆错误之间几乎是独立的：DRM 范式产生的虚假记忆和误导信息效应产生的虚假记忆，相关系数接近零。[^src_facd20aa27e6] 这说明「记错」本身在人类那里就是多机制的，不能用一个统一的「补全故障」来解释。把 AI 幻觉和人类记忆重构等同起来是个过度简化——类比有教学价值，但不能推到机制层面。\n\n---\n\n## 两种幻觉，一个根源\n\n所谓「幻觉」实际上不是单一现象，而是一组行为的统称。研究者通常把它分成两类：一类是**内在幻觉**，模型的输出与用户在对话中明确提供的信息相矛盾；另一类是**外在幻觉**，输出内容无法被外部事实核实——那篇查无此文的论文就是典型的外在幻觉。[^src_9dc2ad066508]\n\n两者的触发条件有所不同：内在幻觉更容易在长文本、多轮对话中出现，当模型开始丢失或混淆上文信息时；外在幻觉则与训练数据的覆盖密度直接相关，越是长尾、越是稀少的信息，风险越高。但两类幻觉都根植于同一个训练目标：优化语言合理性，而非外部事实核验。\n\n---\n\n## 什么时候可以相对信任，什么时候必须独立核实\n\n理解了机制，这个问题就有了比较清楚的答案。\n\n统计支撑厚实的地方——反复出现的高频事实、常见的语言结构、主流领域的通识性知识——模型的输出通常是可靠的。用它来理解概念、梳理思路、生成初稿，风险相对可控。\n\n但只要涉及以下情形，就应该独立核实：具体的引用、具体的数字、具体的时间地点人名、小众领域的细节、当前事件的信息（训练数据有截止日期）。这些都是统计支撑稀薄的「长尾区」。而且要记得：模型说「我对此很确定」和模型说「这点我不太有把握」，在可靠程度上可能差距没那么大——两句话都是按同一套机制生成的。[^src_9110c125b73e]\n\n有一个工具化的方法能在一定程度上收窄问题：检索增强生成（RAG）。它的思路是在生成之前先从外部文档库里检索相关片段，然后让模型基于这些片段作答，相当于把「开卷考试」而不是「闭卷默写」。外部事实锚点的引入能够约束模型的补全空间，显著降低某类外在幻觉的发生率。[^src_35de7b27572d] 但这不是万能的：检索系统可能召回错误文档，模型在整合检索内容时仍然依赖同一套预测机制，整合环节依然可能引入补全错误。\n\n---\n\n## 一个好用的问题\n\n有一个角度可以帮你在使用模型时做快速判断：「这件事，在训练数据里会反复出现吗？」\n\n如果是——地球绕太阳一圈的时间、光合作用的基本步骤、《哈姆雷特》是谁写的——统计支撑充足，输出通常可信。\n\n如果不是——某篇博士论文的具体结论、某个小城市的历史细节、昨天发生的新闻——那就是长尾区，该验证的一定要验证。\n\n模型不是知识库，也不是谎言机器。它是一个极其熟练的填空者，在统计上合理的地方填得很准，在统计支撑薄弱的地方却无法感知自己正在填空而非陈述事实——因为它没有那套「我好像记错了」的回路。",
+  "concept_ids": [
+    "cpt_00acf6f081d9",
+    "cpt_224198308960",
+    "cpt_306dc31d20c6",
+    "cpt_47beed6e49e0",
+    "cpt_5746c3512e8c",
+    "cpt_8b2ccd44a6e8",
+    "cpt_9258c50883c4",
+    "cpt_a1920c5cb100",
+    "cpt_b3b4f1aac1e8",
+    "cpt_d971553bea99"
+  ],
+  "credits": {
+    "author": "claude-sonnet-5-5",
+    "editors": [
+      "claude-sonnet-5-5"
+    ],
+    "planners": [
+      "gemini-helium",
+      "claude-sonnet-5-5"
+    ]
+  },
+  "discipline_ids": [
+    "buffer_emerging",
+    "education_psychology_behavior"
+  ],
+  "discipline_weights": {
+    "buffer_emerging": 0.5,
+    "education_psychology_behavior": 0.5
+  },
+  "evidence_source_ids": [
+    "src_9110c125b73e",
+    "src_b6621cc803fb",
+    "src_facd20aa27e6",
+    "src_8a870a8cc79b",
+    "src_76426bd9a3b5"
+  ],
+  "exploration_mode": "frontier",
+  "foundational_source_ids": [
+    "src_35de7b27572d",
+    "src_fc4306fb3d3b",
+    "src_753b7636009b",
+    "src_9dc2ad066508",
+    "src_3ac67ae3cd54",
+    "src_92840e783982",
+    "src_171ccb8fd33c"
+  ],
+  "html_path": "articles/20261226-llm-hallucination-overfitting-prior/index.html",
+  "keywords": [
+    "模型幻觉",
+    "过度补全",
+    "大语言模型",
+    "视觉错觉",
+    "元认知",
+    "统计预测",
+    "ai可靠性"
+  ],
+  "learning_objectives": [
+    "解释\"下一个词预测\"与\"从知识库检索事实\"的机制差异，并说明为什么前者在分布外输入下必然产生自信的错误输出",
+    "用\"过度补全\"替代\"幻觉\"来描述模型错误行为，并能指出这一改写揭示了什么、掩盖了什么",
+    "对比人类视觉错觉与记忆重构和模型幻觉的结构相似之处，以及元认知回路缺失这一关键差异",
+    "在新情境中判断某条模型输出属于\"流利补全\"还是\"可靠事实\"，识别哪类场景需要外部核实",
+    "辨别\"模型幻觉是故意欺骗或内部故障\"这一常见误解，并用过度补全机制说明它是训练目标的自然结果"
+  ],
+  "publish_date": "2026-12-26",
+  "published_at": "2026-12-26T07:47:15Z",
+  "questions": [
+    {
+      "correct_option_ids": [
+        "o2"
+      ],
+      "dimension": "transfer",
+      "explanation": "「上周刚开业的餐厅」属于典型的时效性长尾信息，训练数据截止日期之后的事件完全不在统计支撑范围内。根据文章讲解的机制，模型在这类场景下没有「拒绝回答」的内置选项，会继续按「餐厅推荐」的语言模式填出听起来合理的内容，这是过度补全而非事实检索。模型也不具备独立的元认知回路来感知自己正在填空而非陈述事实，因此输出的置信度表现和真实信息无异，必须通过外部渠道独立核实。",
+      "objective_index": 3,
+      "options": [
+        {
+          "misconception": "认为追问能触发模型的自我核查机制，混淆了模式匹配和真实的元认知自我监控。",
+          "note": "文章明确指出，模型缺乏独立于生成过程的元认知回路。追问本身也会触发同一套预测机制，模型可能在新上下文里给出另一个「听起来合理」的补全，而不是真正回头检验之前输出的准确性。模型说「我刚才说错了」同样是模式匹配的产物。",
+          "option_id": "o3",
+          "text": "只要用户再追问一次，模型就能检测到自己之前可能出错，并主动更正。"
+        },
+        {
+          "misconception": "把语言模型等同于有实时数据访问能力的搜索引擎，忽视了训练数据截止日期和统计生成的本质。",
+          "note": "语言模型的基础架构是基于训练数据的统计预测，并没有内置实时数据库连接。训练数据有截止日期，「上周刚开业」的信息显然不在其中，模型给出的内容来自对「餐厅推荐」语境的统计填空，而非真实查询。",
+          "option_id": "o1",
+          "text": "模型连接了实时数据库，给出的信息大概率真实可靠。"
+        },
+        {
+          "misconception": null,
+          "note": "这个判断完全符合文章讲解的机制。「上周刚开业」是典型的长尾、时效性信息，训练数据中不可能有对应内容。模型没有「我不知道」的回路，会继续按「餐厅推荐」的语言模式填出听起来合理的内容，包括名称、地址、评分——这些细节极可能是编造的。需要通过地图软件或搜索引擎独立核实。",
+          "option_id": "o2",
+          "text": "这是高风险的长尾区场景——具体的近期事件几乎不在训练数据覆盖范围内，模型大概率在进行过度补全，输出需要独立核实。"
+        },
+        {
+          "misconception": "误认为模型会根据提问场景切换到「事实优先」模式，忽视了训练目标的根本约束。",
+          "note": "文章的核心论点之一正是「语言流利度与事实准确率的功能性解耦」：训练目标优化的是语言合理性，而不是事实可核实性，两者没有因果关联。用户主动提问并不会改变这一底层机制。",
+          "option_id": "o4",
+          "text": "因为是用户主动提问，模型会优先保证回答的事实准确性，而非语言流利度。"
+        }
+      ],
+      "question": "一位用户让语言模型推荐某地区上周刚开业的餐厅，模型自信地给出了餐厅名称、地址和评分。根据文章讲解的机制，以下哪种分析最准确？",
+      "question_id": "q1",
+      "question_type": "single_choice"
+    },
+    {
+      "correct_option_ids": [
+        "o1",
+        "o2",
+        "o4"
+      ],
+      "dimension": "concept",
+      "explanation": "「过度补全」的改写揭示了三件重要的事：错误是训练目标的自然延伸（而非故障），统计支撑薄弱时仍会继续生成流利输出（导致对外观难以区分），以及问题是系统性而非偶发性的。但它也有局限：它是一个统一的底层机制描述，不能替代对内在幻觉与外在幻觉在触发条件上的具体区分——后者对实际诊断和应对策略仍然有价值。好的概念改写应该揭示机制，但不意味着可以忽略同一机制在不同场景下的差异表现。",
+      "objective_index": 1,
+      "options": [
+        {
+          "misconception": null,
+          "note": "这是「过度补全」这一表述最核心的揭示价值：它把行为的根源指向训练目标本身——优化下一个词的预测合理性，而不是保证事实可核实性。这让我们理解模型「编造」并非异常行为，而是机制的必然延伸。",
+          "option_id": "o1",
+          "text": "「过度补全」揭示了错误输出是训练目标（优化语言合理性）的自然结果，而非程序故障或蓄意欺骗。"
+        },
+        {
+          "misconception": "把「过度补全」当成一个能涵盖所有细节差异的完整解释框架，忽视了不同类型幻觉在触发条件上的差异。",
+          "note": "这是「过度补全」这一概念掩盖的部分。文章指出，内在幻觉（与用户提供的上下文矛盾）和外在幻觉（无法被外部事实核实）的触发条件不同，前者更多出现在长文本上下文追踪失败的场景，后者与训练数据覆盖密度直接相关。「过度补全」是统一的底层机制，但不能抹去这种分类区分的分析价值。",
+          "option_id": "o3",
+          "text": "「过度补全」完整解释了所有类型的模型错误，包括内在幻觉和外在幻觉，不需要再区分两者的不同触发条件。"
+        },
+        {
+          "misconception": null,
+          "note": "准确。「幻觉」这个词带有感知失常的隐喻，容易让人以为是某个可以修补的程序故障，或者偶发异常。「过度补全」明确指出这是一个系统性的倾向，根植于训练目标与激励结构，而非偶发错误。",
+          "option_id": "o4",
+          "text": "「幻觉」这一比喻会让人联想到感知系统故障，可能误导人认为问题是偶发的技术缺陷；「过度补全」则更准确地指向系统性倾向。"
+        },
+        {
+          "misconception": null,
+          "note": "准确。「补全」机制不区分「统计支撑充足」和「统计支撑薄弱」两种情况，都会生成同样流利的输出，这正是错误和正确输出在外观上难以区分的根本原因——语言流利度与事实准确率是解耦的。",
+          "option_id": "o2",
+          "text": "「过度补全」揭示了模型在统计支撑薄弱时仍会继续生成流利输出，从而解释了为什么错误输出在外观上与正确输出难以区分。"
+        }
+      ],
+      "question": "用「过度补全」替代「幻觉」来描述语言模型的错误输出，这一改写揭示了哪些方面，又掩盖或忽略了哪些方面？以下说法中，哪几项是准确的？",
+      "question_id": "q2",
+      "question_type": "multiple_choice"
+    },
+    {
+      "correct_option_ids": [
+        "o3"
+      ],
+      "dimension": "transfer",
+      "explanation": "人类视觉错觉、DRM 虚假记忆与语言模型幻觉在「用统计关联填补缺口」这一点上有真实的结构相似性，这让类比具有教学价值。但类比的边界同样重要：人类存在独立的元认知监控回路，能在事后察觉「我可能记错了」；而且 DRM 虚假记忆与误导信息效应产生的虚假记忆之间几乎不相关，说明即便在人类内部，不同类型的记忆错误也由不同机制驱动。这提示「类比」只在结构层面成立，不能推到机制等同。",
+      "objective_index": 2,
+      "options": [
+        {
+          "misconception": "把「类比有边界」误读为「类比无效」，全盘否认了结构相似性的真实存在和解释价值。",
+          "note": "这个说法走向了另一个极端。文章明确指出两者在结构上的相似性是真实的：都是系统用已有的统计规律填补缺口，把「统计上应该在这里的」误识为「真实发生过的」。这种结构相似性有教学价值，完全否认类比是不准确的。",
+          "option_id": "o2",
+          "text": "人类的视觉错觉和记忆重构只是娱乐性例子，与语言模型幻觉没有任何实质性的结构联系，这个类比完全是误导。"
+        },
+        {
+          "misconception": "把结构上的相似性等同于机制上的等同性，忽视了元认知这一关键差异以及人类记忆错误本身的多机制性。",
+          "note": "这个说法忽视了两者的关键差异。文章明确指出，不同类型的人类记忆错误之间几乎不相关，说明人类「记错」本身就是多机制的；而且人类有元认知回路，失效方式和频率与模型都不同。把两者视为同一机制是过度简化。",
+          "option_id": "o1",
+          "text": "人类大脑和语言模型都在用统计关联填补缺口，机制完全等同，因此可以用同一套理论解释两者。"
+        },
+        {
+          "misconception": "把「元认知有时失效」误读为「元认知不存在」，混淆了能力偶尔失灵与能力从未存在这两个不同的命题。",
+          "note": "元认知偶尔失效不等于不存在。文章指出，DRM 实验中被试有时对虚假记忆确实抱有极高置信度，但这是人类元认知失效的案例，不是人类没有元认知的证明。元认知回路的存在，哪怕有时失效，仍然是人与当前模型在机制上的根本差异。",
+          "option_id": "o4",
+          "text": "只要人类有时对虚假记忆也有很高置信度，就说明人类的元认知和模型一样不可靠，两者差异可以忽略不计。"
+        },
+        {
+          "misconception": null,
+          "note": "这是最准确的表述。文章同时肯定了结构相似性的教学价值，又明确指出了边界：元认知回路的存在是人与模型最关键的差异，而 DRM 虚假记忆与误导信息效应的相关系数接近零的发现进一步说明，即便在人类内部，不同类型的记忆错误也由不同机制驱动，跨物种类比的合理边界因此更加模糊。",
+          "option_id": "o3",
+          "text": "两者在「用统计关联填补缺口」这一点上有真实的结构相似性；但人类有独立的元认知回路，且不同类型的记忆错误之间几乎不相关，说明人类「记错」本身就是多机制的，类比不能推到机制层面。"
+        }
+      ],
+      "question": "DRM 实验中，被试「记住」了从未出现过的词；Kanizsa 三角中，人「看见」了没有画出的轮廓。将这两个例子与语言模型幻觉进行类比时，以下哪个说法最准确地指出了类比的边界？",
+      "question_id": "q3",
+      "question_type": "single_choice"
+    },
+    {
+      "correct_option_ids": [
+        "o2",
+        "o4",
+        "o5"
+      ],
+      "dimension": "transfer",
+      "explanation": "文章的核心判断框架是：训练数据覆盖越稀疏（长尾程度越高），模型统计支撑越薄，过度补全的风险越大，越需要独立核实。光合作用和莎士比亚的代表作属于高频、反复出现的知识，统计支撑充足，输出相对可靠。而冷门学者的具体论文、小城市的近期法规、口头演讲中的具体数据，都是训练数据覆盖极少甚至完全不可能覆盖到的场景，属于长尾区，需要通过外部渠道独立核实。",
+      "objective_index": 3,
+      "options": [
+        {
+          "misconception": null,
+          "note": "这是典型的长尾事实：冷门学者的具体论文细节在训练数据中出现次数极少，统计支撑极薄。模型会按「论文引用」的语言模式生成一个听起来合理的答案，但这个答案可能是编造的。必须通过学术数据库独立核实。",
+          "option_id": "o2",
+          "text": "询问某位在小众领域只发表过几篇论文的研究者，其第二篇论文发表在哪个期刊。"
+        },
+        {
+          "misconception": "把所有涉及历史人物的问题都归入长尾区，忽视了著名历史人物与其作品在训练数据中的高频出现。",
+          "note": "莎士比亚及其代表作是极高频的文化知识，在训练数据中拥有海量统计支撑。这类信息出现在无数文学、历史和教育资料中，属于模型输出相对可靠的范围，不需要特别担心过度补全风险。",
+          "option_id": "o3",
+          "text": "询问莎士比亚的代表作品名称。"
+        },
+        {
+          "misconception": null,
+          "note": "小城市的地方性法规是双重长尾：地理覆盖小众、时效性强（本月新颁布），训练数据的截止日期和地域覆盖都无法支撑这类信息。模型会继续生成听起来像法规条文的内容，但极可能是过度补全的产物。必须查阅官方渠道核实。",
+          "option_id": "o4",
+          "text": "询问某个小城市本月新颁布的地方性法规内容。"
+        },
+        {
+          "misconception": null,
+          "note": "口头演讲中提及的具体数据几乎不会出现在训练数据里，这属于极端的长尾信息，连成文记录都可能缺失。模型不可能有任何统计支撑，只能在「会议演讲」的语境里进行过度补全，生成的具体数字几乎可以肯定是编造的。",
+          "option_id": "o5",
+          "text": "询问某次小众学术会议上某位演讲者口头提到的一个具体数据。"
+        },
+        {
+          "misconception": "把所有模型输出都视为需要独立核实，忽视了高频事实与长尾事实之间的可靠性差异。",
+          "note": "光合作用是高频、反复出现的基础科学知识，在训练数据中拥有极为充足的统计支撑，出现在无数教科书、科普文章和课程材料中。这类信息属于模型相对可靠的输出区域，不需要特别担心过度补全的风险。",
+          "option_id": "o1",
+          "text": "询问光合作用的基本步骤。"
+        }
+      ],
+      "question": "以下哪些场景中，语言模型的输出属于统计支撑薄弱的「长尾区」，需要用户独立核实？",
+      "question_id": "q4",
+      "question_type": "multiple_choice"
+    },
+    {
+      "correct_option_ids": [
+        "o1",
+        "o2",
+        "o4"
+      ],
+      "dimension": "transfer",
+      "explanation": "「故意欺骗」的说法忽视了模型没有意图、没有区分「知道」与「猜测」的机制。「程序故障」的说法忽视了这是训练目标与激励结构共同导致的系统性倾向，而非偶发异常。准确的反驳从三个角度切入：训练目标只优化语言合理性（a）、架构层面没有拒绝输出的路径（b）、激励结构持续强化猜测行为（d）。选项 c 本身包含了一个文章明确反对的误解（靠扩大参数量能根本消除幻觉），不能用于有效反驳原说法。",
+      "objective_index": 4,
+      "options": [
+        {
+          "misconception": null,
+          "note": "准确反驳。文章核心论点之一：训练优化的是语言合理性，不是事实可核实性，这使得「用听起来合理的内容填补统计支撑薄弱的空缺」成为机制的必然结果，而非偶发异常或蓄意欺骗。",
+          "option_id": "o1",
+          "text": "模型的训练目标是最小化语言预测误差，这个目标从未要求模型区分「确定知道的事实」和「统计推断的内容」，因此编造是训练目标的自然延伸，而非程序故障。"
+        },
+        {
+          "misconception": null,
+          "note": "准确反驳。解码机制决定了模型必须输出一个词，没有「我不知道，停止」这个内置路径，这是架构层面的特征，不是某次故障。",
+          "option_id": "o2",
+          "text": "模型在解码阶段没有内置的「拒绝输出」选项，面对超出训练分布的输入只能继续生成，这是结构性的，而不是某次运行出了错。"
+        },
+        {
+          "misconception": null,
+          "note": "准确反驳。文章指出，猜对得分、拒绝得零分的激励结构在训练全程强化了「给出答案」的行为。这说明过度补全不是某次运行的偶然失误，而是激励结构主动塑造的系统性倾向，进一步说明它不是「程序故障」。",
+          "option_id": "o4",
+          "text": "准确率等评估指标在训练中系统性地奖励猜测而非拒绝回答，这种激励结构持续强化了模型「给出答案」的倾向，使过度补全成为系统性倾向，而非偶发错误。"
+        },
+        {
+          "misconception": "把「scaling 能缓解幻觉」误解为「scaling 能根本消除幻觉」，并用此为「幻觉只是技术缺陷」的说法背书，实际上与文章论点矛盾。",
+          "note": "文章明确指出，即使使用理想化的无错误训练数据，next-word pretraining 也会产生走向幻觉的统计压力，这是学习理论层面的必然，而非单纯靠扩大参数量可以解决的技术缺陷。这个选项本身就反映了一种误解，不能用来反驳「故意欺骗或程序故障」的说法。",
+          "option_id": "o3",
+          "text": "只要换一个更大参数量的模型，幻觉问题就能从根本上消除，说明这确实只是当前技术的缺陷。"
+        }
+      ],
+      "question": "有人说：「语言模型会编造内容，说明它有故意欺骗用户的设计，或者内部出现了严重的程序故障。」根据文章讲解的机制，以下哪几项能准确反驳这一说法？",
+      "question_id": "q5",
+      "question_type": "multiple_choice"
+    },
+    {
+      "correct_option_ids": [
+        "o2"
+      ],
+      "dimension": "mechanism",
+      "explanation": "预测下一个词和从知识库检索事实的本质区别在于：前者的训练信号来自语料库中词的共现统计，优化的是语言合理性；后者直接返回数据库中存储的事实记录，输出可以被追溯到来源。由于语言模型没有「事实支撑检测」机制，当输入超出训练分布时，它没有任何途径感知「这里我缺乏统计支撑」，只能继续生成统计上最合理的词序列，表现为同样流利、同样自信但事实上错误的输出。这是训练目标决定的结构性特征，不是可以通过调整参数消除的偶发现象。",
+      "objective_index": 0,
+      "options": [
+        {
+          "misconception": null,
+          "note": "这是最准确的表述，完整捕捉了两者的本质区别和错误产生的机制：训练信号来自语言统计，不来自事实核验；没有内置的「事实支撑检测」机制；输入超出分布时仍会继续生成流利输出，导致自信的错误结果。",
+          "option_id": "o2",
+          "text": "预测下一个词优化的是语言合理性（词的共现统计），不要求输出内容与外部事实核实；检索则直接返回数据库中存储的记录。当输入超出训练分布时，模型继续生成统计上最合理的词序列，但没有机制感知「这里缺乏事实支撑」，因此产生流利但事实错误的输出。"
+        },
+        {
+          "misconception": "把语言模型的参数权重类比为可查询的内部数据库，忽视了两者的本质区别：一个优化的是词的共现统计，另一个存储的是可核实的结构化事实。",
+          "note": "这个说法是对模型工作原理的根本误解。模型内部没有一个可以被查询的「事实数据库」。训练产生的是参数权重，编码的是语言的统计规律，而不是可以被索引和检索的事实条目。这个误解正是文章开头要纠正的核心直觉。",
+          "option_id": "o1",
+          "text": "预测下一个词时，模型会先查询内部存储的事实数据库，再生成最合适的词；检索则是查询外部数据库。两者的差别只在数据库的位置。"
+        },
+        {
+          "misconception": "认为模型具有自动感知输入「分布外程度」并调整输出置信度的机制，这正是当前语言模型所缺乏的元认知能力。",
+          "note": "文章明确指出，模型在面对超出训练分布的输入时，不会降低置信度，而是继续给出听起来一样流利的输出——这正是错误输出和正确输出在外观上难以区分的根本原因。这个选项描述的恰恰是模型所缺少的能力。",
+          "option_id": "o4",
+          "text": "预测下一个词时，模型会自动降低对不常见输入的置信度，因此分布外输入会产生低置信度的输出，用户可以据此识别错误。"
+        },
+        {
+          "misconception": "把语言生成和信息检索视为同一件事的不同实现，忽视了训练目标（语言合理性）与检索目标（事实准确性）之间的根本差异。",
+          "note": "这个说法抹去了两者的根本差异。检索从结构化数据库返回记录，输出内容可以被追溯到来源；语言模型按统计规律生成词序列，生成内容无法被追溯到某个具体的事实来源。这正是为什么模型能生成「查无此文」的论文引用——它生成的是符合格式统计规律的词序列，而不是检索到的真实记录。",
+          "option_id": "o3",
+          "text": "两者没有本质区别，语言模型只是一种更灵活的检索方式，能够把检索到的事实重新组织成自然语言。"
+        }
+      ],
+      "question": "语言模型在「预测下一个词」和「从知识库检索事实」这两种操作之间有本质区别。以下哪个说法最准确地描述了这一区别，以及它如何导致分布外输入下的自信错误输出？",
+      "question_id": "q6",
+      "question_type": "single_choice"
+    }
+  ],
+  "run_id": "20261226T070926Z-57b7db",
+  "schema_version": 1,
+  "slug": "llm-hallucination-overfitting-prior",
+  "sources": [
+    {
+      "access_level": "fulltext",
+      "authors": [],
+      "container_title": null,
+      "credibility_tier": "high",
+      "doi": null,
+      "http_status": 200,
+      "published_year": null,
+      "retrieved_at": "2026-12-26T07:30:47Z",
+      "source_category": "foundational",
+      "source_id": "src_35de7b27572d",
+      "source_kind": "institution_doc",
+      "title": "[2309.01219] Siren's Song in the AI Ocean: A Survey on Hallucination in Large Language Models",
+      "url": "https://arxiv.org/abs/2309.01219",
+      "url_reachable": true,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": false
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [],
+      "container_title": null,
+      "credibility_tier": "high",
+      "doi": null,
+      "http_status": 200,
+      "published_year": null,
+      "retrieved_at": "2026-12-26T07:30:47Z",
+      "source_category": "foundational",
+      "source_id": "src_fc4306fb3d3b",
+      "source_kind": "institution_doc",
+      "title": "[2305.11747] HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models",
+      "url": "https://arxiv.org/abs/2305.11747",
+      "url_reachable": true,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": false
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [],
+      "container_title": null,
+      "credibility_tier": "high",
+      "doi": null,
+      "http_status": 200,
+      "published_year": null,
+      "retrieved_at": "2026-12-26T07:30:47Z",
+      "source_category": "foundational",
+      "source_id": "src_753b7636009b",
+      "source_kind": "institution_doc",
+      "title": "Epistemic Self-Doubt (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/epistemic-self-doubt/",
+      "url_reachable": true,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": false
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Yejin Bang",
+        "Ziwei Ji",
+        "Alan Schelten",
+        "Anthony Hartshorn",
+        "Tara Fowler",
+        "Cheng Zhang",
+        "Nicola Cancedda",
+        "Pascale Fung"
+      ],
+      "container_title": "arXiv",
+      "credibility_tier": "medium",
+      "doi": "10.48550/arxiv.2504.17550",
+      "http_status": 200,
+      "published_year": 2025,
+      "retrieved_at": "2026-12-26T07:30:47Z",
+      "source_category": "foundational",
+      "source_id": "src_9dc2ad066508",
+      "source_kind": "preprint",
+      "title": "HalluLens: LLM Hallucination Benchmark",
+      "url": "https://doi.org/10.48550/arxiv.2504.17550",
+      "url_reachable": true,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Xixun Lin",
+        "Yucheng Ning",
+        "Jingwen Zhang",
+        "Yan Dong",
+        "Yilong Liu",
+        "Yongxuan Wu",
+        "Xiaohua Qi",
+        "Nan Sun",
+        "Yanmin Shang",
+        "Kun Wang"
+      ],
+      "container_title": "arXiv",
+      "credibility_tier": "medium",
+      "doi": "10.48550/arxiv.2509.18970",
+      "http_status": 200,
+      "published_year": 2025,
+      "retrieved_at": "2026-12-26T07:30:47Z",
+      "source_category": "foundational",
+      "source_id": "src_3ac67ae3cd54",
+      "source_kind": "preprint",
+      "title": "LLM-based Agents Suffer from Hallucinations: A Survey of Taxonomy, Methods, and Directions",
+      "url": "https://doi.org/10.48550/arxiv.2509.18970",
+      "url_reachable": true,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Yue Zhang",
+        "Leyang Cui",
+        "V. W.",
+        "Shuming Shi"
+      ],
+      "container_title": "Findings of the Association for Computational Linguistics: NAACL",
+      "credibility_tier": "high",
+      "doi": "10.18653/v1/2025.findings-naacl.459",
+      "http_status": 200,
+      "published_year": 2025,
+      "retrieved_at": "2026-12-26T07:30:47Z",
+      "source_category": "foundational",
+      "source_id": "src_92840e783982",
+      "source_kind": "journal_paper",
+      "title": "Alleviating Hallucinations of Large Language Models through Induced Hallucinations",
+      "url": "https://doi.org/10.18653/v1/2025.findings-naacl.459",
+      "url_reachable": true,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Adam Tauman Kalai",
+        "Ofir Nachum",
+        "Santosh Vempala",
+        "Edwin Zhang"
+      ],
+      "container_title": "Nature",
+      "credibility_tier": "high",
+      "doi": "10.1038/s41586-026-10549-w",
+      "http_status": 503,
+      "published_year": 2026,
+      "retrieved_at": "2026-12-26T07:30:47Z",
+      "source_category": "foundational",
+      "source_id": "src_171ccb8fd33c",
+      "source_kind": "journal_paper",
+      "title": "Evaluating large language models for accuracy incentivizes hallucinations",
+      "url": "https://doi.org/10.1038/s41586-026-10549-w",
+      "url_reachable": false,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Laura Ranee Marusich",
+        "Mary Grace Kozuch Dhooghe",
+        "Jonathan Z. Bakdash",
+        "Murat Kantarcioglu"
+      ],
+      "container_title": "arXiv",
+      "credibility_tier": "medium",
+      "doi": "10.48550/arxiv.2605.23867",
+      "http_status": 200,
+      "published_year": 2026,
+      "retrieved_at": "2026-12-26T07:30:47Z",
+      "source_category": "evidence",
+      "source_id": "src_9110c125b73e",
+      "source_kind": "preprint",
+      "title": "Human Decision-Making with Persuasive and Narrative LLM Explanations",
+      "url": "https://doi.org/10.48550/arxiv.2605.23867",
+      "url_reachable": true,
+      "used_for": "支撑本文核心机制、实验事实与证据论述",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Ilse Van Damme",
+        "Géry d’Ydewalle"
+      ],
+      "container_title": "Netherlands journal of psychology",
+      "credibility_tier": "high",
+      "doi": "10.1007/bf03076412",
+      "http_status": 503,
+      "published_year": 2008,
+      "retrieved_at": "2026-12-26T07:30:47Z",
+      "source_category": "evidence",
+      "source_id": "src_b6621cc803fb",
+      "source_kind": "journal_paper",
+      "title": "A cognitive neuropsychological approach to false memory: Korsakoff patients and the DRM paradigm",
+      "url": "https://doi.org/10.1007/bf03076412",
+      "url_reachable": false,
+      "used_for": "支撑本文核心机制、实验事实与证据论述",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "James Ost",
+        "Hartmut Blank",
+        "Joanna Davies",
+        "Georgina Jones",
+        "Katie Lambert",
+        "Kelly Salmon"
+      ],
+      "container_title": "PLoS ONE",
+      "credibility_tier": "high",
+      "doi": "10.1371/journal.pone.0057939",
+      "http_status": 200,
+      "published_year": 2013,
+      "retrieved_at": "2026-12-26T07:30:47Z",
+      "source_category": "evidence",
+      "source_id": "src_facd20aa27e6",
+      "source_kind": "journal_paper",
+      "title": "False Memory ≠ False Memory: DRM Errors Are Unrelated to the Misinformation Effect",
+      "url": "https://doi.org/10.1371/journal.pone.0057939",
+      "url_reachable": true,
+      "used_for": "支撑本文核心机制、实验事实与证据论述",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Meagan O'Neill"
+      ],
+      "container_title": "VTechWorks (Virginia Tech)",
+      "credibility_tier": "low",
+      "doi": null,
+      "http_status": 200,
+      "published_year": 2017,
+      "retrieved_at": "2026-12-26T07:30:47Z",
+      "source_category": "evidence",
+      "source_id": "src_8a870a8cc79b",
+      "source_kind": "journal_paper",
+      "title": "Comparing the Cognitive Mechanisms of False Memories with the Misinformation and DRM Paradigms",
+      "url": "http://hdl.handle.net/10919/86278",
+      "url_reachable": true,
+      "used_for": "支撑本文核心机制、实验事实与证据论述",
+      "verified_doi": false
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Margo Collins Fenner"
+      ],
+      "container_title": "NVA (Nasjonalt vitenarkiv)",
+      "credibility_tier": "low",
+      "doi": null,
+      "http_status": 200,
+      "published_year": 2011,
+      "retrieved_at": "2026-12-26T07:30:47Z",
+      "source_category": "evidence",
+      "source_id": "src_76426bd9a3b5",
+      "source_kind": "journal_paper",
+      "title": "Pupillary response to false memories in the DRM paradigm",
+      "url": "https://nva.sikt.no/registration/019c95bd1bab-53b7bae7-e9b8-41e2-84a9-f971bf6612a6",
+      "url_reachable": true,
+      "used_for": "支撑本文核心机制、实验事实与证据论述",
+      "verified_doi": false
+    }
+  ],
+  "subdiscipline_ids": [
+    "llm_hallucination",
+    "cognitive_science"
+  ],
+  "summary": "读完这篇，你会弄懂语言模型「编造」内容的根本原因：它从来不是在查询事实，而是在按统计规律填空；你也会明白为什么人类能说「我好像记错了」，而模型却不能——以及这个差异对你使用 AI 时的判断有什么实际意义。",
+  "teaching_spec": {
+    "case_complexity": 2,
+    "concept_intro_rate": 2,
+    "derivation_depth": 3,
+    "formalism_level": 1,
+    "interdisciplinary_extension_depth": 4,
+    "intuition_anchors": [
+      "手机输入法或搜索引擎自动补全：模型像在“补全”一个统计上常见的下文，而不是在查询事实数据库。",
+      "视觉错觉中的未闭合白色三角形：大脑用先验期待补出并不存在的轮廓。边界在于，人往往事后能意识到这是错觉，而模型未必能区分补全与核实。",
+      "只刷过真题的学生遇到陌生题：不会留空，而是写一个像模像样的答案。这个类比能解释“分布外输入仍然自信输出”。",
+      "朋友一起回忆聚会细节，越聊越完整却可能混入虚构：记忆本身也会重构补全，但人类会有不同程度的不确定感，这是当前模型缺乏的一层。"
+    ],
+    "max_new_concepts": 5,
+    "misconceptions_to_preempt": [],
+    "plain_language_emphasis": false,
+    "prereq_explanation_depth": 1,
+    "prerequisites_to_bridge": [
+      {
+        "bridge_hint": "用手机输入法联想：输入“我今天去了”，它会按常见搭配补出“医院/学校/超市”，却不会核实你昨天是否真去了那里。先把大语言模型解释成“上下文更长、模式更复杂的超级联想输入法”，再逐步说明统计预测的机制。",
+        "name": "统计预测与下一个词预测",
+        "why_needed": "讲到模型不是从知识库检索、而是按概率生成下文时，如果读者仍把 AI 当成搜索引擎，会误以为编造是故意撒谎。"
+      },
+      {
+        "bridge_hint": "比作只刷过历年真题的学生：碰到没见过的题也不会留空，而是按熟悉题型的样子写满答案。输入离训练分布越远，越可能进入“它没见过但仍必须作答”的分布外区域。",
+        "name": "训练数据与分布外输入",
+        "why_needed": "理解为什么模糊或陌生输入仍会得到自信答案，需要读者知道模型只在训练数据里学会了“像什么”，并未覆盖所有真实情况。"
+      },
+      {
+        "bridge_hint": "设想一个人说话时会停顿、皱眉、说“这点我不太确定”；模型没有一个旁路开关来检测不可靠并停止生成，它只能继续生成最像人话的下文。“听起来很确定”不等于“内部经过核查”。",
+        "name": "模型没有独立的“不确定/拒绝”回路",
+        "why_needed": "解释为什么模型无法说“我不知道”时，需要先说明输出的流利度与事实核查不是同一机制。"
+      },
+      {
+        "bridge_hint": "让读者看一幅错觉图：轮廓并未画完整的白色三角形，大脑自动把它补成熟悉图形。先让读者体验“看见不存在的边缘”，再指出模型是在语义空间里做类似补全。",
+        "name": "先验期待与知觉补全",
+        "why_needed": "跨到视觉错觉和记忆重构时，如果没有这个桥，读者容易把 AI 幻觉当成完全异于人类的故障，忽略其作为补全机制的结构相似性。"
+      },
+      {
+        "bridge_hint": "用“话到嘴边却说不准”或“我好像记混了”的体验解释：人能事后给记忆打一个可信度标签。当前语言模型缺乏这种独立于生成的自我监控回路。",
+        "name": "元认知",
+        "why_needed": "要点出人与当前 AI 的关键差异时，读者需要知道元认知不是高深术语，而是“意识到自己可能错了”的日常能力。"
+      }
+    ],
+    "profile_confidence_band": "low"
+  },
+  "theory_ids": [
+    "thy_26e2b04d5c31"
+  ],
+  "title": "一本正经的填空——语言模型为什么会编造一篇查无此文的论文",
+  "topic": {
+    "dedup_angle": "",
+    "dedup_category": "brand_new",
+    "exploration_mode": "frontier",
+    "origin_candidate_id": "cand_22de909998e0",
+    "primary_discipline_id": "buffer_emerging",
+    "selected_run_id": "20261226T070926Z-57b7db",
+    "selection_score": 0.94681068,
+    "title": "AI为什么会一本正经地\"编造\"——模型幻觉的过度补全机制",
+    "topic_description": "把一张雪花噪点图片喂给图像识别模型，它可能自信地报出\"猫\"\"篮球\"；让语言模型引用一篇论文，它给出的作者、期刊、年份全都像模像样却查无此文。这类现象被统称为\"幻觉\"（hallucination），但这个比喻并不准确——它更像是一种系统性的\"过度补全\"。大语言模型的训练目标是预测下一个词在已有上下文中的概率分布；视觉模型的目标是从特征分布中找到与训练集最匹配的类别。两者都没有\"我不确定\"这个独立机制内置其中：模型必须输出一个答案，当输入信号模糊或超出训练分布时，模型会按照学到的统计规律\"填空\"，给出训练中高频出现的合理模式，而不是拒绝回答。这与人类的视觉错觉和记忆重构有结构性相似：大脑同样会用先验期待填补感知空缺，把不完整的轮廓补成熟悉图形，把暗示性线索重构为并未真正发生的记忆。区别在于人类有元认知——能意识到\"我好像记错了\"——而当前语言模型缺乏这一层自我监控回路，错误输出和正确输出的置信度表现几乎无法从外部区分。理解这一机制，对判断何时可以信任模型输出、何时需要独立核实，有直接的实用价值。",
+    "topic_id": "cand_22de909998e0"
+  },
+  "url_path": "/horizons/articles/20261226-llm-hallucination-overfitting-prior/"
+}

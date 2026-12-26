@@ -11,6 +11,7 @@
   <link rel="icon" href="/horizons/static/favicon.svg?v=553208e9" type="image/svg+xml">
   <link rel="stylesheet" href="/horizons/static/vendor/katex/katex.min.css?v=00e0b094">
   <link rel="stylesheet" href="/horizons/static/css/style.css?v=5697efe1">
+  <script type="application/json" id="community-config">{"api_base": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev", "enabled": true, "oauth_login_url": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev/api/auth/login", "site_origin": "https://hisoutenshi.uk"}</script>
 </head>
 <body class="page page-knowledge">
   <a class="skip-link" href="#main">跳到正文</a>
@@ -38,7 +39,7 @@
       </div>
       <p class="masthead-note">
         <span class="masthead-edition">每日一刊</span>
-<span class="masthead-date"><time datetime="2026-12-25T14:57:06Z">2026.12.25</time></span>      </p>
+<span class="masthead-date"><time datetime="2026-12-26T07:47:18Z">2026.12.26</time></span>      </p>
     </div>
   </header>
 
@@ -62,25 +63,44 @@
     <h1 class="page-title">概念、理论与关键词，<br class="br-wide">各有出处。</h1>
     <p class="page-lede">这里汇总公开文章沉淀下来的核心概念与理论条目。每个条目都带有稳定编号，正文与题目通过编号引用；点击“见于”可以回到它出现过的文章。</p>
     <nav class="index-jump" aria-label="知识索引分区">
-      <a href="#concepts"><span class="jump-no num" aria-hidden="true">01</span><span class="jump-label">核心概念</span><span class="jump-count num">10</span></a>
-      <a href="#theories"><span class="jump-no num" aria-hidden="true">02</span><span class="jump-label">理论</span><span class="jump-count num">03</span></a>
-      <a href="#keywords"><span class="jump-no num" aria-hidden="true">03</span><span class="jump-label">关键词索引</span><span class="jump-count num">05</span></a>
+      <a href="#concepts"><span class="jump-no num" aria-hidden="true">01</span><span class="jump-label">核心概念</span><span class="jump-count num">20</span></a>
+      <a href="#theories"><span class="jump-no num" aria-hidden="true">02</span><span class="jump-label">理论</span><span class="jump-count num">04</span></a>
+      <a href="#keywords"><span class="jump-no num" aria-hidden="true">03</span><span class="jump-label">关键词索引</span><span class="jump-count num">12</span></a>
     </nav>
   </div>
 </header>
 
 <div class="wrap page-body">
-  <p class="section-note">共沉淀 <span class="num">10</span> 个核心概念、<span class="num">3</span> 条理论与 <span class="num">5</span> 个关键词。索引随公开文章持续生长，不记录个人学习状态。</p>
+  <p class="section-note">共沉淀 <span class="num">20</span> 个核心概念、<span class="num">4</span> 条理论与 <span class="num">12</span> 个关键词。索引随公开文章持续生长，不记录个人学习状态。</p>
 
   <section class="section section-tight" id="concepts" aria-labelledby="concepts-heading">
     <div class="section-bar">
       <h2 class="section-title" id="concepts-heading"><span class="sec-no num" aria-hidden="true">01</span><span class="sec-label">核心概念</span><span class="sec-en" lang="en">Concepts</span></h2>
-      <span class="sec-aside">10 条</span>
+      <span class="sec-aside">20 条</span>
     </div>
     <ol class="knowledge-list">
-      <li class="knowledge-item" id="concept-cpt_fe2fcb7c6624">
+      <li class="knowledge-item" id="concept-cpt_9258c50883c4">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">01</span>
+          <h3 class="knowledge-name">DRM范式</h3>
+          <span class="id-code">cpt_9258c50883c4</span>
+        </div>
+<p class="knowledge-desc">心理学研究错误记忆的实验设计：向被试呈现一组语义相关词（如床、休息、疲倦、夜晚）而不呈现关键词“睡眠”，事后相当比例被试会高置信度地记起“睡眠”出现过。它说明人类会把语义激活误认为真实编码经历，可用于与模型补全作类比。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>deese-roediger-mcdermott 范式、错误记忆范式</p>        <p class="knowledge-tags"><span class="tag tag-plain">教育、心理与行为</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">相关</span> 元认知</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">相关</span> 过度补全</span></p>
+      </li>
+      <li class="knowledge-item" id="concept-cpt_00acf6f081d9">
+        <div class="knowledge-head">
+          <span class="knowledge-index num" aria-hidden="true">02</span>
+          <h3 class="knowledge-name">下一词预测</h3>
+          <span class="id-code">cpt_00acf6f081d9</span>
+        </div>
+<p class="knowledge-desc">语言模型通过给定前文预测下一个词的概率分布、并最小化预测误差来训练的目标。训练信号来自海量语料中词与词的共现统计，而非对现实事实的直接核验，因此它优化的是语言上合理，而不是事实上正确。这一目标是理解幻觉与过度补全的根源。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>下一词预测训练目标、自回归预测、语言建模目标</p>        <p class="knowledge-tags"><span class="tag tag-plain">缓冲区与新兴</span><span class="tag tag-plain">教育、心理与行为</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
+      </li>
+      <li class="knowledge-item" id="concept-cpt_fe2fcb7c6624">
+        <div class="knowledge-head">
+          <span class="knowledge-index num" aria-hidden="true">03</span>
           <h3 class="knowledge-name">亭式戏台</h3>
           <span class="id-code">cpt_fe2fcb7c6624</span>
         </div>
@@ -90,7 +110,7 @@
       </li>
       <li class="knowledge-item" id="concept-cpt_493abc8c0466">
         <div class="knowledge-head">
-          <span class="knowledge-index num" aria-hidden="true">02</span>
+          <span class="knowledge-index num" aria-hidden="true">04</span>
           <h3 class="knowledge-name">优先效应</h3>
           <span class="id-code">cpt_493abc8c0466</span>
         </div>
@@ -98,9 +118,18 @@
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261225-ancient-opera-stage-acoustics/">古戏台的无声设计：一套没有话筒的扩音系统</a></p>
         <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 早期反射声</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">相关</span> 无源声学增强</span></p>
       </li>
+      <li class="knowledge-item" id="concept-cpt_d971553bea99">
+        <div class="knowledge-head">
+          <span class="knowledge-index num" aria-hidden="true">05</span>
+          <h3 class="knowledge-name">元认知</h3>
+          <span class="id-code">cpt_d971553bea99</span>
+        </div>
+<p class="knowledge-desc">人类独立于初级认知过程的自我监控能力，能察觉“我好像记错了”“我在猜”“话到嘴边说不准”。它使人类可事后审查记忆或判断的可靠性；当前语言模型缺少独立于生成过程的元认知层，这是人类记忆错误与模型幻觉的根本区别之一。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>metacognition、自我监控</p>        <p class="knowledge-tags"><span class="tag tag-plain">教育、心理与行为</span><span class="tag tag-plain">缓冲区与新兴</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
+      </li>
       <li class="knowledge-item" id="concept-cpt_af70bb913532">
         <div class="knowledge-head">
-          <span class="knowledge-index num" aria-hidden="true">03</span>
+          <span class="knowledge-index num" aria-hidden="true">06</span>
           <h3 class="knowledge-name">先到声定位偏向</h3>
           <span class="id-code">cpt_af70bb913532</span>
         </div>
@@ -108,9 +137,19 @@
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261225-ancient-opera-stage-acoustics/">古戏台的无声设计：一套没有话筒的扩音系统</a></p>
         <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 优先效应</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">属于</span> 优先效应</span></p>
       </li>
+      <li class="knowledge-item" id="concept-cpt_a1920c5cb100">
+        <div class="knowledge-head">
+          <span class="knowledge-index num" aria-hidden="true">07</span>
+          <h3 class="knowledge-name">内在幻觉</h3>
+          <span class="id-code">cpt_a1920c5cb100</span>
+        </div>
+<p class="knowledge-desc">模型输出与用户在对话中明确提供的信息相矛盾的一类幻觉。常在长文本、多轮对话中模型丢失或混淆上文信息时出现，属于大语言模型幻觉的内外分类之一，另一类是无法被外部事实核实的外在幻觉。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>intrinsic hallucination</p>        <p class="knowledge-tags"><span class="tag tag-plain">缓冲区与新兴</span><span class="tag tag-plain">教育、心理与行为</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 大语言模型幻觉</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">属于</span> 大语言模型幻觉</span></p>
+      </li>
       <li class="knowledge-item" id="concept-cpt_c8075aac98af">
         <div class="knowledge-head">
-          <span class="knowledge-index num" aria-hidden="true">04</span>
+          <span class="knowledge-index num" aria-hidden="true">08</span>
           <h3 class="knowledge-name">台下缸瓮共鸣假说</h3>
           <span class="id-code">cpt_c8075aac98af</span>
         </div>
@@ -120,7 +159,7 @@
       </li>
       <li class="knowledge-item" id="concept-cpt_852baa423e95">
         <div class="knowledge-head">
-          <span class="knowledge-index num" aria-hidden="true">05</span>
+          <span class="knowledge-index num" aria-hidden="true">09</span>
           <h3 class="knowledge-name">听觉融合</h3>
           <span class="id-code">cpt_852baa423e95</span>
         </div>
@@ -130,7 +169,7 @@
       </li>
       <li class="knowledge-item" id="concept-cpt_3b4211be7675">
         <div class="knowledge-head">
-          <span class="knowledge-index num" aria-hidden="true">06</span>
+          <span class="knowledge-index num" aria-hidden="true">10</span>
           <h3 class="knowledge-name">声学共振</h3>
           <span class="id-code">cpt_3b4211be7675</span>
         </div>
@@ -138,9 +177,29 @@
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261225-ancient-opera-stage-acoustics/">古戏台的无声设计：一套没有话筒的扩音系统</a></p>
         <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">相关</span> 无源声学增强</span></p>
       </li>
+      <li class="knowledge-item" id="concept-cpt_224198308960">
+        <div class="knowledge-head">
+          <span class="knowledge-index num" aria-hidden="true">11</span>
+          <h3 class="knowledge-name">外在幻觉</h3>
+          <span class="id-code">cpt_224198308960</span>
+        </div>
+<p class="knowledge-desc">模型输出无法被外部事实核实的一类幻觉，例如编造一篇查无此文的论文。它与训练数据覆盖密度直接相关，越是长尾、越稀少的信息风险越高；检索增强生成可作为降低此类幻觉的手段但非万能。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>extrinsic hallucination</p>        <p class="knowledge-tags"><span class="tag tag-plain">缓冲区与新兴</span><span class="tag tag-plain">教育、心理与行为</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 大语言模型幻觉</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> 长尾事实</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">属于</span> 大语言模型幻觉</span></p>
+      </li>
+      <li class="knowledge-item" id="concept-cpt_306dc31d20c6">
+        <div class="knowledge-head">
+          <span class="knowledge-index num" aria-hidden="true">12</span>
+          <h3 class="knowledge-name">大语言模型幻觉</h3>
+          <span class="id-code">cpt_306dc31d20c6</span>
+        </div>
+<p class="knowledge-desc">语言模型生成流畅但缺乏事实依据或与上下文矛盾的内容的现象。它并非感知故障或故意编造，而是源于训练目标只优化下一词预测的语言合理性、不核验外部事实；输出与正确内容同样流利自信，难以从外观区分。可按是否与用户提供信息矛盾分为内在幻觉与外在幻觉。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>hallucination、幻觉、模型幻觉</p>        <p class="knowledge-tags"><span class="tag tag-plain">缓冲区与新兴</span><span class="tag tag-plain">教育、心理与行为</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 下一词预测</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> 过度补全</span></p>
+      </li>
       <li class="knowledge-item" id="concept-cpt_c357c769bbe9">
         <div class="knowledge-head">
-          <span class="knowledge-index num" aria-hidden="true">07</span>
+          <span class="knowledge-index num" aria-hidden="true">13</span>
           <h3 class="knowledge-name">无源声学增强</h3>
           <span class="id-code">cpt_c357c769bbe9</span>
         </div>
@@ -150,7 +209,7 @@
       </li>
       <li class="knowledge-item" id="concept-cpt_d0eb869af802">
         <div class="knowledge-head">
-          <span class="knowledge-index num" aria-hidden="true">08</span>
+          <span class="knowledge-index num" aria-hidden="true">14</span>
           <h3 class="knowledge-name">早期反射声</h3>
           <span class="id-code">cpt_d0eb869af802</span>
         </div>
@@ -158,9 +217,19 @@
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261225-ancient-opera-stage-acoustics/">古戏台的无声设计：一套没有话筒的扩音系统</a></p>
         <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">属于</span> 无源声学增强</span></p>
       </li>
+      <li class="knowledge-item" id="concept-cpt_47beed6e49e0">
+        <div class="knowledge-head">
+          <span class="knowledge-index num" aria-hidden="true">15</span>
+          <h3 class="knowledge-name">检索增强生成</h3>
+          <span class="id-code">cpt_47beed6e49e0</span>
+        </div>
+<p class="knowledge-desc">在生成回答前先从外部文档库检索相关片段，再让模型基于检索内容作答的方法，相当于把闭卷默写改为开卷考试。外部事实锚点可约束模型补全空间、显著降低外在幻觉，但检索可能召回错误文档，整合环节仍依赖同一预测机制，不能消除全部错误。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>rag、retrieval-augmented generation</p>        <p class="knowledge-tags"><span class="tag tag-plain">缓冲区与新兴</span><span class="tag tag-plain">教育、心理与行为</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 大语言模型幻觉</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> 外在幻觉</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">应用于</span> 外在幻觉</span></p>
+      </li>
       <li class="knowledge-item" id="concept-cpt_34459e1673e8">
         <div class="knowledge-head">
-          <span class="knowledge-index num" aria-hidden="true">09</span>
+          <span class="knowledge-index num" aria-hidden="true">16</span>
           <h3 class="knowledge-name">球面扩散与距离衰减</h3>
           <span class="id-code">cpt_34459e1673e8</span>
         </div>
@@ -170,7 +239,7 @@
       </li>
       <li class="knowledge-item" id="concept-cpt_1ba1fcb18fed">
         <div class="knowledge-head">
-          <span class="knowledge-index num" aria-hidden="true">10</span>
+          <span class="knowledge-index num" aria-hidden="true">17</span>
           <h3 class="knowledge-name">藻井</h3>
           <span class="id-code">cpt_1ba1fcb18fed</span>
         </div>
@@ -178,18 +247,57 @@
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261225-ancient-opera-stage-acoustics/">古戏台的无声设计：一套没有话筒的扩音系统</a></p>
         <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">属于</span> 亭式戏台</span></p>
       </li>
+      <li class="knowledge-item" id="concept-cpt_b3b4f1aac1e8">
+        <div class="knowledge-head">
+          <span class="knowledge-index num" aria-hidden="true">18</span>
+          <h3 class="knowledge-name">语言流利度与事实准确率的功能性解耦</h3>
+          <span class="id-code">cpt_b3b4f1aac1e8</span>
+        </div>
+<p class="knowledge-desc">模型输出在语言形式上流畅、自信，却可能与事实准确与否脱钩的现象。因生成过程与外部事实核验、拒答机制分离，错误输出与正确输出外观几乎无法区分；模型表示不确定的语句同样由预测机制生成，并非真实检测到知识边界。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>功能性解耦、流利度与准确率解耦</p>        <p class="knowledge-tags"><span class="tag tag-plain">缓冲区与新兴</span><span class="tag tag-plain">教育、心理与行为</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 大语言模型幻觉</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">相关</span> 大语言模型幻觉</span></p>
+      </li>
+      <li class="knowledge-item" id="concept-cpt_5746c3512e8c">
+        <div class="knowledge-head">
+          <span class="knowledge-index num" aria-hidden="true">19</span>
+          <h3 class="knowledge-name">过度补全</h3>
+          <span class="id-code">cpt_5746c3512e8c</span>
+        </div>
+<p class="knowledge-desc">模型在统计支撑薄弱或输入本身模糊时，仍按训练分布里最符合语境的模式补出内容的倾向。例如把论文引用语境中最常见的作者、期刊、年份和页码格式组合成一条不存在的引用；它使模型在长尾信息上生成语言通顺却事实无据的内容。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>over-completion、统计性补全</p>        <p class="knowledge-tags"><span class="tag tag-plain">缓冲区与新兴</span><span class="tag tag-plain">教育、心理与行为</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 下一词预测</span></p>
+      </li>
+      <li class="knowledge-item" id="concept-cpt_8b2ccd44a6e8">
+        <div class="knowledge-head">
+          <span class="knowledge-index num" aria-hidden="true">20</span>
+          <h3 class="knowledge-name">长尾事实</h3>
+          <span class="id-code">cpt_8b2ccd44a6e8</span>
+        </div>
+<p class="knowledge-desc">在训练数据中只出现过极少次数的事实，如冷门学者的某篇论文发表卷期、小城市历史细节或具体统计数字；其统计支撑极薄，模型难以靠共现记忆稳定复现。与高频事实相比，长尾事实是外在幻觉的高风险区，需要独立核实。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>稀疏事实、长尾信息</p>        <p class="knowledge-tags"><span class="tag tag-plain">缓冲区与新兴</span><span class="tag tag-plain">教育、心理与行为</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 下一词预测</span></p>
+      </li>
     </ol>
   </section>
 
   <section class="section section-tight" id="theories" aria-labelledby="theories-heading">
     <div class="section-bar">
       <h2 class="section-title" id="theories-heading"><span class="sec-no num" aria-hidden="true">02</span><span class="sec-label">理论</span><span class="sec-en" lang="en">Theories</span></h2>
-      <span class="sec-aside">3 条</span>
+      <span class="sec-aside">4 条</span>
     </div>
     <ol class="knowledge-list">
-      <li class="knowledge-item" id="theory-thy_3596fe39f444">
+      <li class="knowledge-item" id="theory-thy_26e2b04d5c31">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">01</span>
+          <h3 class="knowledge-name">下一词预测训练框架</h3>
+          <span class="id-code">thy_26e2b04d5c31</span>
+        </div>
+<p class="knowledge-desc">以给定词序列预测下一词的概率分布、并最小化预测误差为训练目标的语言建模框架。文章用它解释模型为何优化语言合理性而非事实可核实性，以及长尾信息上为何出现过度补全与幻觉。</p>        <p class="knowledge-tags"><span class="tag tag-plain">缓冲区与新兴</span><span class="tag tag-plain">教育、心理与行为</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
+      </li>
+      <li class="knowledge-item" id="theory-thy_3596fe39f444">
+        <div class="knowledge-head">
+          <span class="knowledge-index num" aria-hidden="true">02</span>
           <h3 class="knowledge-name">优先效应（哈斯效应）理论框架</h3>
           <span class="id-code">thy_3596fe39f444</span>
         </div>
@@ -198,7 +306,7 @@
       </li>
       <li class="knowledge-item" id="theory-thy_1faeea6eca4d">
         <div class="knowledge-head">
-          <span class="knowledge-index num" aria-hidden="true">02</span>
+          <span class="knowledge-index num" aria-hidden="true">03</span>
           <h3 class="knowledge-name">空腔共振模型</h3>
           <span class="id-code">thy_1faeea6eca4d</span>
         </div>
@@ -207,7 +315,7 @@
       </li>
       <li class="knowledge-item" id="theory-thy_9470d9f2f66f">
         <div class="knowledge-head">
-          <span class="knowledge-index num" aria-hidden="true">03</span>
+          <span class="knowledge-index num" aria-hidden="true">04</span>
           <h3 class="knowledge-name">自由场球面扩散模型</h3>
           <span class="id-code">thy_9470d9f2f66f</span>
         </div>
@@ -220,12 +328,28 @@
   <section class="section section-tight" id="keywords" aria-labelledby="keywords-heading">
     <div class="section-bar">
       <h2 class="section-title" id="keywords-heading"><span class="sec-no num" aria-hidden="true">03</span><span class="sec-label">关键词索引</span><span class="sec-en" lang="en">Keywords</span></h2>
-      <span class="sec-aside">5 个</span>
+      <span class="sec-aside">12 个</span>
     </div>
     <ol class="knowledge-list knowledge-list-keywords">
       <li class="knowledge-item">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">01</span>
+          <h3 class="knowledge-name">ai可靠性</h3>
+          <span class="knowledge-kind">关键词</span>
+        </div>
+        <p class="knowledge-links"><span class="knowledge-label">见于 1 篇</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
+      </li>
+      <li class="knowledge-item">
+        <div class="knowledge-head">
+          <span class="knowledge-index num" aria-hidden="true">02</span>
+          <h3 class="knowledge-name">元认知</h3>
+          <span class="knowledge-kind">关键词</span>
+        </div>
+        <p class="knowledge-links"><span class="knowledge-label">见于 1 篇</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
+      </li>
+      <li class="knowledge-item">
+        <div class="knowledge-head">
+          <span class="knowledge-index num" aria-hidden="true">03</span>
           <h3 class="knowledge-name">古戏台</h3>
           <span class="knowledge-kind">关键词</span>
         </div>
@@ -233,7 +357,15 @@
       </li>
       <li class="knowledge-item">
         <div class="knowledge-head">
-          <span class="knowledge-index num" aria-hidden="true">02</span>
+          <span class="knowledge-index num" aria-hidden="true">04</span>
+          <h3 class="knowledge-name">大语言模型</h3>
+          <span class="knowledge-kind">关键词</span>
+        </div>
+        <p class="knowledge-links"><span class="knowledge-label">见于 1 篇</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
+      </li>
+      <li class="knowledge-item">
+        <div class="knowledge-head">
+          <span class="knowledge-index num" aria-hidden="true">05</span>
           <h3 class="knowledge-name">建筑声学</h3>
           <span class="knowledge-kind">关键词</span>
         </div>
@@ -241,7 +373,7 @@
       </li>
       <li class="knowledge-item">
         <div class="knowledge-head">
-          <span class="knowledge-index num" aria-hidden="true">03</span>
+          <span class="knowledge-index num" aria-hidden="true">06</span>
           <h3 class="knowledge-name">无源扩音</h3>
           <span class="knowledge-kind">关键词</span>
         </div>
@@ -249,7 +381,7 @@
       </li>
       <li class="knowledge-item">
         <div class="knowledge-head">
-          <span class="knowledge-index num" aria-hidden="true">04</span>
+          <span class="knowledge-index num" aria-hidden="true">07</span>
           <h3 class="knowledge-name">早期反射声</h3>
           <span class="knowledge-kind">关键词</span>
         </div>
@@ -257,11 +389,43 @@
       </li>
       <li class="knowledge-item">
         <div class="knowledge-head">
-          <span class="knowledge-index num" aria-hidden="true">05</span>
+          <span class="knowledge-index num" aria-hidden="true">08</span>
           <h3 class="knowledge-name">木构共鸣</h3>
           <span class="knowledge-kind">关键词</span>
         </div>
         <p class="knowledge-links"><span class="knowledge-label">见于 1 篇</span><a href="/horizons/articles/20261225-ancient-opera-stage-acoustics/">古戏台的无声设计：一套没有话筒的扩音系统</a></p>
+      </li>
+      <li class="knowledge-item">
+        <div class="knowledge-head">
+          <span class="knowledge-index num" aria-hidden="true">09</span>
+          <h3 class="knowledge-name">模型幻觉</h3>
+          <span class="knowledge-kind">关键词</span>
+        </div>
+        <p class="knowledge-links"><span class="knowledge-label">见于 1 篇</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
+      </li>
+      <li class="knowledge-item">
+        <div class="knowledge-head">
+          <span class="knowledge-index num" aria-hidden="true">10</span>
+          <h3 class="knowledge-name">统计预测</h3>
+          <span class="knowledge-kind">关键词</span>
+        </div>
+        <p class="knowledge-links"><span class="knowledge-label">见于 1 篇</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
+      </li>
+      <li class="knowledge-item">
+        <div class="knowledge-head">
+          <span class="knowledge-index num" aria-hidden="true">11</span>
+          <h3 class="knowledge-name">视觉错觉</h3>
+          <span class="knowledge-kind">关键词</span>
+        </div>
+        <p class="knowledge-links"><span class="knowledge-label">见于 1 篇</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
+      </li>
+      <li class="knowledge-item">
+        <div class="knowledge-head">
+          <span class="knowledge-index num" aria-hidden="true">12</span>
+          <h3 class="knowledge-name">过度补全</h3>
+          <span class="knowledge-kind">关键词</span>
+        </div>
+        <p class="knowledge-links"><span class="knowledge-label">见于 1 篇</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
       </li>
     </ol>
   </section>
@@ -305,7 +469,7 @@
       </div>
       <p class="footer-legal">
         <span>© <span data-site-year>2026</span> Cognitive Evolution Engine</span>
-<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-25T14:57:06Z">2026-12-25</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 正文保留所有权利并适用 No Capture</span>
+<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-26T07:47:18Z">2026-12-26</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 正文保留所有权利并适用 No Capture</span>
         <span class="footer-sep" aria-hidden="true">/</span><span>本站政策：<a href="https://hisoutenshi.uk/terms-and-conditions/" target="_blank" rel="noopener noreferrer">服务条款</a> · <a href="https://hisoutenshi.uk/privacy-policy/" target="_blank" rel="noopener noreferrer">隐私政策</a> · <a href="https://hisoutenshi.uk/terms-and-conditions/#content-license" target="_blank" rel="noopener noreferrer">文本许可</a></span>
         <span class="footer-sep" aria-hidden="true">/</span><span class="footer-end" lang="en">END OF PLATE</span>
       </p>
@@ -315,5 +479,6 @@
   <script src="/horizons/static/vendor/katex/katex.min.js?v=fa140498" defer></script>
   <script src="/horizons/static/vendor/katex/contrib/auto-render.min.js?v=e5372d19" defer></script>
   <script src="/horizons/static/js/site.js?v=fb38ddc4" defer></script>
+  <script src="/horizons/static/js/community.js?v=b686fe53" defer></script>
 </body>
 </html>

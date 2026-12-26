@@ -1,0 +1,264 @@
+{
+  "applied_at": "2026-12-26T07:47:15Z",
+  "applied_concept_ids": [
+    "cpt_00acf6f081d9",
+    "cpt_224198308960",
+    "cpt_306dc31d20c6",
+    "cpt_47beed6e49e0",
+    "cpt_5746c3512e8c",
+    "cpt_8b2ccd44a6e8",
+    "cpt_9258c50883c4",
+    "cpt_a1920c5cb100",
+    "cpt_b3b4f1aac1e8",
+    "cpt_d971553bea99"
+  ],
+  "applied_theory_ids": [
+    "thy_26e2b04d5c31"
+  ],
+  "article_id": "20261226-llm-hallucination-overfitting-prior",
+  "delta": {
+    "concept_mappings": [],
+    "covered_theories": [
+      {
+        "description": "以给定词序列预测下一词的概率分布、并最小化预测误差为训练目标的语言建模框架。文章用它解释模型为何优化语言合理性而非事实可核实性，以及长尾信息上为何出现过度补全与幻觉。",
+        "discipline_ids": [
+          "buffer_emerging",
+          "education_psychology_behavior"
+        ],
+        "name": "下一词预测训练框架",
+        "related_concept_names": [
+          "下一词预测",
+          "过度补全",
+          "大语言模型幻觉"
+        ]
+      }
+    ],
+    "covered_topic_statement": "本文解释了语言模型幻觉的根源：训练目标是下一词预测、优化语言合理性而非事实可核实性；长尾事实统计支撑薄弱导致过度补全，解码无拒答选项且评估激励猜测，使流利度与事实准确率功能性解耦。文章区分内在与外在幻觉，并以DRM范式和元认知说明人机差异的边界，最后给出核实原则与RAG的局限。",
+    "deepened_concepts": [],
+    "future_exploration_leads": [
+      "为什么人类在DRM范式中会对从未出现的“睡眠”抱有高置信度，而不同记忆错误之间却几乎不相关？元认知监控在什么条件下会失效？",
+      "当检索增强生成召回的是错误文档时，模型整合外部文本与自身参数化记忆的过程谁占上风？错误会在哪一步被引入？",
+      "如果训练和评估中明确奖励“不知道就拒答”，模型能否获得真正校准的不确定性判断，还是只会学会另一种表面措辞？",
+      "对于训练数据里极少出现的长尾事实，工具调用与数据库查询能否可靠替代参数化记忆？哪些任务结构最依赖模型自己“填空”？"
+    ],
+    "keyword_merges": [],
+    "new_concepts": [
+      {
+        "aliases": [
+          "模型幻觉",
+          "幻觉",
+          "hallucination"
+        ],
+        "description": "语言模型生成流畅但缺乏事实依据或与上下文矛盾的内容的现象。它并非感知故障或故意编造，而是源于训练目标只优化下一词预测的语言合理性、不核验外部事实；输出与正确内容同样流利自信，难以从外观区分。可按是否与用户提供信息矛盾分为内在幻觉与外在幻觉。",
+        "discipline_ids": [
+          "buffer_emerging",
+          "education_psychology_behavior"
+        ],
+        "name": "大语言模型幻觉",
+        "suggested_prerequisite_names": [
+          "下一词预测",
+          "过度补全"
+        ]
+      },
+      {
+        "aliases": [
+          "下一词预测训练目标",
+          "自回归预测",
+          "语言建模目标"
+        ],
+        "description": "语言模型通过给定前文预测下一个词的概率分布、并最小化预测误差来训练的目标。训练信号来自海量语料中词与词的共现统计，而非对现实事实的直接核验，因此它优化的是语言上合理，而不是事实上正确。这一目标是理解幻觉与过度补全的根源。",
+        "discipline_ids": [
+          "buffer_emerging",
+          "education_psychology_behavior"
+        ],
+        "name": "下一词预测",
+        "suggested_prerequisite_names": []
+      },
+      {
+        "aliases": [
+          "统计性补全",
+          "over-completion"
+        ],
+        "description": "模型在统计支撑薄弱或输入本身模糊时，仍按训练分布里最符合语境的模式补出内容的倾向。例如把论文引用语境中最常见的作者、期刊、年份和页码格式组合成一条不存在的引用；它使模型在长尾信息上生成语言通顺却事实无据的内容。",
+        "discipline_ids": [
+          "buffer_emerging",
+          "education_psychology_behavior"
+        ],
+        "name": "过度补全",
+        "suggested_prerequisite_names": [
+          "下一词预测"
+        ]
+      },
+      {
+        "aliases": [
+          "长尾信息",
+          "稀疏事实"
+        ],
+        "description": "在训练数据中只出现过极少次数的事实，如冷门学者的某篇论文发表卷期、小城市历史细节或具体统计数字；其统计支撑极薄，模型难以靠共现记忆稳定复现。与高频事实相比，长尾事实是外在幻觉的高风险区，需要独立核实。",
+        "discipline_ids": [
+          "buffer_emerging",
+          "education_psychology_behavior"
+        ],
+        "name": "长尾事实",
+        "suggested_prerequisite_names": [
+          "下一词预测"
+        ]
+      },
+      {
+        "aliases": [
+          "intrinsic hallucination"
+        ],
+        "description": "模型输出与用户在对话中明确提供的信息相矛盾的一类幻觉。常在长文本、多轮对话中模型丢失或混淆上文信息时出现，属于大语言模型幻觉的内外分类之一，另一类是无法被外部事实核实的外在幻觉。",
+        "discipline_ids": [
+          "buffer_emerging",
+          "education_psychology_behavior"
+        ],
+        "name": "内在幻觉",
+        "suggested_prerequisite_names": [
+          "大语言模型幻觉"
+        ]
+      },
+      {
+        "aliases": [
+          "extrinsic hallucination"
+        ],
+        "description": "模型输出无法被外部事实核实的一类幻觉，例如编造一篇查无此文的论文。它与训练数据覆盖密度直接相关，越是长尾、越稀少的信息风险越高；检索增强生成可作为降低此类幻觉的手段但非万能。",
+        "discipline_ids": [
+          "buffer_emerging",
+          "education_psychology_behavior"
+        ],
+        "name": "外在幻觉",
+        "suggested_prerequisite_names": [
+          "大语言模型幻觉",
+          "长尾事实"
+        ]
+      },
+      {
+        "aliases": [
+          "流利度与准确率解耦",
+          "功能性解耦"
+        ],
+        "description": "模型输出在语言形式上流畅、自信，却可能与事实准确与否脱钩的现象。因生成过程与外部事实核验、拒答机制分离，错误输出与正确输出外观几乎无法区分；模型表示不确定的语句同样由预测机制生成，并非真实检测到知识边界。",
+        "discipline_ids": [
+          "buffer_emerging",
+          "education_psychology_behavior"
+        ],
+        "name": "语言流利度与事实准确率的功能性解耦",
+        "suggested_prerequisite_names": [
+          "大语言模型幻觉"
+        ]
+      },
+      {
+        "aliases": [
+          "metacognition",
+          "自我监控"
+        ],
+        "description": "人类独立于初级认知过程的自我监控能力，能察觉“我好像记错了”“我在猜”“话到嘴边说不准”。它使人类可事后审查记忆或判断的可靠性；当前语言模型缺少独立于生成过程的元认知层，这是人类记忆错误与模型幻觉的根本区别之一。",
+        "discipline_ids": [
+          "education_psychology_behavior",
+          "buffer_emerging"
+        ],
+        "name": "元认知",
+        "suggested_prerequisite_names": []
+      },
+      {
+        "aliases": [
+          "Deese-Roediger-McDermott 范式",
+          "错误记忆范式"
+        ],
+        "description": "心理学研究错误记忆的实验设计：向被试呈现一组语义相关词（如床、休息、疲倦、夜晚）而不呈现关键词“睡眠”，事后相当比例被试会高置信度地记起“睡眠”出现过。它说明人类会把语义激活误认为真实编码经历，可用于与模型补全作类比。",
+        "discipline_ids": [
+          "education_psychology_behavior"
+        ],
+        "name": "DRM范式",
+        "suggested_prerequisite_names": []
+      },
+      {
+        "aliases": [
+          "RAG",
+          "retrieval-augmented generation"
+        ],
+        "description": "在生成回答前先从外部文档库检索相关片段，再让模型基于检索内容作答的方法，相当于把闭卷默写改为开卷考试。外部事实锚点可约束模型补全空间、显著降低外在幻觉，但检索可能召回错误文档，整合环节仍依赖同一预测机制，不能消除全部错误。",
+        "discipline_ids": [
+          "buffer_emerging",
+          "education_psychology_behavior"
+        ],
+        "name": "检索增强生成",
+        "suggested_prerequisite_names": [
+          "大语言模型幻觉",
+          "外在幻觉"
+        ]
+      }
+    ],
+    "new_relations": [
+      {
+        "object_concept_name": "过度补全",
+        "rationale": "",
+        "relation_type": "prerequisite_of",
+        "subject_concept_name": "下一词预测"
+      },
+      {
+        "object_concept_name": "大语言模型幻觉",
+        "rationale": "",
+        "relation_type": "prerequisite_of",
+        "subject_concept_name": "过度补全"
+      },
+      {
+        "object_concept_name": "内在幻觉",
+        "rationale": "",
+        "relation_type": "prerequisite_of",
+        "subject_concept_name": "大语言模型幻觉"
+      },
+      {
+        "object_concept_name": "外在幻觉",
+        "rationale": "",
+        "relation_type": "prerequisite_of",
+        "subject_concept_name": "大语言模型幻觉"
+      },
+      {
+        "object_concept_name": "外在幻觉",
+        "rationale": "",
+        "relation_type": "prerequisite_of",
+        "subject_concept_name": "长尾事实"
+      },
+      {
+        "object_concept_name": "大语言模型幻觉",
+        "rationale": "",
+        "relation_type": "part_of",
+        "subject_concept_name": "内在幻觉"
+      },
+      {
+        "object_concept_name": "大语言模型幻觉",
+        "rationale": "",
+        "relation_type": "part_of",
+        "subject_concept_name": "外在幻觉"
+      },
+      {
+        "object_concept_name": "大语言模型幻觉",
+        "rationale": "",
+        "relation_type": "related_to",
+        "subject_concept_name": "语言流利度与事实准确率的功能性解耦"
+      },
+      {
+        "object_concept_name": "元认知",
+        "rationale": "",
+        "relation_type": "related_to",
+        "subject_concept_name": "DRM范式"
+      },
+      {
+        "object_concept_name": "过度补全",
+        "rationale": "",
+        "relation_type": "related_to",
+        "subject_concept_name": "DRM范式"
+      },
+      {
+        "object_concept_name": "外在幻觉",
+        "rationale": "",
+        "relation_type": "applies_to",
+        "subject_concept_name": "检索增强生成"
+      }
+    ]
+  },
+  "run_id": "20261226T070926Z-57b7db",
+  "schema_version": 1
+}
