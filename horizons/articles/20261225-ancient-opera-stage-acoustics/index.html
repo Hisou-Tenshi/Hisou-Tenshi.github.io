@@ -39,7 +39,7 @@
       </div>
       <p class="masthead-note">
         <span class="masthead-edition">每日一刊</span>
-<span class="masthead-date"><time datetime="2026-12-26T07:47:18Z">2026.12.26</time></span>      </p>
+<span class="masthead-date"><time datetime="2026-12-26T10:04:06Z">2026.12.26</time></span>      </p>
     </div>
   </header>
 
@@ -859,20 +859,9 @@
           <p class="check-result" id="check-result" role="status" aria-live="polite"></p>
         </div>
 
-        <div class="feedback-export" id="feedback-export">
-          <h3 class="feedback-title">导出本次作答 <span class="feedback-title-en" lang="en">Local export · 用于提交</span></h3>
-          <p class="feedback-note">这一栏与上面的本页判卷不同：只有你主动下载、复制，或登录后点击提交，作答才会离开浏览器。下面导出的 FeedbackSubmission JSON 仅包含已作答或已标记不确定的题目；两项难度自评都填写后，才会一并写入 difficulty_ratings。下载或复制不会上传，随后可在终端提交：</p>
-          <div class="export-actions">
-            <button type="button" class="button" id="export-feedback">下载反馈 JSON</button>
-            <button type="button" class="button button-quiet" id="copy-feedback">复制反馈 JSON</button>
-          </div>
-          <p id="export-status" class="export-status" role="status" aria-live="polite"></p>
-          <p class="terminal-hint"><span class="terminal-prompt" aria-hidden="true">$</span> python -m cognitive_engine feedback submit --file &lt;下载的文件路径&gt;</p>
-        </div>
-
         <div class="community" id="community-feedback" data-community-feedback aria-labelledby="community-heading">
           <h3 class="feedback-title" id="community-heading">提交到我的学习档案 <span class="feedback-title-en" lang="en">Community</span></h3>
-          <p class="feedback-note">这是提交到私有学习档案的可选操作，不等于上面的本页判卷：登录 GitHub 并主动点击提交后，才会把同一份 FeedbackSubmission（以及已完整填写的两项难度自评）发送到学习档案，用来调整后续文章的讲解深度与先修桥接。反馈不会改变选题方向；本地导出与复制始终可用。</p>
+          <p class="feedback-note">这是提交到私有学习档案的可选操作，不等于上面的本页判卷：登录 GitHub 并主动点击提交后，才会把本次 FeedbackSubmission（以及已完整填写的两项难度自评）发送到学习档案，用来调整后续文章的讲解深度与先修桥接。反馈不会改变选题方向；需要本地留存或命令行提交时，可使用下方导出。</p>
           <p class="community-identity" id="community-identity" hidden>
             <span class="community-dot" aria-hidden="true"></span><span>已登录 </span><strong id="community-login"></strong>
           </p>
@@ -883,6 +872,17 @@
           <p id="community-status" class="export-status" role="status" aria-live="polite">正在确认登录状态…</p>
           <p class="community-privacy">页面脚本不读取、不保存任何登录令牌：登录状态由学习档案服务通过浏览器 Cookie 维护。</p>
           <noscript><p class="feedback-note">登录与提交需要启用 JavaScript；本地导出同样依赖脚本，但文章、公式与解析在停用脚本时仍可完整阅读。</p></noscript>
+        </div>
+
+        <div class="feedback-export" id="feedback-export">
+          <h3 class="feedback-title">导出本次作答 <span class="feedback-title-en" lang="en">Local export · 用于提交</span></h3>
+          <p class="feedback-note">导出与上面的本页判卷、在线提交相互独立：只有你主动下载、复制，或登录后点击提交，作答才会离开浏览器。下面导出的 FeedbackSubmission JSON 仅包含已作答或已标记不确定的题目；两项难度自评都填写后，才会一并写入 difficulty_ratings。下载或复制不会上传，随后可在终端提交：</p>
+          <div class="export-actions">
+            <button type="button" class="button" id="export-feedback">下载反馈 JSON</button>
+            <button type="button" class="button button-quiet" id="copy-feedback">复制反馈 JSON</button>
+          </div>
+          <p id="export-status" class="export-status" role="status" aria-live="polite"></p>
+          <p class="terminal-hint"><span class="terminal-prompt" aria-hidden="true">$</span> python -m cognitive_engine feedback submit --file &lt;下载的文件路径&gt;</p>
         </div>
       </section>
 
@@ -956,7 +956,7 @@
       </div>
       <p class="footer-legal">
         <span>© <span data-site-year>2026</span> Cognitive Evolution Engine</span>
-<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-26T07:47:18Z">2026-12-26</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 正文保留所有权利并适用 No Capture</span>
+<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-26T10:04:06Z">2026-12-26</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 正文保留所有权利并适用 No Capture</span>
         <span class="footer-sep" aria-hidden="true">/</span><span>本站政策：<a href="https://hisoutenshi.uk/terms-and-conditions/" target="_blank" rel="noopener noreferrer">服务条款</a> · <a href="https://hisoutenshi.uk/privacy-policy/" target="_blank" rel="noopener noreferrer">隐私政策</a> · <a href="https://hisoutenshi.uk/terms-and-conditions/#content-license" target="_blank" rel="noopener noreferrer">文本许可</a></span>
         <span class="footer-sep" aria-hidden="true">/</span><span class="footer-end" lang="en">END OF PLATE</span>
       </p>
