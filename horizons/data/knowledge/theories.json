@@ -60,6 +60,46 @@
       "theory_id": "thy_3596fe39f444",
       "updated_at": "2026-12-25T11:27:10Z"
     },
+    "thy_5926f9a46b34": {
+      "article_ids": [
+        "20261228-ritual-performativity-identity"
+      ],
+      "canonical_name": "过渡礼仪三段模型",
+      "created_at": "2026-12-27T20:20:11Z",
+      "description": "由范热内普系统描述、特纳发展的仪式结构模型：身份转换须经历分离—阈限—整合。文章用它分析成年、婚姻、毕业、丧礼等如何以物质性动作先摘除旧身份，再进入“betwixt and between”的阈限，最后以公开承认完成整合；并指出整合缺失会使人悬置在阈限中。",
+      "discipline_ids": [
+        "society_culture_anthropology",
+        "philosophy_religion_thought"
+      ],
+      "name": "过渡礼仪三段模型",
+      "related_concept_ids": [
+        "cpt_06dff9b09877",
+        "cpt_c7cdfd8379a6",
+        "cpt_c85066e7d21b"
+      ],
+      "theory_id": "thy_5926f9a46b34",
+      "updated_at": "2026-12-27T20:20:11Z"
+    },
+    "thy_6bad12ed55c7": {
+      "article_ids": [
+        "20261228-ritual-performativity-identity"
+      ],
+      "canonical_name": "可信信号理论",
+      "created_at": "2026-12-27T20:20:11Z",
+      "description": "从成本与可伪造性解释承诺可信度的信号框架。文章用它说明仪式中时间、金钱、体力与身体不适的真实耗费，步骤与目的之间因果不透明，以及身体参与形成的难忘记忆，如何共同使承诺和归属难以伪造；并指出当参与者不再内化程序意义时，成本就退化为无意义的负担。",
+      "discipline_ids": [
+        "society_culture_anthropology",
+        "philosophy_religion_thought"
+      ],
+      "name": "可信信号理论",
+      "related_concept_ids": [
+        "cpt_0cc529e67353",
+        "cpt_ad97e0fff484",
+        "cpt_c7cdfd8379a6"
+      ],
+      "theory_id": "thy_6bad12ed55c7",
+      "updated_at": "2026-12-27T20:20:11Z"
+    },
     "thy_905d58441799": {
       "article_ids": [
         "20261227-bronze-disease-chloride-corrosion"
@@ -97,7 +137,47 @@
       ],
       "theory_id": "thy_9470d9f2f66f",
       "updated_at": "2026-12-25T11:27:10Z"
+    },
+    "thy_d52c4718beda": {
+      "article_ids": [
+        "20261228-ritual-performativity-identity"
+      ],
+      "canonical_name": "言语行为理论",
+      "created_at": "2026-12-27T20:20:11Z",
+      "description": "区分描述性陈述与施为性言语的语言哲学框架：后者说出即在做事，如宣判、宣誓、证婚询问；但施为句的成立不取决于句子本身，而取决于适当条件——正确场合、有资格者、公认程序与在场者共同识别。文章用该框架解释同一句“我愿意”为何在婚礼上生效、在私下里只是私人表达。",
+      "discipline_ids": [
+        "philosophy_religion_thought",
+        "society_culture_anthropology"
+      ],
+      "name": "言语行为理论",
+      "related_concept_ids": [
+        "cpt_50cab44cf793",
+        "cpt_6b977c4c8828",
+        "cpt_c85066e7d21b"
+      ],
+      "theory_id": "thy_d52c4718beda",
+      "updated_at": "2026-12-27T20:20:11Z"
+    },
+    "thy_d67f49f90dea": {
+      "article_ids": [
+        "20261228-ritual-performativity-identity"
+      ],
+      "canonical_name": "集体注意同步机制",
+      "created_at": "2026-12-27T20:20:11Z",
+      "description": "解释仪式如何通过共同歌唱、重复动作、统一鞠躬起立与节律对齐，把个体注意力校准到同一时间节点，并配合身体唤醒增强群体凝聚与合作意愿。文章用它说明施为句为何需要全场域的注意力担保；同时指出实验中的节律同步不能解释自然仪式里神圣性评价与资源付出之间的关联。",
+      "discipline_ids": [
+        "society_culture_anthropology",
+        "philosophy_religion_thought"
+      ],
+      "name": "集体注意同步机制",
+      "related_concept_ids": [
+        "cpt_6b977c4c8828",
+        "cpt_a68fc9112b37",
+        "cpt_c85066e7d21b"
+      ],
+      "theory_id": "thy_d67f49f90dea",
+      "updated_at": "2026-12-27T20:20:11Z"
     }
   },
-  "updated_at": "2026-12-26T21:21:30Z"
+  "updated_at": "2026-12-27T20:20:11Z"
 }

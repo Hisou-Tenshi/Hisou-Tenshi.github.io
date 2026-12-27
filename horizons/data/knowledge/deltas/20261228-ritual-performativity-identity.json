@@ -1,0 +1,266 @@
+{
+  "applied_at": "2026-12-27T20:20:11Z",
+  "applied_concept_ids": [
+    "cpt_06dff9b09877",
+    "cpt_0cc529e67353",
+    "cpt_50cab44cf793",
+    "cpt_6b977c4c8828",
+    "cpt_a68fc9112b37",
+    "cpt_ad97e0fff484",
+    "cpt_c7cdfd8379a6",
+    "cpt_c85066e7d21b"
+  ],
+  "applied_theory_ids": [
+    "thy_5926f9a46b34",
+    "thy_6bad12ed55c7",
+    "thy_d52c4718beda",
+    "thy_d67f49f90dea"
+  ],
+  "article_id": "20261228-ritual-performativity-identity",
+  "delta": {
+    "concept_mappings": [],
+    "covered_theories": [
+      {
+        "description": "区分描述性陈述与施为性言语的语言哲学框架：后者说出即在做事，如宣判、宣誓、证婚询问；但施为句的成立不取决于句子本身，而取决于适当条件——正确场合、有资格者、公认程序与在场者共同识别。文章用该框架解释同一句“我愿意”为何在婚礼上生效、在私下里只是私人表达。",
+        "discipline_ids": [
+          "philosophy_religion_thought",
+          "society_culture_anthropology"
+        ],
+        "name": "言语行为理论",
+        "related_concept_names": [
+          "施为性言语",
+          "适当条件",
+          "公共事实"
+        ]
+      },
+      {
+        "description": "由范热内普系统描述、特纳发展的仪式结构模型：身份转换须经历分离—阈限—整合。文章用它分析成年、婚姻、毕业、丧礼等如何以物质性动作先摘除旧身份，再进入“betwixt and between”的阈限，最后以公开承认完成整合；并指出整合缺失会使人悬置在阈限中。",
+        "discipline_ids": [
+          "society_culture_anthropology",
+          "philosophy_religion_thought"
+        ],
+        "name": "过渡礼仪三段模型",
+        "related_concept_names": [
+          "过渡礼仪",
+          "阈限",
+          "公共事实"
+        ]
+      },
+      {
+        "description": "解释仪式如何通过共同歌唱、重复动作、统一鞠躬起立与节律对齐，把个体注意力校准到同一时间节点，并配合身体唤醒增强群体凝聚与合作意愿。文章用它说明施为句为何需要全场域的注意力担保；同时指出实验中的节律同步不能解释自然仪式里神圣性评价与资源付出之间的关联。",
+        "discipline_ids": [
+          "society_culture_anthropology",
+          "philosophy_religion_thought"
+        ],
+        "name": "集体注意同步机制",
+        "related_concept_names": [
+          "集体注意同步",
+          "施为性言语",
+          "公共事实"
+        ]
+      },
+      {
+        "description": "从成本与可伪造性解释承诺可信度的信号框架。文章用它说明仪式中时间、金钱、体力与身体不适的真实耗费，步骤与目的之间因果不透明，以及身体参与形成的难忘记忆，如何共同使承诺和归属难以伪造；并指出当参与者不再内化程序意义时，成本就退化为无意义的负担。",
+        "discipline_ids": [
+          "society_culture_anthropology",
+          "philosophy_religion_thought"
+        ],
+        "name": "可信信号理论",
+        "related_concept_names": [
+          "可信信号",
+          "过渡礼仪",
+          "仪式失效"
+        ]
+      }
+    ],
+    "covered_topic_statement": "本文讲清施为性言语为何需适当条件才能生效，以及仪式如何通过分离—阈限—整合三段程序、集体注意同步和可信成本，把私人感受转化为可公共检验的身份事实；并说明当见证者不再共同内化程序意义时仪式会失效。文章还区分节律同步与神圣性，指出二者关系尚无定论。",
+    "deepened_concepts": [],
+    "future_exploration_leads": [
+      "一个人为自己设计的个人仪式（如独自跑马拉松纪念某个时刻、每年同一天做同一件事）能否在没有他人见证时产生真正的身份转换？缺少公共见证时，它可能以什么方式部分生效？",
+      "阈限期为什么既可能产生平等亲近，也可能强化既有等级？什么条件决定这种临时松弛会导向解放，还是在结束后原样恢复旧秩序？",
+      "在自然发生的仪式中，参与者对神圣性的评价为何比单纯节律同步更能预测其后的资源付出？神圣感究竟来自哪些不可还原的要素？",
+      "当仪式被简化或私人化（如小型婚礼、线上毕业礼），哪些环节被省去会最先导致空洞感？“公共事实”还能由哪些非仪式装置（如法律登记、社交媒体公告）来担保？"
+    ],
+    "keyword_merges": [],
+    "new_concepts": [
+      {
+        "aliases": [
+          "述行语",
+          "施行性言语",
+          "施为句",
+          "performative utterance"
+        ],
+        "description": "一类说出即在做事、而非描述已有事实的语言用法，也称述行语或施行性言语。法官宣判、证婚人询问“你们愿意吗”、宣誓与宣布会议开始都属此类：话说完之前某事实不存在，说完之后它成立。它与可核真假的描述性陈述相对；但形态正确的施为句并不自动生效，还须满足适当条件，否则只是空话。",
+        "discipline_ids": [
+          "philosophy_religion_thought",
+          "society_culture_anthropology"
+        ],
+        "name": "施为性言语",
+        "suggested_prerequisite_names": []
+      },
+      {
+        "aliases": [
+          "合适条件",
+          "适当性条件",
+          "生效条件",
+          "felicity conditions"
+        ],
+        "description": "施为性言语真正生效所依赖的话外条件：在正确的场合、由有资格的人、按公认程序说出，并被在场者共同识别为“这件事已经完成”。缺少这些条件，句子即使语法和语气完全正确也不构成行为，如睡梦中说“我承诺”或独对镜子宣判。仪式正是系统性地提供这些条件的社会装置。",
+        "discipline_ids": [
+          "philosophy_religion_thought",
+          "society_culture_anthropology"
+        ],
+        "name": "适当条件",
+        "suggested_prerequisite_names": [
+          "施为性言语"
+        ]
+      },
+      {
+        "aliases": [
+          "公开事实",
+          "可公共检验的事实"
+        ],
+        "description": "被在场者共同承认、可被公开检验的事实，区别于只有当事人自己知道的私人感受。身份、婚姻、成年等状态要成为社会可处理的事实，必须借助外部可见、多人见证的程序被“兑现”；一旦成为公共事实，当事人无法单方面撤回，因为该事实由所有见证者共同持有。仪式是私人状态转化为公共事实的装置。",
+        "discipline_ids": [
+          "society_culture_anthropology",
+          "philosophy_religion_thought"
+        ],
+        "name": "公共事实",
+        "suggested_prerequisite_names": [
+          "施为性言语"
+        ]
+      },
+      {
+        "aliases": [
+          "过渡仪式",
+          "通过礼仪",
+          "rites of passage"
+        ],
+        "description": "人类学家范热内普系统描述、后由特纳发展的身份转换仪式结构，包含分离—阈限—整合三段：先以换装、改称呼、移入特定空间等动作把人从旧身份中分离；再进入既不在旧位也未入新位的阈限中间状态；最后通过掌声、承认和新称呼把人接纳进新身份。三段须依次完成，跳过或打断整合会使人悬置在阈限中。",
+        "discipline_ids": [
+          "society_culture_anthropology",
+          "philosophy_religion_thought"
+        ],
+        "name": "过渡礼仪",
+        "suggested_prerequisite_names": [
+          "公共事实"
+        ]
+      },
+      {
+        "aliases": [
+          "阈限性",
+          "阈限阶段",
+          "liminality"
+        ],
+        "description": "过渡礼仪中被刻意制造出来的中间状态，特纳形容为“betwixt and between”：人已不完全属于旧身份，也尚未进入新身份。阈限期常伴随日常等级暂时失效、陌生人之间无距离亲近的气氛；这种松弛可能导向解放，也可能被用来强化既有权力秩序，结束后恢复原样。若整合阶段缺失，人会持续悬置其中。",
+        "discipline_ids": [
+          "society_culture_anthropology",
+          "philosophy_religion_thought"
+        ],
+        "name": "阈限",
+        "suggested_prerequisite_names": [
+          "过渡礼仪"
+        ]
+      },
+      {
+        "aliases": [
+          "集体注意力同步",
+          "集体注意对齐",
+          "群体注意同步",
+          "collective attention synchrony"
+        ],
+        "description": "仪式中所有在场者通过共同唱歌、重复动作、一起鞠躬起立等，把注意力校准到同一时间节点和同一对象上的过程。节律对齐配合身体唤醒，能把各怀心事的个体变成拥有共同注意点的群体，增强陌生人间凝聚与合作意愿；研究显示单纯动作同步而缺少生理唤醒时效果较弱。它为施为句提供全场域的注意力担保。",
+        "discipline_ids": [
+          "society_culture_anthropology",
+          "philosophy_religion_thought"
+        ],
+        "name": "集体注意同步",
+        "suggested_prerequisite_names": []
+      },
+      {
+        "aliases": [
+          "昂贵信号",
+          "可信承诺信号",
+          "credible signal"
+        ],
+        "description": "通过付出真实成本（时间、金钱、体力、身体不适、当着重要关系人完成等）使承诺难以伪造的信号逻辑。若一件事太容易完成，谁都能随便说，信号分量就轻；仪式步骤常与目的之间因果不透明，不能还原为功利计算，加上身体参与形成难忘记忆，使共同经历沉淀为归属感。内化消失后，重复和花销只剩无意义成本。",
+        "discipline_ids": [
+          "society_culture_anthropology",
+          "philosophy_religion_thought"
+        ],
+        "name": "可信信号",
+        "suggested_prerequisite_names": []
+      },
+      {
+        "aliases": [
+          "仪式空洞化",
+          "空壳仪式",
+          "仪式失败"
+        ],
+        "description": "当在场者不再共同内化仪式程序的意义时，仪式的分层机制逐一失灵：注意力不真正投入同一节点、见证者不认可程序而不兑现施为言语、步骤与意义的关联断开使成本不再是可信信号。此时人走完所有步骤却觉得什么都没有发生，产生比什么都不做更深的疏离与空洞感；仪式退化为提醒自己被排除在外的空壳。",
+        "discipline_ids": [
+          "society_culture_anthropology",
+          "philosophy_religion_thought"
+        ],
+        "name": "仪式失效",
+        "suggested_prerequisite_names": [
+          "过渡礼仪",
+          "集体注意同步",
+          "可信信号"
+        ]
+      }
+    ],
+    "new_relations": [
+      {
+        "object_concept_name": "适当条件",
+        "rationale": "",
+        "relation_type": "prerequisite_of",
+        "subject_concept_name": "施为性言语"
+      },
+      {
+        "object_concept_name": "公共事实",
+        "rationale": "",
+        "relation_type": "prerequisite_of",
+        "subject_concept_name": "适当条件"
+      },
+      {
+        "object_concept_name": "过渡礼仪",
+        "rationale": "",
+        "relation_type": "part_of",
+        "subject_concept_name": "阈限"
+      },
+      {
+        "object_concept_name": "公共事实",
+        "rationale": "",
+        "relation_type": "related_to",
+        "subject_concept_name": "集体注意同步"
+      },
+      {
+        "object_concept_name": "过渡礼仪",
+        "rationale": "",
+        "relation_type": "related_to",
+        "subject_concept_name": "可信信号"
+      },
+      {
+        "object_concept_name": "集体注意同步",
+        "rationale": "",
+        "relation_type": "related_to",
+        "subject_concept_name": "仪式失效"
+      },
+      {
+        "object_concept_name": "可信信号",
+        "rationale": "",
+        "relation_type": "related_to",
+        "subject_concept_name": "仪式失效"
+      },
+      {
+        "object_concept_name": "施为性言语",
+        "rationale": "",
+        "relation_type": "related_to",
+        "subject_concept_name": "仪式失效"
+      }
+    ]
+  },
+  "run_id": "20261227T200132Z-d2c93b",
+  "schema_version": 1
+}

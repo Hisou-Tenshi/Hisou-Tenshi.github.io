@@ -22,6 +22,108 @@
       "relations": [],
       "updated_at": "2026-12-26T07:47:15Z"
     },
+    "cpt_06dff9b09877": {
+      "aliases": [
+        "liminality",
+        "阈限性",
+        "阈限阶段"
+      ],
+      "article_ids": [
+        "20261228-ritual-performativity-identity"
+      ],
+      "canonical_name": "阈限",
+      "concept_id": "cpt_06dff9b09877",
+      "deepening_notes": [],
+      "description": "过渡礼仪中被刻意制造出来的中间状态，特纳形容为“betwixt and between”：人已不完全属于旧身份，也尚未进入新身份。阈限期常伴随日常等级暂时失效、陌生人之间无距离亲近的气氛；这种松弛可能导向解放，也可能被用来强化既有权力秩序，结束后恢复原样。若整合阶段缺失，人会持续悬置其中。",
+      "discipline_ids": [
+        "society_culture_anthropology",
+        "philosophy_religion_thought"
+      ],
+      "first_seen_at": "2026-12-27T20:20:11Z",
+      "name": "阈限",
+      "relations": [
+        {
+          "created_at": "2026-12-27T20:20:11Z",
+          "note": "Suggested prerequisite of 阈限",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261228-ritual-performativity-identity",
+          "target_concept_id": "cpt_c7cdfd8379a6"
+        },
+        {
+          "created_at": "2026-12-27T20:20:11Z",
+          "note": "",
+          "relation_type": "part_of",
+          "source_article_id": "20261228-ritual-performativity-identity",
+          "target_concept_id": "cpt_c7cdfd8379a6"
+        }
+      ],
+      "updated_at": "2026-12-27T20:20:11Z"
+    },
+    "cpt_0cc529e67353": {
+      "aliases": [
+        "仪式失败",
+        "仪式空洞化",
+        "空壳仪式"
+      ],
+      "article_ids": [
+        "20261228-ritual-performativity-identity"
+      ],
+      "canonical_name": "仪式失效",
+      "concept_id": "cpt_0cc529e67353",
+      "deepening_notes": [],
+      "description": "当在场者不再共同内化仪式程序的意义时，仪式的分层机制逐一失灵：注意力不真正投入同一节点、见证者不认可程序而不兑现施为言语、步骤与意义的关联断开使成本不再是可信信号。此时人走完所有步骤却觉得什么都没有发生，产生比什么都不做更深的疏离与空洞感；仪式退化为提醒自己被排除在外的空壳。",
+      "discipline_ids": [
+        "society_culture_anthropology",
+        "philosophy_religion_thought"
+      ],
+      "first_seen_at": "2026-12-27T20:20:11Z",
+      "name": "仪式失效",
+      "relations": [
+        {
+          "created_at": "2026-12-27T20:20:11Z",
+          "note": "Suggested prerequisite of 仪式失效",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261228-ritual-performativity-identity",
+          "target_concept_id": "cpt_c7cdfd8379a6"
+        },
+        {
+          "created_at": "2026-12-27T20:20:11Z",
+          "note": "Suggested prerequisite of 仪式失效",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261228-ritual-performativity-identity",
+          "target_concept_id": "cpt_a68fc9112b37"
+        },
+        {
+          "created_at": "2026-12-27T20:20:11Z",
+          "note": "Suggested prerequisite of 仪式失效",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261228-ritual-performativity-identity",
+          "target_concept_id": "cpt_ad97e0fff484"
+        },
+        {
+          "created_at": "2026-12-27T20:20:11Z",
+          "note": "",
+          "relation_type": "related_to",
+          "source_article_id": "20261228-ritual-performativity-identity",
+          "target_concept_id": "cpt_a68fc9112b37"
+        },
+        {
+          "created_at": "2026-12-27T20:20:11Z",
+          "note": "",
+          "relation_type": "related_to",
+          "source_article_id": "20261228-ritual-performativity-identity",
+          "target_concept_id": "cpt_ad97e0fff484"
+        },
+        {
+          "created_at": "2026-12-27T20:20:11Z",
+          "note": "",
+          "relation_type": "related_to",
+          "source_article_id": "20261228-ritual-performativity-identity",
+          "target_concept_id": "cpt_6b977c4c8828"
+        }
+      ],
+      "updated_at": "2026-12-27T20:20:11Z"
+    },
     "cpt_1ba1fcb18fed": {
       "aliases": [
         "穹顶状藻井",
@@ -267,6 +369,37 @@
       ],
       "updated_at": "2026-12-25T11:27:10Z"
     },
+    "cpt_50cab44cf793": {
+      "aliases": [
+        "felicity conditions",
+        "合适条件",
+        "生效条件",
+        "适当性条件"
+      ],
+      "article_ids": [
+        "20261228-ritual-performativity-identity"
+      ],
+      "canonical_name": "适当条件",
+      "concept_id": "cpt_50cab44cf793",
+      "deepening_notes": [],
+      "description": "施为性言语真正生效所依赖的话外条件：在正确的场合、由有资格的人、按公认程序说出，并被在场者共同识别为“这件事已经完成”。缺少这些条件，句子即使语法和语气完全正确也不构成行为，如睡梦中说“我承诺”或独对镜子宣判。仪式正是系统性地提供这些条件的社会装置。",
+      "discipline_ids": [
+        "philosophy_religion_thought",
+        "society_culture_anthropology"
+      ],
+      "first_seen_at": "2026-12-27T20:20:11Z",
+      "name": "适当条件",
+      "relations": [
+        {
+          "created_at": "2026-12-27T20:20:11Z",
+          "note": "Suggested prerequisite of 适当条件",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261228-ritual-performativity-identity",
+          "target_concept_id": "cpt_6b977c4c8828"
+        }
+      ],
+      "updated_at": "2026-12-27T20:20:11Z"
+    },
     "cpt_5746c3512e8c": {
       "aliases": [
         "over-completion",
@@ -315,6 +448,29 @@
       "name": "氯离子",
       "relations": [],
       "updated_at": "2026-12-26T21:21:30Z"
+    },
+    "cpt_6b977c4c8828": {
+      "aliases": [
+        "performative utterance",
+        "施为句",
+        "施行性言语",
+        "述行语"
+      ],
+      "article_ids": [
+        "20261228-ritual-performativity-identity"
+      ],
+      "canonical_name": "施为性言语",
+      "concept_id": "cpt_6b977c4c8828",
+      "deepening_notes": [],
+      "description": "一类说出即在做事、而非描述已有事实的语言用法，也称述行语或施行性言语。法官宣判、证婚人询问“你们愿意吗”、宣誓与宣布会议开始都属此类：话说完之前某事实不存在，说完之后它成立。它与可核真假的描述性陈述相对；但形态正确的施为句并不自动生效，还须满足适当条件，否则只是空话。",
+      "discipline_ids": [
+        "philosophy_religion_thought",
+        "society_culture_anthropology"
+      ],
+      "first_seen_at": "2026-12-27T20:20:11Z",
+      "name": "施为性言语",
+      "relations": [],
+      "updated_at": "2026-12-27T20:20:11Z"
     },
     "cpt_852baa423e95": {
       "aliases": [
@@ -508,6 +664,37 @@
       ],
       "updated_at": "2026-12-26T21:21:30Z"
     },
+    "cpt_a68fc9112b37": {
+      "aliases": [
+        "collective attention synchrony",
+        "群体注意同步",
+        "集体注意力同步",
+        "集体注意对齐"
+      ],
+      "article_ids": [
+        "20261228-ritual-performativity-identity"
+      ],
+      "canonical_name": "集体注意同步",
+      "concept_id": "cpt_a68fc9112b37",
+      "deepening_notes": [],
+      "description": "仪式中所有在场者通过共同唱歌、重复动作、一起鞠躬起立等，把注意力校准到同一时间节点和同一对象上的过程。节律对齐配合身体唤醒，能把各怀心事的个体变成拥有共同注意点的群体，增强陌生人间凝聚与合作意愿；研究显示单纯动作同步而缺少生理唤醒时效果较弱。它为施为句提供全场域的注意力担保。",
+      "discipline_ids": [
+        "society_culture_anthropology",
+        "philosophy_religion_thought"
+      ],
+      "first_seen_at": "2026-12-27T20:20:11Z",
+      "name": "集体注意同步",
+      "relations": [
+        {
+          "created_at": "2026-12-27T20:20:11Z",
+          "note": "",
+          "relation_type": "related_to",
+          "source_article_id": "20261228-ritual-performativity-identity",
+          "target_concept_id": "cpt_c85066e7d21b"
+        }
+      ],
+      "updated_at": "2026-12-27T20:20:11Z"
+    },
     "cpt_aca22b0ed482": {
       "aliases": [
         "白铅矿点蚀",
@@ -549,6 +736,36 @@
         }
       ],
       "updated_at": "2026-12-26T21:21:30Z"
+    },
+    "cpt_ad97e0fff484": {
+      "aliases": [
+        "credible signal",
+        "可信承诺信号",
+        "昂贵信号"
+      ],
+      "article_ids": [
+        "20261228-ritual-performativity-identity"
+      ],
+      "canonical_name": "可信信号",
+      "concept_id": "cpt_ad97e0fff484",
+      "deepening_notes": [],
+      "description": "通过付出真实成本（时间、金钱、体力、身体不适、当着重要关系人完成等）使承诺难以伪造的信号逻辑。若一件事太容易完成，谁都能随便说，信号分量就轻；仪式步骤常与目的之间因果不透明，不能还原为功利计算，加上身体参与形成难忘记忆，使共同经历沉淀为归属感。内化消失后，重复和花销只剩无意义成本。",
+      "discipline_ids": [
+        "society_culture_anthropology",
+        "philosophy_religion_thought"
+      ],
+      "first_seen_at": "2026-12-27T20:20:11Z",
+      "name": "可信信号",
+      "relations": [
+        {
+          "created_at": "2026-12-27T20:20:11Z",
+          "note": "",
+          "relation_type": "related_to",
+          "source_article_id": "20261228-ritual-performativity-identity",
+          "target_concept_id": "cpt_c7cdfd8379a6"
+        }
+      ],
+      "updated_at": "2026-12-27T20:20:11Z"
     },
     "cpt_aebfa9ff1057": {
       "aliases": [
@@ -729,6 +946,36 @@
       ],
       "updated_at": "2026-12-25T11:27:10Z"
     },
+    "cpt_c7cdfd8379a6": {
+      "aliases": [
+        "rites of passage",
+        "过渡仪式",
+        "通过礼仪"
+      ],
+      "article_ids": [
+        "20261228-ritual-performativity-identity"
+      ],
+      "canonical_name": "过渡礼仪",
+      "concept_id": "cpt_c7cdfd8379a6",
+      "deepening_notes": [],
+      "description": "人类学家范热内普系统描述、后由特纳发展的身份转换仪式结构，包含分离—阈限—整合三段：先以换装、改称呼、移入特定空间等动作把人从旧身份中分离；再进入既不在旧位也未入新位的阈限中间状态；最后通过掌声、承认和新称呼把人接纳进新身份。三段须依次完成，跳过或打断整合会使人悬置在阈限中。",
+      "discipline_ids": [
+        "society_culture_anthropology",
+        "philosophy_religion_thought"
+      ],
+      "first_seen_at": "2026-12-27T20:20:11Z",
+      "name": "过渡礼仪",
+      "relations": [
+        {
+          "created_at": "2026-12-27T20:20:11Z",
+          "note": "Suggested prerequisite of 过渡礼仪",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261228-ritual-performativity-identity",
+          "target_concept_id": "cpt_c85066e7d21b"
+        }
+      ],
+      "updated_at": "2026-12-27T20:20:11Z"
+    },
     "cpt_c8075aac98af": {
       "aliases": [
         "台下瓮共鸣假说",
@@ -764,6 +1011,42 @@
         }
       ],
       "updated_at": "2026-12-25T11:27:10Z"
+    },
+    "cpt_c85066e7d21b": {
+      "aliases": [
+        "公开事实",
+        "可公共检验的事实"
+      ],
+      "article_ids": [
+        "20261228-ritual-performativity-identity"
+      ],
+      "canonical_name": "公共事实",
+      "concept_id": "cpt_c85066e7d21b",
+      "deepening_notes": [],
+      "description": "被在场者共同承认、可被公开检验的事实，区别于只有当事人自己知道的私人感受。身份、婚姻、成年等状态要成为社会可处理的事实，必须借助外部可见、多人见证的程序被“兑现”；一旦成为公共事实，当事人无法单方面撤回，因为该事实由所有见证者共同持有。仪式是私人状态转化为公共事实的装置。",
+      "discipline_ids": [
+        "society_culture_anthropology",
+        "philosophy_religion_thought"
+      ],
+      "first_seen_at": "2026-12-27T20:20:11Z",
+      "name": "公共事实",
+      "relations": [
+        {
+          "created_at": "2026-12-27T20:20:11Z",
+          "note": "Suggested prerequisite of 公共事实",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261228-ritual-performativity-identity",
+          "target_concept_id": "cpt_6b977c4c8828"
+        },
+        {
+          "created_at": "2026-12-27T20:20:11Z",
+          "note": "",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261228-ritual-performativity-identity",
+          "target_concept_id": "cpt_50cab44cf793"
+        }
+      ],
+      "updated_at": "2026-12-27T20:20:11Z"
     },
     "cpt_d0eb869af802": {
       "aliases": [
@@ -894,5 +1177,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-26T21:21:30Z"
+  "updated_at": "2026-12-27T20:20:11Z"
 }

@@ -9,6 +9,15 @@
       "created_from_article_id": "20261226-llm-hallucination-overfitting-prior",
       "keyword_id": "kw_f4a8a5b757"
     },
+    "仪式": {
+      "aliases": [],
+      "article_ids": [
+        "20261228-ritual-performativity-identity"
+      ],
+      "canonical": "仪式",
+      "created_from_article_id": "20261228-ritual-performativity-identity",
+      "keyword_id": "kw_d41be15e31"
+    },
     "元认知": {
       "aliases": [],
       "article_ids": [
@@ -126,6 +135,15 @@
       "created_from_article_id": "20261227-bronze-disease-chloride-corrosion",
       "keyword_id": "kw_93b3f31fae"
     },
+    "社会事实": {
+      "aliases": [],
+      "article_ids": [
+        "20261228-ritual-performativity-identity"
+      ],
+      "canonical": "社会事实",
+      "created_from_article_id": "20261228-ritual-performativity-identity",
+      "keyword_id": "kw_d1e0517384"
+    },
     "统计预测": {
       "aliases": [],
       "article_ids": [
@@ -134,6 +152,15 @@
       "canonical": "统计预测",
       "created_from_article_id": "20261226-llm-hallucination-overfitting-prior",
       "keyword_id": "kw_3043ee7ba1"
+    },
+    "表演性": {
+      "aliases": [],
+      "article_ids": [
+        "20261228-ritual-performativity-identity"
+      ],
+      "canonical": "表演性",
+      "created_from_article_id": "20261228-ritual-performativity-identity",
+      "keyword_id": "kw_b5f80ed710"
     },
     "视觉错觉": {
       "aliases": [],
@@ -144,6 +171,15 @@
       "created_from_article_id": "20261226-llm-hallucination-overfitting-prior",
       "keyword_id": "kw_013ddc0b01"
     },
+    "身份切换": {
+      "aliases": [],
+      "article_ids": [
+        "20261228-ritual-performativity-identity"
+      ],
+      "canonical": "身份切换",
+      "created_from_article_id": "20261228-ritual-performativity-identity",
+      "keyword_id": "kw_afcdbb55ed"
+    },
     "过度补全": {
       "aliases": [],
       "article_ids": [
@@ -152,6 +188,24 @@
       "canonical": "过度补全",
       "created_from_article_id": "20261226-llm-hallucination-overfitting-prior",
       "keyword_id": "kw_5746c3512e"
+    },
+    "过渡礼仪": {
+      "aliases": [],
+      "article_ids": [
+        "20261228-ritual-performativity-identity"
+      ],
+      "canonical": "过渡礼仪",
+      "created_from_article_id": "20261228-ritual-performativity-identity",
+      "keyword_id": "kw_c7cdfd8379"
+    },
+    "集体注意": {
+      "aliases": [],
+      "article_ids": [
+        "20261228-ritual-performativity-identity"
+      ],
+      "canonical": "集体注意",
+      "created_from_article_id": "20261228-ritual-performativity-identity",
+      "keyword_id": "kw_d40afea0f0"
     },
     "青铜病": {
       "aliases": [],
@@ -164,5 +218,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-26T21:21:30Z"
+  "updated_at": "2026-12-27T20:20:11Z"
 }

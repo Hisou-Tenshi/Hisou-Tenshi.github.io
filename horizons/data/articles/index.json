@@ -123,8 +123,50 @@
       "summary": "读完这篇，你会弄懂同一座墓坑里的青铜器为何命运迥异——一件光洁如初，另一件轻触即碎——以及那个让少量氯离子持续腐蚀几千年的自驱动循环是怎么运转的，又在什么条件下能被切断。",
       "title": "手指一碰掉渣：青铜器为什么会\"生病\"",
       "topic_id": "cand_a4758c38523c"
+    },
+    {
+      "article_id": "20261228-ritual-performativity-identity",
+      "concept_ids": [
+        "cpt_06dff9b09877",
+        "cpt_0cc529e67353",
+        "cpt_50cab44cf793",
+        "cpt_6b977c4c8828",
+        "cpt_a68fc9112b37",
+        "cpt_ad97e0fff484",
+        "cpt_c7cdfd8379a6",
+        "cpt_c85066e7d21b"
+      ],
+      "discipline_ids": [
+        "society_culture_anthropology",
+        "philosophy_religion_thought"
+      ],
+      "discipline_weights": {
+        "philosophy_religion_thought": 0.5,
+        "society_culture_anthropology": 0.5
+      },
+      "exploration_mode": "interdisciplinary",
+      "keywords": [
+        "仪式",
+        "表演性",
+        "集体注意",
+        "身份切换",
+        "过渡礼仪",
+        "社会事实"
+      ],
+      "publish_date": "2026-12-28",
+      "published_at": "2026-12-27T20:20:11Z",
+      "run_id": "20261227T200132Z-d2c93b",
+      "slug": "ritual-performativity-identity",
+      "subdiscipline_ids": [
+        "anthropology",
+        "folklore_everyday_life",
+        "philosophy"
+      ],
+      "summary": "读完这篇，你会弄懂一件事：为什么婚礼上的一句话能改变两个人的社会关系，而私下里说同一句话却什么都改变不了——以及这背后三层叠加的机制，还有这套机制在哪些条件下会彻底失效。",
+      "title": "为什么\"我愿意\"要在众目睽睽下说出来——仪式如何把私人感受变成公共事实",
+      "topic_id": "cand_e3b245b5778f"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-27T06:17:26Z"
+  "updated_at": "2026-12-27T20:20:11Z"
 }
