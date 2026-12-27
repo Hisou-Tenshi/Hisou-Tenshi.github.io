@@ -85,8 +85,46 @@
       "summary": "读完这篇，你会弄懂语言模型「编造」内容的根本原因：它从来不是在查询事实，而是在按统计规律填空；你也会明白为什么人类能说「我好像记错了」，而模型却不能——以及这个差异对你使用 AI 时的判断有什么实际意义。",
       "title": "一本正经的填空——语言模型为什么会编造一篇查无此文的论文",
       "topic_id": "cand_22de909998e0"
+    },
+    {
+      "article_id": "20261227-bronze-disease-chloride-corrosion",
+      "concept_ids": [
+        "cpt_6726f5b7c27f",
+        "cpt_93b3f31fae80",
+        "cpt_a5a74e494cc9",
+        "cpt_aca22b0ed482",
+        "cpt_aebfa9ff1057",
+        "cpt_afd39063b499",
+        "cpt_ee49d7a63c26"
+      ],
+      "discipline_ids": [
+        "history_archaeology_heritage"
+      ],
+      "discipline_weights": {
+        "history_archaeology_heritage": 1.0
+      },
+      "exploration_mode": "adjacent",
+      "keywords": [
+        "青铜病",
+        "氯离子",
+        "碱式氯化铜",
+        "电化学腐蚀",
+        "文物保存",
+        "湿度"
+      ],
+      "publish_date": "2026-12-27",
+      "published_at": "2026-12-26T21:21:30Z",
+      "run_id": "20261226T200125Z-021bac",
+      "slug": "bronze-disease-chloride-corrosion",
+      "subdiscipline_ids": [
+        "archaeology",
+        "museums_cultural_heritage"
+      ],
+      "summary": "读完这篇，你会弄懂同一座墓坑里的青铜器为何命运迥异——一件光洁如初，另一件轻触即碎——以及那个让少量氯离子持续腐蚀几千年的自驱动循环是怎么运转的，又在什么条件下能被切断。",
+      "title": "手指一碰掉渣：青铜器为什么会\"生病\"",
+      "topic_id": "cand_a4758c38523c"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-26T22:50:00Z"
+  "updated_at": "2026-12-27T06:17:26Z"
 }

@@ -45,6 +45,15 @@
       "created_from_article_id": "20261225-ancient-opera-stage-acoustics",
       "keyword_id": "kw_b454c6604b"
     },
+    "文物保存": {
+      "aliases": [],
+      "article_ids": [
+        "20261227-bronze-disease-chloride-corrosion"
+      ],
+      "canonical": "文物保存",
+      "created_from_article_id": "20261227-bronze-disease-chloride-corrosion",
+      "keyword_id": "kw_79fc2295de"
+    },
     "无源扩音": {
       "aliases": [],
       "article_ids": [
@@ -81,6 +90,42 @@
       "created_from_article_id": "20261226-llm-hallucination-overfitting-prior",
       "keyword_id": "kw_d8c88f1759"
     },
+    "氯离子": {
+      "aliases": [],
+      "article_ids": [
+        "20261227-bronze-disease-chloride-corrosion"
+      ],
+      "canonical": "氯离子",
+      "created_from_article_id": "20261227-bronze-disease-chloride-corrosion",
+      "keyword_id": "kw_6726f5b7c2"
+    },
+    "湿度": {
+      "aliases": [],
+      "article_ids": [
+        "20261227-bronze-disease-chloride-corrosion"
+      ],
+      "canonical": "湿度",
+      "created_from_article_id": "20261227-bronze-disease-chloride-corrosion",
+      "keyword_id": "kw_82213712d6"
+    },
+    "电化学腐蚀": {
+      "aliases": [],
+      "article_ids": [
+        "20261227-bronze-disease-chloride-corrosion"
+      ],
+      "canonical": "电化学腐蚀",
+      "created_from_article_id": "20261227-bronze-disease-chloride-corrosion",
+      "keyword_id": "kw_dcfdfd88ea"
+    },
+    "碱式氯化铜": {
+      "aliases": [],
+      "article_ids": [
+        "20261227-bronze-disease-chloride-corrosion"
+      ],
+      "canonical": "碱式氯化铜",
+      "created_from_article_id": "20261227-bronze-disease-chloride-corrosion",
+      "keyword_id": "kw_93b3f31fae"
+    },
     "统计预测": {
       "aliases": [],
       "article_ids": [
@@ -107,8 +152,17 @@
       "canonical": "过度补全",
       "created_from_article_id": "20261226-llm-hallucination-overfitting-prior",
       "keyword_id": "kw_5746c3512e"
+    },
+    "青铜病": {
+      "aliases": [],
+      "article_ids": [
+        "20261227-bronze-disease-chloride-corrosion"
+      ],
+      "canonical": "青铜病",
+      "created_from_article_id": "20261227-bronze-disease-chloride-corrosion",
+      "keyword_id": "kw_ee49d7a63c"
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-26T07:47:15Z"
+  "updated_at": "2026-12-26T21:21:30Z"
 }

@@ -1,0 +1,200 @@
+{
+  "applied_at": "2026-12-26T21:21:30Z",
+  "applied_concept_ids": [
+    "cpt_6726f5b7c27f",
+    "cpt_93b3f31fae80",
+    "cpt_a5a74e494cc9",
+    "cpt_aca22b0ed482",
+    "cpt_aebfa9ff1057",
+    "cpt_afd39063b499",
+    "cpt_ee49d7a63c26"
+  ],
+  "applied_theory_ids": [
+    "thy_905d58441799"
+  ],
+  "article_id": "20261227-bronze-disease-chloride-corrosion",
+  "delta": {
+    "concept_mappings": [],
+    "covered_theories": [
+      {
+        "description": "文章用于解释青铜器氯蚀的机制框架：氯离子在埋藏中形成 CuCl，遇水和氧氧化水解为碱式氯化铜并释放盐酸；盐酸溶解金属铜重新生成 CuCl，形成氯离子不被消耗的自催化循环。金属铜的存在可降低反应所需的相对湿度上限并加快速率，而缺氧或无氯条件则切断循环。",
+        "discipline_ids": [
+          "history_archaeology_heritage"
+        ],
+        "name": "青铜病氧化水解循环模型",
+        "related_concept_names": [
+          "青铜病",
+          "氯离子",
+          "氯化亚铜",
+          "碱式氯化铜",
+          "青铜病自催化循环"
+        ]
+      }
+    ],
+    "covered_topic_statement": "文章讲清了青铜病的化学机制：氯离子在埋藏中生成氯化亚铜，遇水和氧氧化水解为体积膨胀的碱式氯化铜，并通过盐酸溶解金属铜形成氯离子不被消耗的自催化循环；同时说明了致密孔雀石层与氯蚀层的差异、高铅青铜在苛刻条件下的选择性腐蚀，以及出土后湿度波动和去除氯、隔绝水氧两类干预的边界。",
+    "deepened_concepts": [],
+    "future_exploration_leads": [
+      "微区拉曼光谱等无损检测手段如何在不清除腐蚀层的前提下，定位藏在铜绿深处的氯化亚铜与氯铜矿，并判断哪些区域仍在活跃反应？",
+      "草酸钠溶液、石灰水等替代苯并三氮唑的去氯方案，在真实腐蚀器物上能否彻底清除次表层氯离子，其长期稳定化效果如何验证？",
+      "在干燥缺氧的极端环境（如沙漠古墓或沉船还原性泥层）中，青铜器能维持多久的“带病不发”状态，一旦环境条件改变又会以多快速度复发？",
+      "铜绿中锡的内部氧化为何是加速粉化而非形成保护屏障，这与青铜合金的锡含量和铸造组织有什么关系？"
+    ],
+    "keyword_merges": [],
+    "new_concepts": [
+      {
+        "aliases": [
+          "bronze disease",
+          "青铜器粉化腐蚀"
+        ],
+        "description": "青铜器在氯离子参与下发生的自持性循环腐蚀。埋藏中生成的氯化亚铜遇水和氧氧化水解为粉状碱式氯化铜，体积膨胀顶破表层铜绿，使器物鼓胀、粉化、一碰掉渣；由于氯离子在循环中不被消耗，只要有水和氧，腐蚀就能反复进行。",
+        "discipline_ids": [
+          "history_archaeology_heritage"
+        ],
+        "name": "青铜病",
+        "suggested_prerequisite_names": [
+          "氯离子",
+          "氯化亚铜",
+          "碱式氯化铜",
+          "青铜病自催化循环"
+        ]
+      },
+      {
+        "aliases": [
+          "Cl⁻",
+          "氯化物离子"
+        ],
+        "description": "带负电的氯离子（Cl⁻），广泛存在于土壤、地下水和随葬有机物分解产物中。它随水渗入青铜器表面的微小裂缝和晶界，与铜反应生成氯化亚铜；在青铜病循环中它不被消耗，而是随盐酸回到反应现场，持续引发腐蚀。",
+        "discipline_ids": [
+          "history_archaeology_heritage"
+        ],
+        "name": "氯离子",
+        "suggested_prerequisite_names": []
+      },
+      {
+        "aliases": [
+          "CuCl",
+          "南铜矿",
+          "nantokite"
+        ],
+        "description": "化学式 CuCl，矿物学名南铜矿（nantokite）。青铜器埋藏时由氯离子与铜在微裂缝、晶界处反应生成，常藏在次表层微坑并被外层铜绿封住，肉眼难见；干燥无氧时相对无害，一旦遇到水和氧便氧化水解，是青铜病危险的起点。",
+        "discipline_ids": [
+          "history_archaeology_heritage"
+        ],
+        "name": "氯化亚铜",
+        "suggested_prerequisite_names": [
+          "氯离子"
+        ]
+      },
+      {
+        "aliases": [
+          "Cu₂(OH)₃Cl",
+          "氯铜矿",
+          "atacamite"
+        ],
+        "description": "化学式 Cu₂(OH)₃Cl，矿物学名氯铜矿（atacamite）及其多种同质异形体。它是氯化亚铜遇水和氧发生氧化水解后形成的粉末状翠绿或蓝绿色矿物；其体积显著大于原来的 CuCl，会从内部顶破表层铜绿，导致腐蚀层鼓胀、粉化脱落。",
+        "discipline_ids": [
+          "history_archaeology_heritage"
+        ],
+        "name": "碱式氯化铜",
+        "suggested_prerequisite_names": [
+          "氯化亚铜"
+        ]
+      },
+      {
+        "aliases": [
+          "氯离子自催化循环",
+          "青铜病循环机制"
+        ],
+        "description": "青铜病持续进行的核心机制：氯化亚铜氧化水解时释放盐酸，盐酸侵蚀旁边的新鲜金属铜，重新生成氯化亚铜并再次水解；氯离子不被消耗，像绕圈跑的纵火者。当器物内残存金属铜时，循环可在更低的相对湿度下发生且更快；缺铜时还会生成易溶的氯化铜向深处渗透。",
+        "discipline_ids": [
+          "history_archaeology_heritage"
+        ],
+        "name": "青铜病自催化循环",
+        "suggested_prerequisite_names": [
+          "氯离子",
+          "氯化亚铜",
+          "碱式氯化铜"
+        ]
+      },
+      {
+        "aliases": [
+          "致密铜绿",
+          "碳酸铜保护层"
+        ],
+        "description": "青铜器表面以孔雀石（Cu₂(CO₃)(OH)₂）等碳酸铜矿物为主的致密腐蚀层。它硬而致密、化学稳定，能封住内部金属并阻挡氯离子渗入次表层，起到天然屏障作用；与多孔疏松、易粉化的氯蚀层形成鲜明对照。",
+        "discipline_ids": [
+          "history_archaeology_heritage"
+        ],
+        "name": "孔雀石保护层",
+        "suggested_prerequisite_names": []
+      },
+      {
+        "aliases": [
+          "铅相优先腐蚀",
+          "白铅矿点蚀"
+        ],
+        "description": "在高湿、酸性、氯、氧、二氧化碳并存的苛刻条件下，高铅青铜中的铅相优先被腐蚀，形成白铅矿粉末并在合金中留下局部点蚀坑，为后续氯蚀提供立足点，促进铜基体加速降解；随后白铅矿又被碱式氯化铜取代，使腐蚀越走越深。该效应只在条件凑齐时出现，并非所有含铅青铜在所有土壤中都更易发病。",
+        "discipline_ids": [
+          "history_archaeology_heritage"
+        ],
+        "name": "高铅青铜的选择性腐蚀",
+        "suggested_prerequisite_names": [
+          "氯离子",
+          "碱式氯化铜"
+        ]
+      }
+    ],
+    "new_relations": [
+      {
+        "object_concept_name": "氯化亚铜",
+        "rationale": "",
+        "relation_type": "prerequisite_of",
+        "subject_concept_name": "氯离子"
+      },
+      {
+        "object_concept_name": "碱式氯化铜",
+        "rationale": "",
+        "relation_type": "prerequisite_of",
+        "subject_concept_name": "氯化亚铜"
+      },
+      {
+        "object_concept_name": "青铜病",
+        "rationale": "",
+        "relation_type": "prerequisite_of",
+        "subject_concept_name": "氯离子"
+      },
+      {
+        "object_concept_name": "青铜病",
+        "rationale": "",
+        "relation_type": "prerequisite_of",
+        "subject_concept_name": "氯化亚铜"
+      },
+      {
+        "object_concept_name": "青铜病",
+        "rationale": "",
+        "relation_type": "prerequisite_of",
+        "subject_concept_name": "碱式氯化铜"
+      },
+      {
+        "object_concept_name": "青铜病",
+        "rationale": "",
+        "relation_type": "part_of",
+        "subject_concept_name": "青铜病自催化循环"
+      },
+      {
+        "object_concept_name": "碱式氯化铜",
+        "rationale": "",
+        "relation_type": "contrasts_with",
+        "subject_concept_name": "孔雀石保护层"
+      },
+      {
+        "object_concept_name": "青铜病",
+        "rationale": "",
+        "relation_type": "related_to",
+        "subject_concept_name": "高铅青铜的选择性腐蚀"
+      }
+    ]
+  },
+  "run_id": "20261226T200125Z-021bac",
+  "schema_version": 1
+}

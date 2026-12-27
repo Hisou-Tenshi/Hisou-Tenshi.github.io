@@ -60,6 +60,27 @@
       "theory_id": "thy_3596fe39f444",
       "updated_at": "2026-12-25T11:27:10Z"
     },
+    "thy_905d58441799": {
+      "article_ids": [
+        "20261227-bronze-disease-chloride-corrosion"
+      ],
+      "canonical_name": "青铜病氧化水解循环模型",
+      "created_at": "2026-12-26T21:21:30Z",
+      "description": "文章用于解释青铜器氯蚀的机制框架：氯离子在埋藏中形成 CuCl，遇水和氧氧化水解为碱式氯化铜并释放盐酸；盐酸溶解金属铜重新生成 CuCl，形成氯离子不被消耗的自催化循环。金属铜的存在可降低反应所需的相对湿度上限并加快速率，而缺氧或无氯条件则切断循环。",
+      "discipline_ids": [
+        "history_archaeology_heritage"
+      ],
+      "name": "青铜病氧化水解循环模型",
+      "related_concept_ids": [
+        "cpt_6726f5b7c27f",
+        "cpt_93b3f31fae80",
+        "cpt_aebfa9ff1057",
+        "cpt_afd39063b499",
+        "cpt_ee49d7a63c26"
+      ],
+      "theory_id": "thy_905d58441799",
+      "updated_at": "2026-12-26T21:21:30Z"
+    },
     "thy_9470d9f2f66f": {
       "article_ids": [
         "20261225-ancient-opera-stage-acoustics"
@@ -78,5 +99,5 @@
       "updated_at": "2026-12-25T11:27:10Z"
     }
   },
-  "updated_at": "2026-12-26T07:47:15Z"
+  "updated_at": "2026-12-26T21:21:30Z"
 }
