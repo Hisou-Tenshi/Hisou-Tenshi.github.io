@@ -408,6 +408,42 @@
     var ratingStatusEl = document.getElementById("difficulty-status");
     var ratingInputs = [].slice.call(quizRoot.querySelectorAll('input[data-role="difficulty-rating"]'));
     var checked = false;
+    var answerStorageKey = "cee-quiz-v1:" + articleId;
+
+    function readSavedAnswers() {
+      try {
+        var raw = window.localStorage.getItem(answerStorageKey);
+        var saved = raw ? JSON.parse(raw) : null;
+        return saved && saved.version === 1 && saved.questions && typeof saved.questions === "object"
+          ? saved : null;
+      } catch (error) {
+        return null;
+      }
+    }
+
+    function saveAnswers() {
+      try {
+        var questions = Object.create(null);
+        items.forEach(function (item) {
+          var questionId = item.getAttribute("data-question-id");
+          var confidence = item.querySelector('input[data-role="confidence"]:checked');
+          questions[questionId] = {
+            selected: optionInputs(item).filter(function (input) { return input.checked; })
+              .map(function (input) { return input.value; }),
+            confidence: confidence ? confidence.value : "sure"
+          };
+        });
+        var ratings = {};
+        ratingInputs.forEach(function (input) {
+          if (input.checked) { ratings[input.getAttribute("data-dimension")] = input.value; }
+        });
+        window.localStorage.setItem(answerStorageKey, JSON.stringify({
+          version: 1, savedAt: Date.now(), questions: questions, ratings: ratings
+        }));
+      } catch (error) { /* Private browsing or storage limits must not break the quiz. */ }
+    }
+
+    var savedAnswers = readSavedAnswers();
 
     function optionInputs(item) {
       return [].slice.call(item.querySelectorAll('input[data-role="option"]'));
@@ -711,10 +747,20 @@
 
     items.forEach(function (item) {
       shuffleItemOptions(item);
+      var saved = savedAnswers && savedAnswers.questions[item.getAttribute("data-question-id")];
+      if (saved && Array.isArray(saved.selected)) {
+        optionInputs(item).forEach(function (input) {
+          input.checked = saved.selected.indexOf(input.value) !== -1;
+        });
+        item.querySelectorAll('input[data-role="confidence"]').forEach(function (input) {
+          if (input.value === saved.confidence) { input.checked = true; }
+        });
+      }
       var confidenceInputs = [].slice.call(item.querySelectorAll('input[data-role="confidence"]'));
       confidenceInputs.forEach(function (input) {
         input.addEventListener("change", function () {
           syncItem(item);
+          saveAnswers();
           if (checked) {
             hideCheckedView();
           }
@@ -723,6 +769,7 @@
       optionInputs(item).forEach(function (input) {
         input.addEventListener("change", function () {
           updateCount();
+          saveAnswers();
           if (checked) {
             hideCheckedView();
           }
@@ -731,7 +778,10 @@
       syncItem(item);
     });
     ratingInputs.forEach(function (input) {
-      input.addEventListener("change", updateRatingStatus);
+      input.addEventListener("change", function () { updateRatingStatus(); saveAnswers(); });
+      if (savedAnswers && savedAnswers.ratings && savedAnswers.ratings[input.getAttribute("data-dimension")] === input.value) {
+        input.checked = true;
+      }
     });
     if (checkButton) {
       checkButton.addEventListener("click", checkAnswers);

@@ -2,9 +2,8 @@
    HORIZONS · 学习档案 relay (optional community feedback)
    Loaded only when the renderer provides an enabled `community` mapping.
    Reads its endpoint configuration from the inert JSON block
-   #community-config. Never stores tokens or credentials in the browser:
-   authentication is a GitHub OAuth session carried by the cookie set by the
-   API origin (fetch with credentials:"include").
+   #community-config. A tab-bound feedback credential supports browsers
+   that block third-party cookies. GitHub tokens remain on the Worker.
    ========================================================================== */
 (function () {
   "use strict";
@@ -46,6 +45,19 @@
     var loginLabel = document.getElementById("community-login");
     var avatarInitial = document.getElementById("community-avatar-initial");
     var status = document.getElementById("community-status");
+    var sessionToken = "";
+    var ticket = new URLSearchParams(window.location.hash.slice(1)).get("cee_ticket");
+    if (ticket) {
+      window.history.replaceState(null, "", window.location.pathname + window.location.search);
+    }
+    try {
+      var verifier = window.sessionStorage.getItem("cee-login-verifier");
+      if (ticket && verifier) {
+        window.sessionStorage.removeItem("cee-login-verifier");
+        window.sessionStorage.setItem("cee-community-session", ticket + "." + verifier);
+      }
+      sessionToken = window.sessionStorage.getItem("cee-community-session") || "";
+    } catch (error) { /* Cookie authentication is still available. */ }
 
     var busy = false;
     var authenticated = false;
@@ -75,12 +87,13 @@
 
     /* Sign-in anchor: get the OAuth flow started, then come back to exactly
        this article (fragment stripped so the return target is clean). */
-    function setSigninHref() {
+    function setSigninHref(challenge) {
       if (!signinLink) {
         return;
       }
       var base = config.oauthLoginUrl || endpoint("/api/auth/login");
       var current = window.location.href.split("#")[0];
+      if (challenge) { current += "#cee_challenge=" + challenge; }
       try {
         var url = new URL(base, window.location.href);
         url.searchParams.set("return_to", current);
@@ -158,6 +171,7 @@
       opts.credentials = "include";
       opts.headers = opts.headers || {};
       opts.headers["Accept"] = "application/json";
+      if (sessionToken) { opts.headers["Authorization"] = "Bearer " + sessionToken; }
       var controller = null;
       if (typeof AbortController === "function") {
         controller = new AbortController();
@@ -193,6 +207,10 @@
         if (response.ok && data && data.authenticated === true) {
           applySignedIn(typeof data.login === "string" ? data.login : "");
         } else if (response.status === 401 || (response.ok && data && data.authenticated === false)) {
+          if (sessionToken) {
+            sessionToken = "";
+            try { window.sessionStorage.removeItem("cee-community-session"); } catch (error) {}
+          }
           applySignedOut("尚未登录。请先用 GitHub 登录，再提交到你的学习档案。", "info");
         } else if (response.ok) {
           applySignedOut("尚未登录。请先用 GitHub 登录，再提交到你的学习档案。", "info");
@@ -306,8 +324,20 @@
       submitButton.addEventListener("click", submit);
     }
     if (signinLink) {
-      signinLink.addEventListener("click", function () {
+      signinLink.addEventListener("click", async function (event) {
         setPanelStatus("正在前往 GitHub 登录，完成后会回到这篇文章…", "pending");
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) { return; }
+        event.preventDefault();
+        try {
+          var bytes = window.crypto.getRandomValues(new Uint8Array(32));
+          var proof = Array.from(bytes, function (n) { return n.toString(16).padStart(2, "0"); }).join("");
+          var digest = await window.crypto.subtle.digest("SHA-256", new TextEncoder().encode(proof));
+          var challenge = btoa(String.fromCharCode.apply(null, new Uint8Array(digest)))
+            .replace(/[+]/g, "-").replace(/[/]/g, "_").replace(/=+$/, "");
+          window.sessionStorage.setItem("cee-login-verifier", proof);
+          setSigninHref(challenge);
+        } catch (error) { setSigninHref(); }
+        window.location.assign(signinLink.href);
       });
     }
 
