@@ -19,3 +19,4 @@ static/.DS_Store
 
 # Local-only secrets (Bangumi API token lives here; set the secret in CI)
 .env
+.DS_Store
