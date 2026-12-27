@@ -2,7 +2,7 @@
    HORIZONS · 认知演化引擎
    An observatory-almanac identity: warm archival paper, ink, vermilion,
    serif display headlines, tabular numerals and ruled chapters.
-   No frameworks, no external requests. One self-hosted brand typeface
+   External photos use Commons thumbnails. One self-hosted brand typeface
    (LXGW WenKai subset, SIL OFL 1.1) for the site-lineage wordmark.
    ========================================================================== */
 
@@ -2880,6 +2880,141 @@ a.entry-link:hover {
   font-size: 0.78rem;
   line-height: 1.75;
   color: var(--muted);
+}
+
+/* Writer illustrations share the article palette and keep every value in text. */
+.article-body .reading-figure {
+  border-block: 1px solid var(--rule-strong);
+  padding-block: 1.1rem;
+  font: 0.96rem/1.7 var(--font-sans);
+  overflow-wrap: anywhere;
+  text-indent: 0;
+}
+
+.visual-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem 1rem;
+  flex-wrap: wrap;
+}
+
+.visual-heading > span, .visual-index, .visual-value {
+  color: var(--accent-dark);
+  font-variant-numeric: tabular-nums;
+}
+
+.visual-heading > span {
+  font: 600 0.76rem var(--font-mono);
+  letter-spacing: 0.07em;
+}
+
+.visual-heading strong {
+  font: 700 1.16rem/1.55 var(--font-serif);
+}
+
+.article-body .visual-series {
+  display: grid;
+  gap: 0.8rem;
+  list-style: none;
+  margin: 1rem 0;
+  padding: 0;
+}
+
+.article-body .visual-series > li {
+  margin: 0;
+  position: relative;
+  padding: 0;
+}
+
+.article-body .visual-series > li:not([hidden]) {
+  display: flex;
+  gap: 0.85rem;
+}
+
+.visual-index {
+  font: 1.6rem/1.1 var(--font-display);
+  min-width: 2rem;
+  text-align: center;
+}
+
+.visual-steps li:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  top: 2.1rem;
+  bottom: -0.35rem;
+  left: 1rem;
+  border-left: 1px solid var(--rule-strong);
+}
+
+.visual-entry {
+  flex: 1;
+  min-width: 0;
+}
+
+.visual-label { font-weight: 650; }
+.visual-detail, .visual-credit { display: block; margin-top: 0.2rem; }
+.visual-detail { color: var(--soft); font-size: 0.91rem; }
+.visual-compare .visual-series {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+}
+
+.visual-compare .visual-entry, .visual-explore .visual-entry {
+  padding: 0.7rem 1rem;
+  border-left: 2px solid var(--accent);
+  background: var(--paper-2);
+}
+
+.visual-bars .visual-entry {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.25rem 0.75rem;
+}
+
+.visual-value { text-align: right; }
+.visual-bars svg, .visual-bars .visual-detail { grid-column: 1 / -1; }
+.visual-bars svg { background: var(--paper-3); color: var(--accent); }
+
+.visual-controls:not([hidden]), .visual-controls label {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  font-size: 0.85rem;
+}
+
+.visual-controls { margin-top: 0.8rem; }
+.visual-controls label { flex: 1 1 10rem; }
+.visual-controls input {
+  flex: 1;
+  min-width: 4rem;
+  width: 100%;
+  accent-color: var(--accent);
+  height: 44px;
+}
+
+.visual-controls button {
+  padding: 0 0.7rem;
+  color: var(--accent-dark);
+  border: 1px solid var(--rule-strong);
+  background: transparent;
+  font: inherit;
+  min-height: 44px;
+  cursor: pointer;
+}
+
+.article-body .visual-photo img {
+  width: 100%;
+  max-height: 65vh;
+  object-fit: contain;
+  margin: 0 auto 0.8rem;
+  background: var(--paper-2);
+  border: none;
+}
+
+.visual-commons strong { font-size: 0.98rem; color: var(--ink); }
+@media print {
+  .visual-controls { display: none !important; }
+  .article-body .visual-series > li[hidden] { display: flex !important; gap: 0.85rem; }
 }
 
 .article-body hr {

@@ -148,7 +148,7 @@
           throwOnError: false,
           strict: "ignore",
           ignoredTags: ["script", "noscript", "style", "textarea", "pre", "code", "option"],
-          ignoredClasses: ["toc-list", "toc-summary"]
+          ignoredClasses: ["toc-list", "toc-summary", "reading-figure"]
         });
       } catch (error) {
         /* A malformed formula must never break reading interactions. */
@@ -913,12 +913,48 @@
   }
 
   /* --------------------------------------------------------------------- boot */
+  function initVisuals() {
+    document.querySelectorAll("figure.visual-explore").forEach(function (figure) {
+      var controls = figure.querySelector(".visual-controls");
+      var slider = controls.querySelector("input");
+      var toggle = controls.querySelector("button");
+      var cases = figure.querySelectorAll(".visual-series > li");
+      function showCase() {
+        var i = Number(slider.value) - 1;
+        slider.setAttribute("aria-valuetext", cases[i].querySelector(".visual-label").textContent);
+        cases.forEach(function (item, index) {
+          item.hidden = !slider.disabled && index !== i;
+        });
+      }
+      slider.addEventListener("input", showCase);
+      toggle.addEventListener("click", function () {
+        slider.disabled = !slider.disabled;
+        toggle.setAttribute("aria-expanded", String(slider.disabled));
+        toggle.textContent = slider.disabled ? "逐项查看" : "全部展开";
+        showCase();
+      });
+      showCase();
+      controls.hidden = false;
+    });
+    document.querySelectorAll(".visual-photo img").forEach(function (img) {
+      function unavailable() {
+        // Keep the caption, credit and file link when a remote thumbnail vanishes.
+        img.parentElement.hidden = true;
+      }
+      img.addEventListener("error", unavailable);
+      if (img.complete && !img.naturalWidth) {
+        unavailable();
+      }
+    });
+  }
+
   function init() {
     initSolarPlate();
     initToc();
     initReadingTime();
     initReadingProgress();
     initCitationTitles();
+    initVisuals();
     initArchiveFilters();
     initQuiz();
     renderMath();

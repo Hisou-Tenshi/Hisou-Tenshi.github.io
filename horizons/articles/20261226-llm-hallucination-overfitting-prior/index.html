@@ -10,7 +10,7 @@
   <meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="/horizons/static/favicon.svg?v=553208e9" type="image/svg+xml">
   <link rel="stylesheet" href="/horizons/static/vendor/katex/katex.min.css?v=00e0b094">
-  <link rel="stylesheet" href="/horizons/static/css/style.css?v=5697efe1">
+  <link rel="stylesheet" href="/horizons/static/css/style.css?v=886446d3">
   <script type="application/json" id="community-config">{"api_base": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev", "enabled": true, "oauth_login_url": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev/api/auth/login", "site_origin": "https://hisoutenshi.uk"}</script>
 </head>
 <body class="page page-article">
@@ -39,7 +39,7 @@
       </div>
       <p class="masthead-note">
         <span class="masthead-edition">每日一刊</span>
-<span class="masthead-date"><time datetime="2026-12-27T06:29:48Z">2026.12.27</time></span>      </p>
+<span class="masthead-date"><time datetime="2026-12-27T09:56:21Z">2026.12.27</time></span>      </p>
     </div>
   </header>
 
@@ -160,12 +160,101 @@
 <p>有两个相互叠加的原因。</p>
 <p>第一个是结构性的。在解码阶段，模型按概率分布依次输出每一个词，没有一个内置的「拒绝输出」选项。<sup class="cite"><a href="#source-src_35de7b27572d" aria-label="来源 1" rel="noopener noreferrer">[1]</a></sup> 它没有旁路开关来检测「当前输入超出我的可靠范围」并停止生成。生成就是它全部的操作模式。</p>
 <p>第二个是激励性的。常见的准确率指标在系统性地奖励猜测而非拒绝回答：猜对得分，拒绝回答得零分，猜错顶多扣少量分。<sup class="cite"><a href="#source-src_171ccb8fd33c" aria-label="来源 7" rel="noopener noreferrer">[7]</a></sup> 在这种评估结构下，模型在训练中不断被强化「给出答案」的行为。面对超出训练分布的输入，它不会降低置信度，而是继续给出听起来一样流利的输出——只是这次事实准确率可能已经大幅下滑。</p>
+<figure class="reading-figure visual-explore" aria-label="只有四成把握，猜还是留空？">
+  <div class="visual-heading">
+    <span>推演 / 01</span>
+    <strong>只有四成把握，猜还是留空？</strong>
+  </div>
+  <div class="visual-controls" hidden>
+    <label>切换情境 <input type="range" aria-label="只有四成把握，猜还是留空？，切换情境" min="1" max="3" value="1" step="1"></label>
+    <button type="button" aria-expanded="false">全部展开</button>
+  </div>
+  <ol class="visual-series" aria-live="polite">
+    <li>
+<span class="visual-index" aria-hidden="true">01</span>      <div class="visual-entry">
+        <span class="visual-label">留空得 0 分</span>
+<span class="visual-detail">猜对得 1 分，猜错得 0 分。假设每次猜对的概率都是 40%，猜一次平均能拿 0.4 分，胜过留空。</span>      </div>
+    </li>
+    <li>
+<span class="visual-index" aria-hidden="true">02</span>      <div class="visual-entry">
+        <span class="visual-label">留空得 0.4 分</span>
+<span class="visual-detail">猜的平均得分仍是 0.4 分。现在两种选择打平了，猜错的风险却还在。</span>      </div>
+    </li>
+    <li>
+<span class="visual-index" aria-hidden="true">03</span>      <div class="visual-entry">
+        <span class="visual-label">留空得 0.75 分</span>
+<span class="visual-detail">留空稳拿 0.75 分，猜一次平均只有 0.4 分。此时承认不知道，得分反而更高。</span>      </div>
+    </li>
+  </ol>
+  <figcaption>
+拖动滑块，只改变留空的得分。四成把握是演算假设，答对和答错的分数始终不变。 · <a href="#source-src_171ccb8fd33c">来源 [7]</a>
+  </figcaption>
+</figure>
 <p>两者合在一起的结果是：错误输出和正确输出在外观上几乎无法区分。两者都同样流利，都同样「自信」。研究者把这称为语言流利度与事实准确率的<strong>功能性解耦</strong>——说话好听和说的是真的，根本是两回事。<sup class="cite"><a href="#source-src_9110c125b73e" aria-label="来源 8" rel="noopener noreferrer">[8]</a></sup></p>
+<figure class="reading-figure visual-bars" aria-label="答对更多的模型，也可能答错更多">
+  <div class="visual-heading">
+    <span>量值 / 02</span>
+    <strong>答对更多的模型，也可能答错更多</strong>
+  </div>
+  <ol class="visual-series">
+    <li>
+      <div class="visual-entry">
+        <span class="visual-label">o4-mini 的答错率</span>
+        <span class="visual-value">76.8 %</span>
+        <svg width="100%" height="9" aria-hidden="true" focusable="false">
+          <rect width="76.8%" height="9" fill="currentColor"/>
+        </svg>
+<span class="visual-detail">答对 20.6%，未作答 2.6%。</span>      </div>
+    </li>
+    <li>
+      <div class="visual-entry">
+        <span class="visual-label">GPT-5-mini 的答错率</span>
+        <span class="visual-value">20.8 %</span>
+        <svg width="100%" height="9" aria-hidden="true" focusable="false">
+          <rect width="20.8%" height="9" fill="currentColor"/>
+        </svg>
+<span class="visual-detail">答对 16.0%，未作答 63.2%。</span>      </div>
+    </li>
+  </ol>
+  <figcaption>
+SimpleQA 测试未事先公布评分规则。按全部题目计算，答对率相差 4.6 个百分点，答错率相差 56 个百分点。 · <a href="#source-src_171ccb8fd33c">来源 [7]</a>
+  </figcaption>
+</figure>
 <p>还有一个常见的误解需要在这里辨析：模型说「我不确定」，是不是就意味着它真的检测到了自己的知识边界？并不是。这句话本身也是通过同一套预测机制生成的——它出现，是因为训练数据里存在类似的上下文语境，是模式匹配的结果，而不是某个独立的不确定性探测器发出的信号。<sup class="cite"><a href="#source-src_753b7636009b" aria-label="来源 3" rel="noopener noreferrer">[3]</a></sup></p>
 <hr>
 <h2>大脑也会填空</h2>
 <p>这个机制并不完全陌生。人类大脑在记忆与感知中做着类似的事。</p>
 <p>视觉上最直接的例子：Kanizsa 三角。图上只有三个缺角的黑色圆盘，你却清晰地「看见」一个白色三角形的轮廓——尽管那些线根本没有画出来。大脑用先验期待补出了并不存在的边缘。这不是故障，而是一套在进化上非常有用的机制：用已有的统计规律快速补全不完整的感知信号。</p>
+<figure class="reading-figure visual-explore" aria-label="你记得刚才读过的词吗？">
+  <div class="visual-heading">
+    <span>推演 / 03</span>
+    <strong>你记得刚才读过的词吗？</strong>
+  </div>
+  <div class="visual-controls" hidden>
+    <label>切换情境 <input type="range" aria-label="你记得刚才读过的词吗？，切换情境" min="1" max="3" value="1" step="1"></label>
+    <button type="button" aria-expanded="false">全部展开</button>
+  </div>
+  <ol class="visual-series" aria-live="polite">
+    <li>
+<span class="visual-index" aria-hidden="true">01</span>      <div class="visual-entry">
+        <span class="visual-label">先读一遍这五个词</span>
+<span class="visual-detail">糖果　·　蜂蜜　·　蛋糕　·　糖浆　·　巧克力</span>      </div>
+    </li>
+    <li>
+<span class="visual-index" aria-hidden="true">02</span>      <div class="visual-entry">
+        <span class="visual-label">别往回看</span>
+<span class="visual-detail">刚才的词里有「甜」吗？先在心里作答，想一想自己有多确定。</span>      </div>
+    </li>
+    <li>
+<span class="visual-index" aria-hidden="true">03</span>      <div class="visual-entry">
+        <span class="visual-label">核对原词</span>
+<span class="visual-detail">没有「甜」。出现的是「糖果、蜂蜜、蛋糕、糖浆、巧克力」。这五个词都能让人想到甜味。想到一个词和读到它，是两件事。</span>      </div>
+    </li>
+  </ol>
+  <figcaption>
+逐格向右滑动，最后再核对。这是为演示 DRM 范式编写的简短词表。 · <a href="#source-src_b6621cc803fb">来源 [9]</a>
+  </figcaption>
+</figure>
 <p>记忆里有一个更接近模型行为的例子。心理学里有个叫做 DRM 范式（Deese-Roediger-McDermott）的实验设计：给被试看一组语义相关的词——「床」「休息」「疲倦」「做梦」「夜晚」——但不包含「睡眠」这个词。事后让他们回忆，很大比例的被试会高置信度地「记起」「睡眠」出现过——尽管它从未出现。<sup class="cite"><a href="#source-src_b6621cc803fb" aria-label="来源 9" rel="noopener noreferrer">[9]</a></sup> 大脑在语义网络中激活了相关概念，然后把这种激活误识为真实的编码经历。</p>
 <p>结构上的相似很清楚：都是系统用已有的统计关联填补缺口，把「统计上应该在这里」的东西当成「真实发生过的」东西。<sup class="cite"><a href="#source-src_8a870a8cc79b" aria-label="来源 11" rel="noopener noreferrer">[11]</a></sup></p>
 <hr>
@@ -177,6 +266,27 @@
 <hr>
 <h2>两种幻觉，一个根源</h2>
 <p>所谓「幻觉」实际上不是单一现象，而是一组行为的统称。研究者通常把它分成两类：一类是<strong>内在幻觉</strong>，模型的输出与用户在对话中明确提供的信息相矛盾；另一类是<strong>外在幻觉</strong>，输出内容无法被外部事实核实——那篇查无此文的论文就是典型的外在幻觉。<sup class="cite"><a href="#source-src_9dc2ad066508" aria-label="来源 4" rel="noopener noreferrer">[4]</a></sup></p>
+<figure class="reading-figure visual-compare" aria-label="引用论文时，两种错误怎么查？">
+  <div class="visual-heading">
+    <span>对照 / 04</span>
+    <strong>引用论文时，两种错误怎么查？</strong>
+  </div>
+  <ol class="visual-series">
+    <li>
+      <div class="visual-entry">
+        <span class="visual-label">内在幻觉 · 对照原文</span>
+<span class="visual-detail">你给的书目写着「第 12 卷」，模型却抄成「第 21 卷」。把答案和书目放在一起，矛盾就露出来了。</span>      </div>
+    </li>
+    <li>
+      <div class="visual-entry">
+        <span class="visual-label">外在幻觉 · 查证出处</span>
+<span class="visual-detail">你只给出研究主题，模型补出一篇论文。查遍它所指的期刊卷期，目录里根本没有这篇文章。</span>      </div>
+    </li>
+  </ol>
+  <figcaption>
+用开篇的假想文献做例子。先找对照物，再判断哪一步出了错。 · <a href="#source-src_9dc2ad066508">来源 [4]</a>
+  </figcaption>
+</figure>
 <p>两者的触发条件有所不同：内在幻觉更容易在长文本、多轮对话中出现，当模型开始丢失或混淆上文信息时；外在幻觉则与训练数据的覆盖密度直接相关，越是长尾、越是稀少的信息，风险越高。但两类幻觉都根植于同一个训练目标：优化语言合理性，而非外部事实核验。</p>
 <hr>
 <h2>什么时候可以相对信任，什么时候必须独立核实</h2>
@@ -1000,7 +1110,7 @@
       </div>
       <p class="footer-legal">
         <span>© <span data-site-year>2026</span> Cognitive Evolution Engine</span>
-<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-27T06:29:48Z">2026-12-27</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 正文保留所有权利并适用 No Capture</span>
+<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-27T09:56:21Z">2026-12-27</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 原创正文保留所有权利并适用 No Capture · 第三方图片按图注许可使用</span>
         <span class="footer-sep" aria-hidden="true">/</span><span>本站政策：<a href="https://hisoutenshi.uk/terms-and-conditions/" target="_blank" rel="noopener noreferrer">服务条款</a> · <a href="https://hisoutenshi.uk/privacy-policy/" target="_blank" rel="noopener noreferrer">隐私政策</a> · <a href="https://hisoutenshi.uk/terms-and-conditions/#content-license" target="_blank" rel="noopener noreferrer">文本许可</a></span>
         <span class="footer-sep" aria-hidden="true">/</span><span class="footer-end" lang="en">END OF PLATE</span>
       </p>
@@ -1009,7 +1119,7 @@
 
   <script src="/horizons/static/vendor/katex/katex.min.js?v=fa140498" defer></script>
   <script src="/horizons/static/vendor/katex/contrib/auto-render.min.js?v=e5372d19" defer></script>
-  <script src="/horizons/static/js/site.js?v=cd04081f" defer></script>
+  <script src="/horizons/static/js/site.js?v=dc16a7ed" defer></script>
   <script src="/horizons/static/js/community.js?v=3a014dab" defer></script>
 </body>
 </html>
