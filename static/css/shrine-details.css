@@ -110,12 +110,15 @@ html[data-theme="Dark"] .home-scene.shrine-site .global-nav:not(.is-scrolled):no
 	white-space: nowrap;
 }
 
-.global-nav .global-brand::before {
+.global-nav .global-brand::before { color: var(--dock-seal); }
+
+.global-nav .global-brand::before,
+.shrine-site .vault__lock::before {
 	content: '';
 	flex: none;
 	width: 24px;
 	height: 24px;
-	background: var(--dock-seal);
+	background: currentColor;
 	mask: url('../svg/shrine/torii.svg?v=d4e0b46a') center / contain no-repeat;
 }
 

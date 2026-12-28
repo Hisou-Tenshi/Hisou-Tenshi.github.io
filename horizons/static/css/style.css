@@ -626,11 +626,15 @@ a.tag:hover {
 
 .hero-seal {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template: repeat(2, 1fr) / repeat(2, 1fr);
+  grid-auto-flow: column;
+  direction: rtl;
   place-items: center;
+  flex: none;
+  letter-spacing: 0;
   width: 3rem;
   height: 3rem;
-  padding: 0.2rem;
+  padding: 0.32rem;
   background: var(--accent);
   color: var(--paper);
   font-family: var(--font-brand);
@@ -905,10 +909,6 @@ a.tag:hover {
   stroke-width: 2;
 }
 
-.plate-svg .p-bob {
-  fill: currentColor;
-}
-
 .plate-svg .p-scale-dark {
   fill: currentColor;
 }
@@ -920,13 +920,6 @@ a.tag:hover {
 .plate-svg .p-halo {
   paint-order: stroke fill;
   stroke: var(--paper-2);
-  stroke-width: 4px;
-  stroke-linejoin: round;
-}
-
-.plate-svg .p-sky-halo {
-  paint-order: stroke fill;
-  stroke: var(--paper);
   stroke-width: 4px;
   stroke-linejoin: round;
 }

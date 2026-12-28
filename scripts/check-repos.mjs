@@ -29,11 +29,16 @@ const rendered=[...block.matchAll(/<button class="spell"[^>]*style="--spell-h: (
 if(rendered.length!==items.length)throw Error('Every project card must carry a computed spectrum hue');
 rendered.forEach((h,i)=>{if(h!==projects.spectrumHue(i,rendered.length))throw Error(`Card ${i} hue ${h} is not evenly spaced for ${rendered.length} cards`);});
 
-// Tools uses the exact same card wrapper/parts and opens with the shared spell-dialog.
+// Tools shares the card spectrum. Calling opens a dialog, the other cards link directly.
 const tools=read('tools/index.html');
 const toolSpells=tools.match(/<div class="spell-grid spell-collection">[\s\S]*?<\/div><div class="tool-quicklinks">/)?.[0]||'';
-if(!toolSpells.includes('data-project-spell="Calling"')||(toolSpells.match(/class="project-spell"/g)||[]).length!==2)throw Error('Tools spell grid must use home-style project-spell cards');
-[0,1].forEach(i=>{if(!toolSpells.includes(`--spell-h: ${projects.spectrumHue(i,2)}`))throw Error(`Tools card ${i} spectrum hue is out of sync`);});
+const cards=[...toolSpells.matchAll(/<article class="project-spell">(<(?:a|button) class="spell"[^>]+>)/g)];
+const destinations=['href="/tools/cellCalculator/"','data-project-spell="Calling"','href="/horizons/"'];
+if(cards.length!==destinations.length)throw Error('Tools spell grid must use home-style project-spell cards');
+cards.forEach(([,tag],i)=>{
+ if(!tag.includes(destinations[i]))throw Error(`Tools card ${i} is missing ${destinations[i]}`);
+ if(!tag.includes(`--spell-h: ${projects.spectrumHue(i,cards.length)}"`))throw Error(`Tools card ${i} spectrum hue is out of sync`);
+});
 for(const file of ['index.html','tools/index.html']){
  const text=read(file);
  if(!text.includes('ritual-hexagram')||(text.match(/class="ritual-hexagram"[\s\S]*?<\/svg>/)?.[0].match(/<polygon /g)||[]).length!==2)throw Error(`${file}: expected hexagram SVG with two triangles`);
