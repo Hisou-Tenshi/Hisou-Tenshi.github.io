@@ -43,6 +43,11 @@
     plate.querySelector(".js-solar-ray").setAttribute("transform", "rotate(-" + degrees + ")");
     plate.querySelector(".js-solar-arc").setAttribute("d", arc);
     plate.querySelector(".js-solar-value").textContent = "≈ " + degrees + "°";
+    var shadow = document.querySelector(".js-shadow");
+    if (shadow) {
+      var shadowMetres = 1 / Math.tan(angle);
+      shadow.textContent = "按今天的读数估算，杆在水平地面上的影子约长 " + shadowMetres.toFixed(2) + " 米。";
+    }
     plate.setAttribute("aria-label", plate.getAttribute("aria-label") + "今日约为 " + degrees + " 度。");
   }
 

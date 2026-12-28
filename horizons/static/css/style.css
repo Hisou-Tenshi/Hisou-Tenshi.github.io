@@ -720,9 +720,9 @@ a.tag:hover {
 .hero-emblem {
   display: none;
   position: absolute;
-  right: 0;
-  top: 4.4rem;
-  width: 200px;
+  right: var(--gutter);
+  top: 4.5rem;
+  width: 13.25rem;
   height: auto;
   color: var(--ink);
   pointer-events: none;
@@ -4988,6 +4988,10 @@ a.pager:hover .pager-title {
 }
 
 @media (min-width: 1300px) {
+  .front-title {
+    padding-right: 14.5rem;
+  }
+
   .hero-emblem {
     display: block;
   }
