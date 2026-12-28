@@ -9,6 +9,15 @@
       "created_from_article_id": "20261226-llm-hallucination-overfitting-prior",
       "keyword_id": "kw_f4a8a5b757"
     },
+    "上皮细胞": {
+      "aliases": [],
+      "article_ids": [
+        "20261229-wound-bioelectric-field-healing"
+      ],
+      "canonical": "上皮细胞",
+      "created_from_article_id": "20261229-wound-bioelectric-field-healing",
+      "keyword_id": "kw_4eb2d3f2ac"
+    },
     "仪式": {
       "aliases": [],
       "article_ids": [
@@ -17,6 +26,15 @@
       "canonical": "仪式",
       "created_from_article_id": "20261228-ritual-performativity-identity",
       "keyword_id": "kw_d41be15e31"
+    },
+    "伤口电场": {
+      "aliases": [],
+      "article_ids": [
+        "20261229-wound-bioelectric-field-healing"
+      ],
+      "canonical": "伤口电场",
+      "created_from_article_id": "20261229-wound-bioelectric-field-healing",
+      "keyword_id": "kw_0b0066f2ae"
     },
     "元认知": {
       "aliases": [],
@@ -53,6 +71,15 @@
       "canonical": "建筑声学",
       "created_from_article_id": "20261225-ancient-opera-stage-acoustics",
       "keyword_id": "kw_b454c6604b"
+    },
+    "慢性伤口": {
+      "aliases": [],
+      "article_ids": [
+        "20261229-wound-bioelectric-field-healing"
+      ],
+      "canonical": "慢性伤口",
+      "created_from_article_id": "20261229-wound-bioelectric-field-healing",
+      "keyword_id": "kw_5fcb2228b1"
     },
     "文物保存": {
       "aliases": [],
@@ -144,6 +171,24 @@
       "created_from_article_id": "20261228-ritual-performativity-identity",
       "keyword_id": "kw_d1e0517384"
     },
+    "离子电流": {
+      "aliases": [],
+      "article_ids": [
+        "20261229-wound-bioelectric-field-healing"
+      ],
+      "canonical": "离子电流",
+      "created_from_article_id": "20261229-wound-bioelectric-field-healing",
+      "keyword_id": "kw_815e23ac8f"
+    },
+    "组织修复": {
+      "aliases": [],
+      "article_ids": [
+        "20261229-wound-bioelectric-field-healing"
+      ],
+      "canonical": "组织修复",
+      "created_from_article_id": "20261229-wound-bioelectric-field-healing",
+      "keyword_id": "kw_91677e7941"
+    },
     "统计预测": {
       "aliases": [],
       "article_ids": [
@@ -170,6 +215,15 @@
       "canonical": "视觉错觉",
       "created_from_article_id": "20261226-llm-hallucination-overfitting-prior",
       "keyword_id": "kw_013ddc0b01"
+    },
+    "趋电性": {
+      "aliases": [],
+      "article_ids": [
+        "20261229-wound-bioelectric-field-healing"
+      ],
+      "canonical": "趋电性",
+      "created_from_article_id": "20261229-wound-bioelectric-field-healing",
+      "keyword_id": "kw_3c43e01098"
     },
     "身份切换": {
       "aliases": [],
@@ -218,5 +272,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-27T20:20:11Z"
+  "updated_at": "2026-12-28T20:27:19Z"
 }

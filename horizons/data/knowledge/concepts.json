@@ -195,6 +195,33 @@
       ],
       "updated_at": "2026-12-26T07:47:15Z"
     },
+    "cpt_27c2a204228c": {
+      "aliases": [
+        "表皮离子屏障"
+      ],
+      "article_ids": [
+        "20261229-wound-bioelectric-field-healing"
+      ],
+      "canonical_name": "皮肤离子屏障",
+      "concept_id": "cpt_27c2a204228c",
+      "deepening_notes": [],
+      "description": "皮肤限制离子通过、维持高电阻的功能屏障，与防止水分蒸发的屏障部分独立。胶带剥离角质层时离子流和水分流失往往一起增加，而单纯脱脂处理会增加水分流失却不一定增加离子外流。完整表皮的高电阻正是把跨上皮电位锁住、并在破口处形成低电阻短路通路的条件。",
+      "discipline_ids": [
+        "medicine_health"
+      ],
+      "first_seen_at": "2026-12-28T20:27:19Z",
+      "name": "皮肤离子屏障",
+      "relations": [
+        {
+          "created_at": "2026-12-28T20:27:19Z",
+          "note": "Suggested prerequisite of 皮肤离子屏障",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261229-wound-bioelectric-field-healing",
+          "target_concept_id": "cpt_498e1895f081"
+        }
+      ],
+      "updated_at": "2026-12-28T20:27:19Z"
+    },
     "cpt_306dc31d20c6": {
       "aliases": [
         "hallucination",
@@ -289,6 +316,77 @@
       ],
       "updated_at": "2026-12-25T11:27:10Z"
     },
+    "cpt_3c43e0109878": {
+      "aliases": [
+        "galvanotaxis",
+        "电趋性"
+      ],
+      "article_ids": [
+        "20261229-wound-bioelectric-field-healing"
+      ],
+      "canonical_name": "趋电性",
+      "concept_id": "cpt_3c43e0109878",
+      "deepening_notes": [],
+      "description": "细胞沿着电场方向做定向迁移的能力。细胞并非被电流被动推走，而是主动读取电场方向：膜上的带电离子转运体或通道在电场中重新分布形成两端不对称，经胞内信号通路影响肌动蛋白聚合与解聚方向，使细胞向伤口侧伸出伪足并爬行。角质形成细胞在约每毫米 100 毫伏的场强下响应最明显；场强过低信噪比不足，过高则偏离天然伤口的量级。在适宜条件下，趋电性甚至强于部分化学梯度或基底地形引导。",
+      "discipline_ids": [
+        "medicine_health"
+      ],
+      "first_seen_at": "2026-12-28T20:27:19Z",
+      "name": "趋电性",
+      "relations": [
+        {
+          "created_at": "2026-12-28T20:27:19Z",
+          "note": "Suggested prerequisite of 趋电性",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261229-wound-bioelectric-field-healing",
+          "target_concept_id": "cpt_434f9d20c208"
+        }
+      ],
+      "updated_at": "2026-12-28T20:27:19Z"
+    },
+    "cpt_434f9d20c208": {
+      "aliases": [
+        "wound electric field",
+        "伤口电场",
+        "创伤电流"
+      ],
+      "article_ids": [
+        "20261229-wound-bioelectric-field-healing"
+      ],
+      "canonical_name": "内源伤口电场",
+      "concept_id": "cpt_434f9d20c208",
+      "deepening_notes": [],
+      "description": "皮肤或上皮破损后由自身跨上皮电位漏出形成的局部电场。破口处组织液导电、电阻降低，把局部跨上皮电位拉平到接近零，而周围完整表皮仍保持较高电位，于是形成沿皮肤表面指向伤口中心的横向电压梯度；小鼠全层皮肤伤口约每毫米 100~200 毫伏，场强在伤口边缘过渡区最陡、最集中，并可持续到愈合完成。它不需要神经触发或外接电源，是修复细胞迁移的方向线索之一。",
+      "discipline_ids": [
+        "medicine_health"
+      ],
+      "first_seen_at": "2026-12-28T20:27:19Z",
+      "name": "内源伤口电场",
+      "relations": [
+        {
+          "created_at": "2026-12-28T20:27:19Z",
+          "note": "Suggested prerequisite of 内源伤口电场",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261229-wound-bioelectric-field-healing",
+          "target_concept_id": "cpt_53405806a340"
+        },
+        {
+          "created_at": "2026-12-28T20:27:19Z",
+          "note": "Suggested prerequisite of 内源伤口电场",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261229-wound-bioelectric-field-healing",
+          "target_concept_id": "cpt_27c2a204228c"
+        },
+        {
+          "created_at": "2026-12-28T20:27:19Z",
+          "note": "",
+          "relation_type": "contrasts_with",
+          "source_article_id": "20261229-wound-bioelectric-field-healing",
+          "target_concept_id": "cpt_bea1c84d01d8"
+        }
+      ],
+      "updated_at": "2026-12-28T20:27:19Z"
+    },
     "cpt_47beed6e49e0": {
       "aliases": [
         "rag",
@@ -369,6 +467,25 @@
       ],
       "updated_at": "2026-12-25T11:27:10Z"
     },
+    "cpt_498e1895f081": {
+      "aliases": [
+        "上皮细胞极性"
+      ],
+      "article_ids": [
+        "20261229-wound-bioelectric-field-healing"
+      ],
+      "canonical_name": "上皮极性",
+      "concept_id": "cpt_498e1895f081",
+      "deepening_notes": [],
+      "description": "上皮细胞朝向真皮的基底侧与朝向外界/管腔的顶端侧装备不同的离子转运蛋白和通道，使上皮成为有方向性的屏障。在皮肤中，基底侧分布钠钾泵，顶端侧分布钠通道，二者配合把正电荷保持在真皮侧。上皮极性是跨上皮电位得以建立并维持的结构前提，破口短路后电荷从缺口漏出。",
+      "discipline_ids": [
+        "medicine_health"
+      ],
+      "first_seen_at": "2026-12-28T20:27:19Z",
+      "name": "上皮极性",
+      "relations": [],
+      "updated_at": "2026-12-28T20:27:19Z"
+    },
     "cpt_50cab44cf793": {
       "aliases": [
         "felicity conditions",
@@ -399,6 +516,35 @@
         }
       ],
       "updated_at": "2026-12-27T20:20:11Z"
+    },
+    "cpt_53405806a340": {
+      "aliases": [
+        "tep",
+        "transepithelial potential",
+        "跨上皮电势"
+      ],
+      "article_ids": [
+        "20261229-wound-bioelectric-field-healing"
+      ],
+      "canonical_name": "跨上皮电位",
+      "concept_id": "cpt_53405806a340",
+      "deepening_notes": [],
+      "description": "完整上皮两侧的电位差，简称 TEP。皮肤中由基底侧钠钾泵持续把钠离子推向真皮侧、顶端侧钠通道允许钠离子流入共同维持，内侧为正、外侧为负，完整皮肤上约为 20~50 毫伏。它像一块被高电阻外壳包住的电池，平时锁在表皮内，是伤口电场漏出的来源；鼻腔、眼表等屏障上皮也有类似电位。",
+      "discipline_ids": [
+        "medicine_health"
+      ],
+      "first_seen_at": "2026-12-28T20:27:19Z",
+      "name": "跨上皮电位",
+      "relations": [
+        {
+          "created_at": "2026-12-28T20:27:19Z",
+          "note": "Suggested prerequisite of 跨上皮电位",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261229-wound-bioelectric-field-healing",
+          "target_concept_id": "cpt_498e1895f081"
+        }
+      ],
+      "updated_at": "2026-12-28T20:27:19Z"
     },
     "cpt_5746c3512e8c": {
       "aliases": [
@@ -917,6 +1063,34 @@
       ],
       "updated_at": "2026-12-26T07:47:15Z"
     },
+    "cpt_bea1c84d01d8": {
+      "aliases": [
+        "外加电场治疗",
+        "电刺激促愈合"
+      ],
+      "article_ids": [
+        "20261229-wound-bioelectric-field-healing"
+      ],
+      "canonical_name": "外源电刺激",
+      "concept_id": "cpt_bea1c84d01d8",
+      "deepening_notes": [],
+      "description": "临床上借助外接电源和电路向伤口区域施加外部电场以辅助愈合的做法。它与内源伤口电场在来源、能量、量级、时间模式和空间分布上都不同：内源场由皮肤自身离子泵产生并随修复进程动态变化，外源场由仪器设定。外源电刺激促愈合的具体机制尚不完全清楚，且内源实验说明电场方向必须与天然极性一致，场强也有适宜范围，因此不能理解为简单加大充电。",
+      "discipline_ids": [
+        "medicine_health"
+      ],
+      "first_seen_at": "2026-12-28T20:27:19Z",
+      "name": "外源电刺激",
+      "relations": [
+        {
+          "created_at": "2026-12-28T20:27:19Z",
+          "note": "Suggested prerequisite of 外源电刺激",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261229-wound-bioelectric-field-healing",
+          "target_concept_id": "cpt_434f9d20c208"
+        }
+      ],
+      "updated_at": "2026-12-28T20:27:19Z"
+    },
     "cpt_c357c769bbe9": {
       "aliases": [
         "无源扩音",
@@ -1177,5 +1351,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-27T20:20:11Z"
+  "updated_at": "2026-12-28T20:27:19Z"
 }

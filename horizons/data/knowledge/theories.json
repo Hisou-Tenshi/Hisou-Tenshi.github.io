@@ -1,6 +1,27 @@
 {
   "schema_version": 1,
   "theories": {
+    "thy_1e178f47375e": {
+      "article_ids": [
+        "20261229-wound-bioelectric-field-healing"
+      ],
+      "canonical_name": "跨上皮电位与内源伤口电场模型",
+      "created_at": "2026-12-28T20:27:19Z",
+      "description": "文章用该模型解释伤口电场的来源：完整上皮依靠基底侧钠钾泵与顶端钠通道维持内侧为正的跨上皮电位，表皮高电阻将其锁住；破损使伤口处低电阻短路、局部电位降至接近零，周围完整表皮的电位因而与伤口之间形成横向电压梯度，边缘过渡区场强最陡。阿米洛利阻断钠通道可降低场强约一半，支持该来源；钠钾泵表达和分布随再上皮化变化，使电场在整个修复过程中动态调整。",
+      "discipline_ids": [
+        "medicine_health"
+      ],
+      "name": "跨上皮电位与内源伤口电场模型",
+      "related_concept_ids": [
+        "cpt_27c2a204228c",
+        "cpt_3c43e0109878",
+        "cpt_434f9d20c208",
+        "cpt_498e1895f081",
+        "cpt_53405806a340"
+      ],
+      "theory_id": "thy_1e178f47375e",
+      "updated_at": "2026-12-28T20:27:19Z"
+    },
     "thy_1faeea6eca4d": {
       "article_ids": [
         "20261225-ancient-opera-stage-acoustics"
@@ -138,6 +159,25 @@
       "theory_id": "thy_9470d9f2f66f",
       "updated_at": "2026-12-25T11:27:10Z"
     },
+    "thy_b37838d2c79b": {
+      "article_ids": [
+        "20261229-wound-bioelectric-field-healing"
+      ],
+      "canonical_name": "趋电性方向感知模型",
+      "created_at": "2026-12-28T20:27:19Z",
+      "description": "文章用该框架说明细胞如何在电场中定向迁移：电场主要充当方向线索，细胞膜上带电离子转运体和通道重新分布造成不对称，信号通路把信息传给肌动蛋白细胞骨架，驱动伪足朝伤口方向伸出，细胞主动耗能爬行而非被电流冲动。模型强调场强窗口与方向极性：方向反向会扰动连接处肌动蛋白和细胞形态；外源电刺激若方向、强度与时空模式不当，不能等同于恢复内源信号。",
+      "discipline_ids": [
+        "medicine_health"
+      ],
+      "name": "趋电性方向感知模型",
+      "related_concept_ids": [
+        "cpt_3c43e0109878",
+        "cpt_434f9d20c208",
+        "cpt_bea1c84d01d8"
+      ],
+      "theory_id": "thy_b37838d2c79b",
+      "updated_at": "2026-12-28T20:27:19Z"
+    },
     "thy_d52c4718beda": {
       "article_ids": [
         "20261228-ritual-performativity-identity"
@@ -179,5 +219,5 @@
       "updated_at": "2026-12-27T20:20:11Z"
     }
   },
-  "updated_at": "2026-12-27T20:20:11Z"
+  "updated_at": "2026-12-28T20:27:19Z"
 }

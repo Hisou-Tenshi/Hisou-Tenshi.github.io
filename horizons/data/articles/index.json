@@ -165,8 +165,44 @@
       "summary": "读完这篇，你会弄懂一件事：为什么婚礼上的一句话能改变两个人的社会关系，而私下里说同一句话却什么都改变不了——以及这背后三层叠加的机制，还有这套机制在哪些条件下会彻底失效。",
       "title": "为什么\"我愿意\"要在众目睽睽下说出来——仪式如何把私人感受变成公共事实",
       "topic_id": "cand_e3b245b5778f"
+    },
+    {
+      "article_id": "20261229-wound-bioelectric-field-healing",
+      "concept_ids": [
+        "cpt_27c2a204228c",
+        "cpt_3c43e0109878",
+        "cpt_434f9d20c208",
+        "cpt_498e1895f081",
+        "cpt_53405806a340",
+        "cpt_bea1c84d01d8"
+      ],
+      "discipline_ids": [
+        "medicine_health"
+      ],
+      "discipline_weights": {
+        "medicine_health": 1.0
+      },
+      "exploration_mode": "frontier",
+      "keywords": [
+        "伤口电场",
+        "趋电性",
+        "上皮细胞",
+        "离子电流",
+        "慢性伤口",
+        "组织修复"
+      ],
+      "publish_date": "2026-12-29",
+      "published_at": "2026-12-28T20:27:19Z",
+      "run_id": "20261228T200130Z-a081ba",
+      "slug": "wound-bioelectric-field-healing",
+      "subdiscipline_ids": [
+        "basic_medicine"
+      ],
+      "summary": "读完这篇，你会明白：完整皮肤靠离子泵维持着一道跨层电位差，划破时这道电位从破口漏出，形成指向伤口中心的电压梯度；周围的修复细胞并非被电流冲过去，而是主动感知方向、调动自身骨架爬过去；糖尿病等慢性伤口迟迟不收口时，这道\"导航信号\"的紊乱可能是原因之一，也可能是结果，这一点仍在研究之中。",
+      "title": "皮肤划破后，伤口边缘在漏电——这道微弱电流如何指挥细胞爬回来",
+      "topic_id": "cand_6b1adda61ebd"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-27T20:20:11Z"
+  "updated_at": "2026-12-28T20:27:19Z"
 }

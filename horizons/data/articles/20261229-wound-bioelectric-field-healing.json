@@ -1,0 +1,697 @@
+{
+  "article_id": "20261229-wound-bioelectric-field-healing",
+  "body_markdown": "## 一道没有电源的电流\n\n割破手指的时候，伤口会渗出血，但还有一件事悄悄发生：破口周围的皮肤里，出现了一道微弱的直流电场。它不来自任何外接设备，不靠神经系统触发，而是皮肤本身平时就在\"储存\"的一份电位差，从破口漏了出来。\n\n这件事最直接的证据来自用微电极紧贴伤口边缘测量。在小鼠一毫米长的全层皮肤伤口里，划破后立刻就能检测到约每毫米一百到两百毫伏的横向电压梯度，并且这个电场会一直持续到伤口愈合完毕。[^src_938b03331345] 一毫米一百毫伏是什么概念？一节普通干电池大约一点五伏，如果把一伏左右的电压均匀铺在一厘米的距离上，形成的电场差不多也是每毫米一百毫伏——这道场摊开在整个伤口区域上，总量并不算小；真正落到一个十几微米长的细胞两端的电压差，只有一两个毫伏。极其微弱，却足以被细胞读懂。\n\n那么，完好的皮肤为什么会储存电位差？破口又为什么会把它\"放\"出来？\n\n## 皮肤是一块极性电池\n\n表皮不是一道普通的物理屏障，它更像一层带方向性的隔膜。构成表皮的上皮细胞具有\"极性\"：细胞朝向真皮的那一面（基底侧）和朝向外界的那一面（顶端侧）装备着不同的分子机器。\n\n基底侧有大量钠钾泵（Na⁺/K⁺-ATP酶），它们消耗能量，把钠离子从细胞内搬出去、把钾离子搬进来——就像工厂里昼夜不停的传送带，持续把带正电的钠离子推向真皮侧。与此同时，顶端侧的钠通道（ENaC 等）允许钠离子顺着浓度梯度从皮肤表面一侧慢慢流入。两者配合，把正电荷稳定地保持在皮肤内侧（真皮侧），外侧（皮肤表面）则相对为负。[^src_01e9cd7cab44][^src_938b03331345]\n\n这样形成的电位差叫做跨上皮电位，简称 TEP，在完整皮肤上大约是二十到五十毫伏，内侧为正。[^src_938b03331345] 类似的结构也存在于鼻腔上皮、眼表上皮等其他有屏障功能的上皮组织里。[^src_2278d57d8c39][^src_e42f97772857]\n\n整层表皮的电阻相当高，就像一道厚实的绝缘外壳，把这份电位差稳稳锁住。皮肤还有一道独立的\"离子屏障\"——它跟防止水分蒸发的屏障并不完全是同一回事：用胶带把角质层剥离，离子流和水分流失往往一起增加；但单纯脱脂处理只会增加水分流失，而不一定增加离子外流。这说明皮肤的水分屏障和离子屏障可以分开，是两套功能部分独立的系统。[^src_fe7d3a985358]\n\n## 破口：短路点出现了\n\n现在理解伤口为什么会\"漏电\"就顺理成章了。\n\n把完整表皮想成一块高电阻外壳包着的电池：内侧正、外侧负，电位差被锁在壳子里。划破皮肤，相当于在外壳上戳了个低电阻的缺口。伤口处组织液渗出，导电性好，电阻大幅降低；这个低电阻通路把伤口局部的跨上皮电位直接拉平，降到接近零毫伏。\n\n但周围没有破损的表皮呢？仍然维持着它的二十到五十毫伏。于是，在伤口边缘与周围完整皮肤之间，就出现了一个横向的电压差——伤口中心近乎零毫伏，周围完整表皮保持着高电位，电场沿皮肤表面指向伤口中心。[^src_938b03331345][^src_fe7d3a985358]\n\n[[visual:tep_wound]]\n\n有个细节值得注意：这道横向电场最强的地方，不是伤口正中心，而是伤口边缘到完整表皮过渡的区域。那里电位变化最陡，就像地图上等高线最密集的地方，坡度最大。伤口中心的电位已经被拉平到零，反而不是场强最强的位置。\n\n用阿米洛利（一种专门阻断 ENaC 的药物）局部处理小鼠伤口，会使伤口处的电场强度降低大约一半。[^src_938b03331345] 这个实验直接说明：伤口电场的来源，就是完整表皮靠钠通道和离子泵维持的 TEP 漏出来的——不是炎症产生的，不是来自体外，而是皮肤平时就在运行的\"电池\"，从破口处放了电。\n\n## 细胞是怎么读懂这份信号的\n\n知道电场存在之后，下一个问题是：每毫米一两百毫伏的电场，细胞能感受到吗？如果能，它是被电流推着走，还是自己爬的？\n\n先说量级。前面算过，一个十几微米长的细胞两端，只分到一两毫伏的电压差。这已经落在细胞可能感知的范围之内——细胞膜本身就工作在几十毫伏量级的电位上，毫伏级的扰动并不是不可察觉的小数点后噪声。\n\n实验结果显示，角质形成细胞（皮肤修复的主力细胞）在约每毫米一百毫伏的场强下，迁移响应最为显著。[^src_938b03331345] 场强太低，信噪比不够；场强太高，则不再是天然伤口的量级，细胞行为也会改变。\n\n更关键的问题：细胞是被动被\"推\"走的，还是主动感知、主动爬的？\n\n一个带电荷的小颗粒放进电场，确实会被推着走，这是纯物理效应。但细胞完全不是这样工作的。[^src_87a57a129be4] 电场的作用更像一个方向信号，而非一个推力。\n\n细胞膜上分布着带电的离子转运体和通道，它们在电场里会重新分布，在细胞两端形成不对称——电场方向的一端和另一端，膜上的信号分子处于不同状态。这种不对称被细胞内的信号通路感受到，最终落脚在细胞骨架上：肌动蛋白丝的聚合和解聚发生了方向性的偏向，推动细胞向伤口方向伸出伪足，向前爬行。整个过程，细胞是主动消耗能量、主动调用骨架分子机器的，不是被电流冲过去的泥沙。[^src_87a57a129be4]\n\n[[visual:galvanotaxis]]\n\n这种细胞沿电场方向定向迁移的能力，叫做趋电性。有意思的是，实验发现电场作为方向线索，在某些条件下甚至可以压过化学梯度或基底地形的引导效果。[^src_87a57a129be4] 也就是说，不是说有电场就一定赢，但它是一个足够强的信号，不是可以随便忽视的背景噪声。\n\n## 方向很关键——反向会出什么问题\n\n既然细胞是在\"读信号\"而非被动漂移，方向就至关重要。\n\n用微流控装置给上皮组织施加一个方向与天然极性一致的跨上皮电位差，可以帮助因细胞黏附蛋白（E-cadherin）缺失而无法正常汇合的缺陷上皮恢复汇合，重新铺展在基底上；而如果把电位差方向调反，连接处的肌动蛋白和细胞形状会被扰动，出现动态隆起，稳态被破坏。[^src_f2042553e74b]\n\n所以不是\"有电就好\"，而是\"方向必须对\"。这一点对理解外源电刺激的临床应用非常重要：临床上确有向伤口区域施加外部电场以辅助愈合的做法，但外源电刺激促进愈合的具体机制，目前尚不完全清楚。[^src_513ddb3f652f] 可以确定的是，它与内源伤口电场不是一回事：外源刺激需要外接电源和电路，能量来自体外，量级、时间模式和空间分布都由仪器设定；内源电场来自皮肤自己的离子泵，是一个随生理状态和修复进程动态变化的场。两者在来源、量级和空间分布上都不同，不能简单画等号，更不是\"加大电压\"就更好——角质形成细胞的趋电响应有自己的适宜场强范围。[^src_938b03331345][^src_f2042553e74b]\n\n## 伤口愈合过程中，电场本身也在变\n\n伤口不是一个静止的场景，电场也不是固定的背景。\n\n在再上皮化推进的过程中，钠钾泵（Na⁺/K⁺-ATP酶）的表达量和在细胞膜上的分布都会发生变化，TEP 经历先上升后下降的阶段，并随着屏障重建逐渐恢复正常。用药物抑制钠钾泵活性，会同时拉低 TEP 和减慢再上皮化速率，两者有清楚的相关性。[^src_513ddb3f652f] 这说明泵的活性不仅建立了最初的伤口电场，还在整个修复过程中持续调节信号强度。\n\n## 慢性伤口：导航信号出了什么问题\n\n急性小划伤会按照上面这套逻辑走完整个流程，几天到两周内收口。但糖尿病足溃疡、压疮这类慢性伤口，可以拖上数月甚至几年都不愈合。为什么？\n\n这里面有很多因素交织在一起：缺血、缺氧、持续感染、炎症失控——而电场信号的紊乱，可能是其中一个环节。[^src_bf6d7a1c2e0d]\n\n糖尿病伤口有一个显著的微环境特征：促炎型巨噬细胞（M1型）长期占优，抗炎型（M2型）无法正常替代，伤口持续处于高炎症、高氧化应激状态，新生血管也难以形成。在这样的环境下，维持 TEP 的离子泵功能可能受损，伤口电场因此减弱甚至紊乱，修复细胞失去方向线索。\n\n用能够收集局部离子流、重塑电场分布的仿生支架干预糖尿病伤口，可以推动 M1 巨噬细胞转向 M2 型，促进血管生成，降低氧化应激，加速愈合。[^src_bf6d7a1c2e0d] 这提示电场是修复网络里真实的一环，动它确实能影响结局。\n\n但这里有一个边界必须说清楚：慢性伤口不愈合不是因为\"电场变弱\"这一个原因，而是多重因素共同造成的。如果伤口局部已经没有存活的上皮细胞、严重缺血坏死，单靠恢复电场信号是无法驱动修复的——因为没有可以接收信号、主动爬行的细胞。电场是引导线索，不是唯一决定因素，更不是在任何情况下都能独立起效的万能开关。[^src_87a57a129be4][^src_bf6d7a1c2e0d]\n\n慢性伤口中电场减弱到底是修复失败的原因，还是缺血、感染等更上游因素造成的结果，目前还没有定论。两种解释并不互斥，很可能存在恶性循环：缺血损伤离子泵功能，导致电场减弱；电场减弱使修复细胞方向感丧失；修复停滞又让炎症持续，进一步破坏泵功能。这个循环在哪里先断，以及各个因素的相对权重，仍是开放的问题。\n\n## 一道生理信号的边界\n\n皮肤的内源伤口电场，是一个靠生理机器主动维持的信号，不是被动的物理副产品。它依赖完整表皮的极性结构，依赖钠钾泵和钠通道的持续工作，在破口处以一种可感知的方向性电压梯度出现，被周围细胞读取、转化为迁移方向。\n\n它的精妙之处在于：不需要大脑参与调度，不需要神经冲动传导命令，仅凭屏障破损这一个物理事件，就自动在伤口周围生成了一套指向修复位点的方向线索——而且随着修复推进，这套信号会动态调整，直到屏障重建完毕自然消退。\n\n这道信号能做到什么、做不到什么，界限相当清晰：它能在有活性上皮细胞、伤口具备基本修复条件的情况下提供方向引导；它不能替代细胞、血管和免疫系统各自的功能，也不能在纯坏死的组织里凭空召唤修复。\n\n了解了这些，再看临床上各种电刺激伤口愈合的设备，就会有新的视角：它们不是在给伤口\"充电\"，而是在尝试重建或增强一道皮肤本来就会自己发出的信号。它们的起效机制仍在研究之中；至于如何做到方向对、强度合适、覆盖范围恰当而不过度，是一个仍在研究中的工程与生理学问题。",
+  "concept_ids": [
+    "cpt_27c2a204228c",
+    "cpt_3c43e0109878",
+    "cpt_434f9d20c208",
+    "cpt_498e1895f081",
+    "cpt_53405806a340",
+    "cpt_bea1c84d01d8"
+  ],
+  "credits": {
+    "author": "claude-sonnet-5-5",
+    "editors": [
+      "deepseek-v4-pro"
+    ],
+    "planners": [
+      "gemini-helium",
+      "deepseek-v4-pro",
+      "claude-sonnet-5-5"
+    ]
+  },
+  "discipline_ids": [
+    "medicine_health"
+  ],
+  "discipline_weights": {
+    "medicine_health": 1.0
+  },
+  "evidence_source_ids": [
+    "src_938b03331345",
+    "src_513ddb3f652f",
+    "src_87a57a129be4",
+    "src_bf6d7a1c2e0d",
+    "src_f2042553e74b"
+  ],
+  "exploration_mode": "frontier",
+  "foundational_source_ids": [
+    "src_cd79707b474c",
+    "src_b857caefaf8a",
+    "src_fedaf86c5cee",
+    "src_01e9cd7cab44",
+    "src_2278d57d8c39",
+    "src_e42f97772857",
+    "src_fe7d3a985358"
+  ],
+  "html_path": "articles/20261229-wound-bioelectric-field-healing/index.html",
+  "keywords": [
+    "伤口电场",
+    "趋电性",
+    "上皮细胞",
+    "离子电流",
+    "慢性伤口",
+    "组织修复"
+  ],
+  "learning_objectives": [
+    "解释完整表皮如何靠极性离子泵建立跨上皮电位，以及屏障破损后为何在伤口边缘形成指向伤口的横向电压梯度。",
+    "说明细胞如何把微弱电场翻译成迁移方向，并据此推断电场方向改变时上皮细胞迁移方向会怎样变化。",
+    "辨析\"细胞被电流推着走\"与\"细胞主动感知方向再迁移\"两种理解，指出前者错在哪里。",
+    "比较内源伤口电场与外源电刺激在信号来源、量级与证据强度上的差别，说明两者不能简单等同。",
+    "判断慢性伤口中电场信号减弱或紊乱与修复失败的关系，以及这一解释在纯缺血坏死等情形下的适用边界。"
+  ],
+  "publish_date": "2026-12-29",
+  "published_at": "2026-12-28T20:27:19Z",
+  "questions": [
+    {
+      "correct_option_ids": [
+        "o1"
+      ],
+      "dimension": "mechanism",
+      "explanation": "跨上皮电位（TEP）的建立依赖上皮细胞的极性：基底侧的 Na⁺/K⁺-ATP 酶主动将 Na⁺ 泵向真皮侧（消耗 ATP），顶端侧的 ENaC 等通道允许 Na⁺ 顺浓度梯度从皮肤表面侧流入细胞。两者协同，把正电荷稳定地维持在内侧，配合上皮层较高的电阻，使电位差得以\"锁住\"而不立即散失，形成内正外负、约 20–50 mV 的稳态电位。",
+      "objective_index": 0,
+      "options": [
+        {
+          "misconception": "把皮肤的电位差理解为类似摩擦起电的静电现象，误将角质层的物理屏障功能等同于电荷维持机制。",
+          "note": "错误。跨上皮电位是由离子（Na⁺、Cl⁻ 等）的定向转运形成的，不是静电积累，也不靠阻止电子流动来产生；角蛋白的防水作用与维持 TEP 的机制无关。",
+          "option_id": "o2",
+          "text": "皮肤表面的角质层富含角蛋白，能物理阻止电子流失，从而产生静电积累。"
+        },
+        {
+          "misconception": null,
+          "note": "正确。跨上皮电位的核心是极性离子转运：基底侧 Na⁺/K⁺-ATP 酶将正电荷推向真皮侧，顶端侧 ENaC 等允许 Na⁺ 顺梯度内流，两者配合并由高电阻的上皮层将电荷\"锁住\"，形成稳定的内正外负电位差。",
+          "option_id": "o1",
+          "text": "上皮细胞基底侧的钠钾泵持续将 Na⁺ 泵向真皮侧，同时顶端侧钠通道允许 Na⁺ 内流，两者配合使正电荷稳定积累在内侧。"
+        },
+        {
+          "misconception": "把 TEP 的产生时机误认为是在受伤之后，同时混淆了主动离子转运与被动扩散电位的区别。",
+          "note": "错误。TEP 是皮肤完整时就已经存在的电位，不是划破之后才出现的；它依赖离子泵主动转运并持续维持，不是受伤后才由渗出电解质被动形成的浓度差结果。",
+          "option_id": "o3",
+          "text": "划破皮肤时血液中的电解质渗出，在皮肤内外两侧形成浓度差，这种浓度差自然产生电位差。"
+        },
+        {
+          "misconception": "把皮肤的生物电活动与神经信号混为一谈，错误地将两者的产生机制归为同一系统。",
+          "note": "错误。皮肤的 TEP 是上皮细胞自主维持的，不依赖神经系统的调控指令；伤口电场的出现也不需要神经参与。",
+          "option_id": "o4",
+          "text": "神经系统向皮肤持续发送微弱电信号，维持皮肤两侧的电位差。"
+        }
+      ],
+      "question": "完整皮肤之所以能在内外两侧维持约 20–50 mV 的跨上皮电位，最根本的原因是什么？",
+      "question_id": "q1",
+      "question_type": "single_choice"
+    },
+    {
+      "correct_option_ids": [
+        "o1",
+        "o2",
+        "o4",
+        "o5"
+      ],
+      "dimension": "transfer",
+      "explanation": "本题考查跨上皮电位与外加电位差的机制迁移。与天然极性一致的电位差帮助上皮汇合（a）、相反方向破坏稳态（b）、无外加电位时阻断 ENaC 会降低细胞自身维持的内源电位（d），以及存活细胞靠自身离子泵重建 TEP（e）均与已有证据和机制相符。唯一错误的是 c：趋电响应存在最优场强（约 100 mV/mm），外源电刺激不是越大越好，超出天然量级的高场强会改变细胞行为，不存在无限正比增强的关系。",
+      "objective_index": 3,
+      "options": [
+        {
+          "misconception": null,
+          "note": "正确。TEP 是由存活上皮细胞的极性离子转运主动维持的，不是被动产生或一次性消耗性的；只要细胞存活且离子泵功能正常，撤除外部干预后，自身系统可以重新建立 TEP。这与\"TEP 是动态维护的生理信号\"这一核心机制吻合。",
+          "option_id": "o5",
+          "text": "去除外加电位差后，只要细胞存活，细胞层会靠自身离子泵自然重建 TEP。"
+        },
+        {
+          "misconception": null,
+          "note": "正确。ENaC 介导的 Na⁺ 吸收对维持内源跨上皮电位有实质贡献：动物实验中局部应用阿米洛利可使内源伤口电场降低约 50%。因此撤掉外加电位、只依赖细胞自身离子转运时，阻断 ENaC 会让内源电位差明显下降。注意这一结论只适用于内源电位由细胞自己维持的情形，不能外推到外加电压被仪器强制维持的场景。",
+          "option_id": "o4",
+          "text": "在不施加外加电位差的情况下，用阿米洛利阻断 ENaC，细胞层靠自身离子转运维持的内源电位差会明显下降。"
+        },
+        {
+          "misconception": "把细胞趋电性的响应当成线性、无上限的关系，忽略了天然量级范围和最优场强阈值的存在。",
+          "note": "错误。角质形成细胞的趋电响应在约 100 mV/mm 时最佳，过高场强超出天然量级范围，细胞行为会发生变化，不存在\"越大越好\"的线性正比关系；外源电刺激必须在合适量级和方向下才可能有效，不能无限加大。",
+          "option_id": "o3",
+          "text": "施加极高电压（远超天然 TEP 量级）后，细胞迁移速度持续正比增加，越高越好。"
+        },
+        {
+          "misconception": null,
+          "note": "正确。方向相反的跨上皮电位差会扰动连接处肌动蛋白和细胞形状，导致动态隆起和稳态破坏，这是实验已观察到的结果，与\"方向必须对\"这一机制完全一致。",
+          "option_id": "o2",
+          "text": "将电位差方向设置为与天然 TEP 极性相反，细胞层连接处肌动蛋白被扰动，出现形态异常。"
+        },
+        {
+          "misconception": null,
+          "note": "正确。与天然极性一致的跨上皮电位差能帮助缺陷上皮恢复汇合，这与正常伤口中内源电场引导上皮覆盖伤口的方向一致，机制吻合。",
+          "option_id": "o1",
+          "text": "将电位差方向设置为与天然 TEP 极性一致（内侧为正），细胞层出现汇合并覆盖缺口。"
+        }
+      ],
+      "question": "研究者设计了一个微流控装置，可以在培养的完整角质形成细胞层两侧施加可控的电位差。以下哪些操作结果与本文讲述的机制相符？（多选）",
+      "question_id": "q2",
+      "question_type": "multiple_choice"
+    },
+    {
+      "correct_option_ids": [
+        "o2"
+      ],
+      "dimension": "concept",
+      "explanation": "趋电性的核心在于\"主动感知、主动迁移\"。细胞膜上的带电通道和转运体在电场中发生不对称重分布，导致细胞两端的胞内信号状态不同；这种不对称经信号通路传至细胞骨架，细胞向电场指定的一侧伸出伪足并爬行。整个过程细胞消耗自身 ATP，不是被电流推动，也不是单纯被电渗流冲刷——它是在读懂一个方向信号之后，自己动起来的。",
+      "objective_index": 2,
+      "options": [
+        {
+          "misconception": "过度强调电渗流的被动物理效应，忽略细胞感知信号、调动骨架主动迁移这一核心，把两种机制的主次关系颠倒了。",
+          "note": "错误。电渗流在上皮中确实被观察到、可能参与一部分现象，但把细胞当成被液体流冲走的被动客体就颠倒了主次：趋电迁移依赖活细胞感知方向并调动骨架，死细胞不会定向迁移。带电转运体信号通路与电渗流等物理效应的相对贡献目前尚无定论，但\"细胞完全被动\"这一理解肯定不成立。",
+          "option_id": "o4",
+          "text": "电场产生的电渗流（水和溶质随电场方向流动）将细胞冲向伤口，细胞自身不主动运动。"
+        },
+        {
+          "misconception": "把电场对细胞的物理作用（方向信号）与细胞的能量代谢（ATP 供能）混淆，错误地认为电场直接驱动骨架运动。",
+          "note": "错误。电场不是通过直接分解 ATP 给骨架供能，而是作为方向信号被感知，细胞自己消耗代谢来的 ATP 驱动骨架运动；且响应存在最优场强，不是越大越好。",
+          "option_id": "o3",
+          "text": "电场提供的能量直接分解 ATP，给细胞骨架的运动供能，所以场强越大细胞跑得越快。"
+        },
+        {
+          "misconception": "把有生命活动的细胞趋电性混同于无生命的带电颗粒在电场中的被动漂移，忽略了细胞需要消耗 ATP、调动骨架才能迁移的主动性。",
+          "note": "错误。细胞并不是靠被动的库仑力推动，而是主动感知电场方向并调动骨架分子机器迁移；趋电迁移只见于活细胞，被动带电颗粒的解释无法说明这一点。",
+          "option_id": "o1",
+          "text": "细胞带有净电荷，在电场中受到库仑力直接推动，因此顺着电场方向运动。"
+        },
+        {
+          "misconception": null,
+          "note": "正确。趋电性的机制是：电场使膜上的带电转运体/通道在细胞两端分布不对称，这种不对称经细胞内信号通路传递，最终调制肌动蛋白骨架，驱使细胞主动伸出伪足向指定方向迁移。全程细胞在主动消耗能量。",
+          "option_id": "o2",
+          "text": "细胞膜上的带电转运体在电场中重新分布，产生胞内信号不对称，调动肌动蛋白骨架，细胞向伤口方向主动伸出伪足迁移。"
+        }
+      ],
+      "question": "关于\"趋电性\"中细胞迁移的描述，以下哪项是正确的？",
+      "question_id": "q3",
+      "question_type": "single_choice"
+    },
+    {
+      "correct_option_ids": [
+        "o2"
+      ],
+      "dimension": "concept",
+      "explanation": "电场强度定义为单位距离上的电位差（即电压梯度）。伤口中心的 TEP 被低电阻通路拉至约 0 mV，远处完整表皮维持约 20–50 mV，两者之间存在从低到高的电位过渡。梯度最陡（单位距离电位变化最大）的位置是伤口边缘到完整表皮的过渡区，而不是伤口中心，也不是远处的完整皮肤。这就是为什么修复细胞感受到的场强最强点在伤口边缘附近，而不是在伤口正中。",
+      "objective_index": 0,
+      "options": [
+        {
+          "misconception": "把\"电位高\"与\"场强大\"混淆，误认为 TEP 最高的地方场强也最大，忽略了场强是电位的空间导数（梯度），需要两点之间存在差值才能产生。",
+          "note": "错误。场强描述的是电压的空间变化率，而非电压的绝对高低；远离伤口的完整表皮各处 TEP 相近（约 20–50 mV），彼此之间几乎没有横向梯度，场强反而接近零。",
+          "option_id": "o3",
+          "text": "距离伤口最远的完整表皮区域，因为那里离子泵最活跃、TEP 最高。"
+        },
+        {
+          "misconception": "把\"电流汇聚\"和\"场强最大\"画等号，误认为伤口中心因为是电流\"终点\"所以场强最强，忽略了场强等于电位梯度而非电位绝对值的概念。",
+          "note": "错误。伤口正中心的 TEP 已经被低电阻通路拉平至约 0 mV，恰恰是电位最低、相对均匀的区域；电场（电压梯度）最强的位置是电位变化最陡的地方，而不是电位最低的中心。",
+          "option_id": "o1",
+          "text": "伤口正中心，因为那里电流汇聚最多。"
+        },
+        {
+          "misconception": "把导电性好误解为\"电场更强\"，混淆了导电性（影响电流密度）和电场强度（取决于电位梯度）的关系，同时忽略了伤口电场的横向性质。",
+          "note": "错误。内源伤口电场是沿皮肤表面横向分布的电位梯度，不是垂直向下的场；导电性好也不等于场强更强，场强取决于电位梯度，而不是组织的导电能力。",
+          "option_id": "o4",
+          "text": "伤口深处的真皮层，因为皮下组织导电性好，电流密度更大。"
+        },
+        {
+          "misconception": null,
+          "note": "正确。电场强度等于电压梯度（单位距离上的电位差），伤口中心约 0 mV、周围完整表皮约 20–50 mV，两者之间的过渡区是电位变化最快、梯度最陡的地方，因此也是场强最高的区域。",
+          "option_id": "o2",
+          "text": "伤口边缘到周围完整表皮的过渡区，因为那里电位从接近 0 mV 迅速升至完整表皮的 20–50 mV，梯度最陡。"
+        }
+      ],
+      "question": "伤口处的电场场强最强的位置在哪里？",
+      "question_id": "q4",
+      "question_type": "single_choice"
+    },
+    {
+      "correct_option_ids": [
+        "o2"
+      ],
+      "dimension": "concept",
+      "explanation": "慢性伤口不愈合是多因素交织的结果：缺血、缺氧、持续炎症、M1 型巨噬细胞长期占优、血管生成障碍，以及可能的电场信号紊乱，彼此相互加剧。电场干预可在实验中改善部分指标（如巨噬细胞极化、血管新生），说明电场是修复网络里真实的一环。但目前没有证据表明电场减弱能独立解释慢性伤口不愈合，因果关系与各因素的相对权重仍是开放问题；在纯缺血坏死或严重感染的情形下，单靠恢复电场信号也不足以驱动修复。",
+      "objective_index": 4,
+      "options": [
+        {
+          "misconception": "高估了电场信号的充分条件作用，把电场理解为只要信号恢复就能独立修复一切的\"万能开关\"，忽略了其他必要生理条件。",
+          "note": "错误。即使细胞存活，严重缺血、感染和炎症失控的情况下，单靠电场信号也不足以驱动愈合；电场是引导线索，不是唯一决定因素，更无法替代血供、免疫调控和组织存活等必要条件。",
+          "option_id": "o4",
+          "text": "只要组织还存活，不论缺血、感染多严重，恢复电场信号就足以让慢性伤口愈合。"
+        },
+        {
+          "misconception": "把电场视为伤口愈合的唯一决定因素，把相关性（电场干预可改善部分指标）误解为充分且唯一的因果关系，忽略了其他多重病理机制的并存。",
+          "note": "错误。慢性伤口是多因素共同作用的结果，包括缺血、缺氧、持续炎症、M1 巨噬细胞占优、血管生成障碍等；电场是修复网络中的一环，而非唯一原因；在纯缺血坏死或无存活细胞的伤口中，单靠恢复电场信号无法驱动修复。",
+          "option_id": "o1",
+          "text": "慢性伤口不愈合的唯一原因就是伤口电场减弱，只要恢复电场就能治愈。"
+        },
+        {
+          "misconception": null,
+          "note": "正确。糖尿病伤口以持续高炎症和 M1 型巨噬细胞占优为特征，重塑电场的干预可以改善 M1→M2 转换和血管生成，但目前尚不能证明电场减弱能独立解释慢性伤口不愈合；这是多因素交织的问题，电场只是其中一个可干预的环节。",
+          "option_id": "o2",
+          "text": "糖尿病伤口的高炎症微环境会干扰修复，电场可能是其中一个受损环节；外源电刺激或重塑电场可改善部分指标，但电场减弱是否独立解释不愈合目前尚无定论。"
+        },
+        {
+          "misconception": "走向另一个极端，全盘否定电场在伤口修复中的真实生理作用，忽略了现有的机制性实验证据。",
+          "note": "错误。有实验证据显示电场干预可以推动巨噬细胞极化转换、促进血管生成和清除氧化应激，且阻断钠通道降低内源电场会削弱伤口电场信号；这些结果有机制层面的支撑，不是安慰剂效应。",
+          "option_id": "o3",
+          "text": "电场对伤口愈合完全没有实质意义，外源电刺激改善愈合的结果只是安慰剂效应。"
+        }
+      ],
+      "question": "关于慢性伤口（如糖尿病足溃疡）迟迟不愈合与电场信号的关系，以下哪项判断最准确？",
+      "question_id": "q5",
+      "question_type": "single_choice"
+    },
+    {
+      "correct_option_ids": [
+        "o2"
+      ],
+      "dimension": "mechanism",
+      "explanation": "内源伤口电场与外源电刺激都属于\"电场可以影响细胞行为\"这一类现象，但两者已知的程度并不对称：内源电场的来源（皮肤极性离子泵维持的 TEP 从破口漏出）、量级（小鼠伤口实测约每毫米一两百毫伏）和随修复进程的动态变化都有直接测量支撑；而外源电刺激促进愈合的具体机制尚不完全清楚，其量级和空间分布由仪器设定，与内源场不同。尤其要注意方向：与天然极性一致时帮助上皮汇合，反向时破坏稳态。因此两者不能简单画等号，更不是同一件事。",
+      "objective_index": 3,
+      "options": [
+        {
+          "misconception": null,
+          "note": "正确。两者都属于\"电场影响细胞行为\"这一类现象，但不能说成\"共享同一条信号通路\"：内源伤口电场由生理离子泵动态维持，外源刺激需要外接电源和电路，量级、时间与空间分布由仪器设定；方向上须与天然极性一致，反向会扰乱稳态。外源电刺激促进愈合的具体机制尚不完全清楚，因此两者不能简单等同。",
+          "option_id": "o2",
+          "text": "两者都涉及电场对细胞迁移方向的引导这一类作用，但内源电场由皮肤自身离子泵动态产生，外源刺激来自外接电源，量级与空间分布不同，使用时还需关注方向是否与天然极性一致。"
+        },
+        {
+          "misconception": "把来源不同的两种信号混为一体，错误地认为外源刺激是内源信号的量级延伸，忽略了两者在物理来源、动态调节能力和生理背景上的差异。",
+          "note": "错误。内源伤口电场来自皮肤自身的极性离子泵和通道，是生理机器主动维持的动态信号；外源电刺激来自体外电源，空间分布、时间模式和量级与内源场不同，不能简单说是\"放大\"或\"等价\"。",
+          "option_id": "o1",
+          "text": "两者的电场来源相同，外源设备只是放大了皮肤自己产生的 TEP，本质完全等价。"
+        },
+        {
+          "misconception": "错误地将内源伤口电场的性质描述为交流电，混淆了两者的基本物理特征，从而错误地否定了共同机制的存在。",
+          "note": "错误。内源伤口电场是因 TEP 从破口漏出而形成的稳定横向直流电场，不是交流电；这个选项先把内源场的性质说错，又用\"机制完全不同\"一刀切地否认电场影响细胞行为的可能，两端都站不住。",
+          "option_id": "o4",
+          "text": "内源伤口电场是交流电，外源电刺激是直流电，两者作用机制完全不同，没有共同通路。"
+        },
+        {
+          "misconception": "把外源电场对信号通路的激活等同于对离子泵全部生理功能的完全替代，高估了电场作为单一信号的充分性。",
+          "note": "错误。皮肤离子泵不仅建立 TEP，其活性还与屏障重建和再上皮化速率相关；外源电刺激最多只能部分提供方向信号，无法替代离子泵在上皮形成与功能中的完整作用。",
+          "option_id": "o3",
+          "text": "外源电刺激可以完全替代皮肤的 TEP，只要接上设备，即使皮肤离子泵全部失效，伤口照样能愈合。"
+        }
+      ],
+      "question": "临床上有一类\"电刺激促伤口愈合\"的设备，向伤口区域施加外部直流电场。以下关于它与内源伤口电场的比较，哪项说法最准确？",
+      "question_id": "q6",
+      "question_type": "single_choice"
+    }
+  ],
+  "run_id": "20261228T200130Z-a081ba",
+  "schema_version": 1,
+  "slug": "wound-bioelectric-field-healing",
+  "sources": [
+    {
+      "access_level": "fulltext",
+      "authors": [],
+      "container_title": null,
+      "credibility_tier": "high",
+      "doi": null,
+      "http_status": 200,
+      "published_year": null,
+      "retrieved_at": "2026-12-28T20:11:04Z",
+      "source_category": "foundational",
+      "source_id": "src_cd79707b474c",
+      "source_kind": "institution_doc",
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/",
+      "url_reachable": true,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": false
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [],
+      "container_title": null,
+      "credibility_tier": "high",
+      "doi": null,
+      "http_status": 200,
+      "published_year": null,
+      "retrieved_at": "2026-12-28T20:11:04Z",
+      "source_category": "foundational",
+      "source_id": "src_b857caefaf8a",
+      "source_kind": "institution_doc",
+      "title": "MIT OpenCourseWare | Free Online Course Materials",
+      "url": "https://ocw.mit.edu/",
+      "url_reachable": true,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": false
+    },
+    {
+      "access_level": "landing_page",
+      "authors": [],
+      "container_title": null,
+      "credibility_tier": "high",
+      "doi": null,
+      "http_status": 200,
+      "published_year": null,
+      "retrieved_at": "2026-12-28T20:11:04Z",
+      "source_category": "foundational",
+      "source_id": "src_fedaf86c5cee",
+      "source_kind": "institution_doc",
+      "title": "Checking your browser - reCAPTCHA",
+      "url": "https://www.ncbi.nlm.nih.gov/books/",
+      "url_reachable": true,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": false
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Lori G. Rochelle",
+        "Dong Chen Li",
+        "Helen Ye",
+        "Eddie Lee",
+        "Colleen R. Talbot",
+        "Richard C. Boucher"
+      ],
+      "container_title": "American Journal of Physiology-Lung Cellular and Molecular Physiology",
+      "credibility_tier": "high",
+      "doi": "10.1152/ajplung.2000.279.1.l14",
+      "http_status": 403,
+      "published_year": 2000,
+      "retrieved_at": "2026-12-28T20:11:04Z",
+      "source_category": "foundational",
+      "source_id": "src_01e9cd7cab44",
+      "source_kind": "journal_paper",
+      "title": "Distribution of ion transport mRNAs throughout murine nose and lung",
+      "url": "https://doi.org/10.1152/ajplung.2000.279.1.l14",
+      "url_reachable": false,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Rob Mac Sweeney",
+        "Kiran Reddy",
+        "Jane Carolyn Davies",
+        "Mike Parker",
+        "Barry E. Kelly",
+        "J.S. Elborn",
+        "John Conlon",
+        "Rejina Mariam Verghis",
+        "Carolyn S. Calfee",
+        "Michael A. Matthay"
+      ],
+      "container_title": "Thorax",
+      "credibility_tier": "high",
+      "doi": "10.1136/thoraxjnl-2020-215587",
+      "http_status": 403,
+      "published_year": 2021,
+      "retrieved_at": "2026-12-28T20:11:04Z",
+      "source_category": "foundational",
+      "source_id": "src_2278d57d8c39",
+      "source_kind": "journal_paper",
+      "title": "Transepithelial nasal potential difference in patients with, and at risk of acute respiratory distress syndrome",
+      "url": "https://doi.org/10.1136/thoraxjnl-2020-215587",
+      "url_reachable": false,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Ethan S. Lindgren",
+        "Onur Çil",
+        "Alan S. Verkman",
+        "Neel D. Pasricha"
+      ],
+      "container_title": "Current Ophthalmology Reports",
+      "credibility_tier": "high",
+      "doi": "10.1007/s40135-022-00295-3",
+      "http_status": 503,
+      "published_year": 2022,
+      "retrieved_at": "2026-12-28T20:11:04Z",
+      "source_category": "foundational",
+      "source_id": "src_e42f97772857",
+      "source_kind": "journal_paper",
+      "title": "Ocular Surface Ion Transport and Dry Eye Disease",
+      "url": "https://doi.org/10.1007/s40135-022-00295-3",
+      "url_reachable": false,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Chavy Chiang",
+        "Howard I. Maïbach"
+      ],
+      "container_title": "Skin Research and Technology",
+      "credibility_tier": "high",
+      "doi": "10.1111/srt.13119",
+      "http_status": 403,
+      "published_year": 2021,
+      "retrieved_at": "2026-12-28T20:11:04Z",
+      "source_category": "foundational",
+      "source_id": "src_fe7d3a985358",
+      "source_kind": "journal_paper",
+      "title": "How many skin barriers haveth we: Percutaneous egression of ions?",
+      "url": "https://doi.org/10.1111/srt.13119",
+      "url_reachable": false,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": true
+    },
+    {
+      "access_level": "abstract_and_metadata",
+      "authors": [
+        "Richard Nuccitelli",
+        "Pamela Nuccitelli",
+        "Richard H. Sanger",
+        "Peter J. Smith"
+      ],
+      "container_title": "Wound Repair and Regeneration",
+      "credibility_tier": "high",
+      "doi": "10.1111/j.1067-1927.2005.130215by.x",
+      "http_status": 403,
+      "published_year": 2008,
+      "retrieved_at": "2026-12-28T20:11:04Z",
+      "source_category": "evidence",
+      "source_id": "src_938b03331345",
+      "source_kind": "journal_paper",
+      "title": "The Bioelectric Field Imager: A New Tool for Measuring the Electric Field Around Skin Wounds",
+      "url": "https://doi.org/10.1111/j.1067-1927.2005.130215by.x",
+      "url_reachable": false,
+      "used_for": "支撑本文核心机制、实验事实与证据论述",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Véronique J. Moulin",
+        "Jean Y. Dubé",
+        "Olivier Rochette‐Drouin",
+        "Philippe Lévesque",
+        "Robert Gauvin",
+        "Charles J. Roberge",
+        "François A. Auger",
+        "Daniel L. Goulet",
+        "Michel Bourdages",
+        "Michel Plante"
+      ],
+      "container_title": "Advances in Wound Care",
+      "credibility_tier": "high",
+      "doi": "10.1089/wound.2011.0318",
+      "http_status": 403,
+      "published_year": 2012,
+      "retrieved_at": "2026-12-28T20:11:04Z",
+      "source_category": "evidence",
+      "source_id": "src_513ddb3f652f",
+      "source_kind": "journal_paper",
+      "title": "Electric Potential Across Epidermis and Its Role During Wound Healing Can Be Studied by Using an In Vitro Reconstructed Human Skin",
+      "url": "https://doi.org/10.1089/wound.2011.0318",
+      "url_reachable": false,
+      "used_for": "支撑本文核心机制、实验事实与证据论述",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Richard H. W. Funk"
+      ],
+      "container_title": "Frontiers in Physiology",
+      "credibility_tier": "high",
+      "doi": "10.3389/fphys.2015.00143",
+      "http_status": 200,
+      "published_year": 2015,
+      "retrieved_at": "2026-12-28T20:11:04Z",
+      "source_category": "evidence",
+      "source_id": "src_87a57a129be4",
+      "source_kind": "journal_paper",
+      "title": "Endogenous electric fields as guiding cue for cell migration",
+      "url": "https://doi.org/10.3389/fphys.2015.00143",
+      "url_reachable": true,
+      "used_for": "支撑本文核心机制、实验事实与证据论述",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Zhiqing Liu",
+        "Tianlong Wang",
+        "Jinhui Zhao",
+        "Lei Zhang",
+        "Yiping Luo",
+        "Yixing Chen",
+        "Xinhui Wu",
+        "Yaqi Liu",
+        "Aihemaitijiang Aierken",
+        "Dilixiati Duolikun"
+      ],
+      "container_title": "Bioactive Materials",
+      "credibility_tier": "high",
+      "doi": "10.1016/j.bioactmat.2025.01.024",
+      "http_status": 200,
+      "published_year": 2025,
+      "retrieved_at": "2026-12-28T20:11:04Z",
+      "source_category": "evidence",
+      "source_id": "src_bf6d7a1c2e0d",
+      "source_kind": "journal_paper",
+      "title": "Endogenous electric field-driven neuro-immuno-regulatory scaffold for effective diabetic wound healing",
+      "url": "https://doi.org/10.1016/j.bioactmat.2025.01.024",
+      "url_reachable": true,
+      "used_for": "支撑本文核心机制、实验事实与证据论述",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Thuan Beng Saw",
+        "Xumei Gao",
+        "Muchun Li",
+        "Jianan He",
+        "Anh Phuong Le",
+        "Supatra Marsh",
+        "Keng-hui Lin",
+        "Alexander Ludwig",
+        "Jacques Prost",
+        "Chwee Teck Lim"
+      ],
+      "container_title": "Nature Physics",
+      "credibility_tier": "high",
+      "doi": "10.1038/s41567-022-01657-1",
+      "http_status": 503,
+      "published_year": 2022,
+      "retrieved_at": "2026-12-28T20:11:04Z",
+      "source_category": "evidence",
+      "source_id": "src_f2042553e74b",
+      "source_kind": "journal_paper",
+      "title": "Transepithelial potential difference governs epithelial homeostasis by electromechanics",
+      "url": "https://doi.org/10.1038/s41567-022-01657-1",
+      "url_reachable": false,
+      "used_for": "支撑本文核心机制、实验事实与证据论述",
+      "verified_doi": true
+    }
+  ],
+  "subdiscipline_ids": [
+    "basic_medicine"
+  ],
+  "summary": "读完这篇，你会明白：完整皮肤靠离子泵维持着一道跨层电位差，划破时这道电位从破口漏出，形成指向伤口中心的电压梯度；周围的修复细胞并非被电流冲过去，而是主动感知方向、调动自身骨架爬过去；糖尿病等慢性伤口迟迟不收口时，这道\"导航信号\"的紊乱可能是原因之一，也可能是结果，这一点仍在研究之中。",
+  "teaching_spec": {
+    "case_complexity": 3,
+    "concept_intro_rate": 2,
+    "derivation_depth": 3,
+    "formalism_level": 2,
+    "interdisciplinary_extension_depth": 3,
+    "intuition_anchors": [
+      "漏电的电池：完整皮肤像维持正负极差的生物电池，伤口就像绝缘外壳上的破口，电流从破口漏出，在周围皮肤表面形成指向伤口的横向电场。注意：皮肤不是固定电池，离子泵和通道会随修复过程改变表达，电流是离子流而非电子流。",
+      "坡度最陡的地方才是场强最大的地方：伤口中心电位已被拉平到0 mV，远处完整皮肤电位均匀，真正场强最大的是两者之间过渡最陡的伤口边缘区域——就像山坡最陡的不是山顶也不是山脚，而是中间变化最快的那段。",
+      "细胞是有舵的船，不是漂泥沙：细胞膜上的感受装置读出电场方向，转成内部指令，调动骨架主动迁移；不是被电流冲过去。失效范围：这个类比没有体现离子流、膜电位和细胞内信号通路的具体物理化学过程。"
+    ],
+    "max_new_concepts": 5,
+    "misconceptions_to_preempt": [
+      "误以为细胞被电流被动推着走——实际上细胞主动感知电场方向，调动骨架消耗能量迁移；死细胞不会表现出趋电性。",
+      "误以为伤口中心电场最强——伤口中心TEP已降至0 mV、电位最均匀，场强最大处在伤口边缘到完整表皮的过渡区。",
+      "误以为内源伤口电场与外源电刺激\"共享相同信号通路\"或可简单等同——外源电刺激促进愈合的具体机制尚不完全清楚，两者来源、量级和空间分布不同，不能画等号。",
+      "误以为慢性伤口不愈合仅因电场减弱——实际是缺血、感染、炎症失控等多因素交织，电场只是其中一个可能受损的环节。"
+    ],
+    "plain_language_emphasis": false,
+    "prereq_explanation_depth": 2,
+    "prerequisites_to_bridge": [
+      {
+        "bridge_hint": "把完整皮肤想象成一层由细胞组成的\"生物电池\"：上皮细胞用离子泵像水泵一样把带正电的钠离子从一侧搬运到另一侧，形成内外带电差；这个差值靠上皮的高电阻锁住，不会立刻散掉。",
+        "name": "表皮离子泵与跨上皮电位",
+        "why_needed": "不理解完整皮肤两侧的离子差如何建立，读者容易把伤口电场误认为来自外接仪器或单纯炎症反应。"
+      },
+      {
+        "bridge_hint": "用地形高低来类比：电位高的地方像山顶，电位低的地方像山谷；场强最大的地方是坡度最陡的地方，不是山顶也不是谷底，而是两者之间变化最快的那段斜坡。",
+        "name": "电场与电压梯度",
+        "why_needed": "读者需要把\"电压梯度\"变成可感知的方向信号，才能理解细胞为什么会朝伤口中心移动。"
+      },
+      {
+        "bridge_hint": "免疫细胞朝着感染信号释放的化学物质爬过去，是\"趋化性\"；趋电性只是把化学浓度坡换成电压坡：细胞膜上的感受装置把微弱电场转成\"朝这个方向\"的内部指令，再调动骨架运动。",
+        "name": "细胞迁移与趋电性",
+        "why_needed": "趋电性对多数读者不是日常概念，需要从更熟悉的化学趋化性迁移过来。"
+      },
+      {
+        "bridge_hint": "正常伤口的电场是一个清晰的方向信号；糖尿病等慢性伤口中，高炎症和泵功能受损可能使信号减弱，但电场减弱是否独立解释不愈合目前尚无定论——缺血、感染等因素也同样存在，各自的权重仍是开放问题。",
+        "name": "慢性伤口的生物电失效与多因素交织",
+        "why_needed": "如果只讲正常修复，读者会误以为所有伤口都有同样的电场指令；慢性伤口的情形需要单独说明边界和不确定性。"
+      }
+    ],
+    "profile_confidence_band": "low"
+  },
+  "theory_ids": [
+    "thy_1e178f47375e",
+    "thy_b37838d2c79b"
+  ],
+  "title": "皮肤划破后，伤口边缘在漏电——这道微弱电流如何指挥细胞爬回来",
+  "topic": {
+    "dedup_angle": "从“划破的皮肤上为什么有一小股电流指路”切入，讲清完整表皮的离子泵维持跨上皮电位、破损后电流从伤口漏出形成电压梯度，以及慢性伤口里这道指令为何失效。",
+    "dedup_category": "brand_new",
+    "exploration_mode": "frontier",
+    "origin_candidate_id": "cand_6b1adda61ebd",
+    "primary_discipline_id": "medicine_health",
+    "selected_run_id": "20261228T200130Z-a081ba",
+    "selection_score": 0.86163104,
+    "title": "伤口还没愈合，皮肤边缘先有电流在指挥细胞",
+    "topic_description": "皮肤被划破后，伤口边缘会出现一个微弱的直流电场，强度虽只有每厘米几十到几百毫伏，却能把负责修复的上皮细胞、免疫细胞甚至神经纤维吸引到合适方向。这道电场不是来自外接仪器，而是皮肤自身的离子泵在正常完整表皮中维持内外离子差，一旦屏障破损，电流就从伤口漏出，形成指向破损中心的电压梯度。细胞膜上的受体把电场信号转成内部迁移方向，引导覆盖伤口。若生物电紊乱、严重感染或糖尿病等慢性伤口出现，这道指令会减弱甚至失效，这也解释了为什么有些伤口迟迟不收口。",
+    "topic_id": "cand_6b1adda61ebd"
+  },
+  "url_path": "/horizons/articles/20261229-wound-bioelectric-field-healing/",
+  "visuals": [
+    {
+      "caption": "跨上皮电位的建立与伤口处的漏出机制",
+      "id": "tep_wound",
+      "items": [
+        {
+          "detail": "基底侧钠钾泵持续将 Na⁺ 泵向真皮侧，顶端侧钠通道允许 Na⁺ 内流，正电荷积累在皮肤内侧，形成内正外负的跨上皮电位（约 20–50 mV）。",
+          "label": "离子泵建立电位",
+          "value": null
+        },
+        {
+          "detail": "划破皮肤后，伤口处组织液导电，形成低电阻通路，伤口局部电位被拉到接近 0 mV；周围完整表皮的电位仍维持在 20–50 mV。",
+          "label": "屏障破损，伤口短路",
+          "value": null
+        },
+        {
+          "detail": "伤口中心（0 mV）与周围完整皮肤（20–50 mV）之间产生横向电压梯度，小鼠 1 mm 伤口实测约 100–200 mV/mm，方向指向伤口中心，持续到愈合完成。",
+          "label": "横向电场出现",
+          "value": null
+        }
+      ],
+      "kind": "steps",
+      "source_id": "src_938b03331345",
+      "title": "从完整皮肤到伤口电场：三步发生了什么",
+      "unit": ""
+    },
+    {
+      "caption": "趋电性的两种理解对比",
+      "id": "galvanotaxis",
+      "items": [
+        {
+          "detail": "把细胞当成带电颗粒，认为电场直接产生物理推力，细胞被动移动。这忽略了细胞是活的、有骨架、能主动消耗能量做功。",
+          "label": "误解：细胞被电流冲过去",
+          "value": null
+        },
+        {
+          "detail": "细胞膜上的带电转运体在电场中重新分布，造成细胞两端信号不对称；细胞内通路感受这种不对称，调动肌动蛋白骨架，向伤口方向主动伸出伪足并爬行。",
+          "label": "正确：细胞主动感知方向再迁移",
+          "value": null
+        }
+      ],
+      "kind": "compare",
+      "source_id": "src_87a57a129be4",
+      "title": "细胞被\"推着走\"还是\"主动爬\"？",
+      "unit": ""
+    }
+  ]
+}
