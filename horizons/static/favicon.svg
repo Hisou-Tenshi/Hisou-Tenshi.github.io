@@ -1,14 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Horizons · 全人類の緋想天">
-  <rect width="64" height="64" rx="13" fill="#f2ede2"/>
-  <rect x="1" y="1" width="62" height="62" rx="12" fill="none" stroke="#1a1915" stroke-opacity=".22" stroke-width="1.2"/>
-  <circle cx="32" cy="29" r="16.5" fill="#b23a1f"/>
-  <g fill="#1a1915">
-    <path d="M7 24.5 Q32 17.5 57 24.5 L55.2 31 Q32 24.5 8.8 31 Z"/>
-    <path d="M13 31.2 H51 V34.6 H13 Z"/>
-    <rect x="29.2" y="27" width="5.6" height="12.4"/>
-    <path d="M21.4 34.4 H27 L25.6 56 H19 Z"/>
-    <path d="M42.6 34.4 H37 L38.4 56 H45 Z"/>
-    <rect x="14.5" y="39.2" width="35" height="3.8"/>
-  </g>
-  <path d="M5.5 58.2 H58.5" fill="none" stroke="#1a1915" stroke-width="2.2" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56">
+  <circle cx="28" cy="28" r="28" fill="#faf9f4"/>
+  <path fill="#ef572f" d="M10 27a18 18 0 0 1 36 0Z"/>
+  <path fill="#12494b" d="M3 27Q16 26 28 34Q40 26 53 27L51 32Q38 32 28 39Q18 32 5 32ZM6 35Q19 36 28 42Q37 36 50 35L47 40Q37 41 28 48Q19 41 9 40Z"/>
 </svg>

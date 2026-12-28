@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>认知演化引擎 · Cognitive Evolution Engine</title>
-  <meta name="description" content="认知演化引擎（Horizons）：每天，向一个值得理解的问题多走一步。用解释型中文长文讲清原理、机制与因果，并给出可验证的来源、自测与反驳空间。">
+  <title>Horizons · 每日博物 · 认知演化引擎</title>
+  <meta name="description" content="每天读一篇博物科普。从一件器物、一种现象或一个谜题出发，追问它背后的原理。每篇附有参考资料与读后自测。">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f2ede2" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
-  <link rel="icon" href="/horizons/static/favicon.svg?v=553208e9" type="image/svg+xml">
+  <meta name="theme-color" content="#faf9f4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#102226" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/horizons/static/favicon.svg?v=001c713d" type="image/svg+xml">
   <link rel="stylesheet" href="/horizons/static/vendor/katex/katex.min.css?v=00e0b094">
-  <link rel="stylesheet" href="/horizons/static/css/style.css?v=f4a45df0">
+  <link rel="stylesheet" href="/horizons/static/css/style.css?v=9ea0c2b7">
   <script type="application/json" id="community-config">{"api_base": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev", "enabled": true, "oauth_login_url": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev/api/auth/login", "site_origin": "https://hisoutenshi.uk"}</script>
 </head>
 <body class="page page-home">
@@ -18,456 +18,119 @@
 
   <header class="masthead">
     <div class="wrap masthead-inner">
-      <div class="brand">
-        <a class="brand-origin" href="https://hisoutenshi.uk/" aria-label="全人類の緋想天 · 前往主站首页">
-          <span class="brand-torii" aria-hidden="true"></span>
-          <span class="brand-origin-name" lang="ja">全人類の緋想天</span>
+      <a class="brand-current" href="/horizons/" aria-label="Horizons 每日博物 · 首页">
+        <img src="/horizons/static/favicon.svg?v=001c713d" width="48" height="48" alt="">
+        <span lang="en">Horizons</span>
+        <span class="brand-zh">每日博物</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="/horizons/" aria-current="page">首页</a>
+        <a href="/horizons/articles/">文章</a>
+        <a href="/horizons/disciplines/">学科</a>
+        <a href="/horizons/knowledge/">知识索引</a>
+        <a href="/horizons/about/">关于</a>
+      </nav>
+      <div class="utilities">
+        <a href="/horizons/articles/#filter-keyword" aria-label="搜索文章" title="搜索文章">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></svg>
         </a>
-        <span class="brand-divider" aria-hidden="true"></span>
-        <a class="brand-current" href="/horizons/" aria-label="认知演化引擎 Horizons · 返回首页">
-          <svg class="brand-mark" viewBox="0 0 36 36" width="36" height="36" aria-hidden="true" focusable="false">
-            <path d="M3 24h30" fill="none" stroke="currentColor" stroke-width="2.6"/>
-            <path class="brand-sun" d="M9 24a9 9 0 0 1 18 0Z" fill="currentColor"/>
-            <path d="M3 29.5h30" fill="none" stroke="currentColor" stroke-width="1" opacity=".4"/>
-            <path d="M18 5v5M6 8l2.6 2.6M30 8l-2.6 2.6" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".55"/>
-          </svg>
-          <span class="brand-text">
-            <span class="brand-zh">认知演化引擎</span>
-            <span class="brand-en" lang="en">Horizons · Cognitive Evolution Engine</span>
-          </span>
+        <a class="brand-origin" href="https://hisoutenshi.uk/" aria-label="全人類の緋想天 · 前往主站首页">
+          <span class="lineage-torii" aria-hidden="true"></span>主站 ↗
         </a>
       </div>
-      <p class="masthead-note">
-        <span class="masthead-edition">每日一刊</span>
-        <span class="masthead-date" title="最新一期的发布日期"><time datetime="2026-12-28">2026.12.28</time></span>
-      </p>
     </div>
   </header>
 
-  <nav class="site-nav" aria-label="主导航">
-    <div class="wrap">
-      <ul class="nav-list">
-        <li><a class="nav-link" href="/horizons/" aria-current="page"><span class="nav-no num" aria-hidden="true">01</span><span class="nav-label">首页</span></a></li>
-        <li><a class="nav-link" href="/horizons/articles/"><span class="nav-no num" aria-hidden="true">02</span><span class="nav-label">文章</span></a></li>
-        <li><a class="nav-link" href="/horizons/disciplines/"><span class="nav-no num" aria-hidden="true">03</span><span class="nav-label">学科</span></a></li>
-        <li><a class="nav-link" href="/horizons/knowledge/"><span class="nav-no num" aria-hidden="true">04</span><span class="nav-label">知识索引</span></a></li>
-        <li><a class="nav-link" href="/horizons/about/"><span class="nav-no num" aria-hidden="true">05</span><span class="nav-label">关于</span></a></li>
-      </ul>
-    </div>
-  </nav>
-
   <main id="main" class="site-main" tabindex="-1">
+<div class="wrap">
+  <article class="feature" aria-labelledby="lead-heading">
+    <p class="edition">
+      <span class="edition-label">最新一期</span>
+      <span lang="en">NO. 004</span>
+      <time datetime="2026-12-28">2026.12.28</time>
+    </p>
+    <img class="cover" src="/horizons/static/img/horizons/tide.webp?v=3fabd459" alt="" width="1440" height="960" fetchpriority="high">
+    <h1 class="headline" id="lead-heading"><a href="/horizons/articles/20261228-ritual-performativity-identity/" aria-label="为什么&#34;我愿意&#34;要在众目睽睽下说出来——仪式如何把私人感受变成公共事实">为什么“我愿意”要在众目睽睽下说出来<span class="subtitle"><span class="sr-only">——</span>仪式如何把私人感受变成公共事实</span></a></h1>
+    <p class="standfirst">读完这篇，你会弄懂一件事：为什么婚礼上的一句话能改变两个人的社会关系，而私下里说同一句话却什么都改变不了——以及这背后三层叠加的机制，还有这套机制在哪些条件下会彻底失效。</p>
+    <div class="feature-actions">
+      <a class="start" href="/horizons/articles/20261228-ritual-performativity-identity/">开始阅读 <span aria-hidden="true">→</span></a>
+      <span class="reading-info">
+  <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></svg>
+  约 10 分钟
+</span>
+<a class="jump-quiz" href="/horizons/articles/20261228-ritual-performativity-identity/#quiz-root">6 题自测</a>    </div>
+  </article>
 
-<section class="front" aria-labelledby="front-title">
-  <div class="wrap">
-    <div class="front-top">
-      <p class="kicker"><span class="kicker-mark" aria-hidden="true"></span>地平线 <span lang="en">/ HORIZONS</span><span class="kicker-dot" aria-hidden="true">·</span>一份关于“如何理解”的每日刊物</p>
-      <p class="front-coords">
-        <span class="hero-seal" aria-hidden="true"><span>探</span><span>索</span><span>日</span><span>新</span></span>
-        <span class="front-coords-text"><span lang="ja">有頂天より</span><span class="front-coords-en" lang="en">HISOU TENSHI · DAILY</span></span>
-      </p>
+  <section class="shelf" aria-labelledby="recent-heading">
+    <div class="shelf-head">
+      <h2 id="recent-heading">最近文章 <span lang="en">Recent issues</span></h2>
+      <a href="/horizons/articles/">全部文章 <span aria-hidden="true">→</span></a>
     </div>
-    <h1 id="front-title" class="front-title">
-      <span class="front-title-zh">认知演化<span class="front-title-tail">引擎</span></span>
-      <span class="front-title-en" lang="en">Horizons</span>
-    </h1>
-    <div class="front-lede">
-      <p class="front-lead">每天，向一个值得理解的问题多走一步。</p>
-      <p class="front-note">用解释型中文长文，讲清原理、机制与因果。阅读与反馈完全自愿——答错不会“记仇”，它只告诉我们，下一篇该从哪里讲起。</p>
-    </div>
-    <svg class="hero-emblem" viewBox="0 0 260 146" aria-hidden="true" focusable="false">
-      <defs>
-        <pattern id="hero-etch" width="4" height="4" patternUnits="userSpaceOnUse">
-          <path d="M-1 5L5 -1" stroke="currentColor" stroke-width=".9"/>
-        </pattern>
-      </defs>
-      <g fill="none" stroke="currentColor">
-        <path d="M32 111A98 98 0 0 1 228 111" stroke-width="1.2"/>
-        <path d="M49 111A81 81 0 0 1 211 111" stroke-dasharray="2 4" opacity=".55"/>
-        <g transform="translate(130 111)">
-<path transform="rotate(-15)" d="M98 0H103"/>
-<path transform="rotate(-30)" d="M98 0H103"/>
-<path transform="rotate(-45)" d="M98 0H108"/>
-<path transform="rotate(-60)" d="M98 0H103"/>
-<path transform="rotate(-75)" d="M98 0H103"/>
-<path transform="rotate(-90)" d="M98 0H108"/>
-<path transform="rotate(-105)" d="M98 0H103"/>
-<path transform="rotate(-120)" d="M98 0H103"/>
-<path transform="rotate(-135)" d="M98 0H108"/>
-<path transform="rotate(-150)" d="M98 0H103"/>
-<path transform="rotate(-165)" d="M98 0H103"/>
-<path d="M0 -98V-57" stroke-dasharray="2 4" opacity=".5"/>
-          <path d="M-44 0A44 44 0 0 1 44 0" stroke="var(--accent)"/>
-<path transform="rotate(-20)" d="M48 0H54" stroke="var(--accent)"/>
-<path transform="rotate(-30)" d="M48 0H60" stroke="var(--accent)"/>
-<path transform="rotate(-40)" d="M48 0H54" stroke="var(--accent)"/>
-<path transform="rotate(-50)" d="M48 0H54" stroke="var(--accent)"/>
-<path transform="rotate(-60)" d="M48 0H60" stroke="var(--accent)"/>
-<path transform="rotate(-70)" d="M48 0H54" stroke="var(--accent)"/>
-<path transform="rotate(-80)" d="M48 0H54" stroke="var(--accent)"/>
-<path transform="rotate(-90)" d="M48 0H60" stroke="var(--accent)"/>
-<path transform="rotate(-100)" d="M48 0H54" stroke="var(--accent)"/>
-<path transform="rotate(-110)" d="M48 0H54" stroke="var(--accent)"/>
-<path transform="rotate(-120)" d="M48 0H60" stroke="var(--accent)"/>
-<path transform="rotate(-130)" d="M48 0H54" stroke="var(--accent)"/>
-<path transform="rotate(-140)" d="M48 0H54" stroke="var(--accent)"/>
-<path transform="rotate(-150)" d="M48 0H60" stroke="var(--accent)"/>
-<path transform="rotate(-160)" d="M48 0H54" stroke="var(--accent)"/>
-<path transform="rotate(-170)" d="M48 0H54" stroke="var(--accent)"/>
-</g>
-      </g>
-      <path fill="currentColor" transform="translate(16 2)" d="M48 64q6 -1 9 3 2 -6 10 -6-7 3-10 9-3-4-9-6M66 54q4 -1 6 2 2-4 6-4-5 3-6 7-2-3-6-5"/>
-      <path class="plate-sun" d="M92 111a38 38 0 0 1 76 0Z"/>
-      <path stroke="var(--paper)" d="M93 105h74M94 100h72M96 94h68"/>
-      <path fill="var(--paper)" stroke="currentColor" d="M4 111V83l18 5 15-4 25 9 10-1 26 11 23 8Zm252 0V79l-22 9-9-3-11 6-17-4-24 12-7-1-27 13Z"/>
-      <path fill="url(#hero-etch)" d="M4 83l18 5 15-4 25 9 10-1 26 11 23 8H4ZM256 79l-22 9-9-3-11 6-17-4-24 12-7-1-27 13h117Z"/>
-      <path fill="currentColor" d="M4 88l19 10 10-2 16 7 9-1 29 9H4Zm252-3-28 13-13 1-16 8-29 4h86Z"/>
-      <path stroke="currentColor" stroke-width="1.8" d="M3 111H257"/>
-      <path stroke="currentColor" opacity=".5" d="M5 116h79m-58 5h42m-22 5h49m81-10h78m-59 5h28m-61 5h36m-119 5h24m49 1h17"/>
-      <path stroke="var(--accent)" stroke-width="2" d="M94 116h72m-62 5h42m5 0h7m-47 5h37m-41 5h28m-17 5h23m-17 5h9"/>
-    </svg>
-    <div class="tick-rule" aria-hidden="true"></div>
-  </div>
-</section>
-
-<section class="lead" aria-labelledby="lead-heading">
-  <div class="wrap lead-grid">
-    <div class="lead-text">
-      <p class="kicker">最新文章 <span lang="en">/ Latest</span><span class="kicker-dot" aria-hidden="true">·</span>总第 04 期</p>
-      <h2 id="lead-heading" class="lead-title"><a href="/horizons/articles/20261228-ritual-performativity-identity/">为什么&#34;我愿意&#34;要在众目睽睽下说出来——仪式如何把私人感受变成公共事实</a></h2>
-      <p class="lead-standfirst">读完这篇，你会弄懂一件事：为什么婚礼上的一句话能改变两个人的社会关系，而私下里说同一句话却什么都改变不了——以及这背后三层叠加的机制，还有这套机制在哪些条件下会彻底失效。</p>
-      <div class="lead-meta">
-        <time datetime="2026-12-28">2026.12.28</time>
-        <span class="badge">跨学科</span>
-        <a class="tag" href="/horizons/disciplines/society_culture_anthropology/">社会、人类与文化</a>
-        <a class="tag" href="/horizons/disciplines/philosophy_religion_thought/">哲学、宗教与思想</a>
-      </div>
-      <div class="lead-actions">
-        <a class="read-more" href="/horizons/articles/20261228-ritual-performativity-identity/">阅读全文<span class="arrow" aria-hidden="true">→</span></a>
-        <a class="lead-secondary" href="#recent-heading">或先浏览本期目录</a>
-      </div>
-    </div>
-    <figure class="plate lead-plate">
-<svg class="plate-svg js-solar-plate" viewBox="0 0 560 476" role="img" data-solar-plate="shanghai"
-     aria-label="日出与正午。面向东方，左北右南。朱红半日升起于群山之间，水面映出日光。虚线在量角弧上指示上海正午太阳高度角的估算值。">
-  <defs>
-    <pattern id="hp-etch" width="5" height="5" patternUnits="userSpaceOnUse">
-      <path d="M-1 6L6 -1" stroke="currentColor" stroke-width="1" opacity=".48"/>
-    </pattern>
-    <pattern id="hp-water" width="82" height="11" patternUnits="userSpaceOnUse">
-      <path d="M0 2H36m6 0h40M11 7H68m5 0h4" stroke="currentColor" stroke-width=".9" opacity=".32"/>
-    </pattern>
-    <path id="hp-ridges" d="M16 279l20 9 12-2 19 9 12-3 26 10 14-3 21 9 11 1 24 12 49 11H16Z
-      M544 265l-24 12-9-1-20 8-9 7-17-3-14 8-10-1-29 13-17 3-13 7-47 14H544Z"/>
-    <path id="hp-bird" d="M-11 -2Q-3 -3 0 2Q2 -4 10 -6Q3 -2 0 5Q-4 0 -11 -2" fill="currentColor"/>
-  </defs>
-
-  <rect x="1" y="1" width="558" height="474" class="p-panel"/>
-  <path d="M16 77H544M16 398H544" stroke="currentColor" stroke-width="1.3"/>
-  <text x="20" y="33" class="p-mono" fill="var(--accent-dark)" font-size="13" letter-spacing="2">地平观测</text>
-  <text x="19" y="63" class="p-serif p-ink" font-size="26" font-weight="700" letter-spacing="3">日出与正午</text>
-  <g text-anchor="end" class="p-mono p-muted" font-size="13">
-    <text x="540" y="34" letter-spacing="1.6">HORIZONS OBSERVATORY</text>
-    <text x="540" y="60" letter-spacing="1">31.23° N　121.47° E</text>
-  </g>
-
-  <!-- Graduated limb and construction lines. -->
-  <g transform="translate(280 332)" fill="none" stroke="currentColor">
-    <path d="M-212 0A212 212 0 0 1 212 0" stroke-width="1.6"/>
-    <path d="M-226 0A226 226 0 0 1 226 0" opacity=".55"/>
-    <g stroke-width="1">
-<path transform="rotate(-3)" d="M212 0H219"/>
-<path transform="rotate(-6)" d="M212 0H219"/>
-<path transform="rotate(-9)" d="M212 0H219"/>
-<path transform="rotate(-12)" d="M212 0H219"/>
-<path transform="rotate(-15)" d="M212 0H226"/>
-<path transform="rotate(-18)" d="M212 0H219"/>
-<path transform="rotate(-21)" d="M212 0H219"/>
-<path transform="rotate(-24)" d="M212 0H219"/>
-<path transform="rotate(-27)" d="M212 0H219"/>
-<path transform="rotate(-30)" d="M212 0H226"/>
-<path transform="rotate(-33)" d="M212 0H219"/>
-<path transform="rotate(-36)" d="M212 0H219"/>
-<path transform="rotate(-39)" d="M212 0H219"/>
-<path transform="rotate(-42)" d="M212 0H219"/>
-<path transform="rotate(-45)" d="M212 0H226"/>
-<path transform="rotate(-48)" d="M212 0H219"/>
-<path transform="rotate(-51)" d="M212 0H219"/>
-<path transform="rotate(-54)" d="M212 0H219"/>
-<path transform="rotate(-57)" d="M212 0H219"/>
-<path transform="rotate(-60)" d="M212 0H226"/>
-<path transform="rotate(-63)" d="M212 0H219"/>
-<path transform="rotate(-66)" d="M212 0H219"/>
-<path transform="rotate(-69)" d="M212 0H219"/>
-<path transform="rotate(-72)" d="M212 0H219"/>
-<path transform="rotate(-75)" d="M212 0H226"/>
-<path transform="rotate(-78)" d="M212 0H219"/>
-<path transform="rotate(-81)" d="M212 0H219"/>
-<path transform="rotate(-84)" d="M212 0H219"/>
-<path transform="rotate(-87)" d="M212 0H219"/>
-<path transform="rotate(-90)" d="M212 0H226"/>
-<path transform="rotate(-93)" d="M212 0H219"/>
-<path transform="rotate(-96)" d="M212 0H219"/>
-<path transform="rotate(-99)" d="M212 0H219"/>
-<path transform="rotate(-102)" d="M212 0H219"/>
-<path transform="rotate(-105)" d="M212 0H226"/>
-<path transform="rotate(-108)" d="M212 0H219"/>
-<path transform="rotate(-111)" d="M212 0H219"/>
-<path transform="rotate(-114)" d="M212 0H219"/>
-<path transform="rotate(-117)" d="M212 0H219"/>
-<path transform="rotate(-120)" d="M212 0H226"/>
-<path transform="rotate(-123)" d="M212 0H219"/>
-<path transform="rotate(-126)" d="M212 0H219"/>
-<path transform="rotate(-129)" d="M212 0H219"/>
-<path transform="rotate(-132)" d="M212 0H219"/>
-<path transform="rotate(-135)" d="M212 0H226"/>
-<path transform="rotate(-138)" d="M212 0H219"/>
-<path transform="rotate(-141)" d="M212 0H219"/>
-<path transform="rotate(-144)" d="M212 0H219"/>
-<path transform="rotate(-147)" d="M212 0H219"/>
-<path transform="rotate(-150)" d="M212 0H226"/>
-<path transform="rotate(-153)" d="M212 0H219"/>
-<path transform="rotate(-156)" d="M212 0H219"/>
-<path transform="rotate(-159)" d="M212 0H219"/>
-<path transform="rotate(-162)" d="M212 0H219"/>
-<path transform="rotate(-165)" d="M212 0H226"/>
-<path transform="rotate(-168)" d="M212 0H219"/>
-<path transform="rotate(-171)" d="M212 0H219"/>
-<path transform="rotate(-174)" d="M212 0H219"/>
-<path transform="rotate(-177)" d="M212 0H219"/>
-</g>
-    <g opacity=".27" stroke-dasharray="3 5">
-      <path d="M-159 0A159 159 0 0 1 159 0M-116 0A116 116 0 0 1 116 0"/>
-<path transform="rotate(-15)" d="M90 0H212"/>
-<path transform="rotate(-30)" d="M90 0H212"/>
-<path transform="rotate(-45)" d="M90 0H212"/>
-<path transform="rotate(-60)" d="M90 0H212"/>
-<path transform="rotate(-75)" d="M90 0H212"/>
-<path transform="rotate(-90)" d="M90 0H212"/>
-<path transform="rotate(-105)" d="M90 0H212"/>
-<path transform="rotate(-120)" d="M90 0H212"/>
-<path transform="rotate(-135)" d="M90 0H212"/>
-<path transform="rotate(-150)" d="M90 0H212"/>
-<path transform="rotate(-165)" d="M90 0H212"/>
-</g>
-  </g>
-  <g class="p-mono p-muted" text-anchor="middle" font-size="14">
-    <text x="72" y="217">30°</text><text x="160" y="130">60°</text>
-    <text x="280" y="98">90°</text>
-    <text x="400" y="130">60°</text><text x="488" y="217">30°</text>
-    <text x="31" y="247">N</text><text x="529" y="247">S</text>
-  </g>
-  <path d="M41 257H21l5-4m-5 4 5 4M519 257h20l-5-4m5 4-5 4" fill="none" stroke="currentColor"/>
-  <use href="#hp-bird" transform="translate(159 252) rotate(8)"/>
-  <use href="#hp-bird" transform="translate(189 236) scale(.74)"/>
-  <use href="#hp-bird" transform="translate(195 260) scale(.5)"/>
-
-  <!-- Sun, with an unprinted band between the disc and the radiating strokes. -->
-  <g transform="translate(280 332)">
-    <g fill="none" stroke="var(--accent)">
-      <path d="M-79 0A79 79 0 0 1 79 0"/>
-<path transform="rotate(-5)" d="M85 0H96" stroke-width="1.3"/>
-<path transform="rotate(-10)" d="M85 0H96" stroke-width="1.3"/>
-<path transform="rotate(-15)" d="M85 0H106" stroke-width="1.3"/>
-<path transform="rotate(-20)" d="M85 0H96" stroke-width="1.3"/>
-<path transform="rotate(-25)" d="M85 0H96" stroke-width="1.3"/>
-<path transform="rotate(-30)" d="M85 0H106" stroke-width="1.3"/>
-<path transform="rotate(-35)" d="M85 0H96" stroke-width="1.3"/>
-<path transform="rotate(-40)" d="M85 0H96" stroke-width="1.3"/>
-<path transform="rotate(-45)" d="M85 0H106" stroke-width="1.3"/>
-<path transform="rotate(-50)" d="M85 0H96" stroke-width="1.3"/>
-<path transform="rotate(-55)" d="M85 0H96" stroke-width="1.3"/>
-<path transform="rotate(-60)" d="M85 0H106" stroke-width="1.3"/>
-<path transform="rotate(-65)" d="M85 0H96" stroke-width="1.3"/>
-<path transform="rotate(-70)" d="M85 0H96" stroke-width="1.3"/>
-<path transform="rotate(-75)" d="M85 0H106" stroke-width="1.3"/>
-<path transform="rotate(-80)" d="M85 0H96" stroke-width="1.3"/>
-<path transform="rotate(-85)" d="M85 0H96" stroke-width="1.3"/>
-<path transform="rotate(-90)" d="M85 0H106" stroke-width="1.3"/>
-<path transform="rotate(-95)" d="M85 0H96" stroke-width="1.3"/>
-<path transform="rotate(-100)" d="M85 0H96" stroke-width="1.3"/>
-<path transform="rotate(-105)" d="M85 0H106" stroke-width="1.3"/>
-<path transform="rotate(-110)" d="M85 0H96" stroke-width="1.3"/>
-<path transform="rotate(-115)" d="M85 0H96" stroke-width="1.3"/>
-<path transform="rotate(-120)" d="M85 0H106" stroke-width="1.3"/>
-<path transform="rotate(-125)" d="M85 0H96" stroke-width="1.3"/>
-<path transform="rotate(-130)" d="M85 0H96" stroke-width="1.3"/>
-<path transform="rotate(-135)" d="M85 0H106" stroke-width="1.3"/>
-<path transform="rotate(-140)" d="M85 0H96" stroke-width="1.3"/>
-<path transform="rotate(-145)" d="M85 0H96" stroke-width="1.3"/>
-<path transform="rotate(-150)" d="M85 0H106" stroke-width="1.3"/>
-<path transform="rotate(-155)" d="M85 0H96" stroke-width="1.3"/>
-<path transform="rotate(-160)" d="M85 0H96" stroke-width="1.3"/>
-<path transform="rotate(-165)" d="M85 0H106" stroke-width="1.3"/>
-<path transform="rotate(-170)" d="M85 0H96" stroke-width="1.3"/>
-<path transform="rotate(-175)" d="M85 0H96" stroke-width="1.3"/>
-</g>
-    <path d="M-71 0A71 71 0 0 1 71 0Z" class="plate-sun"/>
-    <path d="M-71 -5H71M-70 -11H70M-69 -18H69M-67 -26H67M-62 -35H62" stroke="var(--paper)" opacity=".65"/>
-  </g>
-
-  <!-- Three distances of relief, printed in successively denser ink. -->
-  <path fill="var(--paper-3)" stroke="var(--rule-strong)" stroke-width=".8"
-        d="M16 332V271l16 7 20-6 20 8 19-5 21 11 8-1 26 14 15-4 22 10 14-2 26 15 25 14Z
-           M544 332V280l-45 10-21-14-33 14-22-7-12 8-13 1-27 15-12-3-16 9-31 19Z"/>
-  <use href="#hp-ridges" fill="var(--paper)"/>
-  <use href="#hp-ridges" fill="url(#hp-etch)" stroke="currentColor"/>
-  <path fill="currentColor" d="M16 286l22 13 12-1 30 13 9-1 19 7 15 1 22 9 31 5H16Z
-    M544 287l-17 2-28 14-19 2-30 13-24 3-15 6-25 5H544Z"/>
-  <path d="M16 332H544" stroke="currentColor" stroke-width="2"/>
-  <path fill="url(#hp-water)" d="M16 334H544V396H16Z"/>
-  <path stroke="var(--accent)" stroke-width="2.5"
-        d="M209 337H351M224 342H268m6 0h60M239 348H320M227 354H296m7 0h24M245 361H306M253 368H315M266 375H293M258 382H282M280 389H296"/>
-  <path fill="currentColor" d="M16 334H162l-72 6 19 3-93 5ZM544 334H394l48 6-23 3 94 5-21 4 52 5Z"/>
-
-  <!-- The centre of the sight follows the inner rim at r=212. -->
-  <g transform="translate(280 332)" fill="none" stroke="var(--accent)" stroke-width="2">
-    <path class="js-solar-arc" d="M116 0A116 116 0 0 0 60.1 -99.2"/>
-    <g class="js-solar-ray" transform="rotate(-58.8)">
-      <path class="js-solar-line" d="M105 0H212" stroke-dasharray="6 4"/>
-      <circle class="p-target" cx="212" r="9"/>
-      <circle cx="212" r="3.6" class="plate-sun" stroke="none"/>
-    </g>
-  </g>
-
-  <text x="20" y="430" class="p-serif p-ink" font-size="19" font-weight="700" letter-spacing="2">上海</text>
-  <text x="20" y="455" class="p-mono p-muted" font-size="13" letter-spacing="1.6">SHANGHAI</text>
-  <path d="M126 416V457" stroke="var(--rule-strong)"/>
-  <text x="148" y="430" class="p-serif p-ink" font-size="18" font-weight="700">正午太阳高度角</text>
-  <text x="148" y="455" class="p-mono p-muted" font-size="13" letter-spacing="1.4">NOON ALTITUDE</text>
-  <text x="540" y="450" class="p-mono js-solar-value" text-anchor="end" font-size="37" fill="var(--accent-dark)">春分 ≈ 58.8°</text>
-</svg>      <figcaption class="plate-caption">
-        <div class="plate-caption-body">
-          <p class="plate-caption-title">竖起一米高的杆，正午的影子有多长？</p>
-          <p class="plate-caption-text">红日从两山之间升起。朱红虚线与地平线的夹角，表示上海正午的太阳高度角。<span class="js-shadow">春分时，直杆在水平地面上的影子约长 0.61 米。</span></p>
-        </div>
-      </figcaption>
-    </figure>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="threads-heading">
-  <div class="wrap">
-    <div class="section-bar">
-      <h2 class="section-title" id="threads-heading"><span class="sec-no num" aria-hidden="true">01</span><span class="sec-label">继续线索</span><span class="sec-en" lang="en">Threads to follow</span></h2>
-      <span class="sec-aside">从最近几篇里，接着往下想</span>
-    </div>
-    <ol class="thread-list">
-      <li class="thread">
-        <article>
-          <p class="thread-no num" aria-hidden="true">线索 01</p>
-          <h3 class="thread-title"><a href="/horizons/articles/20261227-bronze-disease-chloride-corrosion/">手指一碰掉渣：青铜器为什么会&#34;生病&#34;</a></h3>
-          <p class="thread-summary">读完这篇，你会弄懂同一座墓坑里的青铜器为何命运迥异——一件光洁如初，另一件轻触即碎——以及那个让少量氯离子持续腐蚀几千年的自驱动循环是怎么运转的，又在什么条件下能被切断。</p>
-          <p class="thread-meta">
-            <span class="badge">邻近拓展</span>
-            <a class="tag" href="/horizons/disciplines/history_archaeology_heritage/">历史、考古与遗产</a>
-            <time datetime="2026-12-27">2026.12.27</time>
-          </p>
-          <a class="thread-link" href="/horizons/articles/20261227-bronze-disease-chloride-corrosion/" aria-label="阅读《手指一碰掉渣：青铜器为什么会&#34;生病&#34;》">接着读<span class="arrow" aria-hidden="true">→</span></a>
-        </article>
+    <ol class="past-issues">
+      <li>
+        <a class="issue-link" href="/horizons/articles/20261227-bronze-disease-chloride-corrosion/">
+          <img alt="" width="1440" height="960" src="/horizons/static/img/horizons/islands.webp?v=a392f867" loading="lazy">
+          <p class="byline"><time datetime="2026-12-27">2026.12.27</time>
+<span>历史、考古与遗产</span>          </p>
+          <h3>手指一碰掉渣：青铜器为什么会“生病”</h3>
+          <span class="reading-info">
+  <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></svg>
+  约 8 分钟
+</span>
+        </a>
       </li>
-      <li class="thread">
-        <article>
-          <p class="thread-no num" aria-hidden="true">线索 02</p>
-          <h3 class="thread-title"><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></h3>
-          <p class="thread-summary">读完这篇，你会弄懂语言模型「编造」内容的根本原因：它从来不是在查询事实，而是在按统计规律填空；你也会明白为什么人类能说「我好像记错了」，而模型却不能——以及这个差异对你使用 AI 时的判断有什么实际意义。</p>
-          <p class="thread-meta">
-            <span class="badge">前沿探索</span>
-            <a class="tag" href="/horizons/disciplines/engineering_technology_information/">工程、技术与信息</a>
-            <a class="tag" href="/horizons/disciplines/education_psychology_behavior/">教育、心理与行为</a>
-            <time datetime="2026-12-26">2026.12.26</time>
-          </p>
-          <a class="thread-link" href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/" aria-label="阅读《一本正经的填空——语言模型为什么会编造一篇查无此文的论文》">接着读<span class="arrow" aria-hidden="true">→</span></a>
-        </article>
+      <li>
+        <a class="issue-link" href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">
+          <img alt="" width="1440" height="960" src="/horizons/static/img/horizons/eclipse.webp?v=0e6dbbe7" loading="lazy">
+          <p class="byline"><time datetime="2026-12-26">2026.12.26</time>
+<span>工程、技术与信息</span>          </p>
+          <h3>一本正经的填空——语言模型为什么会编造一篇查无此文的论文</h3>
+          <span class="reading-info">
+  <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></svg>
+  约 9 分钟
+</span>
+        </a>
       </li>
-      <li class="thread">
-        <article>
-          <p class="thread-no num" aria-hidden="true">线索 03</p>
-          <h3 class="thread-title"><a href="/horizons/articles/20261225-ancient-opera-stage-acoustics/">古戏台的无声设计：一套没有话筒的扩音系统</a></h3>
-          <p class="thread-summary">古戏台不用话筒，靠的是低矮天花与藻井把散逸的声能折回观众席，再配合人耳的优先效应把短延迟反射并进唱腔里。本文拆解这套无源扩音系统的声学逻辑：亭式戏台的“声音外壳”怎样向观众和演员提供有益反射，约 1–50 毫秒的反射为什么听起来浑然一体，台板下埋瓮的传说卡在哪一环，以及哪些改动会让这套系统失效。</p>
-          <p class="thread-meta">
-            <span class="badge">跨学科</span>
-            <a class="tag" href="/horizons/disciplines/arts_design/">艺术与设计</a>
-            <a class="tag" href="/horizons/disciplines/engineering_technology_information/">工程、技术与信息</a>
-            <time datetime="2026-12-25">2026.12.25</time>
-          </p>
-          <a class="thread-link" href="/horizons/articles/20261225-ancient-opera-stage-acoustics/" aria-label="阅读《古戏台的无声设计：一套没有话筒的扩音系统》">接着读<span class="arrow" aria-hidden="true">→</span></a>
-        </article>
+      <li>
+        <a class="issue-link" href="/horizons/articles/20261225-ancient-opera-stage-acoustics/">
+          <img alt="" width="1440" height="960" src="/horizons/static/img/horizons/train.webp?v=8108477a" loading="lazy">
+          <p class="byline"><time datetime="2026-12-25">2026.12.25</time>
+<span>艺术与设计</span>          </p>
+          <h3>古戏台的无声设计：一套没有话筒的扩音系统</h3>
+          <span class="reading-info">
+  <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></svg>
+  约 7 分钟
+</span>
+        </a>
       </li>
     </ol>
-  </div>
-</section>
+  </section>
 
-<section class="section" id="recent" aria-labelledby="recent-heading">
-  <div class="wrap">
-    <div class="section-bar">
-      <h2 class="section-title" id="recent-heading"><span class="sec-no num" aria-hidden="true">02</span><span class="sec-label">最近文章</span><span class="sec-en" lang="en">Contents</span></h2>
-      <a class="sec-more" href="/horizons/articles/">全部 4 篇 <span class="arrow" aria-hidden="true">→</span></a>
+  <section class="shelf" aria-labelledby="map-heading">
+    <div class="shelf-head">
+      <h2 id="map-heading">探索学科 <span lang="en">Disciplines</span></h2>
+      <a href="/horizons/disciplines/">学科总览 <span aria-hidden="true">→</span></a>
     </div>
-    <ol class="issue-list">
-      <li class="issue">
-        <span class="issue-no num" aria-hidden="true">01</span>
-        <div class="issue-body">
-          <h3 class="issue-title"><a href="/horizons/articles/20261228-ritual-performativity-identity/">为什么&#34;我愿意&#34;要在众目睽睽下说出来——仪式如何把私人感受变成公共事实</a></h3>
-          <p class="issue-meta">
-            <time datetime="2026-12-28">2026.12.28</time>
-            <span class="meta-sep" aria-hidden="true">·</span><span>跨学科</span>
-            <a class="tag" href="/horizons/disciplines/society_culture_anthropology/">社会、人类与文化</a>
-            <a class="tag" href="/horizons/disciplines/philosophy_religion_thought/">哲学、宗教与思想</a>
-          </p>
-        </div>
-        <span class="issue-go" aria-hidden="true">→</span>
-      </li>
-      <li class="issue">
-        <span class="issue-no num" aria-hidden="true">02</span>
-        <div class="issue-body">
-          <h3 class="issue-title"><a href="/horizons/articles/20261227-bronze-disease-chloride-corrosion/">手指一碰掉渣：青铜器为什么会&#34;生病&#34;</a></h3>
-          <p class="issue-meta">
-            <time datetime="2026-12-27">2026.12.27</time>
-            <span class="meta-sep" aria-hidden="true">·</span><span>邻近拓展</span>
-            <a class="tag" href="/horizons/disciplines/history_archaeology_heritage/">历史、考古与遗产</a>
-          </p>
-        </div>
-        <span class="issue-go" aria-hidden="true">→</span>
-      </li>
-      <li class="issue">
-        <span class="issue-no num" aria-hidden="true">03</span>
-        <div class="issue-body">
-          <h3 class="issue-title"><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></h3>
-          <p class="issue-meta">
-            <time datetime="2026-12-26">2026.12.26</time>
-            <span class="meta-sep" aria-hidden="true">·</span><span>前沿探索</span>
-            <a class="tag" href="/horizons/disciplines/engineering_technology_information/">工程、技术与信息</a>
-            <a class="tag" href="/horizons/disciplines/education_psychology_behavior/">教育、心理与行为</a>
-          </p>
-        </div>
-        <span class="issue-go" aria-hidden="true">→</span>
-      </li>
-      <li class="issue">
-        <span class="issue-no num" aria-hidden="true">04</span>
-        <div class="issue-body">
-          <h3 class="issue-title"><a href="/horizons/articles/20261225-ancient-opera-stage-acoustics/">古戏台的无声设计：一套没有话筒的扩音系统</a></h3>
-          <p class="issue-meta">
-            <time datetime="2026-12-25">2026.12.25</time>
-            <span class="meta-sep" aria-hidden="true">·</span><span>跨学科</span>
-            <a class="tag" href="/horizons/disciplines/arts_design/">艺术与设计</a>
-            <a class="tag" href="/horizons/disciplines/engineering_technology_information/">工程、技术与信息</a>
-          </p>
-        </div>
-        <span class="issue-go" aria-hidden="true">→</span>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<section class="section section-coverage" aria-labelledby="coverage-heading">
-  <div class="wrap">
-    <div class="section-bar">
-      <h2 class="section-title" id="coverage-heading"><span class="sec-no num" aria-hidden="true">03</span><span class="sec-label">学科覆盖概览</span><span class="sec-en" lang="en">The map</span></h2>
-      <a class="sec-more" href="/horizons/disciplines/">打开完整地图 <span class="arrow" aria-hidden="true">→</span></a>
-    </div>
-    <p class="section-note">共 4 篇文章。多学科交叉文章按权重分摊计入长期与近期窗口，合计守恒——地图不重复计数。</p>
-    <ol class="coverage-list">
+    <nav class="fields" aria-label="按学科浏览">
+      <a href="/horizons/disciplines/philosophy_religion_thought/">哲学、宗教与思想</a>
+      <a href="/horizons/disciplines/history_archaeology_heritage/">历史、考古与遗产</a>
+      <a href="/horizons/disciplines/language_literature_communication/">语言、文学与传播</a>
+      <a href="/horizons/disciplines/arts_design/">艺术与设计</a>
+      <a href="/horizons/disciplines/society_culture_anthropology/">社会、人类与文化</a>
+      <a href="/horizons/disciplines/education_psychology_behavior/">教育、心理与行为</a>
+      <a href="/horizons/disciplines/economics_management/">经济与管理</a>
+      <a href="/horizons/disciplines/politics_law_military_governance/">政治、法律、军事与治理</a>
+      <a href="/horizons/disciplines/math_natural_sciences/">数学与自然科学</a>
+      <a href="/horizons/disciplines/engineering_technology_information/">工程、技术与信息</a>
+      <a href="/horizons/disciplines/agriculture_food_veterinary/">农业、食品与兽医</a>
+      <a href="/horizons/disciplines/medicine_health/">医学与健康</a>
+      <a href="/horizons/disciplines/sports_leisure_lifestyle_services/">体育、休闲与生活服务</a>
+      <a href="/horizons/disciplines/buffer_emerging/">缓冲区与新兴</a>
+    </nav>
+    <details class="coverage">
+      <summary>学科覆盖概览</summary>
+      <p class="section-note">共 4 篇。跨学科文章按权重分摊篇数，横条最长的学科累计篇数最多。</p>
+      <ol class="coverage-list">
   <li class="coverage-row">
     <div class="coverage-head">
       <h3 class="coverage-name"><a href="/horizons/disciplines/philosophy_religion_thought/">哲学、宗教与思想</a></h3>
@@ -764,49 +427,18 @@
   </li>
 </ol>
 <p class="coverage-key"><span class="key-swatch" aria-hidden="true"></span> 横条长度为长期等效篇数（以当前最大值为满格）。目标长期占比见每行数字。</p>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="explore-heading">
-  <div class="wrap">
-    <div class="section-bar">
-      <h2 class="section-title" id="explore-heading"><span class="sec-no num" aria-hidden="true">04</span><span class="sec-label">探索入口</span><span class="sec-en" lang="en">Ways in</span></h2>
-      <span class="sec-aside">三条路线，任选其一</span>
-    </div>
-    <nav class="explore-grid" aria-label="探索入口">
-      <a class="explore-link" href="/horizons/disciplines/">
-        <span class="explore-no num" aria-hidden="true">01</span>
-        <span class="explore-body"><span class="explore-title">按学科进入</span><span class="explore-desc">沿着一条长期线索，查看这个学科的篇目、二级基础标签与覆盖。</span></span>
-        <span class="explore-go" aria-hidden="true">→</span>
-      </a>
-      <a class="explore-link" href="/horizons/articles/">
-        <span class="explore-no num" aria-hidden="true">02</span>
-        <span class="explore-body"><span class="explore-title">翻阅文章档案</span><span class="explore-desc">按年份与关键词，找到已经写下的全部解释。</span></span>
-        <span class="explore-go" aria-hidden="true">→</span>
-      </a>
-      <a class="explore-link" href="/horizons/knowledge/">
-        <span class="explore-no num" aria-hidden="true">03</span>
-        <span class="explore-body"><span class="explore-title">历史知识索引</span><span class="explore-desc">概念、理论与关键词，以及它们各自落在哪些文章里。</span></span>
-        <span class="explore-go" aria-hidden="true">→</span>
-      </a>
-      <a class="explore-link" href="/horizons/about/">
-        <span class="explore-no num" aria-hidden="true">04</span>
-        <span class="explore-body"><span class="explore-title">这个站点怎么读</span><span class="explore-desc">设计原则、反馈方式，以及“探索而非考试”的意思。</span></span>
-        <span class="explore-go" aria-hidden="true">→</span>
-      </a>
-    </nav>
-  </div>
-</section>
-
+    </details>
+  </section>
+</div>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
       <div class="footer-top">
         <div class="footer-brand">
-          <p class="footer-title">认知演化引擎 <span class="footer-title-en" lang="en">Horizons</span></p>
-          <p class="footer-motto">探索而非考试。</p>
-          <p class="footer-note">每天，向一个值得理解的问题多走一步。阅读与反馈完全自愿，答错不会被“记仇”。</p>
+          <p class="footer-title">Horizons · 每日博物</p>
+          <p class="footer-motto">每天，向一个值得理解的问题多走一步。</p>
+          <p class="footer-note">由认知演化引擎编写。每篇附有出处与自测，读完后可以试着用新学到的原理解释另一个现象。</p>
         </div>
         <nav class="footer-nav" aria-label="页脚导航">
           <p class="footer-label">栏目 <span lang="en">Index</span></p>
@@ -833,17 +465,17 @@
         <a class="lineage-copy" href="https://github.com/Hisou-Tenshi">主站 © 2022–<span data-site-year>2026</span> GitHub@Hisou-Tenshi</a>
       </div>
       <p class="footer-legal">
-        <span>© <span data-site-year>2026</span> Cognitive Evolution Engine</span>
-<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-28T03:06:31Z">2026-12-28</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 原创正文保留所有权利并适用 No Capture · 第三方图片按图注许可使用</span>
+        <span>© <span data-site-year>2026</span> Horizons · 每日博物</span>
+<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-28T05:49:16Z">2026-12-28</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 原创正文保留所有权利并适用 No Capture · 第三方图片按图注许可使用</span>
         <span class="footer-sep" aria-hidden="true">/</span><span>本站政策：<a href="https://hisoutenshi.uk/terms-and-conditions/" target="_blank" rel="noopener noreferrer">服务条款</a> · <a href="https://hisoutenshi.uk/privacy-policy/" target="_blank" rel="noopener noreferrer">隐私政策</a> · <a href="https://hisoutenshi.uk/terms-and-conditions/#content-license" target="_blank" rel="noopener noreferrer">文本许可</a></span>
-        <span class="footer-sep" aria-hidden="true">/</span><span class="footer-end" lang="en">END OF PLATE</span>
+        <span class="footer-sep" aria-hidden="true">/</span><span class="footer-end" lang="en">HORIZONS</span>
       </p>
     </div>
   </footer>
 
   <script src="/horizons/static/vendor/katex/katex.min.js?v=fa140498" defer></script>
   <script src="/horizons/static/vendor/katex/contrib/auto-render.min.js?v=e5372d19" defer></script>
-  <script src="/horizons/static/js/site.js?v=1f4c948b" defer></script>
+  <script src="/horizons/static/js/site.js?v=be35dc70" defer></script>
   <script src="/horizons/static/js/community.js?v=3a014dab" defer></script>
 </body>
 </html>

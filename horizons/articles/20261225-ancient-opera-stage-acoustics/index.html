@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>古戏台的无声设计：一套没有话筒的扩音系统 · Cognitive Evolution Engine</title>
+  <title>古戏台的无声设计：一套没有话筒的扩音系统 · Horizons · 每日博物</title>
   <meta name="description" content="古戏台不用话筒，靠的是低矮天花与藻井把散逸的声能折回观众席，再配合人耳的优先效应把短延迟反射并进唱腔里。本文拆解这套无源扩音系统的声学逻辑：亭式戏台的“声音外壳”怎样向观众和演员提供有益反射，约 1–50 毫秒的反射为什么听起来浑然一体，台板下埋瓮的传说卡在哪一环，以及哪些改动会让这套系统失效。">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f2ede2" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
-  <link rel="icon" href="/horizons/static/favicon.svg?v=553208e9" type="image/svg+xml">
+  <meta name="theme-color" content="#faf9f4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#102226" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/horizons/static/favicon.svg?v=001c713d" type="image/svg+xml">
   <link rel="stylesheet" href="/horizons/static/vendor/katex/katex.min.css?v=00e0b094">
-  <link rel="stylesheet" href="/horizons/static/css/style.css?v=f4a45df0">
+  <link rel="stylesheet" href="/horizons/static/css/style.css?v=9ea0c2b7">
   <script type="application/json" id="community-config">{"api_base": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev", "enabled": true, "oauth_login_url": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev/api/auth/login", "site_origin": "https://hisoutenshi.uk"}</script>
 </head>
 <body class="page page-article">
@@ -18,43 +18,28 @@
 
   <header class="masthead">
     <div class="wrap masthead-inner">
-      <div class="brand">
-        <a class="brand-origin" href="https://hisoutenshi.uk/" aria-label="全人類の緋想天 · 前往主站首页">
-          <span class="brand-torii" aria-hidden="true"></span>
-          <span class="brand-origin-name" lang="ja">全人類の緋想天</span>
+      <a class="brand-current" href="/horizons/" aria-label="Horizons 每日博物 · 首页">
+        <img src="/horizons/static/favicon.svg?v=001c713d" width="48" height="48" alt="">
+        <span lang="en">Horizons</span>
+        <span class="brand-zh">每日博物</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="/horizons/">首页</a>
+        <a href="/horizons/articles/" aria-current="page">文章</a>
+        <a href="/horizons/disciplines/">学科</a>
+        <a href="/horizons/knowledge/">知识索引</a>
+        <a href="/horizons/about/">关于</a>
+      </nav>
+      <div class="utilities">
+        <a href="/horizons/articles/#filter-keyword" aria-label="搜索文章" title="搜索文章">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></svg>
         </a>
-        <span class="brand-divider" aria-hidden="true"></span>
-        <a class="brand-current" href="/horizons/" aria-label="认知演化引擎 Horizons · 返回首页">
-          <svg class="brand-mark" viewBox="0 0 36 36" width="36" height="36" aria-hidden="true" focusable="false">
-            <path d="M3 24h30" fill="none" stroke="currentColor" stroke-width="2.6"/>
-            <path class="brand-sun" d="M9 24a9 9 0 0 1 18 0Z" fill="currentColor"/>
-            <path d="M3 29.5h30" fill="none" stroke="currentColor" stroke-width="1" opacity=".4"/>
-            <path d="M18 5v5M6 8l2.6 2.6M30 8l-2.6 2.6" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".55"/>
-          </svg>
-          <span class="brand-text">
-            <span class="brand-zh">认知演化引擎</span>
-            <span class="brand-en" lang="en">Horizons · Cognitive Evolution Engine</span>
-          </span>
+        <a class="brand-origin" href="https://hisoutenshi.uk/" aria-label="全人類の緋想天 · 前往主站首页">
+          <span class="lineage-torii" aria-hidden="true"></span>主站 ↗
         </a>
       </div>
-      <p class="masthead-note">
-        <span class="masthead-edition">每日一刊</span>
-        <span class="masthead-date" title="最新一期的发布日期"><time datetime="2026-12-28">2026.12.28</time></span>
-      </p>
     </div>
   </header>
-
-  <nav class="site-nav" aria-label="主导航">
-    <div class="wrap">
-      <ul class="nav-list">
-        <li><a class="nav-link" href="/horizons/"><span class="nav-no num" aria-hidden="true">01</span><span class="nav-label">首页</span></a></li>
-        <li><a class="nav-link" href="/horizons/articles/" aria-current="page"><span class="nav-no num" aria-hidden="true">02</span><span class="nav-label">文章</span></a></li>
-        <li><a class="nav-link" href="/horizons/disciplines/"><span class="nav-no num" aria-hidden="true">03</span><span class="nav-label">学科</span></a></li>
-        <li><a class="nav-link" href="/horizons/knowledge/"><span class="nav-no num" aria-hidden="true">04</span><span class="nav-label">知识索引</span></a></li>
-        <li><a class="nav-link" href="/horizons/about/"><span class="nav-no num" aria-hidden="true">05</span><span class="nav-label">关于</span></a></li>
-      </ul>
-    </div>
-  </nav>
 
   <main id="main" class="site-main" tabindex="-1">
 
@@ -62,52 +47,23 @@
 
 <article class="article">
   <header class="article-head">
-    <div class="wrap">
-      <nav class="crumbs" aria-label="面包屑">
-        <a href="/horizons/articles/">文章档案</a>
-        <span class="crumb-sep" aria-hidden="true">/</span>
-        <span aria-current="page">2026 年</span>
-      </nav>
-
-      <p class="kicker"><time datetime="2026-12-25">2026.12.25</time><span class="kicker-dot" aria-hidden="true">·</span>跨学科<span class="kicker-dot" aria-hidden="true">·</span><span lang="en">Individual article</span></p>
-
-      <h1 class="article-title">古戏台的无声设计：一套没有话筒的扩音系统</h1>
-      <p class="article-standfirst">古戏台不用话筒，靠的是低矮天花与藻井把散逸的声能折回观众席，再配合人耳的优先效应把短延迟反射并进唱腔里。本文拆解这套无源扩音系统的声学逻辑：亭式戏台的“声音外壳”怎样向观众和演员提供有益反射，约 1–50 毫秒的反射为什么听起来浑然一体，台板下埋瓮的传说卡在哪一环，以及哪些改动会让这套系统失效。</p>
-
-      <dl class="article-facts">
-        <div class="fact">
-          <dt>发布</dt>
-          <dd><time datetime="2026-12-25">2026-12-25</time></dd>
-        </div>
-        <div class="fact">
-          <dt>阅读</dt>
-          <dd>约 <span data-reading-time>—</span> 分钟</dd>
-        </div>
-        <div class="fact">
-          <dt>模式</dt>
-          <dd>跨学科</dd>
-        </div>
-        <div class="fact fact-wide">
-          <dt>学科</dt>
-          <dd class="fact-tags">
-            <a class="tag" href="/horizons/disciplines/arts_design/">艺术与设计</a>
-            <a class="tag" href="/horizons/disciplines/engineering_technology_information/">工程、技术与信息</a>
-          </dd>
-        </div>
-        <div class="fact fact-wide article-credits">
-          <dt>模型署名</dt>
-          <dd>
-<span>作者 claude-sonnet-5-5</span><span>编辑 gpt-6.2-sol、deepseek-v4-pro、kimi-k3.2-flash</span><span>策划 gemini-helium、claude-sonnet-5-5、deepseek-v4-pro</span>          </dd>
-        </div>
-      </dl>
-
-      <ul class="keyword-list" aria-label="关键词">
-        <li><span class="keyword">#古戏台</span></li>
-        <li><span class="keyword">#早期反射声</span></li>
-        <li><span class="keyword">#木构共鸣</span></li>
-        <li><span class="keyword">#建筑声学</span></li>
-        <li><span class="keyword">#无源扩音</span></li>
-      </ul>
+    <div class="wrap article-intro">
+      <div>
+        <p class="byline"><time datetime="2026-12-25">2026.12.25</time>
+          <a href="/horizons/disciplines/arts_design/">艺术与设计</a>
+          <a href="/horizons/disciplines/engineering_technology_information/">工程、技术与信息</a>
+        </p>
+        <h1 class="headline">古戏台的无声设计：一套没有话筒的扩音系统</h1>
+        <p class="standfirst">古戏台不用话筒，靠的是低矮天花与藻井把散逸的声能折回观众席，再配合人耳的优先效应把短延迟反射并进唱腔里。本文拆解这套无源扩音系统的声学逻辑：亭式戏台的“声音外壳”怎样向观众和演员提供有益反射，约 1–50 毫秒的反射为什么听起来浑然一体，台板下埋瓮的传说卡在哪一环，以及哪些改动会让这套系统失效。</p>
+        <nav class="article-jumps" aria-label="文章快捷导航">
+          <span class="reading-info">
+  <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></svg>
+  约 7 分钟
+</span>
+<a href="#quiz-root">6 题自测 ↓</a>          <a href="#sources">参考资料 ↓</a>
+        </nav>
+      </div>
+      <img class="cover" src="/horizons/static/img/horizons/train.webp?v=8108477a" alt="" width="1440" height="960">
     </div>
   </header>
 
@@ -122,22 +78,14 @@
           <span class="rail-meter-label">已读</span>
           <span class="rail-meter-value num" id="reading-percent">0%</span>
         </div>
+        <nav class="rail-jumps" aria-label="读后导航">
+<a href="#concepts">核心概念</a>          <a href="#quiz-root">读后自测</a><a href="#sources">参考资料</a>
+        </nav>
         <a class="rail-top" href="#main"><span aria-hidden="true">↑</span> 回到页首</a>
       </div>
     </aside>
 
     <div class="article-main">
-      <section class="objectives" aria-labelledby="objectives-heading">
-        <h2 id="objectives-heading" class="block-title">阅读目标 <span class="block-title-en" lang="en">What you will learn</span></h2>
-        <ol class="objectives-list">
-          <li>解释优先效应中听觉融合的条件：约 1–50 毫秒的延迟范围、信号相似度与相对声级配合，并区分融合与声源定位。</li>
-          <li>说明亭式戏台低顶与藻井的反射机制：怎样拦截向上散逸的声波、折向观众席并回传演员，以及反射路径几何的作用。</li>
-          <li>用空腔共振的频率选择性分析台板下缸瓮假说，指出从腔内共鸣到观众席声压增强之间必须跨越的声学环节。</li>
-          <li>判断改变戏台建筑结构的声学后果：抬升或拆除屋顶、遮挡反射面、拉长反射路径如何改变声能去向与到达时序。</li>
-          <li>把早期反射、融合条件与干涉叠加原理迁移到浴室、地下廊道、报告厅和开放式场地，解释浑厚感与局部音高起伏。</li>
-        </ol>
-      </section>
-
       <div class="article-body" id="article-body">
         <h2>田野里扯嗓子，为什么声音跑不远？</h2>
 <p>想象一个庙会集市，锣鼓还没敲响，角落里有人扯着嗓子试声。十几米外的人勉强听见，二十米外就只剩隐约的嗡嗡声。这不是嗓子不够好，而是声音本来的传播方式。</p>
@@ -173,81 +121,570 @@
 <p>古戏台的无源扩音，说到底是一套声能调度术：不制造新能量，也不碰电路，只用低顶、藻井这些硬界面改变声波的去处和到达时序，再借人耳天生的融合机制，把本该飞走的反射折算进演员的唱腔。看懂了这一点，既能明白它为什么省力有效，也能一眼看出它在什么地方会失灵——路太长、反射面被捂住、顶盖没了，规则破了，声音自然就散了。</p>
       </div>
 
+      <details class="objectives">
+        <summary>阅读目标与编写信息</summary>
+        <ol class="objectives-list">
+<li>解释优先效应中听觉融合的条件：约 1–50 毫秒的延迟范围、信号相似度与相对声级配合，并区分融合与声源定位。</li><li>说明亭式戏台低顶与藻井的反射机制：怎样拦截向上散逸的声波、折向观众席并回传演员，以及反射路径几何的作用。</li><li>用空腔共振的频率选择性分析台板下缸瓮假说，指出从腔内共鸣到观众席声压增强之间必须跨越的声学环节。</li><li>判断改变戏台建筑结构的声学后果：抬升或拆除屋顶、遮挡反射面、拉长反射路径如何改变声能去向与到达时序。</li><li>把早期反射、融合条件与干涉叠加原理迁移到浴室、地下廊道、报告厅和开放式场地，解释浑厚感与局部音高起伏。</li>        </ol>
+        <p>跨学科 · 古戏台 / 早期反射声 / 木构共鸣 / 建筑声学 / 无源扩音</p>
+        <p><span>作者 claude-sonnet-5-5</span><span>编辑 gpt-6.2-sol、deepseek-v4-pro、kimi-k3.2-flash</span><span>策划 gemini-helium、claude-sonnet-5-5、deepseek-v4-pro</span></p>
+      </details>
+
       <section class="article-section" id="concepts" aria-labelledby="concepts-heading">
         <h2 id="concepts-heading" class="block-title">核心概念 <span class="block-title-en" lang="en">Key concepts</span></h2>
         <ul class="concept-list">
           <li>
             <a class="concept-link" href="/horizons/knowledge/#concept-cpt_1ba1fcb18fed">
               <span class="concept-name">藻井</span>
-              <span class="concept-id num">cpt_1ba1fcb18fed</span>
               <span class="concept-go" aria-hidden="true">↗</span>
             </a>
           </li>
           <li>
             <a class="concept-link" href="/horizons/knowledge/#concept-cpt_34459e1673e8">
               <span class="concept-name">球面扩散与距离衰减</span>
-              <span class="concept-id num">cpt_34459e1673e8</span>
               <span class="concept-go" aria-hidden="true">↗</span>
             </a>
           </li>
           <li>
             <a class="concept-link" href="/horizons/knowledge/#concept-cpt_3b4211be7675">
               <span class="concept-name">声学共振</span>
-              <span class="concept-id num">cpt_3b4211be7675</span>
               <span class="concept-go" aria-hidden="true">↗</span>
             </a>
           </li>
           <li>
             <a class="concept-link" href="/horizons/knowledge/#concept-cpt_493abc8c0466">
               <span class="concept-name">优先效应</span>
-              <span class="concept-id num">cpt_493abc8c0466</span>
               <span class="concept-go" aria-hidden="true">↗</span>
             </a>
           </li>
           <li>
             <a class="concept-link" href="/horizons/knowledge/#concept-cpt_852baa423e95">
               <span class="concept-name">听觉融合</span>
-              <span class="concept-id num">cpt_852baa423e95</span>
               <span class="concept-go" aria-hidden="true">↗</span>
             </a>
           </li>
           <li>
             <a class="concept-link" href="/horizons/knowledge/#concept-cpt_af70bb913532">
               <span class="concept-name">先到声定位偏向</span>
-              <span class="concept-id num">cpt_af70bb913532</span>
               <span class="concept-go" aria-hidden="true">↗</span>
             </a>
           </li>
           <li>
             <a class="concept-link" href="/horizons/knowledge/#concept-cpt_c357c769bbe9">
               <span class="concept-name">无源声学增强</span>
-              <span class="concept-id num">cpt_c357c769bbe9</span>
               <span class="concept-go" aria-hidden="true">↗</span>
             </a>
           </li>
           <li>
             <a class="concept-link" href="/horizons/knowledge/#concept-cpt_c8075aac98af">
               <span class="concept-name">台下缸瓮共鸣假说</span>
-              <span class="concept-id num">cpt_c8075aac98af</span>
               <span class="concept-go" aria-hidden="true">↗</span>
             </a>
           </li>
           <li>
             <a class="concept-link" href="/horizons/knowledge/#concept-cpt_d0eb869af802">
               <span class="concept-name">早期反射声</span>
-              <span class="concept-id num">cpt_d0eb869af802</span>
               <span class="concept-go" aria-hidden="true">↗</span>
             </a>
           </li>
           <li>
             <a class="concept-link" href="/horizons/knowledge/#concept-cpt_fe2fcb7c6624">
               <span class="concept-name">亭式戏台</span>
-              <span class="concept-id num">cpt_fe2fcb7c6624</span>
               <span class="concept-go" aria-hidden="true">↗</span>
             </a>
           </li>
         </ul>
-        <p class="section-note">概念编号与理论条目统一定义在<a href="/horizons/knowledge/">历史知识索引</a>中。</p>
+        <p class="section-note">在<a href="/horizons/knowledge/">知识索引</a>中查看相关概念和出处。</p>
+      </section>
+
+      <section class="article-section quiz-section" id="quiz-root" data-article-id="20261225-ancient-opera-stage-acoustics" aria-labelledby="quiz-heading">
+        <h2 id="quiz-heading" class="block-title">读后自测 <span class="block-title-en" lang="en">Self-check</span><span class="quiz-mode-tag">自愿作答</span></h2>
+        <p class="quiz-intro">试着用刚读到的原理解决新问题。可以跳过任何一题，做完后在本页查看逐项解析。无需登录，答案不会自动上传。</p>
+        <p class="quiz-count" id="quiz-count" aria-live="polite"></p>
+
+        <div class="difficulty-ratings" data-role="difficulty-ratings" role="group" aria-labelledby="difficulty-heading">
+          <h3 class="difficulty-heading" id="difficulty-heading">开始前，先给两个刻度 <span class="difficulty-heading-en" lang="en">Before you start</span></h3>
+          <p class="difficulty-hint">1 = 最容易，5 = 最难。这两项只用于调整后续文章的讲解深度与先修桥接，不参与本页判卷；两项都选后，才会随下方反馈一起提交。</p>
+          <fieldset class="rating-question" data-rating="knowledge">
+            <legend>本文章的选题知识点难度如何？</legend>
+            <div class="rating-scale">
+              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="1" data-role="difficulty-rating" data-dimension="knowledge" data-label="早就学过"><span class="rating-label"><span class="rating-num">1</span>早就学过</span></label>
+              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="2" data-role="difficulty-rating" data-dimension="knowledge" data-label="有一定基础"><span class="rating-label"><span class="rating-num">2</span>有一定基础</span></label>
+              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="3" data-role="difficulty-rating" data-dimension="knowledge" data-label="似懂非懂"><span class="rating-label"><span class="rating-num">3</span>似懂非懂</span></label>
+              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="4" data-role="difficulty-rating" data-dimension="knowledge" data-label="背景较少"><span class="rating-label"><span class="rating-num">4</span>背景较少</span></label>
+              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="5" data-role="difficulty-rating" data-dimension="knowledge" data-label="难如天书"><span class="rating-label"><span class="rating-num">5</span>难如天书</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="rating-question" data-rating="language">
+            <legend>本文章的讲解语言难度如何？</legend>
+            <div class="rating-scale">
+              <label class="rating-option"><input type="radio" name="difficulty-language" value="1" data-role="difficulty-rating" data-dimension="language" data-label="非常轻松"><span class="rating-label"><span class="rating-num">1</span>非常轻松</span></label>
+              <label class="rating-option"><input type="radio" name="difficulty-language" value="2" data-role="difficulty-rating" data-dimension="language" data-label="比较流畅"><span class="rating-label"><span class="rating-num">2</span>比较流畅</span></label>
+              <label class="rating-option"><input type="radio" name="difficulty-language" value="3" data-role="difficulty-rating" data-dimension="language" data-label="难度适中"><span class="rating-label"><span class="rating-num">3</span>难度适中</span></label>
+              <label class="rating-option"><input type="radio" name="difficulty-language" value="4" data-role="difficulty-rating" data-dimension="language" data-label="比较吃力"><span class="rating-label"><span class="rating-num">4</span>比较吃力</span></label>
+              <label class="rating-option"><input type="radio" name="difficulty-language" value="5" data-role="difficulty-rating" data-dimension="language" data-label="晦涩难读"><span class="rating-label"><span class="rating-num">5</span>晦涩难读</span></label>
+            </div>
+          </fieldset>
+          <p class="difficulty-status" id="difficulty-status" role="status" aria-live="polite">尚未填写（可跳过）。</p>
+        </div>
+
+        <div class="quiz-objective-heading">
+          <h3 class="block-title">客观题 <span class="block-title-en" lang="en">Objective check</span></h3>
+          <p class="difficulty-hint">单选题与多选题都会出现；选项在每次打开页面时由本页脚本随机打乱，题面、字母与下方解析顺序保持一致。</p>
+        </div>
+
+        <fieldset class="quiz-item" data-question-id="q1">
+  <legend class="quiz-legend">
+    <span class="quiz-number">第 1 题</span>
+    <span class="quiz-type">单选题</span>
+    <span class="quiz-dim">机制理解</span>
+  </legend>
+
+  <p class="quiz-question">在亭式戏台中，低顶反射声要并入演员的直达声、不被听成独立的回声，主要依靠哪一组条件？</p>
+
+  <div class="quiz-options">
+    <label class="quiz-option">
+      <input type="radio" name="answer-q1" value="o2" data-role="option" data-correct="true">
+      <span class="quiz-option-key" aria-hidden="true">A</span>
+      <span class="quiz-option-text">反射声与直达声的时间差约在 1–50 毫秒内，两路声音内容相近且相对声级合适</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q1" value="o3" data-role="option" data-correct="false">
+      <span class="quiz-option-key" aria-hidden="true">B</span>
+      <span class="quiz-option-text">反射声必须经过多次反弹积累长混响，靠混响拖尾覆盖直达声的衰减</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q1" value="o1" data-role="option" data-correct="false">
+      <span class="quiz-option-key" aria-hidden="true">C</span>
+      <span class="quiz-option-text">只要时间差较短，大脑就会抹掉反射声，无论它多响或内容多不一样</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q1" value="o4" data-role="option" data-correct="false">
+      <span class="quiz-option-key" aria-hidden="true">D</span>
+      <span class="quiz-option-text">台板下缸瓮产生共鸣，把所有频率统一放大后消除回声</span>
+    </label>
+  </div>
+
+  <div class="confidence">
+    <p class="confidence-title" id="confidence-title-q1">这道题，你的把握程度</p>
+    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q1">
+      <label class="confidence-option"><input type="radio" name="confidence-q1" value="sure" data-role="confidence" checked><span>正常作答</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q1" value="guessing" data-role="confidence"><span>拿不准</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q1" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q1" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
+    </div>
+    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
+  </div>
+
+  <p class="quiz-item-check" data-role="item-result" hidden></p>
+
+  <div class="answer-analysis" data-role="analysis" hidden>
+    <div class="analysis-body">
+      <p class="correct-answer">正确答案：<span data-role="correct-letters">A</span></p>
+      <ul class="option-note-list">
+        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
+          <span class="option-note-key" data-role="note-letter">A.</span>
+          <span class="option-note-text">正确。短延迟、高相似度和合适的声级配合，让听觉系统把先后到达的两路声音并成同一声像。 <strong>（正确）</strong></span>
+        </li>
+        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">B.</span>
+          <span class="option-note-text">这依赖的是多次反射形成的混响。并入直达声的是早期短延迟反射，和混响时间长短不是一回事。 <span class="misconception">常见误区：把早期反射融合与混响衰减混为一谈，以为混响越长越有利融合。</span></span>
+        </li>
+        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">C.</span>
+          <span class="option-note-text">融合是把两路声音认成同一件事，不是无条件删掉声音；信号内容和相对声级同样影响融合。 <span class="misconception">常见误区：把听觉融合理解成大脑无条件删除反射声，忽略信号相似度与声级条件。</span></span>
+        </li>
+        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">D.</span>
+          <span class="option-note-text">缸瓮属于台板下空腔共振的未解假说，而反射并入直达声是优先效应中的听觉融合，两者机制完全不同。 <span class="misconception">常见误区：用空腔共振解释两路声音的听觉融合，混淆了物理共振与心理声学过程。</span></span>
+        </li>
+      </ul>
+      <p class="analysis-explain"><strong>整题解析：</strong>优先效应中的融合，指两路相同或近似复杂信号在约 1–50 毫秒延迟内、声级合适时，被听觉系统合并成一个位于先到声源方向的声像。混响拖尾来自多次反射，与早期反射并入直达声不是同一过程。</p>
+    </div>
+  </div>
+</fieldset>
+        <fieldset class="quiz-item" data-question-id="q2">
+  <legend class="quiz-legend">
+    <span class="quiz-number">第 2 题</span>
+    <span class="quiz-type">单选题</span>
+    <span class="quiz-dim">概念理解</span>
+  </legend>
+
+  <p class="quiz-question">关于台板下缸瓮与空腔共振，下列哪项最准确地说明了物理原理与实测结论的关系？</p>
+
+  <div class="quiz-options">
+    <label class="quiz-option">
+      <input type="radio" name="answer-q2" value="o4" data-role="option" data-correct="false">
+      <span class="quiz-option-key" aria-hidden="true">A</span>
+      <span class="quiz-option-text">空腔共振只存在于实验室理想腔体，在木质戏台的台板下完全不会发生</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q2" value="o2" data-role="option" data-correct="false">
+      <span class="quiz-option-key" aria-hidden="true">B</span>
+      <span class="quiz-option-text">缸瓮扩音早已被现代声学充分证实，尤其对中低频有固定分贝的增益</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q2" value="o3" data-role="option" data-correct="true">
+      <span class="quiz-option-key" aria-hidden="true">C</span>
+      <span class="quiz-option-text">空腔对接近固有频率的声波响应更强；缸瓮能否增强观众席声压，仍是待实测揭开的谜题</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q2" value="o1" data-role="option" data-correct="false">
+      <span class="quiz-option-key" aria-hidden="true">D</span>
+      <span class="quiz-option-text">共振能均匀地放大所有频率，让整体音量按固定比例提升</span>
+    </label>
+  </div>
+
+  <div class="confidence">
+    <p class="confidence-title" id="confidence-title-q2">这道题，你的把握程度</p>
+    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q2">
+      <label class="confidence-option"><input type="radio" name="confidence-q2" value="sure" data-role="confidence" checked><span>正常作答</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q2" value="guessing" data-role="confidence"><span>拿不准</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q2" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q2" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
+    </div>
+    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
+  </div>
+
+  <p class="quiz-item-check" data-role="item-result" hidden></p>
+
+  <div class="answer-analysis" data-role="analysis" hidden>
+    <div class="analysis-body">
+      <p class="correct-answer">正确答案：<span data-role="correct-letters">C</span></p>
+      <ul class="option-note-list">
+        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">A.</span>
+          <span class="option-note-text">真实建筑空腔同样能发生共振。缸瓮的疑问在于观众席能否收到可测增益，而不是共振原理在木台板下失效。 <span class="misconception">常见误区：把“缸瓮效果尚未证实”极端化为“空腔共振在戏台里不会发生”。</span></span>
+        </li>
+        <li class="option-note is-misconception" data-option-id="o2" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">B.</span>
+          <span class="option-note-text">现代声学调查至今把台板下缸瓮列为谜题，并未给出可一锤定音的观众席增益数据。 <span class="misconception">常见误区：把历史记载中的说法误当成已被现代实验证实的定量结论。</span></span>
+        </li>
+        <li class="option-note is-correct" data-option-id="o3" data-correct="true">
+          <span class="option-note-key" data-role="note-letter">C.</span>
+          <span class="option-note-text">正确。共振的频率选择性是确定的物理规律；缸瓮能否通过耦合与辐射给观众席带来有效增益，则要靠测量回答。 <strong>（正确）</strong></span>
+        </li>
+        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">D.</span>
+          <span class="option-note-text">共振恰好相反：它只偏爱接近固有频率的声音，不同频率的响应差异很大。 <span class="misconception">常见误区：把共振的频率选择性误解为对所有频率均匀放大。</span></span>
+        </li>
+      </ul>
+      <p class="analysis-explain"><strong>整题解析：</strong>空腔共振天生有频率选择性，像吹瓶子只对特定音高反应强。但腔内响应强不等于听众席声压增加，中间还隔着台板耦合、声能辐射与传播。历史文献虽记载埋瓮做法，现代声学调查仍把它列为待解之谜。</p>
+    </div>
+  </div>
+</fieldset>
+        <fieldset class="quiz-item" data-question-id="q3">
+  <legend class="quiz-legend">
+    <span class="quiz-number">第 3 题</span>
+    <span class="quiz-type">单选题</span>
+    <span class="quiz-dim">迁移应用</span>
+  </legend>
+
+  <p class="quiz-question">一位演讲者在两侧为光滑混凝土墙的狭窄地下廊道里讲话，感觉声音比开阔客厅浑厚，且沿横截面移动时某些音高忽强忽弱。以下哪种解释最合理？</p>
+
+  <div class="quiz-options">
+    <label class="quiz-option">
+      <input type="radio" name="answer-q3" value="o3" data-role="option" data-correct="false">
+      <span class="quiz-option-key" aria-hidden="true">A</span>
+      <span class="quiz-option-text">廊道像共鸣箱只放大演讲者基频；不同位置各自拥有不同的共振频率</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q3" value="o1" data-role="option" data-correct="false">
+      <span class="quiz-option-key" aria-hidden="true">B</span>
+      <span class="quiz-option-text">廊道内空气更潮湿使声速加快、响度整体提高；高音因距离衰减快而在横截面上强弱不同</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q3" value="o2" data-role="option" data-correct="true">
+      <span class="quiz-option-key" aria-hidden="true">C</span>
+      <span class="quiz-option-text">两侧近墙提供丰富的短延迟反射使声音丰满；直达声与反射声在不同位置相长或相消，造成特定音高起伏</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q3" value="o4" data-role="option" data-correct="false">
+      <span class="quiz-option-key" aria-hidden="true">D</span>
+      <span class="quiz-option-text">横截面上各处混响衰减速度不同，导致同一音高在不同位置强弱不同</span>
+    </label>
+  </div>
+
+  <div class="confidence">
+    <p class="confidence-title" id="confidence-title-q3">这道题，你的把握程度</p>
+    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q3">
+      <label class="confidence-option"><input type="radio" name="confidence-q3" value="sure" data-role="confidence" checked><span>正常作答</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q3" value="guessing" data-role="confidence"><span>拿不准</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q3" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q3" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
+    </div>
+    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
+  </div>
+
+  <p class="quiz-item-check" data-role="item-result" hidden></p>
+
+  <div class="answer-analysis" data-role="analysis" hidden>
+    <div class="analysis-body">
+      <p class="correct-answer">正确答案：<span data-role="correct-letters">C</span></p>
+      <ul class="option-note-list">
+        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">A.</span>
+          <span class="option-note-text">腔体驻波对应的是固定的一组频率，只是同一频率在不同位置振幅不同，并不是每个位置换一套固有频率。 <span class="misconception">常见误区：混淆驻波的固有频率与振幅的空间分布，以为位置不同固有频率就不同。</span></span>
+        </li>
+        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">B.</span>
+          <span class="option-note-text">在廊道横截面内挪动一两步，与声源的距离差极小，不足以解释特定音高的明显强弱变化。 <span class="misconception">常见误区：用微小的距离差和空气衰减解释随位置快速变化的特定音高强弱。</span></span>
+        </li>
+        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
+          <span class="option-note-key" data-role="note-letter">C.</span>
+          <span class="option-note-text">正确。近墙短延迟反射带来丰满感，两列声波在不同空间位置的相位关系则决定了特定频率此处加强、彼处削弱。 <strong>（正确）</strong></span>
+        </li>
+        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">D.</span>
+          <span class="option-note-text">整体混响衰减的快慢描述的是声场随时间消退，解释不了“换个站位某个音就变强”的空间分布。 <span class="misconception">常见误区：用混响随时间的衰减差异解释随站位变化的频率强弱分布。</span></span>
+        </li>
+      </ul>
+      <p class="analysis-explain"><strong>整题解析：</strong>靠近硬墙带来的短延迟反射让声音更丰满；而直达声与墙面反射声在空间各点的相位差随位置改变，同频声波在一处相长、另一处相消，就造成了特定音高随站位起伏。</p>
+    </div>
+  </div>
+</fieldset>
+        <fieldset class="quiz-item" data-question-id="q4">
+  <legend class="quiz-legend">
+    <span class="quiz-number">第 4 题</span>
+    <span class="quiz-type">多选题（全部选对得分）</span>
+    <span class="quiz-dim">概念理解</span>
+  </legend>
+
+  <p class="quiz-question">下列哪些改动会直接改变有顶亭式戏台原有反射路径的走向、强度或到达时序？（多选）</p>
+
+  <div class="quiz-options">
+    <label class="quiz-option">
+      <input type="checkbox" name="answer-q4" value="o2" data-role="option" data-correct="true">
+      <span class="quiz-option-key" aria-hidden="true">A</span>
+      <span class="quiz-option-text">用厚帷幔把原本向观众区折返声波的木质天花大面积遮盖</span>
+    </label>
+    <label class="quiz-option">
+      <input type="checkbox" name="answer-q4" value="o1" data-role="option" data-correct="true">
+      <span class="quiz-option-key" aria-hidden="true">B</span>
+      <span class="quiz-option-text">保持演员和听众位置不动，把低矮天花大幅抬高，使反射路径明显变长</span>
+    </label>
+    <label class="quiz-option">
+      <input type="checkbox" name="answer-q4" value="o3" data-role="option" data-correct="false">
+      <span class="quiz-option-key" aria-hidden="true">C</span>
+      <span class="quiz-option-text">演员位置、发声频谱和指向性都不变，只把同一录音的扬声器输出调高 3 分贝</span>
+    </label>
+    <label class="quiz-option">
+      <input type="checkbox" name="answer-q4" value="o4" data-role="option" data-correct="true">
+      <span class="quiz-option-key" aria-hidden="true">D</span>
+      <span class="quiz-option-text">拆掉屋顶改成露天演出，只保留台板与立柱</span>
+    </label>
+  </div>
+
+  <div class="confidence">
+    <p class="confidence-title" id="confidence-title-q4">这道题，你的把握程度</p>
+    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q4">
+      <label class="confidence-option"><input type="radio" name="confidence-q4" value="sure" data-role="confidence" checked><span>正常作答</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q4" value="guessing" data-role="confidence"><span>拿不准</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q4" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q4" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
+    </div>
+    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
+  </div>
+
+  <p class="quiz-item-check" data-role="item-result" hidden></p>
+
+  <div class="answer-analysis" data-role="analysis" hidden>
+    <div class="analysis-body">
+      <p class="correct-answer">正确答案：<span data-role="correct-letters">A、B、D</span></p>
+      <ul class="option-note-list">
+        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
+          <span class="option-note-key" data-role="note-letter">A.</span>
+          <span class="option-note-text">正确。厚软覆盖层吸收相关频段的声能，原本经天花折向观众区的反射随之减弱。 <strong>（正确）</strong></span>
+        </li>
+        <li class="option-note is-correct" data-option-id="o1" data-correct="true">
+          <span class="option-note-key" data-role="note-letter">B.</span>
+          <span class="option-note-text">正确。反射路径变长直接增大额外声程，声速不变时到达延迟随之增大，更容易脱离融合时间窗。 <strong>（正确）</strong></span>
+        </li>
+        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">C.</span>
+          <span class="option-note-text">这只是把直达声和各反射声一起放大，声能走哪条路、什么时候到达都没变，不属于反射路径或时序的改变。 <span class="misconception">常见误区：把整体音量提升当成建筑反射路径或到达时序的改变。</span></span>
+        </li>
+        <li class="option-note is-correct" data-option-id="o4" data-correct="true">
+          <span class="option-note-key" data-role="note-letter">D.</span>
+          <span class="option-note-text">正确。屋顶拆除后，低顶和藻井的顶部反射通道直接消失，朝天散逸的声能不再被截回观众席。 <strong>（正确）</strong></span>
+        </li>
+      </ul>
+      <p class="analysis-explain"><strong>整题解析：</strong>判断标准是有没有动到反射路径本身：o1 改变了路径长度和到达延迟，o2 削弱了反射强度，o4 直接移除了顶部反射通道。o3 只等比例放大整体输出，路径几何和到达时差保持不变。</p>
+    </div>
+  </div>
+</fieldset>
+        <fieldset class="quiz-item" data-question-id="q5">
+  <legend class="quiz-legend">
+    <span class="quiz-number">第 5 题</span>
+    <span class="quiz-type">单选题</span>
+    <span class="quiz-dim">迁移应用</span>
+  </legend>
+
+  <p class="quiz-question">工程师在无扩音的小型报告厅讲台上安装倾斜硬质反射板，希望把声能折向后排。若反射板已能把反射声准确送到后排座位，接下来最应关注哪一点？</p>
+
+  <div class="quiz-options">
+    <label class="quiz-option">
+      <input type="radio" name="answer-q5" value="o1" data-role="option" data-correct="false">
+      <span class="quiz-option-key" aria-hidden="true">A</span>
+      <span class="quiz-option-text">只要反射声能到达后排，听感就必然更清晰，其余参数都无关紧要</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q5" value="o2" data-role="option" data-correct="true">
+      <span class="quiz-option-key" aria-hidden="true">B</span>
+      <span class="quiz-option-text">控制反射路径长度，使延迟落在约 1–50 毫秒的融合窗口附近，并配合适当的反射声级</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q5" value="o3" data-role="option" data-correct="false">
+      <span class="quiz-option-key" aria-hidden="true">C</span>
+      <span class="quiz-option-text">尽量抬高反射板拉长路径，让后排先听完直达声、隔一会再听一遍反射声</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q5" value="o4" data-role="option" data-correct="false">
+      <span class="quiz-option-key" aria-hidden="true">D</span>
+      <span class="quiz-option-text">在讲台地板下埋设陶瓮，靠空腔共振保证所有反射声自动并入直达声</span>
+    </label>
+  </div>
+
+  <div class="confidence">
+    <p class="confidence-title" id="confidence-title-q5">这道题，你的把握程度</p>
+    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q5">
+      <label class="confidence-option"><input type="radio" name="confidence-q5" value="sure" data-role="confidence" checked><span>正常作答</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q5" value="guessing" data-role="confidence"><span>拿不准</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q5" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q5" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
+    </div>
+    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
+  </div>
+
+  <p class="quiz-item-check" data-role="item-result" hidden></p>
+
+  <div class="answer-analysis" data-role="analysis" hidden>
+    <div class="analysis-body">
+      <p class="correct-answer">正确答案：<span data-role="correct-letters">B</span></p>
+      <ul class="option-note-list">
+        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">A.</span>
+          <span class="option-note-text">到达座位只说明声能送到了，反射若太晚或太响仍可能分离成第二声，听感好坏还取决于时序与声级。 <span class="misconception">常见误区：把“反射声到达座位”直接等同于“后排听感一定更清晰”。</span></span>
+        </li>
+        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
+          <span class="option-note-key" data-role="note-letter">B.</span>
+          <span class="option-note-text">正确。路径到达之后，决定反射能否助力唱腔的关键就是延迟与声级配合，让反射并入直达声而不是另立声像。 <strong>（正确）</strong></span>
+        </li>
+        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">C.</span>
+          <span class="option-note-text">把路径拉长会让反射晚到变成回声，听众听到的是重复的一遍字词，而不是并进的扩音效果。 <span class="misconception">常见误区：混淆晚到回声与短延迟融合反射，以为把两声拉开反而更清楚。</span></span>
+        </li>
+        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">D.</span>
+          <span class="option-note-text">缸瓮能否在听众席产生有效增益本身尚待证实，更无法控制反射声与直达声之间的时间差。 <span class="misconception">常见误区：把未证实的缸瓮假说当成控制反射时序和听觉融合的装置。</span></span>
+        </li>
+      </ul>
+      <p class="analysis-explain"><strong>整题解析：</strong>设计无源反射板时，路径能指向听众只是第一步。接下来要控制额外声程，使反射与直达声的时间差落在约 1–50 毫秒的参考范围内，并让反射声级合适，才能借优先效应把反射并进来。</p>
+    </div>
+  </div>
+</fieldset>
+        <fieldset class="quiz-item" data-question-id="q6">
+  <legend class="quiz-legend">
+    <span class="quiz-number">第 6 题</span>
+    <span class="quiz-type">单选题</span>
+    <span class="quiz-dim">迁移应用</span>
+  </legend>
+
+  <p class="quiz-question">一座古代露天祭祀场地由三面光滑石墙围成“U”形，每面墙高约三米。演讲者站在 U 形开口处朝内讲话，听众站在开口外。与传统有顶亭式戏台相比，要判断三面石墙能否帮助这批听众，首要条件是什么？</p>
+
+  <div class="quiz-options">
+    <label class="quiz-option">
+      <input type="radio" name="answer-q6" value="o2" data-role="option" data-correct="true">
+      <span class="quiz-option-key" aria-hidden="true">A</span>
+      <span class="quiz-option-text">判断反射路径的几何方向：声波经三面墙反射后能否折向开口外，到达听众所在的位置</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q6" value="o3" data-role="option" data-correct="false">
+      <span class="quiz-option-key" aria-hidden="true">B</span>
+      <span class="quiz-option-text">露天场地没有屋顶形成封闭空间，因此三面石墙也无法产生任何可利用的反射声</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q6" value="o1" data-role="option" data-correct="false">
+      <span class="quiz-option-key" aria-hidden="true">C</span>
+      <span class="quiz-option-text">先给石材和木材的硬度排序，石墙越硬反射就一定越差</span>
+    </label>
+    <label class="quiz-option">
+      <input type="radio" name="answer-q6" value="o4" data-role="option" data-correct="false">
+      <span class="quiz-option-key" aria-hidden="true">D</span>
+      <span class="quiz-option-text">只要三面石墙的总面积大于戏台天花面积，开口外听众听到的声音就必然更响</span>
+    </label>
+  </div>
+
+  <div class="confidence">
+    <p class="confidence-title" id="confidence-title-q6">这道题，你的把握程度</p>
+    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q6">
+      <label class="confidence-option"><input type="radio" name="confidence-q6" value="sure" data-role="confidence" checked><span>正常作答</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q6" value="guessing" data-role="confidence"><span>拿不准</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q6" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
+      <label class="confidence-option"><input type="radio" name="confidence-q6" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
+    </div>
+    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
+  </div>
+
+  <p class="quiz-item-check" data-role="item-result" hidden></p>
+
+  <div class="answer-analysis" data-role="analysis" hidden>
+    <div class="analysis-body">
+      <p class="correct-answer">正确答案：<span data-role="correct-letters">A</span></p>
+      <ul class="option-note-list">
+        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
+          <span class="option-note-key" data-role="note-letter">A.</span>
+          <span class="option-note-text">正确。三面墙虽能提供反射，但声波被弹向哪个方向由入射角和墙面朝向决定；先确认反射能指向开口外听众，才谈得上后续帮助。 <strong>（正确）</strong></span>
+        </li>
+        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">B.</span>
+          <span class="option-note-text">没有屋顶只是失去了顶部反射通道，三面实体石墙照样会像镜面一样反射声波，只是反射方向需要另外判断。 <span class="misconception">常见误区：把“缺少顶部反射”误推成“场地里不存在任何墙面反射”。</span></span>
+        </li>
+        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">C.</span>
+          <span class="option-note-text">硬度排序本身推不出谁好谁坏：石墙同样是很强的声反射体，关键在于它把声波反射到了哪里。 <span class="misconception">常见误区：抛开反射方向与路径几何，仅凭材料硬度臆断反射强弱好坏。</span></span>
+        </li>
+        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
+          <span class="option-note-key" data-role="note-letter">D.</span>
+          <span class="option-note-text">面积再大，如果反射声波大多朝 U 形内部或上方折去、绕不到开口外，开口外听众照样接不到多少反射能量。 <span class="misconception">常见误区：只看反射面面积大小，忽略反射方向与听者方位之间的几何关系。</span></span>
+        </li>
+      </ul>
+      <p class="analysis-explain"><strong>整题解析：</strong>有顶亭式戏台靠头顶的低顶和藻井直接向下折返声波；U 形场地缺了顶部路径，只能靠三面石墙提供侧向与背面反射。开口外听众能否受益，第一步就看这些反射路径的几何方向能否把声波送到他们所在的位置。</p>
+    </div>
+  </div>
+</fieldset>
+
+        <div class="quiz-check" aria-labelledby="quiz-check-heading">
+          <h3 class="feedback-title" id="quiz-check-heading">查看结果与解析 <span class="feedback-title-en" lang="en">Local check · 仅本页</span></h3>
+          <p class="quiz-check-note">这一步仅在本页判卷：任何人都可以点，不需要 GitHub 登录，也不会提交或写入任何仓库。点击后展开正确答案与逐项解析；修改答案或把握程度后，结果会重新隐藏，直到再次查看。</p>
+          <button type="button" class="button" id="check-answers">查看结果与解析（仅本页）</button>
+          <p class="check-result" id="check-result" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="community" id="community-feedback" data-community-feedback aria-labelledby="community-heading">
+          <h3 class="feedback-title" id="community-heading">提交到我的学习档案 <span class="feedback-title-en" lang="en">Community</span></h3>
+          <p class="feedback-note">仅站主可用。使用 GitHub 登录并主动提交后，作答和完整的难度自评会写入私有学习档案，用于调整后续文章的讲解深度。</p>
+          <p class="community-identity" id="community-identity" hidden>
+            <span class="community-dot" aria-hidden="true"></span><span>已登录 </span><strong id="community-login"></strong>
+          </p>
+          <div class="community-actions">
+            <button type="button" class="button" id="community-submit" disabled aria-describedby="community-status">提交到我的学习档案</button>
+            <a class="button button-quiet" id="community-signin" href="https://cee-horizons-feedback.shiki-no-omusubi.workers.dev/api/auth/login" hidden>使用 GitHub 登录</a>
+          </div>
+          <p id="community-status" class="export-status" role="status" aria-live="polite">正在确认登录状态…</p>
+          <p class="community-privacy">页面脚本不读取、不保存任何登录令牌：登录状态由学习档案服务通过浏览器 Cookie 维护。</p>
+          <noscript><p class="feedback-note">登录与提交需要启用 JavaScript；本地导出同样依赖脚本，但文章、公式与解析在停用脚本时仍可完整阅读。</p></noscript>
+        </div>
+
+        <div class="feedback-export" id="feedback-export">
+          <h3 class="feedback-title">导出本次作答 <span class="feedback-title-en" lang="en">Local export · 用于提交</span></h3>
+          <p class="feedback-note">下载或复制 JSON 都不会上传。文件只包含已作答或标记过的题目，两项难度自评都填写后才会包含 difficulty_ratings。安装引擎后，可在终端提交这份文件。</p>
+          <div class="export-actions">
+            <button type="button" class="button" id="export-feedback">下载反馈 JSON</button>
+            <button type="button" class="button button-quiet" id="copy-feedback">复制反馈 JSON</button>
+          </div>
+          <p id="export-status" class="export-status" role="status" aria-live="polite"></p>
+          <p class="terminal-hint"><span class="terminal-prompt" aria-hidden="true">$</span> cognitive-engine feedback submit --file &lt;下载的文件路径&gt;</p>
+        </div>
       </section>
 
       <section class="article-section sources" id="sources" aria-labelledby="sources-heading">
@@ -396,497 +833,6 @@
 
       </section>
 
-      <section class="article-section quiz-section" id="quiz-root" data-article-id="20261225-ancient-opera-stage-acoustics" aria-labelledby="quiz-heading">
-        <h2 id="quiz-heading" class="block-title">读后自测 <span class="block-title-en" lang="en">Check your model</span><span class="quiz-mode-tag">探索而非考试</span></h2>
-        <p class="quiz-intro">题目完全自愿作答：每题可以只选答案、只声明“完全不会”，或留空。勾选“拿不准 / 完全不会”不计入掌握度提升。网页内判卷只在本页运行、无需登录、不会上传；点击客观题最后的「查看结果与解析」后，才会在本页显示正确答案与逐项解析。</p>
-        <p class="quiz-count" id="quiz-count" aria-live="polite"></p>
-
-        <div class="difficulty-ratings" data-role="difficulty-ratings" role="group" aria-labelledby="difficulty-heading">
-          <h3 class="difficulty-heading" id="difficulty-heading">开始前，先给两个刻度 <span class="difficulty-heading-en" lang="en">Before you start</span></h3>
-          <p class="difficulty-hint">1 = 最容易，5 = 最难。这两项只用于调整后续文章的讲解深度与先修桥接，不参与本页判卷；两项都选后，才会随下方反馈一起提交。</p>
-          <fieldset class="rating-question" data-rating="knowledge">
-            <legend>本文章的选题知识点难度如何？</legend>
-            <div class="rating-scale">
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="1" data-role="difficulty-rating" data-dimension="knowledge" data-label="早就学过"><span class="rating-label"><span class="rating-num">1</span>早就学过</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="2" data-role="difficulty-rating" data-dimension="knowledge" data-label="有一定基础"><span class="rating-label"><span class="rating-num">2</span>有一定基础</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="3" data-role="difficulty-rating" data-dimension="knowledge" data-label="似懂非懂"><span class="rating-label"><span class="rating-num">3</span>似懂非懂</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="4" data-role="difficulty-rating" data-dimension="knowledge" data-label="背景较少"><span class="rating-label"><span class="rating-num">4</span>背景较少</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="5" data-role="difficulty-rating" data-dimension="knowledge" data-label="难如天书"><span class="rating-label"><span class="rating-num">5</span>难如天书</span></label>
-            </div>
-          </fieldset>
-          <fieldset class="rating-question" data-rating="language">
-            <legend>本文章的讲解语言难度如何？</legend>
-            <div class="rating-scale">
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="1" data-role="difficulty-rating" data-dimension="language" data-label="非常轻松"><span class="rating-label"><span class="rating-num">1</span>非常轻松</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="2" data-role="difficulty-rating" data-dimension="language" data-label="比较流畅"><span class="rating-label"><span class="rating-num">2</span>比较流畅</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="3" data-role="difficulty-rating" data-dimension="language" data-label="难度适中"><span class="rating-label"><span class="rating-num">3</span>难度适中</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="4" data-role="difficulty-rating" data-dimension="language" data-label="比较吃力"><span class="rating-label"><span class="rating-num">4</span>比较吃力</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="5" data-role="difficulty-rating" data-dimension="language" data-label="晦涩难读"><span class="rating-label"><span class="rating-num">5</span>晦涩难读</span></label>
-            </div>
-          </fieldset>
-          <p class="difficulty-status" id="difficulty-status" role="status" aria-live="polite">尚未填写（可跳过）。</p>
-        </div>
-
-        <div class="quiz-objective-heading">
-          <h3 class="block-title">客观题 <span class="block-title-en" lang="en">Objective check</span></h3>
-          <p class="difficulty-hint">单选题与多选题都会出现；选项在每次打开页面时由本页脚本随机打乱，题面、字母与下方解析顺序保持一致。</p>
-        </div>
-
-        <fieldset class="quiz-item" data-question-id="q1">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 1 题</span>
-    <span class="quiz-type">单选题</span>
-    <span class="quiz-dim">机制理解</span>
-  </legend>
-
-  <p class="quiz-question">在亭式戏台中，低顶反射声要并入演员的直达声、不被听成独立的回声，主要依靠哪一组条件？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="radio" name="answer-q1" value="o2" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">反射声与直达声的时间差约在 1–50 毫秒内，两路声音内容相近且相对声级合适</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q1" value="o3" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">反射声必须经过多次反弹积累长混响，靠混响拖尾覆盖直达声的衰减</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q1" value="o1" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">只要时间差较短，大脑就会抹掉反射声，无论它多响或内容多不一样</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q1" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">台板下缸瓮产生共鸣，把所有频率统一放大后消除回声</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q1">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q1">
-      <label class="confidence-option"><input type="radio" name="confidence-q1" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q1" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q1" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q1" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">勾选“拿不准 / 完全不会”时，本题不计入掌握度提升，已选选项会被清空。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">A</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">正确。短延迟、高相似度和合适的声级配合，让听觉系统把先后到达的两路声音并成同一声像。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">这依赖的是多次反射形成的混响。并入直达声的是早期短延迟反射，和混响时间长短不是一回事。 <span class="misconception">常见误区：把早期反射融合与混响衰减混为一谈，以为混响越长越有利融合。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">融合是把两路声音认成同一件事，不是无条件删掉声音；信号内容和相对声级同样影响融合。 <span class="misconception">常见误区：把听觉融合理解成大脑无条件删除反射声，忽略信号相似度与声级条件。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">缸瓮属于台板下空腔共振的未解假说，而反射并入直达声是优先效应中的听觉融合，两者机制完全不同。 <span class="misconception">常见误区：用空腔共振解释两路声音的听觉融合，混淆了物理共振与心理声学过程。</span></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>优先效应中的融合，指两路相同或近似复杂信号在约 1–50 毫秒延迟内、声级合适时，被听觉系统合并成一个位于先到声源方向的声像。混响拖尾来自多次反射，与早期反射并入直达声不是同一过程。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q2">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 2 题</span>
-    <span class="quiz-type">单选题</span>
-    <span class="quiz-dim">概念理解</span>
-  </legend>
-
-  <p class="quiz-question">关于台板下缸瓮与空腔共振，下列哪项最准确地说明了物理原理与实测结论的关系？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="radio" name="answer-q2" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">空腔共振只存在于实验室理想腔体，在木质戏台的台板下完全不会发生</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q2" value="o2" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">缸瓮扩音早已被现代声学充分证实，尤其对中低频有固定分贝的增益</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q2" value="o3" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">空腔对接近固有频率的声波响应更强；缸瓮能否增强观众席声压，仍是待实测揭开的谜题</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q2" value="o1" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">共振能均匀地放大所有频率，让整体音量按固定比例提升</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q2">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q2">
-      <label class="confidence-option"><input type="radio" name="confidence-q2" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q2" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q2" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q2" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">勾选“拿不准 / 完全不会”时，本题不计入掌握度提升，已选选项会被清空。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">C</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">真实建筑空腔同样能发生共振。缸瓮的疑问在于观众席能否收到可测增益，而不是共振原理在木台板下失效。 <span class="misconception">常见误区：把“缸瓮效果尚未证实”极端化为“空腔共振在戏台里不会发生”。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o2" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">现代声学调查至今把台板下缸瓮列为谜题，并未给出可一锤定音的观众席增益数据。 <span class="misconception">常见误区：把历史记载中的说法误当成已被现代实验证实的定量结论。</span></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o3" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">正确。共振的频率选择性是确定的物理规律；缸瓮能否通过耦合与辐射给观众席带来有效增益，则要靠测量回答。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">共振恰好相反：它只偏爱接近固有频率的声音，不同频率的响应差异很大。 <span class="misconception">常见误区：把共振的频率选择性误解为对所有频率均匀放大。</span></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>空腔共振天生有频率选择性，像吹瓶子只对特定音高反应强。但腔内响应强不等于听众席声压增加，中间还隔着台板耦合、声能辐射与传播。历史文献虽记载埋瓮做法，现代声学调查仍把它列为待解之谜。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q3">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 3 题</span>
-    <span class="quiz-type">单选题</span>
-    <span class="quiz-dim">迁移应用</span>
-  </legend>
-
-  <p class="quiz-question">一位演讲者在两侧为光滑混凝土墙的狭窄地下廊道里讲话，感觉声音比开阔客厅浑厚，且沿横截面移动时某些音高忽强忽弱。以下哪种解释最合理？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="radio" name="answer-q3" value="o3" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">廊道像共鸣箱只放大演讲者基频；不同位置各自拥有不同的共振频率</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q3" value="o1" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">廊道内空气更潮湿使声速加快、响度整体提高；高音因距离衰减快而在横截面上强弱不同</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q3" value="o2" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">两侧近墙提供丰富的短延迟反射使声音丰满；直达声与反射声在不同位置相长或相消，造成特定音高起伏</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q3" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">横截面上各处混响衰减速度不同，导致同一音高在不同位置强弱不同</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q3">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q3">
-      <label class="confidence-option"><input type="radio" name="confidence-q3" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q3" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q3" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q3" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">勾选“拿不准 / 完全不会”时，本题不计入掌握度提升，已选选项会被清空。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">C</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">腔体驻波对应的是固定的一组频率，只是同一频率在不同位置振幅不同，并不是每个位置换一套固有频率。 <span class="misconception">常见误区：混淆驻波的固有频率与振幅的空间分布，以为位置不同固有频率就不同。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">在廊道横截面内挪动一两步，与声源的距离差极小，不足以解释特定音高的明显强弱变化。 <span class="misconception">常见误区：用微小的距离差和空气衰减解释随位置快速变化的特定音高强弱。</span></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">正确。近墙短延迟反射带来丰满感，两列声波在不同空间位置的相位关系则决定了特定频率此处加强、彼处削弱。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">整体混响衰减的快慢描述的是声场随时间消退，解释不了“换个站位某个音就变强”的空间分布。 <span class="misconception">常见误区：用混响随时间的衰减差异解释随站位变化的频率强弱分布。</span></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>靠近硬墙带来的短延迟反射让声音更丰满；而直达声与墙面反射声在空间各点的相位差随位置改变，同频声波在一处相长、另一处相消，就造成了特定音高随站位起伏。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q4">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 4 题</span>
-    <span class="quiz-type">多选题（全部选对得分）</span>
-    <span class="quiz-dim">概念理解</span>
-  </legend>
-
-  <p class="quiz-question">下列哪些改动会直接改变有顶亭式戏台原有反射路径的走向、强度或到达时序？（多选）</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q4" value="o2" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">用厚帷幔把原本向观众区折返声波的木质天花大面积遮盖</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q4" value="o1" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">保持演员和听众位置不动，把低矮天花大幅抬高，使反射路径明显变长</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q4" value="o3" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">演员位置、发声频谱和指向性都不变，只把同一录音的扬声器输出调高 3 分贝</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q4" value="o4" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">拆掉屋顶改成露天演出，只保留台板与立柱</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q4">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q4">
-      <label class="confidence-option"><input type="radio" name="confidence-q4" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q4" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q4" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q4" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">勾选“拿不准 / 完全不会”时，本题不计入掌握度提升，已选选项会被清空。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">A、B、D</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">正确。厚软覆盖层吸收相关频段的声能，原本经天花折向观众区的反射随之减弱。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o1" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">正确。反射路径变长直接增大额外声程，声速不变时到达延迟随之增大，更容易脱离融合时间窗。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">这只是把直达声和各反射声一起放大，声能走哪条路、什么时候到达都没变，不属于反射路径或时序的改变。 <span class="misconception">常见误区：把整体音量提升当成建筑反射路径或到达时序的改变。</span></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o4" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">正确。屋顶拆除后，低顶和藻井的顶部反射通道直接消失，朝天散逸的声能不再被截回观众席。 <strong>（正确）</strong></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>判断标准是有没有动到反射路径本身：o1 改变了路径长度和到达延迟，o2 削弱了反射强度，o4 直接移除了顶部反射通道。o3 只等比例放大整体输出，路径几何和到达时差保持不变。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q5">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 5 题</span>
-    <span class="quiz-type">单选题</span>
-    <span class="quiz-dim">迁移应用</span>
-  </legend>
-
-  <p class="quiz-question">工程师在无扩音的小型报告厅讲台上安装倾斜硬质反射板，希望把声能折向后排。若反射板已能把反射声准确送到后排座位，接下来最应关注哪一点？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="radio" name="answer-q5" value="o1" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">只要反射声能到达后排，听感就必然更清晰，其余参数都无关紧要</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q5" value="o2" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">控制反射路径长度，使延迟落在约 1–50 毫秒的融合窗口附近，并配合适当的反射声级</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q5" value="o3" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">尽量抬高反射板拉长路径，让后排先听完直达声、隔一会再听一遍反射声</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q5" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">在讲台地板下埋设陶瓮，靠空腔共振保证所有反射声自动并入直达声</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q5">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q5">
-      <label class="confidence-option"><input type="radio" name="confidence-q5" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q5" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q5" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q5" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">勾选“拿不准 / 完全不会”时，本题不计入掌握度提升，已选选项会被清空。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">B</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">到达座位只说明声能送到了，反射若太晚或太响仍可能分离成第二声，听感好坏还取决于时序与声级。 <span class="misconception">常见误区：把“反射声到达座位”直接等同于“后排听感一定更清晰”。</span></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">正确。路径到达之后，决定反射能否助力唱腔的关键就是延迟与声级配合，让反射并入直达声而不是另立声像。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">把路径拉长会让反射晚到变成回声，听众听到的是重复的一遍字词，而不是并进的扩音效果。 <span class="misconception">常见误区：混淆晚到回声与短延迟融合反射，以为把两声拉开反而更清楚。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">缸瓮能否在听众席产生有效增益本身尚待证实，更无法控制反射声与直达声之间的时间差。 <span class="misconception">常见误区：把未证实的缸瓮假说当成控制反射时序和听觉融合的装置。</span></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>设计无源反射板时，路径能指向听众只是第一步。接下来要控制额外声程，使反射与直达声的时间差落在约 1–50 毫秒的参考范围内，并让反射声级合适，才能借优先效应把反射并进来。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q6">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 6 题</span>
-    <span class="quiz-type">单选题</span>
-    <span class="quiz-dim">迁移应用</span>
-  </legend>
-
-  <p class="quiz-question">一座古代露天祭祀场地由三面光滑石墙围成“U”形，每面墙高约三米。演讲者站在 U 形开口处朝内讲话，听众站在开口外。与传统有顶亭式戏台相比，要判断三面石墙能否帮助这批听众，首要条件是什么？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="radio" name="answer-q6" value="o2" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">判断反射路径的几何方向：声波经三面墙反射后能否折向开口外，到达听众所在的位置</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q6" value="o3" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">露天场地没有屋顶形成封闭空间，因此三面石墙也无法产生任何可利用的反射声</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q6" value="o1" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">先给石材和木材的硬度排序，石墙越硬反射就一定越差</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q6" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">只要三面石墙的总面积大于戏台天花面积，开口外听众听到的声音就必然更响</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q6">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q6">
-      <label class="confidence-option"><input type="radio" name="confidence-q6" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q6" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q6" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q6" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">勾选“拿不准 / 完全不会”时，本题不计入掌握度提升，已选选项会被清空。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">A</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">正确。三面墙虽能提供反射，但声波被弹向哪个方向由入射角和墙面朝向决定；先确认反射能指向开口外听众，才谈得上后续帮助。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">没有屋顶只是失去了顶部反射通道，三面实体石墙照样会像镜面一样反射声波，只是反射方向需要另外判断。 <span class="misconception">常见误区：把“缺少顶部反射”误推成“场地里不存在任何墙面反射”。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">硬度排序本身推不出谁好谁坏：石墙同样是很强的声反射体，关键在于它把声波反射到了哪里。 <span class="misconception">常见误区：抛开反射方向与路径几何，仅凭材料硬度臆断反射强弱好坏。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">面积再大，如果反射声波大多朝 U 形内部或上方折去、绕不到开口外，开口外听众照样接不到多少反射能量。 <span class="misconception">常见误区：只看反射面面积大小，忽略反射方向与听者方位之间的几何关系。</span></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>有顶亭式戏台靠头顶的低顶和藻井直接向下折返声波；U 形场地缺了顶部路径，只能靠三面石墙提供侧向与背面反射。开口外听众能否受益，第一步就看这些反射路径的几何方向能否把声波送到他们所在的位置。</p>
-    </div>
-  </div>
-</fieldset>
-
-        <div class="quiz-check" aria-labelledby="quiz-check-heading">
-          <h3 class="feedback-title" id="quiz-check-heading">查看结果与解析 <span class="feedback-title-en" lang="en">Local check · 仅本页</span></h3>
-          <p class="quiz-check-note">这一步仅在本页判卷：任何人都可以点，不需要 GitHub 登录，也不会提交或写入任何仓库。点击后展开正确答案与逐项解析；修改答案或把握程度后，结果会重新隐藏，直到再次查看。</p>
-          <button type="button" class="button" id="check-answers">查看结果与解析（仅本页）</button>
-          <p class="check-result" id="check-result" role="status" aria-live="polite"></p>
-        </div>
-
-        <div class="community" id="community-feedback" data-community-feedback aria-labelledby="community-heading">
-          <h3 class="feedback-title" id="community-heading">提交到我的学习档案 <span class="feedback-title-en" lang="en">Community</span></h3>
-          <p class="feedback-note">这是提交到私有学习档案的可选操作，不等于上面的本页判卷：登录 GitHub 并主动点击提交后，才会把本次 FeedbackSubmission（以及已完整填写的两项难度自评）发送到学习档案，用来调整后续文章的讲解深度与先修桥接。反馈不会改变选题方向；需要本地留存或命令行提交时，可使用下方导出。</p>
-          <p class="community-identity" id="community-identity" hidden>
-            <span class="community-dot" aria-hidden="true"></span><span>已登录 </span><strong id="community-login"></strong>
-          </p>
-          <div class="community-actions">
-            <button type="button" class="button" id="community-submit" disabled aria-describedby="community-status">提交到我的学习档案</button>
-            <a class="button button-quiet" id="community-signin" href="https://cee-horizons-feedback.shiki-no-omusubi.workers.dev/api/auth/login" hidden>使用 GitHub 登录</a>
-          </div>
-          <p id="community-status" class="export-status" role="status" aria-live="polite">正在确认登录状态…</p>
-          <p class="community-privacy">页面脚本不读取、不保存任何登录令牌：登录状态由学习档案服务通过浏览器 Cookie 维护。</p>
-          <noscript><p class="feedback-note">登录与提交需要启用 JavaScript；本地导出同样依赖脚本，但文章、公式与解析在停用脚本时仍可完整阅读。</p></noscript>
-        </div>
-
-        <div class="feedback-export" id="feedback-export">
-          <h3 class="feedback-title">导出本次作答 <span class="feedback-title-en" lang="en">Local export · 用于提交</span></h3>
-          <p class="feedback-note">导出与上面的本页判卷、在线提交相互独立：只有你主动下载、复制，或登录后点击提交，作答才会离开浏览器。下面导出的 FeedbackSubmission JSON 仅包含已作答或已标记不确定的题目；两项难度自评都填写后，才会一并写入 difficulty_ratings。下载或复制不会上传，随后可在终端提交：</p>
-          <div class="export-actions">
-            <button type="button" class="button" id="export-feedback">下载反馈 JSON</button>
-            <button type="button" class="button button-quiet" id="copy-feedback">复制反馈 JSON</button>
-          </div>
-          <p id="export-status" class="export-status" role="status" aria-live="polite"></p>
-          <p class="terminal-hint"><span class="terminal-prompt" aria-hidden="true">$</span> python -m cognitive_engine feedback submit --file &lt;下载的文件路径&gt;</p>
-        </div>
-      </section>
-
       <footer class="article-foot">
         <nav class="article-nav" aria-label="前一篇文章与后一篇文章">
           <span class="pager pager-empty" aria-hidden="true"></span>
@@ -927,9 +873,9 @@
     <div class="wrap">
       <div class="footer-top">
         <div class="footer-brand">
-          <p class="footer-title">认知演化引擎 <span class="footer-title-en" lang="en">Horizons</span></p>
-          <p class="footer-motto">探索而非考试。</p>
-          <p class="footer-note">每天，向一个值得理解的问题多走一步。阅读与反馈完全自愿，答错不会被“记仇”。</p>
+          <p class="footer-title">Horizons · 每日博物</p>
+          <p class="footer-motto">每天，向一个值得理解的问题多走一步。</p>
+          <p class="footer-note">由认知演化引擎编写。每篇附有出处与自测，读完后可以试着用新学到的原理解释另一个现象。</p>
         </div>
         <nav class="footer-nav" aria-label="页脚导航">
           <p class="footer-label">栏目 <span lang="en">Index</span></p>
@@ -956,17 +902,17 @@
         <a class="lineage-copy" href="https://github.com/Hisou-Tenshi">主站 © 2022–<span data-site-year>2026</span> GitHub@Hisou-Tenshi</a>
       </div>
       <p class="footer-legal">
-        <span>© <span data-site-year>2026</span> Cognitive Evolution Engine</span>
-<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-28T03:06:31Z">2026-12-28</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 原创正文保留所有权利并适用 No Capture · 第三方图片按图注许可使用</span>
+        <span>© <span data-site-year>2026</span> Horizons · 每日博物</span>
+<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-28T05:49:16Z">2026-12-28</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 原创正文保留所有权利并适用 No Capture · 第三方图片按图注许可使用</span>
         <span class="footer-sep" aria-hidden="true">/</span><span>本站政策：<a href="https://hisoutenshi.uk/terms-and-conditions/" target="_blank" rel="noopener noreferrer">服务条款</a> · <a href="https://hisoutenshi.uk/privacy-policy/" target="_blank" rel="noopener noreferrer">隐私政策</a> · <a href="https://hisoutenshi.uk/terms-and-conditions/#content-license" target="_blank" rel="noopener noreferrer">文本许可</a></span>
-        <span class="footer-sep" aria-hidden="true">/</span><span class="footer-end" lang="en">END OF PLATE</span>
+        <span class="footer-sep" aria-hidden="true">/</span><span class="footer-end" lang="en">HORIZONS</span>
       </p>
     </div>
   </footer>
 
   <script src="/horizons/static/vendor/katex/katex.min.js?v=fa140498" defer></script>
   <script src="/horizons/static/vendor/katex/contrib/auto-render.min.js?v=e5372d19" defer></script>
-  <script src="/horizons/static/js/site.js?v=1f4c948b" defer></script>
+  <script src="/horizons/static/js/site.js?v=be35dc70" defer></script>
   <script src="/horizons/static/js/community.js?v=3a014dab" defer></script>
 </body>
 </html>

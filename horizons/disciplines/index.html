@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>学科总览 · Cognitive Evolution Engine</title>
+  <title>学科总览 · Horizons · 每日博物</title>
   <meta name="description" content="认知演化引擎的学科地图：长期与近期覆盖、目标占比、二级基础标签划分，以及被交叉文章连接起来的各条线索。">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f2ede2" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
-  <link rel="icon" href="/horizons/static/favicon.svg?v=553208e9" type="image/svg+xml">
+  <meta name="theme-color" content="#faf9f4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#102226" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/horizons/static/favicon.svg?v=001c713d" type="image/svg+xml">
   <link rel="stylesheet" href="/horizons/static/vendor/katex/katex.min.css?v=00e0b094">
-  <link rel="stylesheet" href="/horizons/static/css/style.css?v=f4a45df0">
+  <link rel="stylesheet" href="/horizons/static/css/style.css?v=9ea0c2b7">
   <script type="application/json" id="community-config">{"api_base": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev", "enabled": true, "oauth_login_url": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev/api/auth/login", "site_origin": "https://hisoutenshi.uk"}</script>
 </head>
 <body class="page page-disciplines">
@@ -18,51 +18,36 @@
 
   <header class="masthead">
     <div class="wrap masthead-inner">
-      <div class="brand">
-        <a class="brand-origin" href="https://hisoutenshi.uk/" aria-label="全人類の緋想天 · 前往主站首页">
-          <span class="brand-torii" aria-hidden="true"></span>
-          <span class="brand-origin-name" lang="ja">全人類の緋想天</span>
+      <a class="brand-current" href="/horizons/" aria-label="Horizons 每日博物 · 首页">
+        <img src="/horizons/static/favicon.svg?v=001c713d" width="48" height="48" alt="">
+        <span lang="en">Horizons</span>
+        <span class="brand-zh">每日博物</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="/horizons/">首页</a>
+        <a href="/horizons/articles/">文章</a>
+        <a href="/horizons/disciplines/" aria-current="page">学科</a>
+        <a href="/horizons/knowledge/">知识索引</a>
+        <a href="/horizons/about/">关于</a>
+      </nav>
+      <div class="utilities">
+        <a href="/horizons/articles/#filter-keyword" aria-label="搜索文章" title="搜索文章">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></svg>
         </a>
-        <span class="brand-divider" aria-hidden="true"></span>
-        <a class="brand-current" href="/horizons/" aria-label="认知演化引擎 Horizons · 返回首页">
-          <svg class="brand-mark" viewBox="0 0 36 36" width="36" height="36" aria-hidden="true" focusable="false">
-            <path d="M3 24h30" fill="none" stroke="currentColor" stroke-width="2.6"/>
-            <path class="brand-sun" d="M9 24a9 9 0 0 1 18 0Z" fill="currentColor"/>
-            <path d="M3 29.5h30" fill="none" stroke="currentColor" stroke-width="1" opacity=".4"/>
-            <path d="M18 5v5M6 8l2.6 2.6M30 8l-2.6 2.6" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".55"/>
-          </svg>
-          <span class="brand-text">
-            <span class="brand-zh">认知演化引擎</span>
-            <span class="brand-en" lang="en">Horizons · Cognitive Evolution Engine</span>
-          </span>
+        <a class="brand-origin" href="https://hisoutenshi.uk/" aria-label="全人類の緋想天 · 前往主站首页">
+          <span class="lineage-torii" aria-hidden="true"></span>主站 ↗
         </a>
       </div>
-      <p class="masthead-note">
-        <span class="masthead-edition">每日一刊</span>
-        <span class="masthead-date" title="最新一期的发布日期"><time datetime="2026-12-28">2026.12.28</time></span>
-      </p>
     </div>
   </header>
-
-  <nav class="site-nav" aria-label="主导航">
-    <div class="wrap">
-      <ul class="nav-list">
-        <li><a class="nav-link" href="/horizons/"><span class="nav-no num" aria-hidden="true">01</span><span class="nav-label">首页</span></a></li>
-        <li><a class="nav-link" href="/horizons/articles/"><span class="nav-no num" aria-hidden="true">02</span><span class="nav-label">文章</span></a></li>
-        <li><a class="nav-link" href="/horizons/disciplines/" aria-current="page"><span class="nav-no num" aria-hidden="true">03</span><span class="nav-label">学科</span></a></li>
-        <li><a class="nav-link" href="/horizons/knowledge/"><span class="nav-no num" aria-hidden="true">04</span><span class="nav-label">知识索引</span></a></li>
-        <li><a class="nav-link" href="/horizons/about/"><span class="nav-no num" aria-hidden="true">05</span><span class="nav-label">关于</span></a></li>
-      </ul>
-    </div>
-  </nav>
 
   <main id="main" class="site-main" tabindex="-1">
 
 <header class="page-head">
   <div class="wrap">
-    <p class="kicker"><span class="kicker-mark" aria-hidden="true"></span>学科总览 <span lang="en">/ Disciplines</span><span class="kicker-dot" aria-hidden="true">·</span>一张长期地图</p>
-    <h1 class="page-title">从哪条线索出发，<br class="br-wide">都有坐标可循。</h1>
-    <p class="page-lede">共 4 篇文章，分布在下面 14 个学科里。交叉学科文章按 <code>discipline_weights</code> 分摊等效篇数，多学科合计守恒，不重复计数。</p>
+    <p class="kicker"><span class="kicker-mark" aria-hidden="true"></span>学科总览 <span lang="en">/ Disciplines</span><span class="kicker-dot" aria-hidden="true">·</span>14 个门类</p>
+    <h1 class="page-title">学科地图</h1>
+    <p class="page-lede">共 4 篇文章。跨学科的文章按权重分摊到各个学科，合计仍算一篇。</p>
   </div>
 </header>
 
@@ -70,12 +55,8 @@
   <ol class="disc-list">
     <li class="disc-row">
       <article class="disc" aria-labelledby="disc-name-philosophy_religion_thought">
-        <div class="disc-id">
-          <span class="disc-index num" aria-hidden="true">01</span>
-          <span class="id-code">philosophy_religion_thought</span>
-        </div>
         <div class="disc-main">
-          <p class="disc-en" lang="en">Philosophy, Religion and Thought</p>
+          <p class="disc-en" lang="en"><span class="disc-index num" aria-hidden="true">01</span> Philosophy, Religion and Thought</p>
           <h2 class="disc-name" id="disc-name-philosophy_religion_thought"><a href="/horizons/disciplines/philosophy_religion_thought/">哲学、宗教与思想</a></h2>
           <p class="disc-desc">考察存在、知识、价值、信仰与论证的根本问题，以及观念如何在历史中形成、争论与传播。</p>
           <a class="disc-link" href="/horizons/disciplines/philosophy_religion_thought/">进入学科 <span class="arrow" aria-hidden="true">→</span></a>
@@ -109,12 +90,8 @@
     </li>
     <li class="disc-row">
       <article class="disc" aria-labelledby="disc-name-history_archaeology_heritage">
-        <div class="disc-id">
-          <span class="disc-index num" aria-hidden="true">02</span>
-          <span class="id-code">history_archaeology_heritage</span>
-        </div>
         <div class="disc-main">
-          <p class="disc-en" lang="en">History, Archaeology and Heritage</p>
+          <p class="disc-en" lang="en"><span class="disc-index num" aria-hidden="true">02</span> History, Archaeology and Heritage</p>
           <h2 class="disc-name" id="disc-name-history_archaeology_heritage"><a href="/horizons/disciplines/history_archaeology_heritage/">历史、考古与遗产</a></h2>
           <p class="disc-desc">从文献、实物、遗址与记忆出发，理解不同文明和社会的变迁、物质文化、遗产保护与历史叙事。</p>
           <a class="disc-link" href="/horizons/disciplines/history_archaeology_heritage/">进入学科 <span class="arrow" aria-hidden="true">→</span></a>
@@ -148,12 +125,8 @@
     </li>
     <li class="disc-row">
       <article class="disc" aria-labelledby="disc-name-language_literature_communication">
-        <div class="disc-id">
-          <span class="disc-index num" aria-hidden="true">03</span>
-          <span class="id-code">language_literature_communication</span>
-        </div>
         <div class="disc-main">
-          <p class="disc-en" lang="en">Language, Literature and Communication</p>
+          <p class="disc-en" lang="en"><span class="disc-index num" aria-hidden="true">03</span> Language, Literature and Communication</p>
           <h2 class="disc-name" id="disc-name-language_literature_communication"><a href="/horizons/disciplines/language_literature_communication/">语言、文学与传播</a></h2>
           <p class="disc-desc">研究语言的结构与使用、文学与经典、翻译与跨文化，以及新闻、出版、媒介平台中的意义生产与传播。</p>
           <a class="disc-link" href="/horizons/disciplines/language_literature_communication/">进入学科 <span class="arrow" aria-hidden="true">→</span></a>
@@ -187,12 +160,8 @@
     </li>
     <li class="disc-row">
       <article class="disc" aria-labelledby="disc-name-arts_design">
-        <div class="disc-id">
-          <span class="disc-index num" aria-hidden="true">04</span>
-          <span class="id-code">arts_design</span>
-        </div>
         <div class="disc-main">
-          <p class="disc-en" lang="en">Arts and Design</p>
+          <p class="disc-en" lang="en"><span class="disc-index num" aria-hidden="true">04</span> Arts and Design</p>
           <h2 class="disc-name" id="disc-name-arts_design"><a href="/horizons/disciplines/arts_design/">艺术与设计</a></h2>
           <p class="disc-desc">涵盖表演、视觉、影像、设计、手工艺与游戏等创作实践，关注审美经验、艺术史论、媒介形式与社会文化功能。</p>
           <a class="disc-link" href="/horizons/disciplines/arts_design/">进入学科 <span class="arrow" aria-hidden="true">→</span></a>
@@ -226,12 +195,8 @@
     </li>
     <li class="disc-row">
       <article class="disc" aria-labelledby="disc-name-society_culture_anthropology">
-        <div class="disc-id">
-          <span class="disc-index num" aria-hidden="true">05</span>
-          <span class="id-code">society_culture_anthropology</span>
-        </div>
         <div class="disc-main">
-          <p class="disc-en" lang="en">Society, Culture and Anthropology</p>
+          <p class="disc-en" lang="en"><span class="disc-index num" aria-hidden="true">05</span> Society, Culture and Anthropology</p>
           <h2 class="disc-name" id="disc-name-society_culture_anthropology"><a href="/horizons/disciplines/society_culture_anthropology/">社会、人类与文化</a></h2>
           <p class="disc-desc">研究社会结构、文化实践、族群与人口、社区和日常生活，以及福利、性别与流行文化等议题。</p>
           <a class="disc-link" href="/horizons/disciplines/society_culture_anthropology/">进入学科 <span class="arrow" aria-hidden="true">→</span></a>
@@ -265,12 +230,8 @@
     </li>
     <li class="disc-row">
       <article class="disc" aria-labelledby="disc-name-education_psychology_behavior">
-        <div class="disc-id">
-          <span class="disc-index num" aria-hidden="true">06</span>
-          <span class="id-code">education_psychology_behavior</span>
-        </div>
         <div class="disc-main">
-          <p class="disc-en" lang="en">Education, Psychology and Behavior</p>
+          <p class="disc-en" lang="en"><span class="disc-index num" aria-hidden="true">06</span> Education, Psychology and Behavior</p>
           <h2 class="disc-name" id="disc-name-education_psychology_behavior"><a href="/horizons/disciplines/education_psychology_behavior/">教育、心理与行为</a></h2>
           <p class="disc-desc">聚焦学习与教学、教育制度与技术、心理过程、认知与神经机制，以及行为、判断和决策。</p>
           <a class="disc-link" href="/horizons/disciplines/education_psychology_behavior/">进入学科 <span class="arrow" aria-hidden="true">→</span></a>
@@ -304,12 +265,8 @@
     </li>
     <li class="disc-row">
       <article class="disc" aria-labelledby="disc-name-economics_management">
-        <div class="disc-id">
-          <span class="disc-index num" aria-hidden="true">07</span>
-          <span class="id-code">economics_management</span>
-        </div>
         <div class="disc-main">
-          <p class="disc-en" lang="en">Economics and Management</p>
+          <p class="disc-en" lang="en"><span class="disc-index num" aria-hidden="true">07</span> Economics and Management</p>
           <h2 class="disc-name" id="disc-name-economics_management"><a href="/horizons/disciplines/economics_management/">经济与管理</a></h2>
           <p class="disc-desc">研究资源配置、市场与金融、组织与管理、公共事务、供应链和旅游服务等经济与管理活动的规律。</p>
           <a class="disc-link" href="/horizons/disciplines/economics_management/">进入学科 <span class="arrow" aria-hidden="true">→</span></a>
@@ -343,12 +300,8 @@
     </li>
     <li class="disc-row">
       <article class="disc" aria-labelledby="disc-name-politics_law_military_governance">
-        <div class="disc-id">
-          <span class="disc-index num" aria-hidden="true">08</span>
-          <span class="id-code">politics_law_military_governance</span>
-        </div>
         <div class="disc-main">
-          <p class="disc-en" lang="en">Politics, Law, Military and Governance</p>
+          <p class="disc-en" lang="en"><span class="disc-index num" aria-hidden="true">08</span> Politics, Law, Military and Governance</p>
           <h2 class="disc-name" id="disc-name-politics_law_military_governance"><a href="/horizons/disciplines/politics_law_military_governance/">政治、法律、军事与治理</a></h2>
           <p class="disc-desc">涵盖政治制度与国际关系、法律规则、公共政策、国家安全、军事战略、应急管理与警务治理。</p>
           <a class="disc-link" href="/horizons/disciplines/politics_law_military_governance/">进入学科 <span class="arrow" aria-hidden="true">→</span></a>
@@ -382,12 +335,8 @@
     </li>
     <li class="disc-row">
       <article class="disc" aria-labelledby="disc-name-math_natural_sciences">
-        <div class="disc-id">
-          <span class="disc-index num" aria-hidden="true">09</span>
-          <span class="id-code">math_natural_sciences</span>
-        </div>
         <div class="disc-main">
-          <p class="disc-en" lang="en">Mathematics and Natural Sciences</p>
+          <p class="disc-en" lang="en"><span class="disc-index num" aria-hidden="true">09</span> Mathematics and Natural Sciences</p>
           <h2 class="disc-name" id="disc-name-math_natural_sciences"><a href="/horizons/disciplines/math_natural_sciences/">数学与自然科学</a></h2>
           <p class="disc-desc">研究抽象结构与推理、统计推断、物质与能量、物质转化、生命、地球海洋、气候生态与宇宙空间。</p>
           <a class="disc-link" href="/horizons/disciplines/math_natural_sciences/">进入学科 <span class="arrow" aria-hidden="true">→</span></a>
@@ -421,12 +370,8 @@
     </li>
     <li class="disc-row">
       <article class="disc" aria-labelledby="disc-name-engineering_technology_information">
-        <div class="disc-id">
-          <span class="disc-index num" aria-hidden="true">10</span>
-          <span class="id-code">engineering_technology_information</span>
-        </div>
         <div class="disc-main">
-          <p class="disc-en" lang="en">Engineering, Technology and Information</p>
+          <p class="disc-en" lang="en"><span class="disc-index num" aria-hidden="true">10</span> Engineering, Technology and Information</p>
           <h2 class="disc-name" id="disc-name-engineering_technology_information"><a href="/horizons/disciplines/engineering_technology_information/">工程、技术与信息</a></h2>
           <p class="disc-desc">面向真实系统的设计、制造与运行，涵盖机械电气、土木建筑、材料化工、能源环境、计算信息与生物医学工程。</p>
           <a class="disc-link" href="/horizons/disciplines/engineering_technology_information/">进入学科 <span class="arrow" aria-hidden="true">→</span></a>
@@ -460,12 +405,8 @@
     </li>
     <li class="disc-row">
       <article class="disc" aria-labelledby="disc-name-agriculture_food_veterinary">
-        <div class="disc-id">
-          <span class="disc-index num" aria-hidden="true">11</span>
-          <span class="id-code">agriculture_food_veterinary</span>
-        </div>
         <div class="disc-main">
-          <p class="disc-en" lang="en">Agriculture, Food and Veterinary Sciences</p>
+          <p class="disc-en" lang="en"><span class="disc-index num" aria-hidden="true">11</span> Agriculture, Food and Veterinary Sciences</p>
           <h2 class="disc-name" id="disc-name-agriculture_food_veterinary"><a href="/horizons/disciplines/agriculture_food_veterinary/">农业、食品与兽医</a></h2>
           <p class="disc-desc">关注农业生产、作物与园艺、林牧渔业、动物医学、食品科学，以及农业资源与工程系统。</p>
           <a class="disc-link" href="/horizons/disciplines/agriculture_food_veterinary/">进入学科 <span class="arrow" aria-hidden="true">→</span></a>
@@ -499,12 +440,8 @@
     </li>
     <li class="disc-row">
       <article class="disc" aria-labelledby="disc-name-medicine_health">
-        <div class="disc-id">
-          <span class="disc-index num" aria-hidden="true">12</span>
-          <span class="id-code">medicine_health</span>
-        </div>
         <div class="disc-main">
-          <p class="disc-en" lang="en">Medicine and Health</p>
+          <p class="disc-en" lang="en"><span class="disc-index num" aria-hidden="true">12</span> Medicine and Health</p>
           <h2 class="disc-name" id="disc-name-medicine_health"><a href="/horizons/disciplines/medicine_health/">医学与健康</a></h2>
           <p class="disc-desc">从基础医学与临床诊疗到口腔、护理、药学、公共卫生、传统医学、康复、医学技术和社会照护。</p>
           <a class="disc-link" href="/horizons/disciplines/medicine_health/">进入学科 <span class="arrow" aria-hidden="true">→</span></a>
@@ -538,12 +475,8 @@
     </li>
     <li class="disc-row">
       <article class="disc" aria-labelledby="disc-name-sports_leisure_lifestyle_services">
-        <div class="disc-id">
-          <span class="disc-index num" aria-hidden="true">13</span>
-          <span class="id-code">sports_leisure_lifestyle_services</span>
-        </div>
         <div class="disc-main">
-          <p class="disc-en" lang="en">Sports, Leisure and Lifestyle Services</p>
+          <p class="disc-en" lang="en"><span class="disc-index num" aria-hidden="true">13</span> Sports, Leisure and Lifestyle Services</p>
           <h2 class="disc-name" id="disc-name-sports_leisure_lifestyle_services"><a href="/horizons/disciplines/sports_leisure_lifestyle_services/">体育、休闲与生活服务</a></h2>
           <p class="disc-desc">涵盖体育运动与电子竞技、休闲户外、酒店餐饮、饮食文化、家政、个人护理、时尚、手作维修与运输服务。</p>
           <a class="disc-link" href="/horizons/disciplines/sports_leisure_lifestyle_services/">进入学科 <span class="arrow" aria-hidden="true">→</span></a>
@@ -577,12 +510,8 @@
     </li>
     <li class="disc-row">
       <article class="disc" aria-labelledby="disc-name-buffer_emerging">
-        <div class="disc-id">
-          <span class="disc-index num" aria-hidden="true">14</span>
-          <span class="id-code">buffer_emerging</span>
-        </div>
         <div class="disc-main">
-          <p class="disc-en" lang="en">Buffer and Emerging</p>
+          <p class="disc-en" lang="en"><span class="disc-index num" aria-hidden="true">14</span> Buffer and Emerging</p>
           <h2 class="disc-name" id="disc-name-buffer_emerging"><a href="/horizons/disciplines/buffer_emerging/">缓冲区与新兴</a></h2>
           <p class="disc-desc">仅在现有 13 个正式一级门类及其全部二级基础标签都完全无法归类时单独启用的兜底区。缓冲区不占目标配重（配重由前 13 个门类均分）；二级标签可不填，或在确需标识时提出待审新 snake_case 标签供人工审核归类。</p>
           <a class="disc-link" href="/horizons/disciplines/buffer_emerging/">进入学科 <span class="arrow" aria-hidden="true">→</span></a>
@@ -637,9 +566,9 @@
     <div class="wrap">
       <div class="footer-top">
         <div class="footer-brand">
-          <p class="footer-title">认知演化引擎 <span class="footer-title-en" lang="en">Horizons</span></p>
-          <p class="footer-motto">探索而非考试。</p>
-          <p class="footer-note">每天，向一个值得理解的问题多走一步。阅读与反馈完全自愿，答错不会被“记仇”。</p>
+          <p class="footer-title">Horizons · 每日博物</p>
+          <p class="footer-motto">每天，向一个值得理解的问题多走一步。</p>
+          <p class="footer-note">由认知演化引擎编写。每篇附有出处与自测，读完后可以试着用新学到的原理解释另一个现象。</p>
         </div>
         <nav class="footer-nav" aria-label="页脚导航">
           <p class="footer-label">栏目 <span lang="en">Index</span></p>
@@ -666,17 +595,17 @@
         <a class="lineage-copy" href="https://github.com/Hisou-Tenshi">主站 © 2022–<span data-site-year>2026</span> GitHub@Hisou-Tenshi</a>
       </div>
       <p class="footer-legal">
-        <span>© <span data-site-year>2026</span> Cognitive Evolution Engine</span>
-<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-28T03:06:31Z">2026-12-28</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 原创正文保留所有权利并适用 No Capture · 第三方图片按图注许可使用</span>
+        <span>© <span data-site-year>2026</span> Horizons · 每日博物</span>
+<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-28T05:49:16Z">2026-12-28</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 原创正文保留所有权利并适用 No Capture · 第三方图片按图注许可使用</span>
         <span class="footer-sep" aria-hidden="true">/</span><span>本站政策：<a href="https://hisoutenshi.uk/terms-and-conditions/" target="_blank" rel="noopener noreferrer">服务条款</a> · <a href="https://hisoutenshi.uk/privacy-policy/" target="_blank" rel="noopener noreferrer">隐私政策</a> · <a href="https://hisoutenshi.uk/terms-and-conditions/#content-license" target="_blank" rel="noopener noreferrer">文本许可</a></span>
-        <span class="footer-sep" aria-hidden="true">/</span><span class="footer-end" lang="en">END OF PLATE</span>
+        <span class="footer-sep" aria-hidden="true">/</span><span class="footer-end" lang="en">HORIZONS</span>
       </p>
     </div>
   </footer>
 
   <script src="/horizons/static/vendor/katex/katex.min.js?v=fa140498" defer></script>
   <script src="/horizons/static/vendor/katex/contrib/auto-render.min.js?v=e5372d19" defer></script>
-  <script src="/horizons/static/js/site.js?v=1f4c948b" defer></script>
+  <script src="/horizons/static/js/site.js?v=be35dc70" defer></script>
   <script src="/horizons/static/js/community.js?v=3a014dab" defer></script>
 </body>
 </html>

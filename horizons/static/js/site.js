@@ -114,21 +114,6 @@
     });
   }
 
-  /* ------------------------------------------------------------ reading time */
-  function initReadingTime() {
-    var body = document.getElementById("article-body");
-    var target = document.querySelector("[data-reading-time]");
-    if (!body || !target) {
-      return;
-    }
-    var characters = (body.textContent || "").replace(/\s+/g, "").length;
-    if (!characters) {
-      return;
-    }
-    var minutes = Math.max(1, Math.round(characters / 380));
-    target.textContent = String(minutes);
-  }
-
   /* ----------------------------------------------------------- table of contents */
   function initToc() {
     var toc = document.getElementById("toc");
@@ -340,11 +325,47 @@
 
     if (keyword) {
       keyword.addEventListener("input", applyFilters);
+      if (location.hash === "#filter-keyword") keyword.focus();
     }
     if (discipline) {
       discipline.addEventListener("change", applyFilters);
     }
     applyFilters();
+  }
+
+  function initKnowledgeSearch() {
+    var panel = document.getElementById("index-search");
+    if (!panel) return;
+    var input = document.getElementById("index-query");
+    var status = document.getElementById("index-count");
+    var items = Array.from(document.querySelectorAll(".knowledge-item"), function (item) {
+      return { element: item, text: item.textContent.toLowerCase() };
+    });
+    function filter() {
+      var query = input.value.toLowerCase().trim();
+      var matches = 0;
+      items.forEach(function (row) {
+        row.element.hidden = !row.text.includes(query);
+        if (!row.element.hidden) matches++;
+      });
+      status.textContent = query ? "找到 " + matches + " 条" : "";
+      document.querySelectorAll(".page-knowledge .section").forEach(function (section) {
+        section.hidden = !!query && !section.querySelector(".knowledge-item:not([hidden])");
+      });
+    }
+    // A relation can point outside the current search results.
+    function revealTarget() {
+      if (!input.value) return;
+      input.value = "";
+      filter();
+    }
+    document.querySelectorAll(".page-knowledge main a[href^='#']").forEach(function (link) {
+      link.addEventListener("click", revealTarget);
+    });
+    window.addEventListener("hashchange", revealTarget);
+    input.addEventListener("input", filter);
+    panel.hidden = false;
+    filter();
   }
 
   /* ------------------------------------------------- quiz & local feedback */
@@ -909,11 +930,11 @@
   function init() {
     initSolarPlate();
     initToc();
-    initReadingTime();
     initReadingProgress();
     initCitationTitles();
     initVisuals();
     initArchiveFilters();
+    initKnowledgeSearch();
     initQuiz();
     renderMath();
   }

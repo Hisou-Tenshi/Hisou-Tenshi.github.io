@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>历史知识索引 · Cognitive Evolution Engine</title>
+  <title>历史知识索引 · Horizons · 每日博物</title>
   <meta name="description" content="认知演化引擎的历史知识索引：沉淀自公开文章的核心概念、理论与关键词，以及它们之间的关联。">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f2ede2" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
-  <link rel="icon" href="/horizons/static/favicon.svg?v=553208e9" type="image/svg+xml">
+  <meta name="theme-color" content="#faf9f4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#102226" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/horizons/static/favicon.svg?v=001c713d" type="image/svg+xml">
   <link rel="stylesheet" href="/horizons/static/vendor/katex/katex.min.css?v=00e0b094">
-  <link rel="stylesheet" href="/horizons/static/css/style.css?v=f4a45df0">
+  <link rel="stylesheet" href="/horizons/static/css/style.css?v=9ea0c2b7">
   <script type="application/json" id="community-config">{"api_base": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev", "enabled": true, "oauth_login_url": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev/api/auth/login", "site_origin": "https://hisoutenshi.uk"}</script>
 </head>
 <body class="page page-knowledge">
@@ -18,51 +18,36 @@
 
   <header class="masthead">
     <div class="wrap masthead-inner">
-      <div class="brand">
-        <a class="brand-origin" href="https://hisoutenshi.uk/" aria-label="全人類の緋想天 · 前往主站首页">
-          <span class="brand-torii" aria-hidden="true"></span>
-          <span class="brand-origin-name" lang="ja">全人類の緋想天</span>
+      <a class="brand-current" href="/horizons/" aria-label="Horizons 每日博物 · 首页">
+        <img src="/horizons/static/favicon.svg?v=001c713d" width="48" height="48" alt="">
+        <span lang="en">Horizons</span>
+        <span class="brand-zh">每日博物</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="/horizons/">首页</a>
+        <a href="/horizons/articles/">文章</a>
+        <a href="/horizons/disciplines/">学科</a>
+        <a href="/horizons/knowledge/" aria-current="page">知识索引</a>
+        <a href="/horizons/about/">关于</a>
+      </nav>
+      <div class="utilities">
+        <a href="/horizons/articles/#filter-keyword" aria-label="搜索文章" title="搜索文章">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></svg>
         </a>
-        <span class="brand-divider" aria-hidden="true"></span>
-        <a class="brand-current" href="/horizons/" aria-label="认知演化引擎 Horizons · 返回首页">
-          <svg class="brand-mark" viewBox="0 0 36 36" width="36" height="36" aria-hidden="true" focusable="false">
-            <path d="M3 24h30" fill="none" stroke="currentColor" stroke-width="2.6"/>
-            <path class="brand-sun" d="M9 24a9 9 0 0 1 18 0Z" fill="currentColor"/>
-            <path d="M3 29.5h30" fill="none" stroke="currentColor" stroke-width="1" opacity=".4"/>
-            <path d="M18 5v5M6 8l2.6 2.6M30 8l-2.6 2.6" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".55"/>
-          </svg>
-          <span class="brand-text">
-            <span class="brand-zh">认知演化引擎</span>
-            <span class="brand-en" lang="en">Horizons · Cognitive Evolution Engine</span>
-          </span>
+        <a class="brand-origin" href="https://hisoutenshi.uk/" aria-label="全人類の緋想天 · 前往主站首页">
+          <span class="lineage-torii" aria-hidden="true"></span>主站 ↗
         </a>
       </div>
-      <p class="masthead-note">
-        <span class="masthead-edition">每日一刊</span>
-        <span class="masthead-date" title="最新一期的发布日期"><time datetime="2026-12-28">2026.12.28</time></span>
-      </p>
     </div>
   </header>
-
-  <nav class="site-nav" aria-label="主导航">
-    <div class="wrap">
-      <ul class="nav-list">
-        <li><a class="nav-link" href="/horizons/"><span class="nav-no num" aria-hidden="true">01</span><span class="nav-label">首页</span></a></li>
-        <li><a class="nav-link" href="/horizons/articles/"><span class="nav-no num" aria-hidden="true">02</span><span class="nav-label">文章</span></a></li>
-        <li><a class="nav-link" href="/horizons/disciplines/"><span class="nav-no num" aria-hidden="true">03</span><span class="nav-label">学科</span></a></li>
-        <li><a class="nav-link" href="/horizons/knowledge/" aria-current="page"><span class="nav-no num" aria-hidden="true">04</span><span class="nav-label">知识索引</span></a></li>
-        <li><a class="nav-link" href="/horizons/about/"><span class="nav-no num" aria-hidden="true">05</span><span class="nav-label">关于</span></a></li>
-      </ul>
-    </div>
-  </nav>
 
   <main id="main" class="site-main" tabindex="-1">
 
 <header class="page-head">
   <div class="wrap">
     <p class="kicker"><span class="kicker-mark" aria-hidden="true"></span>知识索引 <span lang="en">/ Index of knowledge</span></p>
-    <h1 class="page-title">概念、理论与关键词，<br class="br-wide">各有出处。</h1>
-    <p class="page-lede">这里汇总公开文章沉淀下来的核心概念与理论条目。每个条目都带有稳定编号，正文与题目通过编号引用；点击“见于”可以回到它出现过的文章。</p>
+    <h1 class="page-title">知识索引</h1>
+    <p class="page-lede">从概念、理论或关键词出发，沿着「见于」回到原文。</p>
     <nav class="index-jump" aria-label="知识索引分区">
       <a href="#concepts"><span class="jump-no num" aria-hidden="true">01</span><span class="jump-label">核心概念</span><span class="jump-count num">35</span></a>
       <a href="#theories"><span class="jump-no num" aria-hidden="true">02</span><span class="jump-label">理论</span><span class="jump-count num">09</span></a>
@@ -72,7 +57,12 @@
 </header>
 
 <div class="wrap page-body">
-  <p class="section-note">共沉淀 <span class="num">35</span> 个核心概念、<span class="num">9</span> 条理论与 <span class="num">24</span> 个关键词。索引随公开文章持续生长，不记录个人学习状态。</p>
+  <div id="index-search" hidden>
+    <label class="filter-field" for="index-query">
+      <input id="index-query" type="search" aria-label="搜索知识索引" placeholder="搜索概念、别名、理论或相关文章…" autocomplete="off">
+    </label>
+    <span role="status" id="index-count"></span>
+  </div>
 
   <section class="section section-tight" id="concepts" aria-labelledby="concepts-heading">
     <div class="section-bar">
@@ -84,17 +74,17 @@
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">01</span>
           <h3 class="knowledge-name">DRM范式</h3>
-          <span class="id-code">cpt_9258c50883c4</span>
+          <a class="permalink" href="#concept-cpt_9258c50883c4" aria-label="DRM范式的固定链接">#</a>
         </div>
 <p class="knowledge-desc">心理学研究错误记忆的实验设计：向被试呈现一组语义相关词（如床、休息、疲倦、夜晚）而不呈现关键词“睡眠”，事后相当比例被试会高置信度地记起“睡眠”出现过。它说明人类会把语义激活误认为真实编码经历，可用于与模型补全作类比。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>deese-roediger-mcdermott 范式、错误记忆范式</p>        <p class="knowledge-tags"><span class="tag tag-plain">教育、心理与行为</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">相关</span> 元认知</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">相关</span> 过度补全</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">相关</span> <a href="#concept-cpt_d971553bea99">元认知</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">相关</span> <a href="#concept-cpt_5746c3512e8c">过度补全</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_00acf6f081d9">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">02</span>
           <h3 class="knowledge-name">下一词预测</h3>
-          <span class="id-code">cpt_00acf6f081d9</span>
+          <a class="permalink" href="#concept-cpt_00acf6f081d9" aria-label="下一词预测的固定链接">#</a>
         </div>
 <p class="knowledge-desc">语言模型通过给定前文预测下一个词的概率分布、并最小化预测误差来训练的目标。训练信号来自海量语料中词与词的共现统计，而非对现实事实的直接核验，因此它优化的是语言上合理，而不是事实上正确。这一目标是理解幻觉与过度补全的根源。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>下一词预测训练目标、自回归预测、语言建模目标</p>        <p class="knowledge-tags"><span class="tag tag-plain">工程、技术与信息</span><span class="tag tag-plain">教育、心理与行为</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
@@ -103,37 +93,37 @@
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">03</span>
           <h3 class="knowledge-name">亭式戏台</h3>
-          <span class="id-code">cpt_fe2fcb7c6624</span>
+          <a class="permalink" href="#concept-cpt_fe2fcb7c6624" aria-label="亭式戏台的固定链接">#</a>
         </div>
 <p class="knowledge-desc">中国传统戏台的一种常见形制：舞台三面向观众敞开并伸入观众区，上方有相对低矮的天花板，常配穹顶状藻井。低顶与藻井共同构成文献明确描述的“声音外壳”，是讨论戏台无源声学增强的主要对象。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>亭式舞台</p>        <p class="knowledge-tags"><span class="tag tag-plain">艺术与设计</span><span class="tag tag-plain">工程、技术与信息</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261225-ancient-opera-stage-acoustics/">古戏台的无声设计：一套没有话筒的扩音系统</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">相关</span> 早期反射声</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">相关</span> <a href="#concept-cpt_d0eb869af802">早期反射声</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_0cc529e67353">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">04</span>
           <h3 class="knowledge-name">仪式失效</h3>
-          <span class="id-code">cpt_0cc529e67353</span>
+          <a class="permalink" href="#concept-cpt_0cc529e67353" aria-label="仪式失效的固定链接">#</a>
         </div>
 <p class="knowledge-desc">当在场者不再共同内化仪式程序的意义时，仪式的分层机制逐一失灵：注意力不真正投入同一节点、见证者不认可程序而不兑现施为言语、步骤与意义的关联断开使成本不再是可信信号。此时人走完所有步骤却觉得什么都没有发生，产生比什么都不做更深的疏离与空洞感；仪式退化为提醒自己被排除在外的空壳。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>仪式失败、仪式空洞化、空壳仪式</p>        <p class="knowledge-tags"><span class="tag tag-plain">社会、人类与文化</span><span class="tag tag-plain">哲学、宗教与思想</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261228-ritual-performativity-identity/">为什么&#34;我愿意&#34;要在众目睽睽下说出来——仪式如何把私人感受变成公共事实</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 过渡礼仪</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> 集体注意同步</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> 可信信号</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">相关</span> 集体注意同步</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">相关</span> 可信信号</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">相关</span> 施为性言语</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_c7cdfd8379a6">过渡礼仪</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_a68fc9112b37">集体注意同步</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_ad97e0fff484">可信信号</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">相关</span> <a href="#concept-cpt_a68fc9112b37">集体注意同步</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">相关</span> <a href="#concept-cpt_ad97e0fff484">可信信号</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">相关</span> <a href="#concept-cpt_6b977c4c8828">施为性言语</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_493abc8c0466">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">05</span>
           <h3 class="knowledge-name">优先效应</h3>
-          <span class="id-code">cpt_493abc8c0466</span>
+          <a class="permalink" href="#concept-cpt_493abc8c0466" aria-label="优先效应的固定链接">#</a>
         </div>
 <p class="knowledge-desc">听觉系统处理先后到达的两路相似声音时表现出的现象，又称哈斯效应。它既包括把约 1–50 毫秒内的短延迟反射并入单一听觉事件的融合，也包括判断声源方向时偏向先到声的定位效应。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>haas effect、precedence effect、哈斯效应</p>        <p class="knowledge-tags"><span class="tag tag-plain">工程、技术与信息</span><span class="tag tag-plain">艺术与设计</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261225-ancient-opera-stage-acoustics/">古戏台的无声设计：一套没有话筒的扩音系统</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 早期反射声</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">相关</span> 无源声学增强</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_d0eb869af802">早期反射声</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">相关</span> <a href="#concept-cpt_c357c769bbe9">无源声学增强</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_d971553bea99">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">06</span>
           <h3 class="knowledge-name">元认知</h3>
-          <span class="id-code">cpt_d971553bea99</span>
+          <a class="permalink" href="#concept-cpt_d971553bea99" aria-label="元认知的固定链接">#</a>
         </div>
 <p class="knowledge-desc">人类独立于初级认知过程的自我监控能力，能察觉“我好像记错了”“我在猜”“话到嘴边说不准”。它使人类可事后审查记忆或判断的可靠性；当前语言模型缺少独立于生成过程的元认知层，这是人类记忆错误与模型幻觉的根本区别之一。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>metacognition、自我监控</p>        <p class="knowledge-tags"><span class="tag tag-plain">教育、心理与行为</span><span class="tag tag-plain">工程、技术与信息</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
@@ -142,107 +132,107 @@
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">07</span>
           <h3 class="knowledge-name">先到声定位偏向</h3>
-          <span class="id-code">cpt_af70bb913532</span>
+          <a class="permalink" href="#concept-cpt_af70bb913532" aria-label="先到声定位偏向的固定链接">#</a>
         </div>
 <p class="knowledge-desc">听觉判断声源来向时，倾向于把方向归到最先到达的那路声音，而不是稍后到达的反射声。耳机实验表明它与两路声音能否融合成同一事件可以分离，说明归并声音与判断来向各有规律。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>先到声主导定位、定位偏向</p>        <p class="knowledge-tags"><span class="tag tag-plain">工程、技术与信息</span><span class="tag tag-plain">艺术与设计</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261225-ancient-opera-stage-acoustics/">古戏台的无声设计：一套没有话筒的扩音系统</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 优先效应</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">属于</span> 优先效应</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_493abc8c0466">优先效应</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">属于</span> <a href="#concept-cpt_493abc8c0466">优先效应</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_c85066e7d21b">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">08</span>
           <h3 class="knowledge-name">公共事实</h3>
-          <span class="id-code">cpt_c85066e7d21b</span>
+          <a class="permalink" href="#concept-cpt_c85066e7d21b" aria-label="公共事实的固定链接">#</a>
         </div>
 <p class="knowledge-desc">被在场者共同承认、可被公开检验的事实，区别于只有当事人自己知道的私人感受。身份、婚姻、成年等状态要成为社会可处理的事实，必须借助外部可见、多人见证的程序被“兑现”；一旦成为公共事实，当事人无法单方面撤回，因为该事实由所有见证者共同持有。仪式是私人状态转化为公共事实的装置。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>公开事实、可公共检验的事实</p>        <p class="knowledge-tags"><span class="tag tag-plain">社会、人类与文化</span><span class="tag tag-plain">哲学、宗教与思想</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261228-ritual-performativity-identity/">为什么&#34;我愿意&#34;要在众目睽睽下说出来——仪式如何把私人感受变成公共事实</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 施为性言语</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> 适当条件</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_6b977c4c8828">施为性言语</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_50cab44cf793">适当条件</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_a1920c5cb100">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">09</span>
           <h3 class="knowledge-name">内在幻觉</h3>
-          <span class="id-code">cpt_a1920c5cb100</span>
+          <a class="permalink" href="#concept-cpt_a1920c5cb100" aria-label="内在幻觉的固定链接">#</a>
         </div>
 <p class="knowledge-desc">模型输出与用户在对话中明确提供的信息相矛盾的一类幻觉。常在长文本、多轮对话中模型丢失或混淆上文信息时出现，属于大语言模型幻觉的内外分类之一，另一类是无法被外部事实核实的外在幻觉。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>intrinsic hallucination</p>        <p class="knowledge-tags"><span class="tag tag-plain">工程、技术与信息</span><span class="tag tag-plain">教育、心理与行为</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 大语言模型幻觉</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">属于</span> 大语言模型幻觉</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_306dc31d20c6">大语言模型幻觉</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">属于</span> <a href="#concept-cpt_306dc31d20c6">大语言模型幻觉</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_ad97e0fff484">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">10</span>
           <h3 class="knowledge-name">可信信号</h3>
-          <span class="id-code">cpt_ad97e0fff484</span>
+          <a class="permalink" href="#concept-cpt_ad97e0fff484" aria-label="可信信号的固定链接">#</a>
         </div>
 <p class="knowledge-desc">通过付出真实成本（时间、金钱、体力、身体不适、当着重要关系人完成等）使承诺难以伪造的信号逻辑。若一件事太容易完成，谁都能随便说，信号分量就轻；仪式步骤常与目的之间因果不透明，不能还原为功利计算，加上身体参与形成难忘记忆，使共同经历沉淀为归属感。内化消失后，重复和花销只剩无意义成本。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>credible signal、可信承诺信号、昂贵信号</p>        <p class="knowledge-tags"><span class="tag tag-plain">社会、人类与文化</span><span class="tag tag-plain">哲学、宗教与思想</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261228-ritual-performativity-identity/">为什么&#34;我愿意&#34;要在众目睽睽下说出来——仪式如何把私人感受变成公共事实</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">相关</span> 过渡礼仪</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">相关</span> <a href="#concept-cpt_c7cdfd8379a6">过渡礼仪</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_c8075aac98af">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">11</span>
           <h3 class="knowledge-name">台下缸瓮共鸣假说</h3>
-          <span class="id-code">cpt_c8075aac98af</span>
+          <a class="permalink" href="#concept-cpt_c8075aac98af" aria-label="台下缸瓮共鸣假说的固定链接">#</a>
         </div>
 <p class="knowledge-desc">关于部分传统戏台在台板下埋设缸瓮、借空腔共振增强唱腔的说法。历史文献有埋瓮记载，但现代声学调查仍把它列为谜题：从腔内频率选择性共振到观众席可测的声压增益之间，还缺关键的实测证据。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>台下瓮共鸣假说、缸瓮扩音假说</p>        <p class="knowledge-tags"><span class="tag tag-plain">艺术与设计</span><span class="tag tag-plain">工程、技术与信息</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261225-ancient-opera-stage-acoustics/">古戏台的无声设计：一套没有话筒的扩音系统</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 声学共振</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">相关</span> 无源声学增强</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_3b4211be7675">声学共振</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">相关</span> <a href="#concept-cpt_c357c769bbe9">无源声学增强</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_852baa423e95">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">12</span>
           <h3 class="knowledge-name">听觉融合</h3>
-          <span class="id-code">cpt_852baa423e95</span>
+          <a class="permalink" href="#concept-cpt_852baa423e95" aria-label="听觉融合的固定链接">#</a>
         </div>
 <p class="knowledge-desc">优先效应的核心表现之一：当反射声与直达声延迟约在 1–50 毫秒、信号内容相近且声级配合适当时，听觉系统把两路声音合并成一个听觉事件，让短延迟反射融入直达声而不被听成独立的回声。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>听觉事件融合、融合效应</p>        <p class="knowledge-tags"><span class="tag tag-plain">工程、技术与信息</span><span class="tag tag-plain">艺术与设计</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261225-ancient-opera-stage-acoustics/">古戏台的无声设计：一套没有话筒的扩音系统</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 优先效应</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">属于</span> 优先效应</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_493abc8c0466">优先效应</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">属于</span> <a href="#concept-cpt_493abc8c0466">优先效应</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_3b4211be7675">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">13</span>
           <h3 class="knowledge-name">声学共振</h3>
-          <span class="id-code">cpt_3b4211be7675</span>
+          <a class="permalink" href="#concept-cpt_3b4211be7675" aria-label="声学共振的固定链接">#</a>
         </div>
 <p class="knowledge-desc">空腔或结构在受到与其固有频率相近的声波激励时响应增强的现象，具有频率选择性，只对特定频段强烈放大。空瓶吹气发声是直观例子；台板下空腔虽有共振条件，转化为观众席增益还需耦合与辐射环节。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>共振、空腔共振</p>        <p class="knowledge-tags"><span class="tag tag-plain">工程、技术与信息</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261225-ancient-opera-stage-acoustics/">古戏台的无声设计：一套没有话筒的扩音系统</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">相关</span> 无源声学增强</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">相关</span> <a href="#concept-cpt_c357c769bbe9">无源声学增强</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_224198308960">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">14</span>
           <h3 class="knowledge-name">外在幻觉</h3>
-          <span class="id-code">cpt_224198308960</span>
+          <a class="permalink" href="#concept-cpt_224198308960" aria-label="外在幻觉的固定链接">#</a>
         </div>
 <p class="knowledge-desc">模型输出无法被外部事实核实的一类幻觉，例如编造一篇查无此文的论文。它与训练数据覆盖密度直接相关，越是长尾、越稀少的信息风险越高；检索增强生成可作为降低此类幻觉的手段但非万能。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>extrinsic hallucination</p>        <p class="knowledge-tags"><span class="tag tag-plain">工程、技术与信息</span><span class="tag tag-plain">教育、心理与行为</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 大语言模型幻觉</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> 长尾事实</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">属于</span> 大语言模型幻觉</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_306dc31d20c6">大语言模型幻觉</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_8b2ccd44a6e8">长尾事实</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">属于</span> <a href="#concept-cpt_306dc31d20c6">大语言模型幻觉</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_306dc31d20c6">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">15</span>
           <h3 class="knowledge-name">大语言模型幻觉</h3>
-          <span class="id-code">cpt_306dc31d20c6</span>
+          <a class="permalink" href="#concept-cpt_306dc31d20c6" aria-label="大语言模型幻觉的固定链接">#</a>
         </div>
 <p class="knowledge-desc">语言模型生成流畅但缺乏事实依据或与上下文矛盾的内容的现象。它并非感知故障或故意编造，而是源于训练目标只优化下一词预测的语言合理性、不核验外部事实；输出与正确内容同样流利自信，难以从外观区分。可按是否与用户提供信息矛盾分为内在幻觉与外在幻觉。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>hallucination、幻觉、模型幻觉</p>        <p class="knowledge-tags"><span class="tag tag-plain">工程、技术与信息</span><span class="tag tag-plain">教育、心理与行为</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 下一词预测</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> 过度补全</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_00acf6f081d9">下一词预测</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_5746c3512e8c">过度补全</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_a5a74e494cc9">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">16</span>
           <h3 class="knowledge-name">孔雀石保护层</h3>
-          <span class="id-code">cpt_a5a74e494cc9</span>
+          <a class="permalink" href="#concept-cpt_a5a74e494cc9" aria-label="孔雀石保护层的固定链接">#</a>
         </div>
 <p class="knowledge-desc">青铜器表面以孔雀石（Cu₂(CO₃)(OH)₂）等碳酸铜矿物为主的致密腐蚀层。它硬而致密、化学稳定，能封住内部金属并阻挡氯离子渗入次表层，起到天然屏障作用；与多孔疏松、易粉化的氯蚀层形成鲜明对照。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>碳酸铜保护层、致密铜绿</p>        <p class="knowledge-tags"><span class="tag tag-plain">历史、考古与遗产</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261227-bronze-disease-chloride-corrosion/">手指一碰掉渣：青铜器为什么会&#34;生病&#34;</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">对照</span> 碱式氯化铜</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">对照</span> <a href="#concept-cpt_93b3f31fae80">碱式氯化铜</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_6b977c4c8828">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">17</span>
           <h3 class="knowledge-name">施为性言语</h3>
-          <span class="id-code">cpt_6b977c4c8828</span>
+          <a class="permalink" href="#concept-cpt_6b977c4c8828" aria-label="施为性言语的固定链接">#</a>
         </div>
 <p class="knowledge-desc">一类说出即在做事、而非描述已有事实的语言用法，也称述行语或施行性言语。法官宣判、证婚人询问“你们愿意吗”、宣誓与宣布会议开始都属此类：话说完之前某事实不存在，说完之后它成立。它与可核真假的描述性陈述相对；但形态正确的施为句并不自动生效，还须满足适当条件，否则只是空话。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>performative utterance、施为句、施行性言语、述行语</p>        <p class="knowledge-tags"><span class="tag tag-plain">哲学、宗教与思想</span><span class="tag tag-plain">社会、人类与文化</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261228-ritual-performativity-identity/">为什么&#34;我愿意&#34;要在众目睽睽下说出来——仪式如何把私人感受变成公共事实</a></p>
@@ -251,47 +241,47 @@
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">18</span>
           <h3 class="knowledge-name">无源声学增强</h3>
-          <span class="id-code">cpt_c357c769bbe9</span>
+          <a class="permalink" href="#concept-cpt_c357c769bbe9" aria-label="无源声学增强的固定链接">#</a>
         </div>
 <p class="knowledge-desc">不消耗外部电能、不依赖扩声设备，而通过建筑形体、界面反射等被动方式改变声能分布与到达时序，改善听众席听感的声学思路。古戏台低顶与藻井的“声音外壳”正是典型例子：不产生新能量，只调度声能去向。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>无源扩音、被动声学增强</p>        <p class="knowledge-tags"><span class="tag tag-plain">艺术与设计</span><span class="tag tag-plain">工程、技术与信息</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261225-ancient-opera-stage-acoustics/">古戏台的无声设计：一套没有话筒的扩音系统</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 早期反射声</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_d0eb869af802">早期反射声</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_d0eb869af802">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">19</span>
           <h3 class="knowledge-name">早期反射声</h3>
-          <span class="id-code">cpt_d0eb869af802</span>
+          <a class="permalink" href="#concept-cpt_d0eb869af802" aria-label="早期反射声的固定链接">#</a>
         </div>
 <p class="knowledge-desc">经天花板、藻井、墙面等界面反射后，比直达声稍晚到达听者的声波。在古戏台里，低顶与藻井把向上散逸的声能折回观众席形成早期反射；延迟短且声级合适时，这些反射能并入直达声声像。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>早期反射、短延迟反射声</p>        <p class="knowledge-tags"><span class="tag tag-plain">工程、技术与信息</span><span class="tag tag-plain">艺术与设计</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261225-ancient-opera-stage-acoustics/">古戏台的无声设计：一套没有话筒的扩音系统</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">属于</span> 无源声学增强</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">属于</span> <a href="#concept-cpt_c357c769bbe9">无源声学增强</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_47beed6e49e0">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">20</span>
           <h3 class="knowledge-name">检索增强生成</h3>
-          <span class="id-code">cpt_47beed6e49e0</span>
+          <a class="permalink" href="#concept-cpt_47beed6e49e0" aria-label="检索增强生成的固定链接">#</a>
         </div>
 <p class="knowledge-desc">在生成回答前先从外部文档库检索相关片段，再让模型基于检索内容作答的方法，相当于把闭卷默写改为开卷考试。外部事实锚点可约束模型补全空间、显著降低外在幻觉，但检索可能召回错误文档，整合环节仍依赖同一预测机制，不能消除全部错误。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>rag、retrieval-augmented generation</p>        <p class="knowledge-tags"><span class="tag tag-plain">工程、技术与信息</span><span class="tag tag-plain">教育、心理与行为</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 大语言模型幻觉</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> 外在幻觉</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">应用于</span> 外在幻觉</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_306dc31d20c6">大语言模型幻觉</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_224198308960">外在幻觉</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">应用于</span> <a href="#concept-cpt_224198308960">外在幻觉</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_afd39063b499">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">21</span>
           <h3 class="knowledge-name">氯化亚铜</h3>
-          <span class="id-code">cpt_afd39063b499</span>
+          <a class="permalink" href="#concept-cpt_afd39063b499" aria-label="氯化亚铜的固定链接">#</a>
         </div>
 <p class="knowledge-desc">化学式 CuCl，矿物学名南铜矿（nantokite）。青铜器埋藏时由氯离子与铜在微裂缝、晶界处反应生成，常藏在次表层微坑并被外层铜绿封住，肉眼难见；干燥无氧时相对无害，一旦遇到水和氧便氧化水解，是青铜病危险的起点。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>cucl、nantokite、南铜矿</p>        <p class="knowledge-tags"><span class="tag tag-plain">历史、考古与遗产</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261227-bronze-disease-chloride-corrosion/">手指一碰掉渣：青铜器为什么会&#34;生病&#34;</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 氯离子</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_6726f5b7c27f">氯离子</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_6726f5b7c27f">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">22</span>
           <h3 class="knowledge-name">氯离子</h3>
-          <span class="id-code">cpt_6726f5b7c27f</span>
+          <a class="permalink" href="#concept-cpt_6726f5b7c27f" aria-label="氯离子的固定链接">#</a>
         </div>
 <p class="knowledge-desc">带负电的氯离子（Cl⁻），广泛存在于土壤、地下水和随葬有机物分解产物中。它随水渗入青铜器表面的微小裂缝和晶界，与铜反应生成氯化亚铜；在青铜病循环中它不被消耗，而是随盐酸回到反应现场，持续引发腐蚀。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>cl−、氯化物离子</p>        <p class="knowledge-tags"><span class="tag tag-plain">历史、考古与遗产</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261227-bronze-disease-chloride-corrosion/">手指一碰掉渣：青铜器为什么会&#34;生病&#34;</a></p>
@@ -300,131 +290,131 @@
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">23</span>
           <h3 class="knowledge-name">球面扩散与距离衰减</h3>
-          <span class="id-code">cpt_34459e1673e8</span>
+          <a class="permalink" href="#concept-cpt_34459e1673e8" aria-label="球面扩散与距离衰减的固定链接">#</a>
         </div>
 <p class="knowledge-desc">点声源在自由场中近似沿球面向外辐射，声能摊到越来越大的球面上；距离加倍时球面面积变为四倍，正对声源的听点声强约为原来的四分之一。这是声音在开阔田野中随距离变弱的几何根源。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>平方反比衰减、球面波距离衰减、自由场距离衰减</p>        <p class="knowledge-tags"><span class="tag tag-plain">工程、技术与信息</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261225-ancient-opera-stage-acoustics/">古戏台的无声设计：一套没有话筒的扩音系统</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">相关</span> 早期反射声</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">相关</span> <a href="#concept-cpt_d0eb869af802">早期反射声</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_93b3f31fae80">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">24</span>
           <h3 class="knowledge-name">碱式氯化铜</h3>
-          <span class="id-code">cpt_93b3f31fae80</span>
+          <a class="permalink" href="#concept-cpt_93b3f31fae80" aria-label="碱式氯化铜的固定链接">#</a>
         </div>
 <p class="knowledge-desc">化学式 Cu₂(OH)₃Cl，矿物学名氯铜矿（atacamite）及其多种同质异形体。它是氯化亚铜遇水和氧发生氧化水解后形成的粉末状翠绿或蓝绿色矿物；其体积显著大于原来的 CuCl，会从内部顶破表层铜绿，导致腐蚀层鼓胀、粉化脱落。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>atacamite、cu2(oh)3cl、氯铜矿</p>        <p class="knowledge-tags"><span class="tag tag-plain">历史、考古与遗产</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261227-bronze-disease-chloride-corrosion/">手指一碰掉渣：青铜器为什么会&#34;生病&#34;</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 氯化亚铜</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_afd39063b499">氯化亚铜</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_1ba1fcb18fed">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">25</span>
           <h3 class="knowledge-name">藻井</h3>
-          <span class="id-code">cpt_1ba1fcb18fed</span>
+          <a class="permalink" href="#concept-cpt_1ba1fcb18fed" aria-label="藻井的固定链接">#</a>
         </div>
 <p class="knowledge-desc">中国传统建筑中位于顶部的穹顶状或层叠凹入式天花构造。在戏台里，藻井曲面与低矮天花共同充当“声音外壳”，把向上传播的声波反射回观众区与舞台，为唱腔提供有益反射。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>穹顶状藻井、藻井天花</p>        <p class="knowledge-tags"><span class="tag tag-plain">艺术与设计</span><span class="tag tag-plain">工程、技术与信息</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261225-ancient-opera-stage-acoustics/">古戏台的无声设计：一套没有话筒的扩音系统</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">属于</span> 亭式戏台</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">属于</span> <a href="#concept-cpt_fe2fcb7c6624">亭式戏台</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_b3b4f1aac1e8">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">26</span>
           <h3 class="knowledge-name">语言流利度与事实准确率的功能性解耦</h3>
-          <span class="id-code">cpt_b3b4f1aac1e8</span>
+          <a class="permalink" href="#concept-cpt_b3b4f1aac1e8" aria-label="语言流利度与事实准确率的功能性解耦的固定链接">#</a>
         </div>
 <p class="knowledge-desc">模型输出在语言形式上流畅、自信，却可能与事实准确与否脱钩的现象。因生成过程与外部事实核验、拒答机制分离，错误输出与正确输出外观几乎无法区分；模型表示不确定的语句同样由预测机制生成，并非真实检测到知识边界。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>功能性解耦、流利度与准确率解耦</p>        <p class="knowledge-tags"><span class="tag tag-plain">工程、技术与信息</span><span class="tag tag-plain">教育、心理与行为</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 大语言模型幻觉</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">相关</span> 大语言模型幻觉</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_306dc31d20c6">大语言模型幻觉</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">相关</span> <a href="#concept-cpt_306dc31d20c6">大语言模型幻觉</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_5746c3512e8c">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">27</span>
           <h3 class="knowledge-name">过度补全</h3>
-          <span class="id-code">cpt_5746c3512e8c</span>
+          <a class="permalink" href="#concept-cpt_5746c3512e8c" aria-label="过度补全的固定链接">#</a>
         </div>
 <p class="knowledge-desc">模型在统计支撑薄弱或输入本身模糊时，仍按训练分布里最符合语境的模式补出内容的倾向。例如把论文引用语境中最常见的作者、期刊、年份和页码格式组合成一条不存在的引用；它使模型在长尾信息上生成语言通顺却事实无据的内容。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>over-completion、统计性补全</p>        <p class="knowledge-tags"><span class="tag tag-plain">工程、技术与信息</span><span class="tag tag-plain">教育、心理与行为</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 下一词预测</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_00acf6f081d9">下一词预测</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_c7cdfd8379a6">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">28</span>
           <h3 class="knowledge-name">过渡礼仪</h3>
-          <span class="id-code">cpt_c7cdfd8379a6</span>
+          <a class="permalink" href="#concept-cpt_c7cdfd8379a6" aria-label="过渡礼仪的固定链接">#</a>
         </div>
 <p class="knowledge-desc">人类学家范热内普系统描述、后由特纳发展的身份转换仪式结构，包含分离—阈限—整合三段：先以换装、改称呼、移入特定空间等动作把人从旧身份中分离；再进入既不在旧位也未入新位的阈限中间状态；最后通过掌声、承认和新称呼把人接纳进新身份。三段须依次完成，跳过或打断整合会使人悬置在阈限中。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>rites of passage、过渡仪式、通过礼仪</p>        <p class="knowledge-tags"><span class="tag tag-plain">社会、人类与文化</span><span class="tag tag-plain">哲学、宗教与思想</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261228-ritual-performativity-identity/">为什么&#34;我愿意&#34;要在众目睽睽下说出来——仪式如何把私人感受变成公共事实</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 公共事实</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_c85066e7d21b">公共事实</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_50cab44cf793">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">29</span>
           <h3 class="knowledge-name">适当条件</h3>
-          <span class="id-code">cpt_50cab44cf793</span>
+          <a class="permalink" href="#concept-cpt_50cab44cf793" aria-label="适当条件的固定链接">#</a>
         </div>
 <p class="knowledge-desc">施为性言语真正生效所依赖的话外条件：在正确的场合、由有资格的人、按公认程序说出，并被在场者共同识别为“这件事已经完成”。缺少这些条件，句子即使语法和语气完全正确也不构成行为，如睡梦中说“我承诺”或独对镜子宣判。仪式正是系统性地提供这些条件的社会装置。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>felicity conditions、合适条件、生效条件、适当性条件</p>        <p class="knowledge-tags"><span class="tag tag-plain">哲学、宗教与思想</span><span class="tag tag-plain">社会、人类与文化</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261228-ritual-performativity-identity/">为什么&#34;我愿意&#34;要在众目睽睽下说出来——仪式如何把私人感受变成公共事实</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 施为性言语</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_6b977c4c8828">施为性言语</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_8b2ccd44a6e8">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">30</span>
           <h3 class="knowledge-name">长尾事实</h3>
-          <span class="id-code">cpt_8b2ccd44a6e8</span>
+          <a class="permalink" href="#concept-cpt_8b2ccd44a6e8" aria-label="长尾事实的固定链接">#</a>
         </div>
 <p class="knowledge-desc">在训练数据中只出现过极少次数的事实，如冷门学者的某篇论文发表卷期、小城市历史细节或具体统计数字；其统计支撑极薄，模型难以靠共现记忆稳定复现。与高频事实相比，长尾事实是外在幻觉的高风险区，需要独立核实。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>稀疏事实、长尾信息</p>        <p class="knowledge-tags"><span class="tag tag-plain">工程、技术与信息</span><span class="tag tag-plain">教育、心理与行为</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 下一词预测</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_00acf6f081d9">下一词预测</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_06dff9b09877">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">31</span>
           <h3 class="knowledge-name">阈限</h3>
-          <span class="id-code">cpt_06dff9b09877</span>
+          <a class="permalink" href="#concept-cpt_06dff9b09877" aria-label="阈限的固定链接">#</a>
         </div>
 <p class="knowledge-desc">过渡礼仪中被刻意制造出来的中间状态，特纳形容为“betwixt and between”：人已不完全属于旧身份，也尚未进入新身份。阈限期常伴随日常等级暂时失效、陌生人之间无距离亲近的气氛；这种松弛可能导向解放，也可能被用来强化既有权力秩序，结束后恢复原样。若整合阶段缺失，人会持续悬置其中。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>liminality、阈限性、阈限阶段</p>        <p class="knowledge-tags"><span class="tag tag-plain">社会、人类与文化</span><span class="tag tag-plain">哲学、宗教与思想</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261228-ritual-performativity-identity/">为什么&#34;我愿意&#34;要在众目睽睽下说出来——仪式如何把私人感受变成公共事实</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 过渡礼仪</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">属于</span> 过渡礼仪</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_c7cdfd8379a6">过渡礼仪</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">属于</span> <a href="#concept-cpt_c7cdfd8379a6">过渡礼仪</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_a68fc9112b37">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">32</span>
           <h3 class="knowledge-name">集体注意同步</h3>
-          <span class="id-code">cpt_a68fc9112b37</span>
+          <a class="permalink" href="#concept-cpt_a68fc9112b37" aria-label="集体注意同步的固定链接">#</a>
         </div>
 <p class="knowledge-desc">仪式中所有在场者通过共同唱歌、重复动作、一起鞠躬起立等，把注意力校准到同一时间节点和同一对象上的过程。节律对齐配合身体唤醒，能把各怀心事的个体变成拥有共同注意点的群体，增强陌生人间凝聚与合作意愿；研究显示单纯动作同步而缺少生理唤醒时效果较弱。它为施为句提供全场域的注意力担保。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>collective attention synchrony、群体注意同步、集体注意力同步、集体注意对齐</p>        <p class="knowledge-tags"><span class="tag tag-plain">社会、人类与文化</span><span class="tag tag-plain">哲学、宗教与思想</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261228-ritual-performativity-identity/">为什么&#34;我愿意&#34;要在众目睽睽下说出来——仪式如何把私人感受变成公共事实</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">相关</span> 公共事实</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">相关</span> <a href="#concept-cpt_c85066e7d21b">公共事实</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_ee49d7a63c26">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">33</span>
           <h3 class="knowledge-name">青铜病</h3>
-          <span class="id-code">cpt_ee49d7a63c26</span>
+          <a class="permalink" href="#concept-cpt_ee49d7a63c26" aria-label="青铜病的固定链接">#</a>
         </div>
 <p class="knowledge-desc">青铜器在氯离子参与下发生的自持性循环腐蚀。埋藏中生成的氯化亚铜遇水和氧氧化水解为粉状碱式氯化铜，体积膨胀顶破表层铜绿，使器物鼓胀、粉化、一碰掉渣；由于氯离子在循环中不被消耗，只要有水和氧，腐蚀就能反复进行。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>bronze disease、青铜器粉化腐蚀</p>        <p class="knowledge-tags"><span class="tag tag-plain">历史、考古与遗产</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261227-bronze-disease-chloride-corrosion/">手指一碰掉渣：青铜器为什么会&#34;生病&#34;</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 氯离子</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> 氯化亚铜</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> 碱式氯化铜</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> 青铜病自催化循环</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_6726f5b7c27f">氯离子</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_afd39063b499">氯化亚铜</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_93b3f31fae80">碱式氯化铜</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_aebfa9ff1057">青铜病自催化循环</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_aebfa9ff1057">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">34</span>
           <h3 class="knowledge-name">青铜病自催化循环</h3>
-          <span class="id-code">cpt_aebfa9ff1057</span>
+          <a class="permalink" href="#concept-cpt_aebfa9ff1057" aria-label="青铜病自催化循环的固定链接">#</a>
         </div>
 <p class="knowledge-desc">青铜病持续进行的核心机制：氯化亚铜氧化水解时释放盐酸，盐酸侵蚀旁边的新鲜金属铜，重新生成氯化亚铜并再次水解；氯离子不被消耗，像绕圈跑的纵火者。当器物内残存金属铜时，循环可在更低的相对湿度下发生且更快；缺铜时还会生成易溶的氯化铜向深处渗透。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>氯离子自催化循环、青铜病循环机制</p>        <p class="knowledge-tags"><span class="tag tag-plain">历史、考古与遗产</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261227-bronze-disease-chloride-corrosion/">手指一碰掉渣：青铜器为什么会&#34;生病&#34;</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 氯离子</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> 氯化亚铜</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> 碱式氯化铜</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">属于</span> 青铜病</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_6726f5b7c27f">氯离子</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_afd39063b499">氯化亚铜</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_93b3f31fae80">碱式氯化铜</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">属于</span> <a href="#concept-cpt_ee49d7a63c26">青铜病</a></span></p>
       </li>
       <li class="knowledge-item" id="concept-cpt_aca22b0ed482">
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">35</span>
           <h3 class="knowledge-name">高铅青铜的选择性腐蚀</h3>
-          <span class="id-code">cpt_aca22b0ed482</span>
+          <a class="permalink" href="#concept-cpt_aca22b0ed482" aria-label="高铅青铜的选择性腐蚀的固定链接">#</a>
         </div>
 <p class="knowledge-desc">在高湿、酸性、氯、氧、二氧化碳并存的苛刻条件下，高铅青铜中的铅相优先被腐蚀，形成白铅矿粉末并在合金中留下局部点蚀坑，为后续氯蚀提供立足点，促进铜基体加速降解；随后白铅矿又被碱式氯化铜取代，使腐蚀越走越深。该效应只在条件凑齐时出现，并非所有含铅青铜在所有土壤中都更易发病。</p><p class="knowledge-meta"><span class="knowledge-label">别名</span>白铅矿点蚀、铅相优先腐蚀</p>        <p class="knowledge-tags"><span class="tag tag-plain">历史、考古与遗产</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261227-bronze-disease-chloride-corrosion/">手指一碰掉渣：青铜器为什么会&#34;生病&#34;</a></p>
-        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> 氯离子</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> 碱式氯化铜</span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">相关</span> 青铜病</span></p>
+        <p class="knowledge-links"><span class="knowledge-label">关联</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_6726f5b7c27f">氯离子</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">先修</span> <a href="#concept-cpt_93b3f31fae80">碱式氯化铜</a></span><span class="link-sep" aria-hidden="true">·</span><span class="relation"><span class="relation-label">相关</span> <a href="#concept-cpt_ee49d7a63c26">青铜病</a></span></p>
       </li>
     </ol>
   </section>
@@ -439,7 +429,7 @@
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">01</span>
           <h3 class="knowledge-name">下一词预测训练框架</h3>
-          <span class="id-code">thy_26e2b04d5c31</span>
+          <a class="permalink" href="#theory-thy_26e2b04d5c31" aria-label="下一词预测训练框架的固定链接">#</a>
         </div>
 <p class="knowledge-desc">以给定词序列预测下一词的概率分布、并最小化预测误差为训练目标的语言建模框架。文章用它解释模型为何优化语言合理性而非事实可核实性，以及长尾信息上为何出现过度补全与幻觉。</p>        <p class="knowledge-tags"><span class="tag tag-plain">工程、技术与信息</span><span class="tag tag-plain">教育、心理与行为</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261226-llm-hallucination-overfitting-prior/">一本正经的填空——语言模型为什么会编造一篇查无此文的论文</a></p>
@@ -448,7 +438,7 @@
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">02</span>
           <h3 class="knowledge-name">优先效应（哈斯效应）理论框架</h3>
-          <span class="id-code">thy_3596fe39f444</span>
+          <a class="permalink" href="#theory-thy_3596fe39f444" aria-label="优先效应（哈斯效应）理论框架的固定链接">#</a>
         </div>
 <p class="knowledge-desc">解释听觉如何处理短延迟相似声音的理论框架，包含约 1–50 毫秒窗口内的听觉融合与偏向先到声源的定位效应，两者可以分离。文章用它说明古戏台早期反射怎样并入演员声像，以及延迟过大后为何变成回声。</p>        <p class="knowledge-tags"><span class="tag tag-plain">工程、技术与信息</span><span class="tag tag-plain">艺术与设计</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261225-ancient-opera-stage-acoustics/">古戏台的无声设计：一套没有话筒的扩音系统</a></p>
@@ -457,7 +447,7 @@
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">03</span>
           <h3 class="knowledge-name">可信信号理论</h3>
-          <span class="id-code">thy_6bad12ed55c7</span>
+          <a class="permalink" href="#theory-thy_6bad12ed55c7" aria-label="可信信号理论的固定链接">#</a>
         </div>
 <p class="knowledge-desc">从成本与可伪造性解释承诺可信度的信号框架。文章用它说明仪式中时间、金钱、体力与身体不适的真实耗费，步骤与目的之间因果不透明，以及身体参与形成的难忘记忆，如何共同使承诺和归属难以伪造；并指出当参与者不再内化程序意义时，成本就退化为无意义的负担。</p>        <p class="knowledge-tags"><span class="tag tag-plain">社会、人类与文化</span><span class="tag tag-plain">哲学、宗教与思想</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261228-ritual-performativity-identity/">为什么&#34;我愿意&#34;要在众目睽睽下说出来——仪式如何把私人感受变成公共事实</a></p>
@@ -466,7 +456,7 @@
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">04</span>
           <h3 class="knowledge-name">空腔共振模型</h3>
-          <span class="id-code">thy_1faeea6eca4d</span>
+          <a class="permalink" href="#theory-thy_1faeea6eca4d" aria-label="空腔共振模型的固定链接">#</a>
         </div>
 <p class="knowledge-desc">描述空腔在接近固有频率的声波激励下响应增强的频率选择性模型，可用空瓶吹气改变音高作直观说明。文章用它分析台板下缸瓮假说：腔内共振原理确定，转化为观众席声压增益则取决于耦合、辐射与实测结果。</p>        <p class="knowledge-tags"><span class="tag tag-plain">工程、技术与信息</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261225-ancient-opera-stage-acoustics/">古戏台的无声设计：一套没有话筒的扩音系统</a></p>
@@ -475,7 +465,7 @@
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">05</span>
           <h3 class="knowledge-name">自由场球面扩散模型</h3>
-          <span class="id-code">thy_9470d9f2f66f</span>
+          <a class="permalink" href="#theory-thy_9470d9f2f66f" aria-label="自由场球面扩散模型的固定链接">#</a>
         </div>
 <p class="knowledge-desc">将声源近似为点声源、声波沿球面向外摊开的理想模型：球面面积随距离平方增长，距离加倍时声强约为原来的四分之一。文章用它解释开阔田野里声音随距离变弱的几何原因，以及反射结构拦截散逸声能的价值。</p>        <p class="knowledge-tags"><span class="tag tag-plain">工程、技术与信息</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261225-ancient-opera-stage-acoustics/">古戏台的无声设计：一套没有话筒的扩音系统</a></p>
@@ -484,7 +474,7 @@
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">06</span>
           <h3 class="knowledge-name">言语行为理论</h3>
-          <span class="id-code">thy_d52c4718beda</span>
+          <a class="permalink" href="#theory-thy_d52c4718beda" aria-label="言语行为理论的固定链接">#</a>
         </div>
 <p class="knowledge-desc">区分描述性陈述与施为性言语的语言哲学框架：后者说出即在做事，如宣判、宣誓、证婚询问；但施为句的成立不取决于句子本身，而取决于适当条件——正确场合、有资格者、公认程序与在场者共同识别。文章用该框架解释同一句“我愿意”为何在婚礼上生效、在私下里只是私人表达。</p>        <p class="knowledge-tags"><span class="tag tag-plain">哲学、宗教与思想</span><span class="tag tag-plain">社会、人类与文化</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261228-ritual-performativity-identity/">为什么&#34;我愿意&#34;要在众目睽睽下说出来——仪式如何把私人感受变成公共事实</a></p>
@@ -493,7 +483,7 @@
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">07</span>
           <h3 class="knowledge-name">过渡礼仪三段模型</h3>
-          <span class="id-code">thy_5926f9a46b34</span>
+          <a class="permalink" href="#theory-thy_5926f9a46b34" aria-label="过渡礼仪三段模型的固定链接">#</a>
         </div>
 <p class="knowledge-desc">由范热内普系统描述、特纳发展的仪式结构模型：身份转换须经历分离—阈限—整合。文章用它分析成年、婚姻、毕业、丧礼等如何以物质性动作先摘除旧身份，再进入“betwixt and between”的阈限，最后以公开承认完成整合；并指出整合缺失会使人悬置在阈限中。</p>        <p class="knowledge-tags"><span class="tag tag-plain">社会、人类与文化</span><span class="tag tag-plain">哲学、宗教与思想</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261228-ritual-performativity-identity/">为什么&#34;我愿意&#34;要在众目睽睽下说出来——仪式如何把私人感受变成公共事实</a></p>
@@ -502,7 +492,7 @@
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">08</span>
           <h3 class="knowledge-name">集体注意同步机制</h3>
-          <span class="id-code">thy_d67f49f90dea</span>
+          <a class="permalink" href="#theory-thy_d67f49f90dea" aria-label="集体注意同步机制的固定链接">#</a>
         </div>
 <p class="knowledge-desc">解释仪式如何通过共同歌唱、重复动作、统一鞠躬起立与节律对齐，把个体注意力校准到同一时间节点，并配合身体唤醒增强群体凝聚与合作意愿。文章用它说明施为句为何需要全场域的注意力担保；同时指出实验中的节律同步不能解释自然仪式里神圣性评价与资源付出之间的关联。</p>        <p class="knowledge-tags"><span class="tag tag-plain">社会、人类与文化</span><span class="tag tag-plain">哲学、宗教与思想</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261228-ritual-performativity-identity/">为什么&#34;我愿意&#34;要在众目睽睽下说出来——仪式如何把私人感受变成公共事实</a></p>
@@ -511,7 +501,7 @@
         <div class="knowledge-head">
           <span class="knowledge-index num" aria-hidden="true">09</span>
           <h3 class="knowledge-name">青铜病氧化水解循环模型</h3>
-          <span class="id-code">thy_905d58441799</span>
+          <a class="permalink" href="#theory-thy_905d58441799" aria-label="青铜病氧化水解循环模型的固定链接">#</a>
         </div>
 <p class="knowledge-desc">文章用于解释青铜器氯蚀的机制框架：氯离子在埋藏中形成 CuCl，遇水和氧氧化水解为碱式氯化铜并释放盐酸；盐酸溶解金属铜重新生成 CuCl，形成氯离子不被消耗的自催化循环。金属铜的存在可降低反应所需的相对湿度上限并加快速率，而缺氧或无氯条件则切断循环。</p>        <p class="knowledge-tags"><span class="tag tag-plain">历史、考古与遗产</span></p>
         <p class="knowledge-links"><span class="knowledge-label">见于</span><a href="/horizons/articles/20261227-bronze-disease-chloride-corrosion/">手指一碰掉渣：青铜器为什么会&#34;生病&#34;</a></p>
@@ -729,9 +719,9 @@
     <div class="wrap">
       <div class="footer-top">
         <div class="footer-brand">
-          <p class="footer-title">认知演化引擎 <span class="footer-title-en" lang="en">Horizons</span></p>
-          <p class="footer-motto">探索而非考试。</p>
-          <p class="footer-note">每天，向一个值得理解的问题多走一步。阅读与反馈完全自愿，答错不会被“记仇”。</p>
+          <p class="footer-title">Horizons · 每日博物</p>
+          <p class="footer-motto">每天，向一个值得理解的问题多走一步。</p>
+          <p class="footer-note">由认知演化引擎编写。每篇附有出处与自测，读完后可以试着用新学到的原理解释另一个现象。</p>
         </div>
         <nav class="footer-nav" aria-label="页脚导航">
           <p class="footer-label">栏目 <span lang="en">Index</span></p>
@@ -758,17 +748,17 @@
         <a class="lineage-copy" href="https://github.com/Hisou-Tenshi">主站 © 2022–<span data-site-year>2026</span> GitHub@Hisou-Tenshi</a>
       </div>
       <p class="footer-legal">
-        <span>© <span data-site-year>2026</span> Cognitive Evolution Engine</span>
-<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-28T03:06:31Z">2026-12-28</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 原创正文保留所有权利并适用 No Capture · 第三方图片按图注许可使用</span>
+        <span>© <span data-site-year>2026</span> Horizons · 每日博物</span>
+<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-28T05:49:16Z">2026-12-28</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 原创正文保留所有权利并适用 No Capture · 第三方图片按图注许可使用</span>
         <span class="footer-sep" aria-hidden="true">/</span><span>本站政策：<a href="https://hisoutenshi.uk/terms-and-conditions/" target="_blank" rel="noopener noreferrer">服务条款</a> · <a href="https://hisoutenshi.uk/privacy-policy/" target="_blank" rel="noopener noreferrer">隐私政策</a> · <a href="https://hisoutenshi.uk/terms-and-conditions/#content-license" target="_blank" rel="noopener noreferrer">文本许可</a></span>
-        <span class="footer-sep" aria-hidden="true">/</span><span class="footer-end" lang="en">END OF PLATE</span>
+        <span class="footer-sep" aria-hidden="true">/</span><span class="footer-end" lang="en">HORIZONS</span>
       </p>
     </div>
   </footer>
 
   <script src="/horizons/static/vendor/katex/katex.min.js?v=fa140498" defer></script>
   <script src="/horizons/static/vendor/katex/contrib/auto-render.min.js?v=e5372d19" defer></script>
-  <script src="/horizons/static/js/site.js?v=1f4c948b" defer></script>
+  <script src="/horizons/static/js/site.js?v=be35dc70" defer></script>
   <script src="/horizons/static/js/community.js?v=3a014dab" defer></script>
 </body>
 </html>
