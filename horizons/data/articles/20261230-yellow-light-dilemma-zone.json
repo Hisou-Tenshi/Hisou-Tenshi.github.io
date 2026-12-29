@@ -1,0 +1,621 @@
+{
+  "article_id": "20261230-yellow-light-dilemma-zone",
+  "body_markdown": "## 先从一个熟悉的画面说起\n\n你走向一扇正在关闭的地铁门。离门只有两三步，你会直接冲过去。离门很远，你会停下来等下一趟。真正难受的是不远不近的位置：冲过去怕被夹，停下来又怕赶不上。\n\n黄灯下的“两难”和这个画面很像，区别在于车不能像人一样瞬间改变速度。车速越高，要停下来就需要越长的距离。所以两难不是单纯的心理犹豫，而是路面上一段真实存在的空间。这段空间叫**两难区**：黄灯亮起时，车如果在这段距离内，既无法安全停在停止线前，也无法在变红前通过。[^src_b18b6c732375]\n\n## 先补三块基础\n\n**1. 速度和距离。** 36 km/h 约等于 10 m/s，72 km/h 就是约 20 m/s。在 72 km/h 下，每过 1 秒车就往前走 20 米。\n\n**2. 感知反应时间。** 想想骑车时前方突然有车门打开，从“看见”到“捏下刹车”之间有一段空白。黄灯也是如此：灯亮后，驾驶人要先看见、判断，再把脚移到制动踏板上。这段时间里车仍按原速前进，这段路程叫**反应距离**。[^src_0690dd17a25f]\n\n**3. 制动距离。** 刹车不会让车瞬间停住，车要靠有限的减速度慢慢消耗动能。速度翻倍，制动距离大约变成四倍，因为它与速度的平方成正比。所以高速下的制动距离增长得比车速快得多。[^src_967f1a43612a]\n\n## 从看到黄灯到车停下，走了哪几段\n\n停车所需的最短距离由两段相加而成：反应距离（车速 × 感知反应时间）加上制动距离（车速² ÷ (2 × 减速度)）。[^src_967f1a43612a]\n\n本文取两个估计值：感知-制动反应时间 1.2 秒，平坡制动减速度约 3.2 m/s²（10.5 ft/s²）。这两个值来自对七个路口的延时摄影观测，被作为平坡条件下的良好估计。[^src_967f1a43612a] 另一项有 60 名参与者的现场试验，得到的 85 百分位感知反应时间是 1.0 秒，与设计程序的推荐值一致。[^src_0690dd17a25f] 两个数来自不同的观测目标，一个是百分位设计值，一个是路口观测得到的估计，并不互相矛盾，目前也没有唯一定论。\n\n用 1.2 秒和 3.2 m/s² 估算：\n\n- **50 km/h**（约 13.9 m/s）：反应距离约 16.7 米，制动距离约 30.1 米，合计约 **46.8 米**。\n- **72 km/h**（20 m/s）：反应距离约 24.0 米，制动距离约 62.5 米，合计约 **86.5 米**。\n\n速度只提高了 1.44 倍，制动距离却变成约 2.08 倍。这就是速度对停车边界影响很大的原因。[^src_967f1a43612a]\n\n[[visual:v1]]\n\n## 另一端：能不能在变红前通过\n\n再看另一条边界。离停止线足够近的车，可以在黄灯结束前越过停止线。越过之后它还要开完整个路口，这一段由黄灯后的**全红**来覆盖。黄灯和全红合称**变更与清空间隔**，作用是在冲突方向放行前，把路权安全地移交出去。[^src_52599f78d8d5]\n\n二者要分开设定：黄灯主要管“提醒和决策”，全红主要取决于路口宽度，路口越宽，车驶清路口所需时间越长。[^src_b18b6c732375]\n\n## 两难区怎么形成\n\n下面的算例做了教学简化：不计路口宽度和全红，“能通过”只指黄灯结束前越过停止线。\n\n以 72 km/h、黄灯 3 秒为例：3 秒内车走 60 米，所以 60 米以内能通过。最短停车距离是 86.5 米，所以 86.5 米以外能停住。**60 到 86.5 米之间的约 26.5 米就是两难区。** 如果黄灯亮起时车正好在 70 米处，它没法安全停，也过不了线。[^src_b18b6c732375]\n\n同样的 3 秒放到 50 km/h：3 秒走约 41.7 米，最短停车距离约 46.8 米，两难区只有约 5.1 米。同一个黄灯时长，在不同限速下产生的两难区大小差异悬殊。[^src_967f1a43612a]\n\n[[visual:v2]]\n\n那么黄灯要多长才能把这个算例里的两难区压到零？让通过边界追上停车边界，即 车速 × 黄灯 = 车速 × 1.2 + 车速² ÷ (2 × 3.2)，化简得黄灯 = 1.2 + 车速 ÷ 6.4。代入后，50 km/h 约需 3.4 秒，72 km/h 约需 4.3 秒。这是忽略全红时的最小黄灯时长，由来源参数推算而来，不是任何标准直接规定的数值。\n\n注意它不是车从看到黄灯到完全停住所花的时间。后者是反应时间加上速度 ÷ 减速度，约 5.5 秒（50 km/h）和 7.5 秒（72 km/h）。黄灯不必这么长，因为车在黄灯结束前就可以越过停止线。[^src_967f1a43612a]\n\n## 路面湿滑或车速更高时，边界怎么动\n\n**车速更高：** 反应距离按速度增长，制动距离按速度平方增长，最短停车距离的边界会明显外移。如果黄灯时间不变，两难区就变宽。\n\n**路面湿滑：** 摩擦降低，减速度变小，制动距离变长。来源给出的 3.2 m/s² 只针对平坡，没有给出湿滑或坡道的修正量，所以不能直接套用。方向上，减速度越小，制动距离越长，原本能停住的位置可能变成两难区的一部分。[^src_967f1a43612a]\n\n## 两难区为什么消不干净\n\n**加长黄灯有代价。** 黄灯和全红越长，绿灯时间越被压缩，损失时间和路口延误越多。配时是在安全和效率之间取舍，不是越长越好。[^src_52599f78d8d5]\n\n**驾驶人的选择不是硬阈值。** 现场数据显示，黄灯亮起时到路口时间（TTI）为 5.5 秒时，100% 的驾驶人会停车，到 1.6 秒时仍有 9% 停车。边界附近的行为带有随机性。[^src_0690dd17a25f]\n\n**个体差异存在。** 感知反应时间随 TTI 线性增加，但在 54–88 km/h 范围内不受车速、性别或年龄影响。停车决策却会受年龄和性别影响：65 岁及以上驾驶人的两难区更宽（TTI 约 4.81–1.66 秒，年轻组约 4.90–2.87 秒），女性更倾向停车。只用一个平均驾驶人来设计，会漏掉部分人群。[^src_0e9bdd882dd9]\n\n因此有研究建议，把两难区的控制范围从既有实践的 TTI 5.5–2.5 秒，扩大到 5.0–1.5 秒，才能更好地覆盖不同年龄和性别群体。这是建议，不是统一标准。[^src_0e9bdd882dd9]\n\n**数据适用范围有限。** 上述定量结果来自平坡、54–88 km/h 的高速进口道，低速城市路口、混合交通和不良路况下的适用性需要另行检验。[^src_0e9bdd882dd9]\n\n## 三个常见误解\n\n**“黄灯就是让你停下来。”** 黄灯是路权即将切换的提醒。设计目标是让能安全停的车停，让已经停不住的车能在变红前通过，把两难区压到最小。[^src_b18b6c732375]\n\n**“黄灯越长越安全。”** 加长会占用绿灯、增加延误，而且固定的长度仍然无法匹配不同限速和路口宽度。[^src_52599f78d8d5]\n\n**“黄灯和全红合成一个固定秒数就行。”** 黄灯服务于提醒与决策，全红服务于清空路口，后者取决于路口宽度，二者要分别设定。[^src_b18b6c732375]",
+  "concept_ids": [
+    "cpt_47cbf21f7604",
+    "cpt_8ed21db8a9f0",
+    "cpt_911cf9f9ee3f",
+    "cpt_a7e8ecbad2be",
+    "cpt_a823b6195df0",
+    "cpt_bb477d7bdc2b",
+    "cpt_f6c51ae62c29"
+  ],
+  "credits": {
+    "author": "claude-sonnet-5-5",
+    "editors": [
+      "deepseek-v4-pro"
+    ],
+    "planners": [
+      "gemini-helium",
+      "deepseek-v4-pro",
+      "claude-sonnet-5-5"
+    ]
+  },
+  "discipline_ids": [
+    "politics_law_military_governance"
+  ],
+  "discipline_weights": {
+    "politics_law_military_governance": 1.0
+  },
+  "evidence_source_ids": [
+    "src_0e9bdd882dd9",
+    "src_0690dd17a25f",
+    "src_ab3565f9dbab"
+  ],
+  "exploration_mode": "adjacent",
+  "foundational_source_ids": [
+    "src_b25012cde58d",
+    "src_12dc307f0209",
+    "src_b857caefaf8a",
+    "src_967f1a43612a",
+    "src_b18b6c732375",
+    "src_1744e9c6fdbe",
+    "src_52599f78d8d5"
+  ],
+  "html_path": "articles/20261230-yellow-light-dilemma-zone/index.html",
+  "keywords": [
+    "黄灯时长",
+    "两难区",
+    "制动距离",
+    "感知反应时间",
+    "交通规则"
+  ],
+  "learning_objectives": [
+    "解释两难区如何由感知反应时间与制动距离共同划定边界，说清它的两端分别对应哪段物理延迟。",
+    "在给定限速与典型反应时间的情境下，判断某段距离落在安全停车区、安全通过区还是两难区，并说明依据。",
+    "识别\"黄灯就是让你停下来\"这一常见误解，解释黄灯设计真正要优化的目标。",
+    "预测路面湿滑或车速更高时两难区边界如何移动，并说明这对黄灯时长设定的含义。",
+    "判断\"所有路口统一黄灯时长\"这一做法在哪类路段会失效并说明原因。"
+  ],
+  "publish_date": "2026-12-30",
+  "published_at": "2026-12-29T20:30:33Z",
+  "questions": [
+    {
+      "correct_option_ids": [
+        "o2",
+        "o3"
+      ],
+      "dimension": "transfer",
+      "explanation": "两难区的两端：近端是黄灯 3 秒内能行驶的距离（60 米），远端是最短停车距离（约 86.5 米）。落在这个区间内的车既无法在黄灯内越过停止线，也无法在剩余空间内刹停。50 米在近端之内可以通过，90 米在远端之外可以停住，70 米和 80 米才落在两难区。",
+      "objective_index": 1,
+      "options": [
+        {
+          "misconception": null,
+          "note": "70 米大于通过边界 60 米，车无法在 3 秒内越过停止线；但 70 米又小于最短停车距离 86.5 米，车也来不及停住。因此 70 米落在两难区内，是正确答案之一。",
+          "option_id": "o2",
+          "text": "70 米"
+        },
+        {
+          "misconception": "把任何较远的距离都归入危险，没有区分“能停住的远端”和“两难区”。",
+          "note": "90 米大于最短停车距离 86.5 米，车有足够距离完成制动，属于安全停车区，不在两难区内。",
+          "option_id": "o4",
+          "text": "90 米"
+        },
+        {
+          "misconception": null,
+          "note": "80 米同样大于通过边界 60 米，小于最短停车距离 86.5 米，落在两难区内，是正确答案之一。",
+          "option_id": "o3",
+          "text": "80 米"
+        },
+        {
+          "misconception": "把“离停止线近”误判为危险，忘记近处的车恰好是能在黄灯内通过的。",
+          "note": "50 米小于 60 米（3 秒内能行驶的距离），车可以在黄灯结束前越过停止线，属于安全通过区，不在两难区内。",
+          "option_id": "o1",
+          "text": "50 米"
+        }
+      ],
+      "question": "按文中的教学简化模型（72 km/h，反应 1.2 秒，减速度 3.2 m/s²，黄灯 3 秒，不计路口宽度和全红），黄灯亮起时车到停止线的距离为下列哪些值，会落入两难区？",
+      "question_id": "q1",
+      "question_type": "multiple_choice"
+    },
+    {
+      "correct_option_ids": [
+        "o1",
+        "o2",
+        "o3"
+      ],
+      "dimension": "transfer",
+      "explanation": "两难区的宽度由通过边界和停车边界之差决定。停车边界受反应时间、车速和减速度影响，任何让停车距离变长的因素（减速度下降、车速升高、反应变慢）都会让停车边界外移，从而加宽两难区。加长黄灯则让通过边界同步外移，使两难区缩小。",
+      "objective_index": 3,
+      "options": [
+        {
+          "misconception": "认为加长黄灯会增加混乱从而加宽两难区，实际上加长是消除两难区的常用手段（代价是绿灯时间减少）。",
+          "note": "加长黄灯使车在黄灯内能走更远，通过边界外移。在文中的简化算例里，约 4.3 秒时通过边界已追上停车边界，两难区缩小到接近零，而不是变宽。",
+          "option_id": "o4",
+          "text": "把 72 km/h 路段的黄灯由 3 秒加长到约 4.3 秒"
+        },
+        {
+          "misconception": null,
+          "note": "反应时间变长，反应距离增大，最短停车距离的远端边界外移，两难区变宽。这是正确答案之一。",
+          "option_id": "o3",
+          "text": "驾驶人的感知反应时间由 1.2 秒变为 1.5 秒"
+        },
+        {
+          "misconception": null,
+          "note": "减速度下降意味着同样速度下制动距离变长，最短停车距离的远端边界外移，而黄灯时长不变，通过边界不动，所以两难区变宽。这是正确答案之一。",
+          "option_id": "o1",
+          "text": "路面由干燥变为湿滑，可用减速度下降"
+        },
+        {
+          "misconception": null,
+          "note": "速度提高同时拉长反应距离和制动距离，最短停车距离大幅外移；而 3 秒内能走的通过边界只按速度线性增长，增幅小得多。文中算例显示两难区从约 5.1 米扩大到约 26.5 米。这是正确答案之一。",
+          "option_id": "o2",
+          "text": "路段限速由 50 km/h 提高到 72 km/h，黄灯仍为 3 秒"
+        }
+      ],
+      "question": "下列哪些变化会使两难区变宽（其他条件不变）？",
+      "question_id": "q2",
+      "question_type": "multiple_choice"
+    },
+    {
+      "correct_option_ids": [
+        "o2"
+      ],
+      "dimension": "concept",
+      "explanation": "黄灯是路权切换的提醒信号，设计目标是把“能安全停的车”和“停不住的车”分开处理，压缩两难区。无限加长或要求所有人停车都不符合这一目标。",
+      "objective_index": 2,
+      "options": [
+        {
+          "misconception": "认为黄灯越长越好，忽略了延误代价以及不同路口需要不同配时这两点。",
+          "note": "加长黄灯确实能缩小两难区，但会压缩绿灯时间、增加路口延误，并且固定的长度仍然无法匹配所有路口的限速和宽度。配时是安全与效率之间的取舍。",
+          "option_id": "o3",
+          "text": "尽可能延长黄灯，以消除一切风险"
+        },
+        {
+          "misconception": null,
+          "note": "这正是黄灯配时的核心目标。黄灯是路权即将切换的提醒，设计要尽量消除既停不住又清不掉的区间，而不是要求所有人停车或冲过。",
+          "option_id": "o2",
+          "text": "让能安全停的车停住，让停不住的车能在变红前通过，把两难区压到最小"
+        },
+        {
+          "misconception": "混淆了黄灯（机动车相位切换）和行人过街信号的功能。",
+          "note": "行人过街时间由行人信号相位管理，与黄灯配时是不同的设计对象。黄灯针对的是机动车的感知反应时间和制动距离。",
+          "option_id": "o4",
+          "text": "只给行人提供更长的过街时间"
+        },
+        {
+          "misconception": "把黄灯理解成一条“立即停止”的命令，忽略了车辆物理上存在制动距离。",
+          "note": "这是最常见的误解。黄灯亮起时，离停止线很近的车已经停不住，强行刹停反而危险。黄灯的设计是要区分“能停”和“不能停”两类车，而不是要求所有人都停。",
+          "option_id": "o1",
+          "text": "让所有车辆在黄灯亮起后立刻停下"
+        }
+      ],
+      "question": "黄灯配时真正要优化的目标是什么？",
+      "question_id": "q3",
+      "question_type": "single_choice"
+    },
+    {
+      "correct_option_ids": [
+        "o1"
+      ],
+      "dimension": "mechanism",
+      "explanation": "两难区有两条边界：近端是黄灯时长内能行驶的距离（通过边界），远端是反应距离加制动距离之和（最短停车距离）。远端以外的车能停住，近端以内的车能通过，中间就是两难区。",
+      "objective_index": 0,
+      "options": [
+        {
+          "misconception": "把两条边界搞混，把通过边界当成了停车边界。",
+          "note": "这条计算对应的是两难区的近端边界（通过边界），不是远端边界。近端以内能通过，远端以外能停住，两端之间才是两难区。",
+          "option_id": "o3",
+          "text": "黄灯时长乘以车速，即能越过停止线的最远距离"
+        },
+        {
+          "misconception": null,
+          "note": "正确。离停止线超过这个距离，车有足够空间完成反应加制动，能安全停住；比这个距离更近，车已停不住，只能选择通过。这就是两难区远端边界的物理含义。",
+          "option_id": "o1",
+          "text": "反应距离与制动距离之和，即最短安全停车距离"
+        },
+        {
+          "misconception": "认为看到黄灯就等于立刻开始刹车，忽略了感知和判断所需的反应时间内车辆仍在前进。",
+          "note": "制动距离只是停车所需距离的第二段。如果忽略反应距离，会低估最短停车距离，把实际上的两难区误算成安全停车区。",
+          "option_id": "o2",
+          "text": "只有制动距离"
+        },
+        {
+          "misconception": "把全红的作用（清空路口）混入了两难区边界的计算。",
+          "note": "全红是让已进入路口的车辆驶清路口用的，主要取决于路口宽度，不是划定两难区远端边界的量。",
+          "option_id": "o4",
+          "text": "全红时长对应的距离"
+        }
+      ],
+      "question": "两难区中，离停止线较远的那条边界，对应的是哪段距离？",
+      "question_id": "q4",
+      "question_type": "single_choice"
+    },
+    {
+      "correct_option_ids": [
+        "o2"
+      ],
+      "dimension": "mechanism",
+      "explanation": "停车概率从 5.5 秒的 100% 连续降到 1.6 秒的 9%，说明停车/通过决策不是硬阈值，而是随多种因素（TTI、年龄、性别）连续变化的概率过程。两难区的边界只是设计参考，不代表所有人在同一位置做出一致选择。",
+      "objective_index": 0,
+      "options": [
+        {
+          "misconception": "把“反应时间不受车速和性别影响”误读成“反应时间对停车没有影响”。",
+          "note": "文中指出感知反应时间随 TTI 线性增加，反应时间是停车距离的组成部分，对能否停住有直接影响。这个选项与机制相悖。",
+          "option_id": "o3",
+          "text": "反应时间对停车决策没有任何影响"
+        },
+        {
+          "misconception": "把理论上的“两难区边界”当成所有驾驶人行为的统一分界线。",
+          "note": "若所有人在同一位置做同样选择，停车概率应该是阶跃函数：某个距离前 100% 停，某个距离后 0% 停。而数据显示概率是连续变化的，说明并非所有人一致。",
+          "option_id": "o1",
+          "text": "所有驾驶人都在同一位置做出相同选择"
+        },
+        {
+          "misconception": "把“TTI 5.5 秒时 100% 停车”误读为其对立命题“TTI 小于 5.5 秒时 100% 通过”。",
+          "note": "数据显示 TTI 1.6 秒时仍有 9% 的驾驶人停车，说明即便到路口时间很短也不是所有人都通过，这个选项明显与数据矛盾。",
+          "option_id": "o4",
+          "text": "TTI 小于 5.5 秒时所有车都会通过"
+        },
+        {
+          "misconception": null,
+          "note": "正确。从 100% 到 9% 的连续变化说明决策带有随机性，年龄、性别等因素都会影响选择，不能把理论边界当成所有人的统一行为阈值。",
+          "option_id": "o2",
+          "text": "停车或通过的选择随到路口时间连续变化，两难区边界是概率性的，不是一条硬线"
+        }
+      ],
+      "question": "现场数据显示，停车概率在 TTI 5.5 秒时为 100%，在 TTI 1.6 秒时仍有 9%。这说明什么？",
+      "question_id": "q5",
+      "question_type": "single_choice"
+    },
+    {
+      "correct_option_ids": [
+        "o2"
+      ],
+      "dimension": "transfer",
+      "explanation": "制动距离与速度的平方成正比，速度提高时最短停车距离增长远快于黄灯时长所能覆盖的通过距离，导致两难区迅速扩大。统一 3 秒黄灯在低速路口尚可，在高速进口道会让两难区变得很宽，最先失效。",
+      "objective_index": 4,
+      "options": [
+        {
+          "misconception": "把“路口没有车”当作配时问题的来源，混淆了问题发生的条件。",
+          "note": "没有车辆经过时不存在两难区问题。黄灯配时失效是指在有车辆到达时既停不住又过不去，空路口无此问题。",
+          "option_id": "o3",
+          "text": "没有车辆经过的路口，因为没有驾驶人来判断"
+        },
+        {
+          "misconception": null,
+          "note": "正确。文中算例：50 km/h 时两难区约 5.1 米，72 km/h 时约 26.5 米，速度仅提高 1.44 倍，两难区扩大到约 5 倍。高速路段需要更长的黄灯，统一 3 秒最先在这里失效。",
+          "option_id": "o2",
+          "text": "限速较高的进口道，因为反应距离和制动距离都明显变大，两难区随之变宽"
+        },
+        {
+          "misconception": "认为窄路口车辆更多、更拥挤，所以黄灯问题更严重，忽略了两难区大小主要由车速决定。",
+          "note": "文中算例显示，50 km/h 时 3 秒黄灯产生的两难区只有约 5.1 米，问题较小。低速窄路口反而是统一黄灯最不容易出问题的地方。",
+          "option_id": "o1",
+          "text": "限速较低的窄路口，因为车速慢、路口小"
+        },
+        {
+          "misconception": "认为信号配时是一刀切的，忽略了车速和路口几何对两难区大小的不同影响。",
+          "note": "两难区大小随车速变化显著，低速路口两难区窄，高速路口两难区宽，所以统一黄灯对不同路口的影响程度差异很大。",
+          "option_id": "o4",
+          "text": "所有路口失效的程度完全相同"
+        }
+      ],
+      "question": "某市把所有路口的黄灯统一设为 3 秒。这个做法最可能在哪类进口道最先失效？",
+      "question_id": "q6",
+      "question_type": "single_choice"
+    }
+  ],
+  "run_id": "20261229T200125Z-2cf85e",
+  "schema_version": 1,
+  "slug": "yellow-light-dilemma-zone",
+  "sources": [
+    {
+      "access_level": "fulltext",
+      "authors": [],
+      "container_title": null,
+      "credibility_tier": "high",
+      "doi": null,
+      "http_status": 200,
+      "published_year": null,
+      "retrieved_at": "2026-12-29T20:12:59Z",
+      "source_category": "foundational",
+      "source_id": "src_b25012cde58d",
+      "source_kind": "institution_doc",
+      "title": "Manual on Uniform Traffic Control Devices (MUTCD) - FHWA",
+      "url": "https://mutcd.fhwa.dot.gov/",
+      "url_reachable": true,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": false
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [],
+      "container_title": null,
+      "credibility_tier": "high",
+      "doi": null,
+      "http_status": 200,
+      "published_year": null,
+      "retrieved_at": "2026-12-29T20:12:59Z",
+      "source_category": "foundational",
+      "source_id": "src_12dc307f0209",
+      "source_kind": "institution_doc",
+      "title": "Home - ITE-A Community of Transportation Professionals",
+      "url": "https://www.ite.org/",
+      "url_reachable": true,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": false
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [],
+      "container_title": null,
+      "credibility_tier": "high",
+      "doi": null,
+      "http_status": 200,
+      "published_year": null,
+      "retrieved_at": "2026-12-29T20:12:59Z",
+      "source_category": "foundational",
+      "source_id": "src_b857caefaf8a",
+      "source_kind": "institution_doc",
+      "title": "MIT OpenCourseWare | Free Online Course Materials",
+      "url": "https://ocw.mit.edu/",
+      "url_reachable": true,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": false
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "M-S Chang",
+        "Carroll J. Messer"
+      ],
+      "container_title": "ROSA P",
+      "credibility_tier": "low",
+      "doi": null,
+      "http_status": 200,
+      "published_year": 1984,
+      "retrieved_at": "2026-12-29T20:12:59Z",
+      "source_category": "foundational",
+      "source_id": "src_967f1a43612a",
+      "source_kind": "dataset_report",
+      "title": "Engineering Factors Affecting Traffic Signal Yellow Time",
+      "url": "https://rosap.ntl.bts.gov/view/dot/88407",
+      "url_reachable": true,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": false
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "H J Stander",
+        "P.S. Kruger"
+      ],
+      "container_title": "UpSpace Institutional Repository (University of Pretoria)",
+      "credibility_tier": "low",
+      "doi": null,
+      "http_status": 200,
+      "published_year": 1989,
+      "retrieved_at": "2026-12-29T20:12:59Z",
+      "source_category": "foundational",
+      "source_id": "src_b18b6c732375",
+      "source_kind": "journal_paper",
+      "title": "TIMING OF THE CHANGE INTERVAL AT TRAFFIC SIGNALS",
+      "url": "http://hdl.handle.net/2263/113632",
+      "url_reachable": true,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": false
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Peter Koonce",
+        "Lee A. Rodegerdts",
+        "Kevin Lee",
+        "Shaun Quayle",
+        "Scott Beaird",
+        "Cade Braud",
+        "J A Bonneson",
+        "Phil Tarnoff",
+        "Tom Urbanik"
+      ],
+      "container_title": "ROSA P",
+      "credibility_tier": "low",
+      "doi": null,
+      "http_status": 200,
+      "published_year": 2008,
+      "retrieved_at": "2026-12-29T20:12:59Z",
+      "source_category": "foundational",
+      "source_id": "src_1744e9c6fdbe",
+      "source_kind": "dataset_report",
+      "title": "Traffic signal timing manual.",
+      "url": "https://rosap.ntl.bts.gov/view/dot/800",
+      "url_reachable": true,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": false
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Burak Cesme",
+        "Stevanovic Aleksandar",
+        "Chris Day",
+        "Bastian J. Schroeder",
+        "James A. Bonneson",
+        "David Hale"
+      ],
+      "container_title": "ROSA P",
+      "credibility_tier": "low",
+      "doi": null,
+      "http_status": 200,
+      "published_year": 2023,
+      "retrieved_at": "2026-12-29T20:12:59Z",
+      "source_category": "foundational",
+      "source_id": "src_52599f78d8d5",
+      "source_kind": "dataset_report",
+      "title": "Traffic Signal Change and Clearance Interval Pooled Fund Study: Synthesis Report",
+      "url": "https://rosap.ntl.bts.gov/view/dot/72449",
+      "url_reachable": true,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": false
+    },
+    {
+      "access_level": "abstract_and_metadata",
+      "authors": [
+        "Hesham A. Rakha",
+        "Ahmed Amer",
+        "Ihab El-Shawarby"
+      ],
+      "container_title": "Transportation Research Record: Journal of the Transportation Research Board",
+      "credibility_tier": "high",
+      "doi": "10.3141/2069-03",
+      "http_status": 403,
+      "published_year": 2008,
+      "retrieved_at": "2026-12-29T20:12:59Z",
+      "source_category": "evidence",
+      "source_id": "src_0e9bdd882dd9",
+      "source_kind": "journal_paper",
+      "title": "Modeling Driver Behavior within a Signalized Intersection Approach Decision–Dilemma Zone",
+      "url": "https://doi.org/10.3141/2069-03",
+      "url_reachable": false,
+      "used_for": "支撑本文核心机制、实验事实与证据论述",
+      "verified_doi": true
+    },
+    {
+      "access_level": "abstract_and_metadata",
+      "authors": [
+        "Hesham A. Rakha",
+        "Ihab El-Shawarby",
+        "José Reynaldo Setti"
+      ],
+      "container_title": "IEEE Transactions on Intelligent Transportation Systems",
+      "credibility_tier": "high",
+      "doi": "10.1109/tits.2007.908146",
+      "http_status": 202,
+      "published_year": 2007,
+      "retrieved_at": "2026-12-29T20:12:59Z",
+      "source_category": "evidence",
+      "source_id": "src_0690dd17a25f",
+      "source_kind": "journal_paper",
+      "title": "Characterizing Driver Behavior on Signalized Intersection Approaches at the Onset of a Yellow-Phase Trigger",
+      "url": "https://doi.org/10.1109/tits.2007.908146",
+      "url_reachable": true,
+      "used_for": "支撑本文核心机制、实验事实与证据论述",
+      "verified_doi": true
+    },
+    {
+      "access_level": "landing_page",
+      "authors": [
+        "Bharat Kumar Pathivada",
+        "Perumal Vedagiri"
+      ],
+      "container_title": "Transportation Research Part F: Traffic Psychology and Behaviour",
+      "credibility_tier": "high",
+      "doi": "10.1016/j.trf.2018.10.010",
+      "http_status": 200,
+      "published_year": 2018,
+      "retrieved_at": "2026-12-29T20:12:59Z",
+      "source_category": "evidence",
+      "source_id": "src_ab3565f9dbab",
+      "source_kind": "journal_paper",
+      "title": "Analyzing dilemma driver behavior at signalized intersection under mixed traffic conditions",
+      "url": "https://doi.org/10.1016/j.trf.2018.10.010",
+      "url_reachable": true,
+      "used_for": "支撑本文核心机制、实验事实与证据论述",
+      "verified_doi": true
+    }
+  ],
+  "subdiscipline_ids": [
+    "public_policy_governance",
+    "policing_public_safety"
+  ],
+  "summary": "黄灯时长是把驾驶人的反应时间和车辆的制动距离换算成秒数。车离停止线不近不远时，既停不住也过不去，这段空间就是两难区。限速越高，两难区越宽，所以同一个秒数不能照搬到所有路口。",
+  "teaching_spec": {
+    "case_complexity": 3,
+    "concept_intro_rate": 2,
+    "derivation_depth": 3,
+    "formalism_level": 2,
+    "interdisciplinary_extension_depth": 2,
+    "intuition_anchors": [
+      "走向正在关闭的地铁门：离门很近时敢冲，很远时停下等，不远不近时左右为难——这对应两难区的空间直觉。失灵之处在于车辆不能像人那样瞬间改变速度，高速下刹停距离会剧烈放大。",
+      "骑自行车下坡看到红灯：太近只能急刹甚至冒险通过，太远可以慢慢刹住，唯独中间一段最难决定；帮读者把两难区体验成空间区间而非纯数字。",
+      "雨天要更早刹车：同样速度下路面摩擦降低会让制动距离变长，原本能停下的位置可能变成两难区；说明黄灯时长必须与道路条件和限速匹配，不能随意照搬。此类比仅说明方向，来源未给出湿滑条件的定量修正。"
+    ],
+    "max_new_concepts": 5,
+    "misconceptions_to_preempt": [
+      "误解：黄灯就是让你停下来。纠正（有来源支持）：黄灯是路权即将切换的提醒，设计目标是让能安全停的车停、已停不住的车在变红前通过，把两难区压到最小。",
+      "误解：黄灯越长越安全，所有路口统一加长最好。纠正（有来源支持）：加长会压缩绿灯、增加损失时间和延误，且固定秒数无法匹配不同限速与路口宽度。",
+      "误解：黄灯和全红可以合并成一个固定秒数。纠正（有来源支持）：全红取决于路口宽度，二者功能不同，须分别设定。",
+      "误解：两难区边界是所有人统一的行为阈值。纠正（有来源支持）：停车概率从TTI 5.5 s的100%连续降到1.6 s的9%，年龄和性别均影响决策，边界具有概率性。"
+    ],
+    "plain_language_emphasis": false,
+    "prereq_explanation_depth": 1,
+    "prerequisites_to_bridge": [
+      {
+        "bridge_hint": "用 36 km/h 约等于 10 m/s 做锚点，告诉读者 72 km/h 就约是每秒 20 米；先不要求公式，只建立\"车速很快，1 秒就能走很远\"的画面。",
+        "name": "速度与距离的时间关系",
+        "why_needed": "读者看到\"黄灯时长与制动距离换算\"时，需要先把道路限速从每小时公里数转换成每秒走多远，否则无法理解几秒黄灯对应多长距离。"
+      },
+      {
+        "bridge_hint": "让读者回忆骑车时突然看到前方车门打开，从\"看见\"到\"捏刹车\"之间有一段空白；再用具体数字说明 1 秒左右的反应时间在 50 km/h 下已对应十几米。",
+        "name": "感知反应时间",
+        "why_needed": "两难区的停车边界包含反应时间内车辆仍在前进的这段距离，不理解这一点会把停车距离算得太短。"
+      },
+      {
+        "bridge_hint": "从\"刹车不是让车瞬间消失\"讲起；让读者回忆湿滑路面或下坡时要提前刹车的经验，说明车速越高制动距离增加越猛，不能线性外推。",
+        "name": "制动距离",
+        "why_needed": "理解为什么从开始刹车到完全停下还需要一段距离，这是两难区停车边界的核心组成部分。"
+      },
+      {
+        "bridge_hint": "用俯视十字路口的画面说明：停止线到对向人行横道有一段空间，黄灯不只是让车停在停止线，还要给已进入路口的车留出离开冲突区的时间，这段由全红覆盖。",
+        "name": "交叉口净空距离",
+        "why_needed": "讲\"能否在变红前通过\"时，读者如果只盯着停止线，会忽略车辆还需驶出整个路口才安全，以及全红与黄灯功能不同这一点。"
+      }
+    ],
+    "profile_confidence_band": "low"
+  },
+  "theory_ids": [
+    "thy_9e777311dc37"
+  ],
+  "title": "黄灯那几秒，为什么总让人左右为难？",
+  "topic": {
+    "dedup_angle": "",
+    "dedup_category": "brand_new",
+    "exploration_mode": "adjacent",
+    "origin_candidate_id": "cand_c98272b97911",
+    "primary_discipline_id": "politics_law_military_governance",
+    "selected_run_id": "20261229T200125Z-2cf85e",
+    "selection_score": 0.82253952,
+    "title": "黄灯那几秒，为什么总让人左右为难？",
+    "topic_description": "黄灯的设计不是简单提醒快停，而是把驾驶人的感知反应时间和车辆制动距离换算成几秒。若车在黄灯亮起时离停止线不近不远，恰好落入既不能安全停下、又无法在变红前通过的两难区，驾驶员就会感到犹豫。不同限速路段需要不同黄灯时长，照搬同一数值会扩大两难区。",
+    "topic_id": "cand_c98272b97911"
+  },
+  "url_path": "/horizons/articles/20261230-yellow-light-dilemma-zone/",
+  "visuals": [
+    {
+      "caption": "72 km/h，反应 1.2 秒，减速度 3.2 m/s²，平坡干路面推算值。",
+      "id": "v1",
+      "items": [
+        {
+          "detail": "黄灯亮起后，驾驶人看见、判断、移脚到踏板，这约 1.2 秒内车仍以 20 m/s 前进，走出约 24 米。",
+          "label": "反应距离（约 24 米）",
+          "value": null
+        },
+        {
+          "detail": "开始刹车后，车以约 3.2 m/s² 减速，速度从 20 m/s 降到 0，走出约 62.5 米。",
+          "label": "制动距离（约 62.5 米）",
+          "value": null
+        },
+        {
+          "detail": "两段相加得约 86.5 米，这是这辆车能安全停住所需的最短距离。离停止线超过约 86.5 米的车，有足够距离安全停住；比这个距离更近的车已停不住，只能选择通过。",
+          "label": "最短停车距离（约 86.5 米）",
+          "value": null
+        }
+      ],
+      "kind": "steps",
+      "source_id": "src_967f1a43612a",
+      "title": "从看到黄灯到车完全停住的两段距离",
+      "unit": ""
+    },
+    {
+      "caption": "参数：反应 1.2 秒，减速度 3.2 m/s²，平坡干路面，黄灯 3 秒，不计路口宽度和全红。数值为推算示例。",
+      "id": "v2",
+      "items": [
+        {
+          "detail": "3 秒走约 41.7 米（通过边界），最短停车距离约 46.8 米，两难区约 5.1 米。",
+          "label": "50 km/h",
+          "value": null
+        },
+        {
+          "detail": "3 秒走 60 米（通过边界），最短停车距离约 86.5 米，两难区约 26.5 米。速度仅提高 1.44 倍，两难区却扩大到约 5 倍。",
+          "label": "72 km/h",
+          "value": null
+        }
+      ],
+      "kind": "compare",
+      "source_id": "src_967f1a43612a",
+      "title": "同样 3 秒黄灯，50 km/h 与 72 km/h 的两难区对比",
+      "unit": ""
+    }
+  ]
+}

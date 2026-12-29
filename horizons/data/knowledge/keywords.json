@@ -18,6 +18,24 @@
       "created_from_article_id": "20261229-wound-bioelectric-field-healing",
       "keyword_id": "kw_4eb2d3f2ac"
     },
+    "两难区": {
+      "aliases": [],
+      "article_ids": [
+        "20261230-yellow-light-dilemma-zone"
+      ],
+      "canonical": "两难区",
+      "created_from_article_id": "20261230-yellow-light-dilemma-zone",
+      "keyword_id": "kw_8ed21db8a9"
+    },
+    "交通规则": {
+      "aliases": [],
+      "article_ids": [
+        "20261230-yellow-light-dilemma-zone"
+      ],
+      "canonical": "交通规则",
+      "created_from_article_id": "20261230-yellow-light-dilemma-zone",
+      "keyword_id": "kw_a45cfe5280"
+    },
     "仪式": {
       "aliases": [],
       "article_ids": [
@@ -45,6 +63,15 @@
       "created_from_article_id": "20261226-llm-hallucination-overfitting-prior",
       "keyword_id": "kw_d971553bea"
     },
+    "制动距离": {
+      "aliases": [],
+      "article_ids": [
+        "20261230-yellow-light-dilemma-zone"
+      ],
+      "canonical": "制动距离",
+      "created_from_article_id": "20261230-yellow-light-dilemma-zone",
+      "keyword_id": "kw_911cf9f9ee"
+    },
     "古戏台": {
       "aliases": [],
       "article_ids": [
@@ -71,6 +98,15 @@
       "canonical": "建筑声学",
       "created_from_article_id": "20261225-ancient-opera-stage-acoustics",
       "keyword_id": "kw_b454c6604b"
+    },
+    "感知反应时间": {
+      "aliases": [],
+      "article_ids": [
+        "20261230-yellow-light-dilemma-zone"
+      ],
+      "canonical": "感知反应时间",
+      "created_from_article_id": "20261230-yellow-light-dilemma-zone",
+      "keyword_id": "kw_bb477d7bdc"
     },
     "慢性伤口": {
       "aliases": [],
@@ -269,8 +305,17 @@
       "canonical": "青铜病",
       "created_from_article_id": "20261227-bronze-disease-chloride-corrosion",
       "keyword_id": "kw_ee49d7a63c"
+    },
+    "黄灯时长": {
+      "aliases": [],
+      "article_ids": [
+        "20261230-yellow-light-dilemma-zone"
+      ],
+      "canonical": "黄灯时长",
+      "created_from_article_id": "20261230-yellow-light-dilemma-zone",
+      "keyword_id": "kw_6b8bee3f59"
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-28T20:27:19Z"
+  "updated_at": "2026-12-29T20:30:33Z"
 }

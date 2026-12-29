@@ -159,6 +159,28 @@
       "theory_id": "thy_9470d9f2f66f",
       "updated_at": "2026-12-25T11:27:10Z"
     },
+    "thy_9e777311dc37": {
+      "article_ids": [
+        "20261230-yellow-light-dilemma-zone"
+      ],
+      "canonical_name": "停车距离与两难区几何模型",
+      "created_at": "2026-12-29T20:30:33Z",
+      "description": "把黄灯决策还原为空间比较的模型：先由车速、感知反应时间和制动减速度算出最短停车距离（反应距离加制动距离），再由黄灯时长与车速算出黄灯结束前可通过的距离，两条边界的差值即为两难区。模型可推出压零两难区所需的最小黄灯时长，并说明限速、湿滑路面和全红清空时间如何移动边界。",
+      "discipline_ids": [
+        "politics_law_military_governance"
+      ],
+      "name": "停车距离与两难区几何模型",
+      "related_concept_ids": [
+        "cpt_47cbf21f7604",
+        "cpt_8ed21db8a9f0",
+        "cpt_911cf9f9ee3f",
+        "cpt_a7e8ecbad2be",
+        "cpt_bb477d7bdc2b",
+        "cpt_f6c51ae62c29"
+      ],
+      "theory_id": "thy_9e777311dc37",
+      "updated_at": "2026-12-29T20:30:33Z"
+    },
     "thy_b37838d2c79b": {
       "article_ids": [
         "20261229-wound-bioelectric-field-healing"
@@ -219,5 +241,5 @@
       "updated_at": "2026-12-27T20:20:11Z"
     }
   },
-  "updated_at": "2026-12-28T20:27:19Z"
+  "updated_at": "2026-12-29T20:30:33Z"
 }

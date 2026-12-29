@@ -430,6 +430,40 @@
       ],
       "updated_at": "2026-12-26T07:47:15Z"
     },
+    "cpt_47cbf21f7604": {
+      "aliases": [
+        "reaction distance"
+      ],
+      "article_ids": [
+        "20261230-yellow-light-dilemma-zone"
+      ],
+      "canonical_name": "反应距离",
+      "concept_id": "cpt_47cbf21f7604",
+      "deepening_notes": [],
+      "description": "车辆在感知反应时间内按原速行驶的距离，等于车速乘以感知反应时间。它是停车所需最短距离的第一段，在 72 km/h、反应时间 1.2 秒时约为 24 米。速度越高、反应时间越长，反应距离越大，停车边界随之外移。",
+      "discipline_ids": [
+        "politics_law_military_governance"
+      ],
+      "first_seen_at": "2026-12-29T20:30:33Z",
+      "name": "反应距离",
+      "relations": [
+        {
+          "created_at": "2026-12-29T20:30:33Z",
+          "note": "Suggested prerequisite of 反应距离",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261230-yellow-light-dilemma-zone",
+          "target_concept_id": "cpt_bb477d7bdc2b"
+        },
+        {
+          "created_at": "2026-12-29T20:30:33Z",
+          "note": "",
+          "relation_type": "part_of",
+          "source_article_id": "20261230-yellow-light-dilemma-zone",
+          "target_concept_id": "cpt_f6c51ae62c29"
+        }
+      ],
+      "updated_at": "2026-12-29T20:30:33Z"
+    },
     "cpt_493abc8c0466": {
       "aliases": [
         "haas effect",
@@ -683,6 +717,68 @@
       ],
       "updated_at": "2026-12-26T07:47:15Z"
     },
+    "cpt_8ed21db8a9f0": {
+      "aliases": [
+        "dilemma zone",
+        "黄灯两难区"
+      ],
+      "article_ids": [
+        "20261230-yellow-light-dilemma-zone"
+      ],
+      "canonical_name": "两难区",
+      "concept_id": "cpt_8ed21db8a9f0",
+      "deepening_notes": [],
+      "description": "黄灯亮起时车辆与停止线之间的一段距离区间：处在该区间内的车既无法在停止线前安全停住，也无法在黄灯结束前越过停止线。它由停车边界与通过边界比较得出，宽度随车速、黄灯时长、感知反应时间和路面附着条件变化，是信号配时中力图压缩的空间。",
+      "discipline_ids": [
+        "politics_law_military_governance"
+      ],
+      "first_seen_at": "2026-12-29T20:30:33Z",
+      "name": "两难区",
+      "relations": [
+        {
+          "created_at": "2026-12-29T20:30:33Z",
+          "note": "Suggested prerequisite of 两难区",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261230-yellow-light-dilemma-zone",
+          "target_concept_id": "cpt_f6c51ae62c29"
+        },
+        {
+          "created_at": "2026-12-29T20:30:33Z",
+          "note": "Suggested prerequisite of 两难区",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261230-yellow-light-dilemma-zone",
+          "target_concept_id": "cpt_a7e8ecbad2be"
+        }
+      ],
+      "updated_at": "2026-12-29T20:30:33Z"
+    },
+    "cpt_911cf9f9ee3f": {
+      "aliases": [
+        "braking distance"
+      ],
+      "article_ids": [
+        "20261230-yellow-light-dilemma-zone"
+      ],
+      "canonical_name": "制动距离",
+      "concept_id": "cpt_911cf9f9ee3f",
+      "deepening_notes": [],
+      "description": "车辆从开始制动到完全停住所行驶的距离，由可用减速度消耗动能决定。它与车速的平方成正比、与减速度成反比，因此速度翻倍时制动距离约变为四倍；路面湿滑会降低减速度、延长制动距离。文中在平坡 3.2 m/s² 下估算 72 km/h 的制动距离约 62.5 米。",
+      "discipline_ids": [
+        "politics_law_military_governance"
+      ],
+      "first_seen_at": "2026-12-29T20:30:33Z",
+      "name": "制动距离",
+      "relations": [
+        {
+          "created_at": "2026-12-29T20:30:33Z",
+          "note": "",
+          "relation_type": "part_of",
+          "source_article_id": "20261230-yellow-light-dilemma-zone",
+          "target_concept_id": "cpt_f6c51ae62c29"
+        }
+      ],
+      "updated_at": "2026-12-29T20:30:33Z"
+    },
     "cpt_9258c50883c4": {
       "aliases": [
         "deese-roediger-mcdermott 范式",
@@ -840,6 +936,71 @@
         }
       ],
       "updated_at": "2026-12-27T20:20:11Z"
+    },
+    "cpt_a7e8ecbad2be": {
+      "aliases": [
+        "change and clearance interval",
+        "黄灯与全红",
+        "黄灯与全红间隔"
+      ],
+      "article_ids": [
+        "20261230-yellow-light-dilemma-zone"
+      ],
+      "canonical_name": "变更与清空间隔",
+      "concept_id": "cpt_a7e8ecbad2be",
+      "deepening_notes": [],
+      "description": "交通信号在冲突方向放行前，用于把路权安全移交出去的时间段，由黄灯和全红组成。黄灯主要提醒驾驶人并给出决策时间；全红覆盖车辆越过停止线后驶完路口所需的清空时间，取决于路口宽度。二者作用不同，需要分别设定，不能简单合并成一个固定秒数。",
+      "discipline_ids": [
+        "politics_law_military_governance"
+      ],
+      "first_seen_at": "2026-12-29T20:30:33Z",
+      "name": "变更与清空间隔",
+      "relations": [
+        {
+          "created_at": "2026-12-29T20:30:33Z",
+          "note": "",
+          "relation_type": "related_to",
+          "source_article_id": "20261230-yellow-light-dilemma-zone",
+          "target_concept_id": "cpt_8ed21db8a9f0"
+        }
+      ],
+      "updated_at": "2026-12-29T20:30:33Z"
+    },
+    "cpt_a823b6195df0": {
+      "aliases": [
+        "time to intersection",
+        "tti",
+        "到达停止线时间"
+      ],
+      "article_ids": [
+        "20261230-yellow-light-dilemma-zone"
+      ],
+      "canonical_name": "到达路口时间",
+      "concept_id": "cpt_a823b6195df0",
+      "deepening_notes": [],
+      "description": "黄灯亮起时车辆到达停止线所需的时间，用于刻画两难区边界和驾驶人的停车决策。现场数据显示到达路口时间为 5.5 秒时几乎全部停车，为 1.6 秒时仍有少数停车；65 岁及以上驾驶人和女性的停车倾向不同，因此有研究建议扩大两难区控制范围以覆盖不同人群。",
+      "discipline_ids": [
+        "politics_law_military_governance"
+      ],
+      "first_seen_at": "2026-12-29T20:30:33Z",
+      "name": "到达路口时间",
+      "relations": [
+        {
+          "created_at": "2026-12-29T20:30:33Z",
+          "note": "",
+          "relation_type": "related_to",
+          "source_article_id": "20261230-yellow-light-dilemma-zone",
+          "target_concept_id": "cpt_8ed21db8a9f0"
+        },
+        {
+          "created_at": "2026-12-29T20:30:33Z",
+          "note": "",
+          "relation_type": "related_to",
+          "source_article_id": "20261230-yellow-light-dilemma-zone",
+          "target_concept_id": "cpt_bb477d7bdc2b"
+        }
+      ],
+      "updated_at": "2026-12-29T20:30:33Z"
     },
     "cpt_aca22b0ed482": {
       "aliases": [
@@ -1062,6 +1223,27 @@
         }
       ],
       "updated_at": "2026-12-26T07:47:15Z"
+    },
+    "cpt_bb477d7bdc2b": {
+      "aliases": [
+        "perception-reaction time",
+        "感知-制动反应时间",
+        "知觉反应时间"
+      ],
+      "article_ids": [
+        "20261230-yellow-light-dilemma-zone"
+      ],
+      "canonical_name": "感知反应时间",
+      "concept_id": "cpt_bb477d7bdc2b",
+      "deepening_notes": [],
+      "description": "从看见信号、完成判断到脚踩下制动踏板并产生制动效果所需的时间。这段时间内车辆仍以原速前进，其长短乘以车速决定反应距离。文中给出路口观测估计 1.2 秒、设计 85 百分位值 1.0 秒，并指出个体反应时间存在差异，影响两难区边界。",
+      "discipline_ids": [
+        "politics_law_military_governance"
+      ],
+      "first_seen_at": "2026-12-29T20:30:33Z",
+      "name": "感知反应时间",
+      "relations": [],
+      "updated_at": "2026-12-29T20:30:33Z"
     },
     "cpt_bea1c84d01d8": {
       "aliases": [
@@ -1321,6 +1503,42 @@
       ],
       "updated_at": "2026-12-26T21:21:30Z"
     },
+    "cpt_f6c51ae62c29": {
+      "aliases": [
+        "stopping sight distance",
+        "停车视距",
+        "停车距离"
+      ],
+      "article_ids": [
+        "20261230-yellow-light-dilemma-zone"
+      ],
+      "canonical_name": "最短停车距离",
+      "concept_id": "cpt_f6c51ae62c29",
+      "deepening_notes": [],
+      "description": "从发现信号到车辆完全停在停止线前所需的最短空间，等于反应距离与制动距离之和。它构成黄灯判断中的停车边界：位于该距离以内的车可以考虑停住，以外的车停不住。由于制动距离随速度平方增长，最短停车距离在高速时明显外移。",
+      "discipline_ids": [
+        "politics_law_military_governance"
+      ],
+      "first_seen_at": "2026-12-29T20:30:33Z",
+      "name": "最短停车距离",
+      "relations": [
+        {
+          "created_at": "2026-12-29T20:30:33Z",
+          "note": "Suggested prerequisite of 最短停车距离",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261230-yellow-light-dilemma-zone",
+          "target_concept_id": "cpt_47cbf21f7604"
+        },
+        {
+          "created_at": "2026-12-29T20:30:33Z",
+          "note": "Suggested prerequisite of 最短停车距离",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261230-yellow-light-dilemma-zone",
+          "target_concept_id": "cpt_911cf9f9ee3f"
+        }
+      ],
+      "updated_at": "2026-12-29T20:30:33Z"
+    },
     "cpt_fe2fcb7c6624": {
       "aliases": [
         "亭式舞台"
@@ -1351,5 +1569,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-28T20:27:19Z"
+  "updated_at": "2026-12-29T20:30:33Z"
 }

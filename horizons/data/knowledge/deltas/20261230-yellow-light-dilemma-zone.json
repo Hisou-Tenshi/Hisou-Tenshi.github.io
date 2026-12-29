@@ -1,0 +1,187 @@
+{
+  "applied_at": "2026-12-29T20:30:33Z",
+  "applied_concept_ids": [
+    "cpt_47cbf21f7604",
+    "cpt_8ed21db8a9f0",
+    "cpt_911cf9f9ee3f",
+    "cpt_a7e8ecbad2be",
+    "cpt_a823b6195df0",
+    "cpt_bb477d7bdc2b",
+    "cpt_f6c51ae62c29"
+  ],
+  "applied_theory_ids": [
+    "thy_9e777311dc37"
+  ],
+  "article_id": "20261230-yellow-light-dilemma-zone",
+  "delta": {
+    "concept_mappings": [],
+    "covered_theories": [
+      {
+        "description": "把黄灯决策还原为空间比较的模型：先由车速、感知反应时间和制动减速度算出最短停车距离（反应距离加制动距离），再由黄灯时长与车速算出黄灯结束前可通过的距离，两条边界的差值即为两难区。模型可推出压零两难区所需的最小黄灯时长，并说明限速、湿滑路面和全红清空时间如何移动边界。",
+        "discipline_ids": [
+          "politics_law_military_governance"
+        ],
+        "name": "停车距离与两难区几何模型",
+        "related_concept_names": [
+          "感知反应时间",
+          "反应距离",
+          "制动距离",
+          "最短停车距离",
+          "两难区",
+          "变更与清空间隔"
+        ]
+      }
+    ],
+    "covered_topic_statement": "本文讲清了黄灯两难区的形成机制：以感知反应时间和制动距离算出最短停车距离，再与黄灯期间可通过距离比较得到两难区；说明限速、黄灯时长与路面附着如何移动边界，以及黄灯与全红的分工、配时的安全—效率取舍和驾驶人群体差异。定量结论限于平坡、54–88 km/h 高速进口道。",
+    "deepened_concepts": [],
+    "future_exploration_leads": [
+      "湿滑路面、下坡或结冰时，制动减速度会降低多少？两难区会向哪个方向扩展，现有黄灯时长还够不够？",
+      "路口越宽，全红清空时间为何要越长？如果全红设短了，会在路口中央造成怎样的冲突？",
+      "自动驾驶系统没有人类反应时间，它会如何识别两难区？为人类设计的黄灯和全红配时是否仍适用？",
+      "在低速城市路口和行人、自行车混行的环境中，是否也会出现“停不住也过不去”的两难区？"
+    ],
+    "keyword_merges": [],
+    "new_concepts": [
+      {
+        "aliases": [
+          "dilemma zone",
+          "黄灯两难区"
+        ],
+        "description": "黄灯亮起时车辆与停止线之间的一段距离区间：处在该区间内的车既无法在停止线前安全停住，也无法在黄灯结束前越过停止线。它由停车边界与通过边界比较得出，宽度随车速、黄灯时长、感知反应时间和路面附着条件变化，是信号配时中力图压缩的空间。",
+        "discipline_ids": [
+          "politics_law_military_governance"
+        ],
+        "name": "两难区",
+        "suggested_prerequisite_names": [
+          "最短停车距离",
+          "变更与清空间隔"
+        ]
+      },
+      {
+        "aliases": [
+          "感知-制动反应时间",
+          "perception-reaction time",
+          "知觉反应时间"
+        ],
+        "description": "从看见信号、完成判断到脚踩下制动踏板并产生制动效果所需的时间。这段时间内车辆仍以原速前进，其长短乘以车速决定反应距离。文中给出路口观测估计 1.2 秒、设计 85 百分位值 1.0 秒，并指出个体反应时间存在差异，影响两难区边界。",
+        "discipline_ids": [
+          "politics_law_military_governance"
+        ],
+        "name": "感知反应时间",
+        "suggested_prerequisite_names": []
+      },
+      {
+        "aliases": [
+          "reaction distance"
+        ],
+        "description": "车辆在感知反应时间内按原速行驶的距离，等于车速乘以感知反应时间。它是停车所需最短距离的第一段，在 72 km/h、反应时间 1.2 秒时约为 24 米。速度越高、反应时间越长，反应距离越大，停车边界随之外移。",
+        "discipline_ids": [
+          "politics_law_military_governance"
+        ],
+        "name": "反应距离",
+        "suggested_prerequisite_names": [
+          "感知反应时间"
+        ]
+      },
+      {
+        "aliases": [
+          "braking distance"
+        ],
+        "description": "车辆从开始制动到完全停住所行驶的距离，由可用减速度消耗动能决定。它与车速的平方成正比、与减速度成反比，因此速度翻倍时制动距离约变为四倍；路面湿滑会降低减速度、延长制动距离。文中在平坡 3.2 m/s² 下估算 72 km/h 的制动距离约 62.5 米。",
+        "discipline_ids": [
+          "politics_law_military_governance"
+        ],
+        "name": "制动距离",
+        "suggested_prerequisite_names": []
+      },
+      {
+        "aliases": [
+          "停车视距",
+          "stopping sight distance",
+          "停车距离"
+        ],
+        "description": "从发现信号到车辆完全停在停止线前所需的最短空间，等于反应距离与制动距离之和。它构成黄灯判断中的停车边界：位于该距离以内的车可以考虑停住，以外的车停不住。由于制动距离随速度平方增长，最短停车距离在高速时明显外移。",
+        "discipline_ids": [
+          "politics_law_military_governance"
+        ],
+        "name": "最短停车距离",
+        "suggested_prerequisite_names": [
+          "反应距离",
+          "制动距离"
+        ]
+      },
+      {
+        "aliases": [
+          "黄灯与全红",
+          "change and clearance interval",
+          "黄灯与全红间隔"
+        ],
+        "description": "交通信号在冲突方向放行前，用于把路权安全移交出去的时间段，由黄灯和全红组成。黄灯主要提醒驾驶人并给出决策时间；全红覆盖车辆越过停止线后驶完路口所需的清空时间，取决于路口宽度。二者作用不同，需要分别设定，不能简单合并成一个固定秒数。",
+        "discipline_ids": [
+          "politics_law_military_governance"
+        ],
+        "name": "变更与清空间隔",
+        "suggested_prerequisite_names": []
+      },
+      {
+        "aliases": [
+          "TTI",
+          "time to intersection",
+          "到达停止线时间"
+        ],
+        "description": "黄灯亮起时车辆到达停止线所需的时间，用于刻画两难区边界和驾驶人的停车决策。现场数据显示到达路口时间为 5.5 秒时几乎全部停车，为 1.6 秒时仍有少数停车；65 岁及以上驾驶人和女性的停车倾向不同，因此有研究建议扩大两难区控制范围以覆盖不同人群。",
+        "discipline_ids": [
+          "politics_law_military_governance"
+        ],
+        "name": "到达路口时间",
+        "suggested_prerequisite_names": []
+      }
+    ],
+    "new_relations": [
+      {
+        "object_concept_name": "反应距离",
+        "rationale": "",
+        "relation_type": "prerequisite_of",
+        "subject_concept_name": "感知反应时间"
+      },
+      {
+        "object_concept_name": "最短停车距离",
+        "rationale": "",
+        "relation_type": "part_of",
+        "subject_concept_name": "反应距离"
+      },
+      {
+        "object_concept_name": "最短停车距离",
+        "rationale": "",
+        "relation_type": "part_of",
+        "subject_concept_name": "制动距离"
+      },
+      {
+        "object_concept_name": "两难区",
+        "rationale": "",
+        "relation_type": "prerequisite_of",
+        "subject_concept_name": "最短停车距离"
+      },
+      {
+        "object_concept_name": "两难区",
+        "rationale": "",
+        "relation_type": "related_to",
+        "subject_concept_name": "变更与清空间隔"
+      },
+      {
+        "object_concept_name": "两难区",
+        "rationale": "",
+        "relation_type": "related_to",
+        "subject_concept_name": "到达路口时间"
+      },
+      {
+        "object_concept_name": "感知反应时间",
+        "rationale": "",
+        "relation_type": "related_to",
+        "subject_concept_name": "到达路口时间"
+      }
+    ]
+  },
+  "run_id": "20261229T200125Z-2cf85e",
+  "schema_version": 1
+}
