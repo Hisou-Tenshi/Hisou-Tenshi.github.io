@@ -238,8 +238,45 @@
       "summary": "黄灯时长是把驾驶人的反应时间和车辆的制动距离换算成秒数。车离停止线不近不远时，既停不住也过不去，这段空间就是两难区。限速越高，两难区越宽，所以同一个秒数不能照搬到所有路口。",
       "title": "黄灯那几秒，为什么总让人左右为难？",
       "topic_id": "cand_c98272b97911"
+    },
+    {
+      "article_id": "20261231-rumen-seaweed-methane-inhibition",
+      "concept_ids": [
+        "cpt_01aa9f208b61",
+        "cpt_4ce5d96bbfec",
+        "cpt_5c93271ab2b2",
+        "cpt_71f405325c2a",
+        "cpt_bb98e005fb9d",
+        "cpt_d89a2badb780",
+        "cpt_e0b710c8e948"
+      ],
+      "discipline_ids": [
+        "agriculture_food_veterinary"
+      ],
+      "discipline_weights": {
+        "agriculture_food_veterinary": 1.0
+      },
+      "exploration_mode": "frontier",
+      "keywords": [
+        "瘤胃",
+        "产甲烷菌",
+        "海藻",
+        "卤代物",
+        "甲烷排放",
+        "微生物适应"
+      ],
+      "publish_date": "2026-12-31",
+      "published_at": "2026-12-30T20:23:24Z",
+      "run_id": "20261230T200133Z-10ea99",
+      "slug": "rumen-seaweed-methane-inhibition",
+      "subdiscipline_ids": [
+        "animal_husbandry"
+      ],
+      "summary": "读完这篇，你会弄懂牛打嗝排出甲烷的完整来龙去脉——从草料进瘤胃、微生物发酵产生氢废料、产甲烷菌把氢变成甲烷，到某种红藻如何卡住这条通路让氢改道，以及为什么这个方法不能一劳永逸。",
+      "title": "牛打嗝里的甲烷，是怎么从一口青草里\"长\"出来的？",
+      "topic_id": "cand_d96a3b6c4aad"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-29T20:30:33Z"
+  "updated_at": "2026-12-30T20:23:24Z"
 }

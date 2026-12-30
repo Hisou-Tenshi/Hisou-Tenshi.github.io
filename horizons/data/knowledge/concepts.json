@@ -22,6 +22,34 @@
       "relations": [],
       "updated_at": "2026-12-26T07:47:15Z"
     },
+    "cpt_01aa9f208b61": {
+      "aliases": [
+        "发酵氢",
+        "瘤胃氢"
+      ],
+      "article_ids": [
+        "20261231-rumen-seaweed-methane-inhibition"
+      ],
+      "canonical_name": "代谢氢",
+      "concept_id": "cpt_01aa9f208b61",
+      "deepening_notes": [],
+      "description": "瘤胃微生物拆解纤维时副产的氢，包括溶解在液相中的氢气以及甲酸、甲醇、甲胺等形式。氢若在瘤胃中积累会压制发酵过程，必须被持续清走；它的生成量取决于挥发性脂肪酸中乙酸与丙酸的比例，而它的去路（变成甲烷或直接以氢气排出）决定了甲烷排放的高低。",
+      "discipline_ids": [
+        "agriculture_food_veterinary"
+      ],
+      "first_seen_at": "2026-12-30T20:23:24Z",
+      "name": "代谢氢",
+      "relations": [
+        {
+          "created_at": "2026-12-30T20:23:24Z",
+          "note": "Suggested prerequisite of 代谢氢",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261231-rumen-seaweed-methane-inhibition",
+          "target_concept_id": "cpt_4ce5d96bbfec"
+        }
+      ],
+      "updated_at": "2026-12-30T20:23:24Z"
+    },
     "cpt_06dff9b09877": {
       "aliases": [
         "liminality",
@@ -520,6 +548,25 @@
       "relations": [],
       "updated_at": "2026-12-28T20:27:19Z"
     },
+    "cpt_4ce5d96bbfec": {
+      "aliases": [
+        "rumen"
+      ],
+      "article_ids": [
+        "20261231-rumen-seaweed-methane-inhibition"
+      ],
+      "canonical_name": "瘤胃",
+      "concept_id": "cpt_4ce5d96bbfec",
+      "deepening_notes": [],
+      "description": "反刍动物（牛、羊）特有的前胃室，容量大、本身几乎不分泌消化酶，更像一个维持在约38~39℃的恒温厌氧发酵罐，容纳大量细菌、原虫和真菌。饲料中的纤维素、半纤维素在这里被微生物拆解发酵，产出挥发性脂肪酸并副产代谢氢；甲烷生成与各类减排干预都发生在这一腔室中。",
+      "discipline_ids": [
+        "agriculture_food_veterinary"
+      ],
+      "first_seen_at": "2026-12-30T20:23:24Z",
+      "name": "瘤胃",
+      "relations": [],
+      "updated_at": "2026-12-30T20:23:24Z"
+    },
     "cpt_50cab44cf793": {
       "aliases": [
         "felicity conditions",
@@ -609,6 +656,41 @@
       ],
       "updated_at": "2026-12-26T07:47:15Z"
     },
+    "cpt_5c93271ab2b2": {
+      "aliases": [
+        "vfa",
+        "volatile fatty acids"
+      ],
+      "article_ids": [
+        "20261231-rumen-seaweed-methane-inhibition"
+      ],
+      "canonical_name": "挥发性脂肪酸",
+      "concept_id": "cpt_5c93271ab2b2",
+      "deepening_notes": [],
+      "description": "瘤胃微生物发酵纤维产生的小分子有机酸，主要是乙酸、丙酸和丁酸。它们穿过瘤胃壁进入血液，是反刍动物获取能量的主要方式。不同脂肪酸的生成路径对氢的收支不同：乙酸路径产氢较多，丙酸路径消耗部分氢，因此日粮粗料/精料比例会改变瘤胃的氢代谢背景，进而影响甲烷产量。",
+      "discipline_ids": [
+        "agriculture_food_veterinary"
+      ],
+      "first_seen_at": "2026-12-30T20:23:24Z",
+      "name": "挥发性脂肪酸",
+      "relations": [
+        {
+          "created_at": "2026-12-30T20:23:24Z",
+          "note": "Suggested prerequisite of 挥发性脂肪酸",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261231-rumen-seaweed-methane-inhibition",
+          "target_concept_id": "cpt_4ce5d96bbfec"
+        },
+        {
+          "created_at": "2026-12-30T20:23:24Z",
+          "note": "",
+          "relation_type": "related_to",
+          "source_article_id": "20261231-rumen-seaweed-methane-inhibition",
+          "target_concept_id": "cpt_01aa9f208b61"
+        }
+      ],
+      "updated_at": "2026-12-30T20:23:24Z"
+    },
     "cpt_6726f5b7c27f": {
       "aliases": [
         "cl−",
@@ -651,6 +733,41 @@
       "name": "施为性言语",
       "relations": [],
       "updated_at": "2026-12-27T20:20:11Z"
+    },
+    "cpt_71f405325c2a": {
+      "aliases": [
+        "bromoform",
+        "三溴甲烷"
+      ],
+      "article_ids": [
+        "20261231-rumen-seaweed-methane-inhibition"
+      ],
+      "canonical_name": "溴仿",
+      "concept_id": "cpt_71f405325c2a",
+      "deepening_notes": [],
+      "description": "红藻 Asparagopsis taxiformis 中的主要活性卤代化合物，进入瘤胃后干扰产甲烷菌的关键代谢步骤，使甲烷通路受抑。抑制在早期即出现，而产甲烷菌相对数量的显著下降要晚得多，因此更像是让产甲烷功能暂时失灵而非杀菌；瘤胃发酵与挥发性脂肪酸生产基本不受影响，被堵住的氢改以氢气排出。",
+      "discipline_ids": [
+        "agriculture_food_veterinary"
+      ],
+      "first_seen_at": "2026-12-30T20:23:24Z",
+      "name": "溴仿",
+      "relations": [
+        {
+          "created_at": "2026-12-30T20:23:24Z",
+          "note": "Suggested prerequisite of 溴仿",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261231-rumen-seaweed-methane-inhibition",
+          "target_concept_id": "cpt_bb98e005fb9d"
+        },
+        {
+          "created_at": "2026-12-30T20:23:24Z",
+          "note": "",
+          "relation_type": "part_of",
+          "source_article_id": "20261231-rumen-seaweed-methane-inhibition",
+          "target_concept_id": "cpt_d89a2badb780"
+        }
+      ],
+      "updated_at": "2026-12-30T20:23:24Z"
     },
     "cpt_852baa423e95": {
       "aliases": [
@@ -1245,6 +1362,34 @@
       "relations": [],
       "updated_at": "2026-12-29T20:30:33Z"
     },
+    "cpt_bb98e005fb9d": {
+      "aliases": [
+        "methanogens",
+        "甲烷古菌"
+      ],
+      "article_ids": [
+        "20261231-rumen-seaweed-methane-inhibition"
+      ],
+      "canonical_name": "产甲烷菌",
+      "concept_id": "cpt_bb98e005fb9d",
+      "deepening_notes": [],
+      "description": "一类不直接分解纤维、专门以氢为底物的古菌，把氢与二氧化碳结合生成甲烷，随反刍动物的嗝气或呼吸排出。它作为氢汇清走发酵废氢、维持瘤胃发酵运转，但甲烷也带走了约相当于饲料总能量2%~12%的化学能。卤代化合物可抑制其功能而不必杀死它，使氢改以氢气形式排出。",
+      "discipline_ids": [
+        "agriculture_food_veterinary"
+      ],
+      "first_seen_at": "2026-12-30T20:23:24Z",
+      "name": "产甲烷菌",
+      "relations": [
+        {
+          "created_at": "2026-12-30T20:23:24Z",
+          "note": "Suggested prerequisite of 产甲烷菌",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261231-rumen-seaweed-methane-inhibition",
+          "target_concept_id": "cpt_01aa9f208b61"
+        }
+      ],
+      "updated_at": "2026-12-30T20:23:24Z"
+    },
     "cpt_bea1c84d01d8": {
       "aliases": [
         "外加电场治疗",
@@ -1433,6 +1578,34 @@
       ],
       "updated_at": "2026-12-25T11:27:10Z"
     },
+    "cpt_d89a2badb780": {
+      "aliases": [
+        "asparagopsis",
+        "红藻 asparagopsis taxiformis"
+      ],
+      "article_ids": [
+        "20261231-rumen-seaweed-methane-inhibition"
+      ],
+      "canonical_name": "asparagopsis taxiformis",
+      "concept_id": "cpt_d89a2badb780",
+      "deepening_notes": [],
+      "description": "一种含卤代化合物的红藻，其活性成分以溴仿为主，被研究用作瘤胃甲烷抑制剂。体外5%添加可使甲烷产量下降95%，但活体肉牛试验中减排45%~68%，高剂量还会使干物质采食量下降约14%；户外储存中活性成分会降解，放牧条件下的剂量递送是主要瓶颈。",
+      "discipline_ids": [
+        "agriculture_food_veterinary"
+      ],
+      "first_seen_at": "2026-12-30T20:23:24Z",
+      "name": "Asparagopsis taxiformis",
+      "relations": [
+        {
+          "created_at": "2026-12-30T20:23:24Z",
+          "note": "Suggested prerequisite of Asparagopsis taxiformis",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261231-rumen-seaweed-methane-inhibition",
+          "target_concept_id": "cpt_71f405325c2a"
+        }
+      ],
+      "updated_at": "2026-12-30T20:23:24Z"
+    },
     "cpt_d971553bea99": {
       "aliases": [
         "metacognition",
@@ -1453,6 +1626,48 @@
       "name": "元认知",
       "relations": [],
       "updated_at": "2026-12-26T07:47:15Z"
+    },
+    "cpt_e0b710c8e948": {
+      "aliases": [
+        "微生物适应",
+        "生态弹性适应"
+      ],
+      "article_ids": [
+        "20261231-rumen-seaweed-methane-inhibition"
+      ],
+      "canonical_name": "瘤胃微生物群落弹性适应",
+      "concept_id": "cpt_e0b710c8e948",
+      "deepening_notes": [],
+      "description": "长期饲喂同一种甲烷抑制手段后，瘤胃微生物群落逐渐重新组合、摸索出新的代谢策略的现象。它不是某种菌获得耐药性，更像城市路网在一条主路长期封闭后的交通改道：功能在早期即受抑，群落结构随后才改变。现有证据对长期减排是否必然衰减仍有争议：147天试验效果稳定，部分放牧试验约四个月后未见差异。",
+      "discipline_ids": [
+        "agriculture_food_veterinary"
+      ],
+      "first_seen_at": "2026-12-30T20:23:24Z",
+      "name": "瘤胃微生物群落弹性适应",
+      "relations": [
+        {
+          "created_at": "2026-12-30T20:23:24Z",
+          "note": "Suggested prerequisite of 瘤胃微生物群落弹性适应",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261231-rumen-seaweed-methane-inhibition",
+          "target_concept_id": "cpt_4ce5d96bbfec"
+        },
+        {
+          "created_at": "2026-12-30T20:23:24Z",
+          "note": "Suggested prerequisite of 瘤胃微生物群落弹性适应",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20261231-rumen-seaweed-methane-inhibition",
+          "target_concept_id": "cpt_bb98e005fb9d"
+        },
+        {
+          "created_at": "2026-12-30T20:23:24Z",
+          "note": "",
+          "relation_type": "related_to",
+          "source_article_id": "20261231-rumen-seaweed-methane-inhibition",
+          "target_concept_id": "cpt_71f405325c2a"
+        }
+      ],
+      "updated_at": "2026-12-30T20:23:24Z"
     },
     "cpt_ee49d7a63c26": {
       "aliases": [
@@ -1569,5 +1784,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-29T20:30:33Z"
+  "updated_at": "2026-12-30T20:23:24Z"
 }

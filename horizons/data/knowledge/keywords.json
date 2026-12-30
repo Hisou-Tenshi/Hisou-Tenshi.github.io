@@ -36,6 +36,15 @@
       "created_from_article_id": "20261230-yellow-light-dilemma-zone",
       "keyword_id": "kw_a45cfe5280"
     },
+    "产甲烷菌": {
+      "aliases": [],
+      "article_ids": [
+        "20261231-rumen-seaweed-methane-inhibition"
+      ],
+      "canonical": "产甲烷菌",
+      "created_from_article_id": "20261231-rumen-seaweed-methane-inhibition",
+      "keyword_id": "kw_bb98e005fb"
+    },
     "仪式": {
       "aliases": [],
       "article_ids": [
@@ -72,6 +81,15 @@
       "created_from_article_id": "20261230-yellow-light-dilemma-zone",
       "keyword_id": "kw_911cf9f9ee"
     },
+    "卤代物": {
+      "aliases": [],
+      "article_ids": [
+        "20261231-rumen-seaweed-methane-inhibition"
+      ],
+      "canonical": "卤代物",
+      "created_from_article_id": "20261231-rumen-seaweed-methane-inhibition",
+      "keyword_id": "kw_3e10e4363e"
+    },
     "古戏台": {
       "aliases": [],
       "article_ids": [
@@ -98,6 +116,15 @@
       "canonical": "建筑声学",
       "created_from_article_id": "20261225-ancient-opera-stage-acoustics",
       "keyword_id": "kw_b454c6604b"
+    },
+    "微生物适应": {
+      "aliases": [],
+      "article_ids": [
+        "20261231-rumen-seaweed-methane-inhibition"
+      ],
+      "canonical": "微生物适应",
+      "created_from_article_id": "20261231-rumen-seaweed-methane-inhibition",
+      "keyword_id": "kw_ea63e907c8"
     },
     "感知反应时间": {
       "aliases": [],
@@ -171,6 +198,15 @@
       "created_from_article_id": "20261227-bronze-disease-chloride-corrosion",
       "keyword_id": "kw_6726f5b7c2"
     },
+    "海藻": {
+      "aliases": [],
+      "article_ids": [
+        "20261231-rumen-seaweed-methane-inhibition"
+      ],
+      "canonical": "海藻",
+      "created_from_article_id": "20261231-rumen-seaweed-methane-inhibition",
+      "keyword_id": "kw_643d56d23a"
+    },
     "湿度": {
       "aliases": [],
       "article_ids": [
@@ -180,6 +216,15 @@
       "created_from_article_id": "20261227-bronze-disease-chloride-corrosion",
       "keyword_id": "kw_82213712d6"
     },
+    "甲烷排放": {
+      "aliases": [],
+      "article_ids": [
+        "20261231-rumen-seaweed-methane-inhibition"
+      ],
+      "canonical": "甲烷排放",
+      "created_from_article_id": "20261231-rumen-seaweed-methane-inhibition",
+      "keyword_id": "kw_6742043545"
+    },
     "电化学腐蚀": {
       "aliases": [],
       "article_ids": [
@@ -188,6 +233,15 @@
       "canonical": "电化学腐蚀",
       "created_from_article_id": "20261227-bronze-disease-chloride-corrosion",
       "keyword_id": "kw_dcfdfd88ea"
+    },
+    "瘤胃": {
+      "aliases": [],
+      "article_ids": [
+        "20261231-rumen-seaweed-methane-inhibition"
+      ],
+      "canonical": "瘤胃",
+      "created_from_article_id": "20261231-rumen-seaweed-methane-inhibition",
+      "keyword_id": "kw_4ce5d96bbf"
     },
     "碱式氯化铜": {
       "aliases": [],
@@ -317,5 +371,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-29T20:30:33Z"
+  "updated_at": "2026-12-30T20:23:24Z"
 }

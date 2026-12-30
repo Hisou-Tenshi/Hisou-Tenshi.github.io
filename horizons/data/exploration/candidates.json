@@ -1,428 +1,433 @@
 {
   "candidates": [
     {
-      "candidate_id": "cand_746a69dfa5ac",
-      "created_at": "2026-12-29T20:01:59Z",
-      "dedup_verdict": null,
-      "discipline_ids": [
-        "agriculture_food_veterinary"
-      ],
-      "exploration_mode": "adjacent",
-      "exploration_score": 0.7682422,
-      "keywords": [
-        "酶促褐变",
-        "多酚氧化酶",
-        "醌",
-        "抗氧化剂",
-        "鲜切果蔬"
-      ],
-      "llm_scores": {
-        "interdisciplinary_value": 0.62,
-        "knowledge_value": 0.76,
-        "novelty_value": 0.4,
-        "reasons": "苹果切面变褐是常见现象,“生锈”这个误解正好用来开场。因果链完整:细胞破损,酶与底物接触,酚被氧化成醌,醌聚合成深色色素。读者读完能明白完好果皮为什么不褐变。这条链还能迁移到香蕉、土豆、茶叶发酵和虾黑变。几种抑制手段各自对应链上的一环:维C把醌还原回酚,酸性环境降低酶活性,焯水使酶变性,低温减慢反应速率。读者可以据此预测“哪种处理在什么情况下有效”。与化学、植物生理和食品加工都有联系。选题本身不新,新意只能来自讲透还原回路和品种差异的定量尺度。"
-      },
-      "primary_discipline_id": "agriculture_food_veterinary",
-      "run_id": "20261229T200125Z-2cf85e",
-      "scoring_features": {
-        "b_mode": 0.6,
-        "n_det": 0.7780275,
-        "n_llm": 0.4,
-        "u_long": 1.0,
-        "u_recent": 1.0,
-        "v_inter": 0.62,
-        "v_know": 0.76
-      },
-      "slug_hint": "apple-browning-polyphenol-oxidase",
-      "status": "proposed",
-      "subdiscipline_ids": [
-        "horticulture",
-        "food_science"
-      ],
-      "title": "苹果切面发褐，是它在慢慢‘生锈’吗？",
-      "topic_description": "切开的苹果几分钟内由白转黄褐，不是因为碰到空气里的铁，而是因为细胞破损后多酚氧化酶与酚类物质和氧气相遇，把酚氧化成醌，醌再聚合成深色物质。柠檬汁中的维生素C、焯水或低温都能截停这条反应链；不同品种因多酚含量和酶活性差异，褐变快慢悬殊。这个机制只在细胞结构被破坏后启动，完好果皮能隔开酶与底物。"
-    },
-    {
-      "candidate_id": "cand_8875a6961997",
-      "created_at": "2026-12-29T20:01:59Z",
-      "dedup_verdict": null,
-      "discipline_ids": [
-        "economics_management"
-      ],
-      "exploration_mode": "adjacent",
-      "exploration_score": 0.76777524,
-      "keywords": [
-        "引流品",
-        "购物篮",
-        "亏损定价",
-        "动线设计",
-        "关联购买",
-        "零售"
-      ],
-      "llm_scores": {
-        "interdisciplinary_value": 0.72,
-        "knowledge_value": 0.62,
-        "novelty_value": 0.5,
-        "reasons": "从“为什么烤鸡亏本卖”进入,能讲清引流品、购物篮毛利和动线设计的互补逻辑。这个现象读者遇得到,经济学机制也能迁移到打印机与墨盒、游戏主机与游戏、电商秒杀等场景。边界条件写得明确:只买烤鸡就走、比价党和薅促销的人都会让补贴失灵。它还连接了行为经济学(锚定)和空间设计。不足有两点。零售引流品的实际回本效果在实证上并不一致,写成确定的因果会有风险,需要查证并写明条件。这个话题在财经科普里也较常见。要拉高分数,需要用具体的毛利和交叉购买数据建立尺度感。"
-      },
-      "primary_discipline_id": "economics_management",
-      "run_id": "20261229T200125Z-2cf85e",
-      "scoring_features": {
-        "b_mode": 0.6,
-        "n_det": 0.8471905,
-        "n_llm": 0.5,
-        "u_long": 1.0,
-        "u_recent": 1.0,
-        "v_inter": 0.72,
-        "v_know": 0.62
-      },
-      "slug_hint": "loss-leader-supermarket",
-      "status": "proposed",
-      "subdiscipline_ids": [
-        "marketing",
-        "business_administration"
-      ],
-      "title": "超市的亏本烤鸡靠什么回本？",
-      "topic_description": "超市常年低价甚至亏本卖烤鸡，不是因为鸡便宜到亏本也无所谓，而是把它当成引流亏损品。低价把顾客吸引进店后，卖场通过动线设计和关联陈列，提高购物篮中高毛利商品的购买概率，用整体毛利弥补单品亏损。当顾客只拿烤鸡就走、在线比价，或只挑促销品时，这套补贴机制就会明显失灵。"
-    },
-    {
-      "candidate_id": "cand_4f71bf02caa8",
-      "created_at": "2026-12-29T20:01:59Z",
-      "dedup_verdict": null,
-      "discipline_ids": [
-        "language_literature_communication"
-      ],
-      "exploration_mode": "adjacent",
-      "exploration_score": 0.75924984,
-      "keywords": [
-        "婴儿语言",
-        "双唇音",
-        "开口元音",
-        "称呼词",
-        "语音发展"
-      ],
-      "llm_scores": {
-        "interdisciplinary_value": 0.68,
-        "knowledge_value": 0.6,
-        "novelty_value": 0.5,
-        "reasons": "题目抓住了一个人人有感的现象。机制由三层构成:发音生理(双唇音和开口元音容易发出),照料者的强化与命名,以及语言间的例外。读者能学会区分“发声容易”和“约定俗成”这两种解释。它连接语音学、发展心理学和历史语言学。例外语言的存在使讲解有边界,不会写成“全世界都一样”的简单结论。但雅各布森的经典观点流传很广,对不少读者不算新。“双唇音不依赖精细舌位”也要查证婴儿发声发育的文献。有些语言里 mama 指别的亲属,可以作为反例,也是最有料的部分。"
-      },
-      "primary_discipline_id": "language_literature_communication",
-      "run_id": "20261229T200125Z-2cf85e",
-      "scoring_features": {
-        "b_mode": 0.6,
-        "n_det": 0.840623,
-        "n_llm": 0.5,
-        "u_long": 1.0,
-        "u_recent": 1.0,
-        "v_inter": 0.68,
-        "v_know": 0.6
-      },
-      "slug_hint": "baby-first-words-mama-papa",
-      "status": "proposed",
-      "subdiscipline_ids": [
-        "linguistics"
-      ],
-      "title": "全世界的婴儿为何最先学会叫‘妈妈’和‘爸爸’？",
-      "topic_description": "婴儿早期最容易发出的音节是双唇闭合再张开的m、b、p和开口元音a，因为这些动作不依赖精细的舌位控制。照料者听到类似mama或papa的咿呀声后，会兴奋地回应并把声音固定成称呼。世界很多语言中父母称呼相近，但也有语言把这两个音留给别的亲属，说明发声容易并非唯一决定因素。"
-    },
-    {
-      "candidate_id": "cand_ba23b4349495",
-      "created_at": "2026-12-29T20:01:59Z",
-      "dedup_verdict": null,
-      "discipline_ids": [
-        "math_natural_sciences"
-      ],
-      "exploration_mode": "adjacent",
-      "exploration_score": 0.72956396,
-      "keywords": [
-        "摩擦起电",
-        "静电荷",
-        "空气击穿",
-        "电晕放电",
-        "湿度"
-      ],
-      "llm_scores": {
-        "interdisciplinary_value": 0.6,
-        "knowledge_value": 0.62,
-        "novelty_value": 0.35,
-        "reasons": "静电放电是冬天人人遇到的现象,物理链条清楚:摩擦使电荷转移,干燥空气中电荷难以泄漏,电场超过击穿阈值,空气放电并发出光和声音。湿度的作用和先摸墙或钥匙放电的做法能让读者在新场景里做预测。主题很常见,新意不高。描述里有两处需要核实后再写。第一,摩擦起电的微观机制(电子、离子或物质转移)目前并无定论,不宜写成“交换电子”这样确定。第二,放电并不是电子“跃迁”,而是电子雪崩使空气电离。若能纠正这类流行说法并给出击穿场强(约 3 MV/m)的尺度感,价值会提高。"
-      },
-      "primary_discipline_id": "math_natural_sciences",
-      "run_id": "20261229T200125Z-2cf85e",
-      "scoring_features": {
-        "b_mode": 0.6,
-        "n_det": 0.7445495,
-        "n_llm": 0.35,
-        "u_long": 1.0,
-        "u_recent": 1.0,
-        "v_inter": 0.6,
-        "v_know": 0.62
-      },
-      "slug_hint": "winter-static-spark",
-      "status": "proposed",
-      "subdiscipline_ids": [
-        "physics",
-        "atmospheric_climate_science"
-      ],
-      "title": "冬天的噼啪蓝光，从哪里来？",
-      "topic_description": "冬夜脱毛衣或触摸门把时出现的微小电击，是摩擦让两个绝缘体表面交换电子后，电荷在干燥空气中不断积累。当局部电场强度超过空气击穿阈值，电子会突然跃迁，形成一道微弱蓝光和响声。夏季湿度高时水分子帮助电荷泄漏，所以不易起电；触碰导体前先碰墙或钥匙可平稳放电。"
-    },
-    {
-      "candidate_id": "cand_c98272b97911",
-      "created_at": "2026-12-29T20:01:59Z",
-      "dedup_verdict": null,
-      "discipline_ids": [
-        "politics_law_military_governance"
-      ],
-      "exploration_mode": "adjacent",
-      "exploration_score": 0.82253952,
-      "keywords": [
-        "黄灯时长",
-        "两难区",
-        "制动距离",
-        "感知反应时间",
-        "交通规则"
-      ],
-      "llm_scores": {
-        "interdisciplinary_value": 0.74,
-        "knowledge_value": 0.78,
-        "novelty_value": 0.68,
-        "reasons": "这是一个很好的“看似主观犹豫,其实由物理量决定”的例子。黄灯时长由感知反应时间和制动距离换算得出,两难区就是几何和运动学的必然产物:离停止线太近,刹不住;太远,过不去。读者读完能自己推算黄灯时长,并解释为什么高限速路口需要更长的黄灯。它连接了运动学、人因工程、交通管理和法规设计。边界清楚:限速、坡度、车型和全红时间都会改变两难区。多数人只把黄灯当成规则,很少想到它背后是一次工程计算,所以新颖度较高。需要查证黄灯时长的通用公式(如 ITE 公式)和不同国家的取值。"
-      },
-      "primary_discipline_id": "politics_law_military_governance",
-      "run_id": "20261229T200125Z-2cf85e",
-      "scoring_features": {
-        "b_mode": 0.6,
-        "n_det": 0.8367439999999999,
-        "n_llm": 0.68,
-        "u_long": 1.0,
-        "u_recent": 1.0,
-        "v_inter": 0.74,
-        "v_know": 0.78
-      },
-      "slug_hint": "yellow-light-dilemma-zone",
-      "status": "proposed",
-      "subdiscipline_ids": [
-        "public_policy_governance",
-        "policing_public_safety"
-      ],
-      "title": "黄灯那几秒，为什么总让人左右为难？",
-      "topic_description": "黄灯的设计不是简单提醒快停，而是把驾驶人的感知反应时间和车辆制动距离换算成几秒。若车在黄灯亮起时离停止线不近不远，恰好落入既不能安全停下、又无法在变红前通过的两难区，驾驶员就会感到犹豫。不同限速路段需要不同黄灯时长，照搬同一数值会扩大两难区。"
-    },
-    {
-      "candidate_id": "cand_d814ffc16e2e",
-      "created_at": "2026-12-29T20:01:59Z",
-      "dedup_verdict": null,
-      "discipline_ids": [
-        "sports_leisure_lifestyle_services"
-      ],
-      "exploration_mode": "adjacent",
-      "exploration_score": 0.7531994,
-      "keywords": [
-        "静止空气",
-        "吸湿放热",
-        "微孔膜",
-        "透湿",
-        "防风",
-        "热阻"
-      ],
-      "llm_scores": {
-        "interdisciplinary_value": 0.7,
-        "knowledge_value": 0.55,
-        "novelty_value": 0.5,
-        "reasons": "静止空气保温、羊毛吸湿放热和透湿防水膜是三条各自独立的机制,放进一篇文章容易写成材料清单,每条都讲不透。单独的“羽绒为什么暖、一湿就不暖”已经很有料,能从空气导热率和对流抑制推到蓬松度,再说明受潮后的失效。羊毛的吸湿放热是真实现象(吸附热),但只在湿度变化时短暂出现,不能当作长期保暖来源。微孔膜“孔径介于水蒸气和雨滴之间”只适用于 ePTFE 等微孔膜,许多冲锋衣用的是无孔亲水膜,靠分子扩散透湿,需要写明。建议收窄为一个核心问题,否则机制深度会不足。"
-      },
-      "primary_discipline_id": "sports_leisure_lifestyle_services",
-      "run_id": "20261229T200125Z-2cf85e",
-      "scoring_features": {
-        "b_mode": 0.6,
-        "n_det": 0.8649925,
-        "n_llm": 0.5,
-        "u_long": 1.0,
-        "u_recent": 1.0,
-        "v_inter": 0.7,
-        "v_know": 0.55
-      },
-      "slug_hint": "down-wool-shell-insulation",
-      "status": "proposed",
-      "subdiscipline_ids": [
-        "fashion_apparel",
-        "sports_exercise_science"
-      ],
-      "title": "羽绒、羊毛和冲锋衣，保暖的底层逻辑差在哪？",
-      "topic_description": "羽绒服的保暖核心是蓬松纤维锁住一层几乎不流动的空气，用空气的低导热率阻挡热散失；羊毛受潮时纤维内部结构变化会放热，但含水后导热增加、排湿负担大；冲锋衣外层的微孔膜则靠孔径介于水蒸气和雨滴之间来兼顾透湿与防水。一旦出汗浸湿或压缩蓬松层，保暖性能会断崖式下降。"
-    },
-    {
-      "candidate_id": "cand_1df1721b7671",
-      "created_at": "2026-12-29T20:01:59Z",
-      "dedup_verdict": null,
-      "discipline_ids": [
-        "medicine_health"
-      ],
-      "exploration_mode": "deepening",
-      "exploration_score": 0.48540672,
-      "keywords": [
-        "体位性低血压",
-        "压力感受器",
-        "自主神经",
-        "脑灌注",
-        "静脉回流"
-      ],
-      "llm_scores": {
-        "interdisciplinary_value": 0.7,
-        "knowledge_value": 0.82,
-        "novelty_value": 0.42,
-        "reasons": "从一个人人经历过的“眼前发黑”进入,可以讲透一条完整的负反馈回路:重力使血液淤积在下肢,回心血量减少,血压下降,压力感受器感知后经自主神经使心率加快、血管收缩,血压恢复。读者能迁移到解释晕厥、久卧后头晕和降压药的副作用。边界也清楚:脱水、药物和自主神经病变会让反射变慢。它连接生理学、物理学(流体静压)和临床医学。选题较常见,新意主要来自把反射的时间尺度讲清楚,并解释为什么站起前蹲得久更容易出现。需要查证“几秒内恢复”的数据,并区分一过性的黑矇和病理性体位性低血压。"
-      },
-      "primary_discipline_id": "medicine_health",
-      "run_id": "20261229T200125Z-2cf85e",
-      "scoring_features": {
-        "b_mode": 1.0,
-        "n_det": 0.762584,
-        "n_llm": 0.42,
-        "u_long": 0.0,
-        "u_recent": 0.0,
-        "v_inter": 0.7,
-        "v_know": 0.82
-      },
-      "slug_hint": "orthostatic-hypotension-blackout",
-      "status": "proposed",
-      "subdiscipline_ids": [
-        "basic_medicine",
-        "clinical_medicine"
-      ],
-      "title": "蹲久了一站就眼前发黑，大脑为何会‘断片’几秒？",
-      "topic_description": "从蹲姿突然站起时，重力把大量血液留在下肢和腹部，回心血量减少，脑供血短时下降。颈动脉窦和主动脉弓的压力感受器感知压降后，立即让心跳加快、外周血管收缩，几秒内把血压拉回。脱水、久卧、部分降压药或自主神经病变会让这一反射慢半拍，造成长时间黑矇甚至跌倒。"
-    },
-    {
-      "candidate_id": "cand_e7ce90a96942",
-      "created_at": "2026-12-29T20:01:59Z",
-      "dedup_verdict": null,
-      "discipline_ids": [
-        "history_archaeology_heritage"
-      ],
-      "exploration_mode": "deepening",
-      "exploration_score": 0.54760364,
-      "keywords": [
-        "饱水木材",
-        "纤维素降解",
-        "毛细管张力",
-        "脱水定型",
-        "文物保存"
-      ],
-      "llm_scores": {
-        "interdisciplinary_value": 0.88,
-        "knowledge_value": 0.84,
-        "novelty_value": 0.82,
-        "reasons": "这是一个反直觉又能完整讲清机制的好选题。出土木器看起来完好,实际上细胞壁已被降解,是水在撑着它。水分蒸发时,毛细管张力把细胞壁拉塌,于是收缩开裂。读者能由此理解保护处理为什么要先置换水(聚乙二醇、糖类),或用冻干绕开气液界面。它连接材料科学、微生物学、表面物理(毛细管力)、考古学和文物保护。边界明确:健康干木不会这样。瑞典瓦萨号沉船的保护教训可以作为具体案例。公众很少讲透这个机制,新颖度高。需要查证崩塌究竟主要来自毛细管张力还是细胞壁本身的强度损失,并确认聚乙二醇处理的长期问题(如酸性物质积累)。"
-      },
-      "primary_discipline_id": "history_archaeology_heritage",
-      "run_id": "20261229T200125Z-2cf85e",
-      "scoring_features": {
-        "b_mode": 1.0,
-        "n_det": 0.6650455,
-        "n_llm": 0.82,
-        "u_long": 0.0,
-        "u_recent": 0.0,
-        "v_inter": 0.88,
-        "v_know": 0.84
-      },
-      "slug_hint": "waterlogged-wood-collapse",
-      "status": "proposed",
-      "subdiscipline_ids": [
-        "archaeology",
-        "museums_cultural_heritage"
-      ],
-      "title": "刚出土的木器，一晾就塌",
-      "topic_description": "古墓或沼泽中的木器长期泡水后，纤维素被微生物部分分解，细胞壁里的空隙由水撑住。若直接拿到空气中，水分蒸发时毛细管表面张力会把脆弱的细胞壁向内拉塌，造成缩水开裂。保护处理先用高分子或糖类置换水分，再控制干燥，或用冻干避开气液界面，才能保住外形。这一机制只对已降解的饱水木材成立，健康干木不会如此剧烈。"
-    },
-    {
-      "candidate_id": "cand_8dc0ddec2467",
-      "created_at": "2026-12-29T20:01:59Z",
+      "candidate_id": "cand_aac94090fc9d",
+      "created_at": "2026-12-30T20:02:09Z",
       "dedup_verdict": null,
       "discipline_ids": [
         "education_psychology_behavior"
       ],
       "exploration_mode": "deepening",
-      "exploration_score": 0.591906174545,
+      "exploration_score": 0.672922146667,
       "keywords": [
-        "舌尖现象",
-        "语音编码",
-        "语义记忆",
-        "部分提取",
+        "舌尖效应",
+        "语义激活",
+        "语音表征",
+        "检索阻塞",
+        "竞争词抑制",
         "元认知"
       ],
       "llm_scores": {
-        "interdisciplinary_value": 0.68,
-        "knowledge_value": 0.7,
-        "novelty_value": 0.5,
-        "reasons": "舌尖现象是人人经历过的现象,能引出词汇提取的两阶段模型:先激活语义和语法信息(词目),再提取语音形式。读者由此能理解为什么能想起首字母和音节数却想不起整个词,也能解释为什么年龄增长和疲劳时更常出现。它连接语言学、认知心理学和神经科学。元认知监测(知道自己快想起来了)是一个有意思的延伸,但容易写散。这个话题在心理学科普里已经常见,新意不高。需要查证“语音编码激活不足”与“相近词干扰”两种解释的证据强度,避免把仍有争议的模型写成定论。"
+        "interdisciplinary_value": 0.62,
+        "knowledge_value": 0.86,
+        "novelty_value": 0.62,
+        "reasons": "舌尖效应是记忆检索机制的优质切口：能讲清“语义激活与语音提取分离”“竞争词抑制造成检索阻塞”这条因果链，并可迁移到一切“知道却在嘴边”的提取失败场景，读者能据此判断它不是遗忘、不等于认知衰退。边界条件（疲劳、焦虑、双语切换时更易发生，分心后答案自发浮现）具体可验证。局限是选题本身在科普中较常见，新颖性主要靠把“越急越想不起来”的抑制机制讲透，而不是现象本身。跨学科桥梁在心理学与语言学（语音表征）之间，跨度中等。"
       },
       "primary_discipline_id": "education_psychology_behavior",
-      "run_id": "20261229T200125Z-2cf85e",
+      "run_id": "20261230T200133Z-10ea99",
       "scoring_features": {
         "b_mode": 1.0,
-        "n_det": 0.7238271818181818,
-        "n_llm": 0.5,
-        "u_long": 0.35,
-        "u_recent": 0.35,
-        "v_inter": 0.68,
-        "v_know": 0.7
+        "n_det": 0.7440268333334333,
+        "n_llm": 0.62,
+        "u_long": 0.45833333333549997,
+        "u_recent": 0.45833333333549997,
+        "v_inter": 0.62,
+        "v_know": 0.86
       },
-      "slug_hint": "tip-of-the-tongue-phenomenon",
+      "slug_hint": "tip-of-the-tongue-retrieval-block",
       "status": "proposed",
       "subdiscipline_ids": [
         "psychology",
         "cognitive_science"
       ],
-      "title": "话到嘴边，为什么突然想不起来？",
-      "topic_description": "舌尖现象是大脑已经部分激活了目标词，却无法完整提取。人们常能说出首字母、音节数或有关的语义特征，甚至感到马上就想起来。这说明词汇在脑中并非一个整体开关，而是语义、语法和语音等线索并行编码；当语音编码激活不足或受到干扰时，就会出现提取失败。准确知道自己不知道，靠的是元认知监测。"
+      "title": "那个名字就在嘴边，为什么拼命想反而出不来？",
+      "topic_description": "你清楚知道那个人是谁，甚至记得他名字的字形、音节和某个相关细节，但话到嘴边就是说不出来。这种“舌尖效应”常被误认为记忆变差，其实是语义信息已经激活，而对应的语音形式被竞争词暂时压制，形成检索阻塞。转移注意力后抑制解除，答案反而会自己冒出来；越急着搜索，越容易激活错误邻居，把出口堵得更死。它在疲劳、焦虑或双语切换时更易出现，但并非真正的遗忘，一般也不代表认知衰退。"
     },
     {
-      "candidate_id": "cand_fe84c9e8fe46",
-      "created_at": "2026-12-29T20:01:59Z",
+      "candidate_id": "cand_d5e4846a8ac5",
+      "created_at": "2026-12-30T20:02:09Z",
       "dedup_verdict": null,
       "discipline_ids": [
-        "engineering_technology_information"
+        "philosophy_religion_thought"
       ],
       "exploration_mode": "deepening",
-      "exploration_score": 0.47001904,
+      "exploration_score": 0.673571080001,
       "keywords": [
-        "锂电池",
-        "内阻",
-        "电解液粘度",
-        "低温性能",
-        "析锂",
-        "荷电状态"
+        "同一性",
+        "物质连续性",
+        "功能同一性",
+        "历史因果链",
+        "特修斯之船",
+        "归属判据"
+      ],
+      "llm_scores": {
+        "interdisciplinary_value": 0.78,
+        "knowledge_value": 0.78,
+        "novelty_value": 0.6,
+        "reasons": "特修斯之船式同一性问题是训练“判据意识”的好材料：读者读完能明白“是不是同一个”取决于采用物质连续性、功能同一性还是历史因果链，而法律登记、财产归属、品牌传承各用不同判据，冲突因此有真实后果（责任归属、文化认同）。机制感来自“判据不同导致结论相反”这层元逻辑，迁移价值高（可用于组织更替、人格同一性、物种界定等一切边界案例）。难点是哲学选题易讲成观点罗列而非因果机制，需要靠“判据冲突在现实中如何裁决”的具体案例撑住；经典议题本身不新颖，新颖性取决于把多判据并存的实用主义解法讲透。"
+      },
+      "primary_discipline_id": "philosophy_religion_thought",
+      "run_id": "20261230T200133Z-10ea99",
+      "scoring_features": {
+        "b_mode": 1.0,
+        "n_det": 0.7821385000001,
+        "n_llm": 0.6,
+        "u_long": 0.45833333333549997,
+        "u_recent": 0.45833333333549997,
+        "v_inter": 0.78,
+        "v_know": 0.78
+      },
+      "slug_hint": "ship-of-theseus-identity-criterion",
+      "status": "proposed",
+      "subdiscipline_ids": [
+        "philosophy"
+      ],
+      "title": "换光了所有零件的老车，还算原来那辆车吗？",
+      "topic_description": "一辆老车先后换掉发动机、底盘、车壳，直到没有一件原装零件；一家百年老店换尽厨师，但仍沿用同一招牌。这时再问“是不是原来那一个”，会得到完全相反的答案：强调物质连续性的人说已经不是，强调功能同一性的人说只要还能开、还做同样的菜就是。法律登记、财产归属和日常称呼也各自采用不同判据，有时看历史因果链，有时只看当前功能。这个冲突不只是一个语言游戏，它会影响责任归属、品牌权益甚至文化认同。"
+    },
+    {
+      "candidate_id": "cand_c819cf92c473",
+      "created_at": "2026-12-30T20:02:09Z",
+      "dedup_verdict": null,
+      "discipline_ids": [
+        "medicine_health"
+      ],
+      "exploration_mode": "deepening",
+      "exploration_score": 0.49636632,
+      "keywords": [
+        "外周血管收缩",
+        "动静脉热交换",
+        "核心温度",
+        "雷诺现象",
+        "冷暴露",
+        "末梢循环"
+      ],
+      "llm_scores": {
+        "interdisciplinary_value": 0.66,
+        "knowledge_value": 0.84,
+        "novelty_value": 0.52,
+        "reasons": "手脚先冷是讲清“体温调节优先级”的理想入口：外周血管收缩把血液集中于核心，四肢末端细而远、血流减少即先降温，再加动静脉逆流热交换减少末梢散热，机制链条完整、可迁移到“为什么冻伤总在边缘器官”。最有讲头的是边界翻转：同一收缩机制在雷诺现象和冻伤风险中变成组织缺氧的元凶，保护反应与病理仅一线之隔。跨学科处在生理学与热物理（热交换、热流方向）之间。选题偏常见、科普里常被简化为“血液循环差”，新颖性须靠讲透逆流热交换与病理翻转来挣得。"
+      },
+      "primary_discipline_id": "medicine_health",
+      "run_id": "20261230T200133Z-10ea99",
+      "scoring_features": {
+        "b_mode": 1.0,
+        "n_det": 0.7495789999999001,
+        "n_llm": 0.52,
+        "u_long": 0.0,
+        "u_recent": 0.0,
+        "v_inter": 0.66,
+        "v_know": 0.84
+      },
+      "slug_hint": "cold-induced-vasoconstriction-extremities",
+      "status": "proposed",
+      "subdiscipline_ids": [
+        "basic_medicine"
+      ],
+      "title": "天冷时，为什么最先冷下来的是手和脚？",
+      "topic_description": "一遇到冷天气，手指、脚趾、耳廓很快就变凉，甚至发白、发麻，而胸腹仍热乎乎的。这是因为皮肤血管收缩，把血液优先赶到维持心肺和大脑的核心区；四肢末端又细又远，血流减少后温度最先下降。手指动脉与静脉靠得很近，形成逆流热交换，进一步减少热量从末梢散失。一般冷暴露下这是保护反应，但在雷诺现象或长时间冻伤风险中，同样机制会过度收缩，导致组织缺氧。"
+    },
+    {
+      "candidate_id": "cand_df62e776e4d2",
+      "created_at": "2026-12-30T20:02:09Z",
+      "dedup_verdict": null,
+      "discipline_ids": [
+        "agriculture_food_veterinary"
+      ],
+      "exploration_mode": "adjacent",
+      "exploration_score": 0.742192986667,
+      "keywords": [
+        "乙烯",
+        "呼吸跃变",
+        "多酚氧化酶",
+        "酶促褐变",
+        "低温气调",
+        "自催化"
+      ],
+      "llm_scores": {
+        "interdisciplinary_value": 0.58,
+        "knowledge_value": 0.76,
+        "novelty_value": 0.5,
+        "reasons": "乙烯诱导呼吸跃变并自催化放大，是少数能在家家厨房复现的正反馈机制，因果链干净（一根熟蕉→乙烯感知→呼吸跃变→更多乙烯），还能接到保鲜实践（低温气调为何有效）与酶促褐变的化学分支。可迁移到“信号一旦自催化就难以叫停”的一类现象。弱点是两条线（成熟与褐变）机制不同，容易讲成机制清单而非单一因果故事；乙烯催熟和苹果变褐都是科普常见题材，新颖性一般，需要靠“为什么破损组织无法叫停褐变”这类边界追问补足。"
+      },
+      "primary_discipline_id": "agriculture_food_veterinary",
+      "run_id": "20261230T200133Z-10ea99",
+      "scoring_features": {
+        "b_mode": 0.33333333333333337,
+        "n_det": 0.819079,
+        "n_llm": 0.5,
+        "u_long": 1.0,
+        "u_recent": 1.0,
+        "v_inter": 0.58,
+        "v_know": 0.76
+      },
+      "slug_hint": "ethylene-autocatalytic-fruit-ripening",
+      "status": "proposed",
+      "subdiscipline_ids": [
+        "food_science",
+        "horticulture"
+      ],
+      "title": "一根香蕉，怎么能让整篮水果都提前熟透？",
+      "topic_description": "把一根快熟的香蕉和几颗硬猕猴桃装进同一个纸袋，猕猴桃会明显提前变软。这是因为香蕉释放乙烯，而乙烯一旦被邻近果实感知，就会启动自己的呼吸跃变，进入成熟并反过来产生更多乙烯，形成自催化放大。切开的苹果迅速变褐也常和成熟由同一类信号推动：组织破损让多酚氧化酶与酚类底物相遇，再经氧气氧化生成褐色聚合物。低温、低氧或高二氧化碳能放慢这些反应，但已破损的组织很难完全叫停。"
+    },
+    {
+      "candidate_id": "cand_312dd343b248",
+      "created_at": "2026-12-30T20:02:09Z",
+      "dedup_verdict": null,
+      "discipline_ids": [
+        "economics_management"
+      ],
+      "exploration_mode": "adjacent",
+      "exploration_score": 0.713315906667,
+      "keywords": [
+        "动态定价",
+        "需求弹性",
+        "收益管理",
+        "价格歧视",
+        "座位库存",
+        "比价透明"
+      ],
+      "llm_scores": {
+        "interdisciplinary_value": 0.5,
+        "knowledge_value": 0.7,
+        "novelty_value": 0.42,
+        "reasons": "动态票价能讲清价格歧视的核心逻辑：按需求弹性与出发临近度对同一舱位分层，机制明确、可迁移到酒店、网约车、演唱会票等一整类收益管理现象。但它更接近经济学教科书概念的日常例证，因果深度有限，且“机票价格歧视”是科普中被反复讲过的题目，读者新弄懂的东西不多。要出彩须依赖边界条件（信息透明度、替代航班如何收窄价差、为何有时反而不透明）与“换台设备价格不同”的真伪辨析，但这些仍属增量澄清而非新机制。"
+      },
+      "primary_discipline_id": "economics_management",
+      "run_id": "20261230T200133Z-10ea99",
+      "scoring_features": {
+        "b_mode": 0.33333333333333337,
+        "n_det": 0.8281155,
+        "n_llm": 0.42,
+        "u_long": 1.0,
+        "u_recent": 1.0,
+        "v_inter": 0.5,
+        "v_know": 0.7
+      },
+      "slug_hint": "airline-revenue-dynamic-pricing",
+      "status": "proposed",
+      "subdiscipline_ids": [
+        "economics",
+        "business_administration"
+      ],
+      "title": "同一趟航班，为什么你搜到的票价每分钟都在变？",
+      "topic_description": "同一趟航班，换个时间、换台设备，票价常会明显不同。这不是系统出错，而是航空公司在按出发临近度、座位库存和不同需求弹性给同一舱位分层定价：商务旅客临时买票、选择余地小，愿意支付高价；休闲旅客提前很多天搜票，对价格敏感，只愿意接受低价。于是票价随着库存减少和出发日期逼近不断波动。若市场信息高度透明、替代航班充足，消费者可以反复比价，这种价格差异就会收窄。"
+    },
+    {
+      "candidate_id": "cand_f32b77d866b5",
+      "created_at": "2026-12-30T20:02:09Z",
+      "dedup_verdict": null,
+      "discipline_ids": [
+        "math_natural_sciences"
+      ],
+      "exploration_mode": "adjacent",
+      "exploration_score": 0.781104106667,
+      "keywords": [
+        "气泡溃灭",
+        "空化",
+        "过冷沸腾",
+        "声压",
+        "沸腾起始温度",
+        "水垢成核"
+      ],
+      "llm_scores": {
+        "interdisciplinary_value": 0.66,
+        "knowledge_value": 0.82,
+        "novelty_value": 0.66,
+        "reasons": "水壶将沸最吵是少见的“听得见的相变”案例：气泡在上方冷水中骤然冷凝溃灭、激发压力波，沸腾后气泡能完整浮出反而变闷，这条因果链有清晰的听觉证据链，读者以后烧水即可自验。成核条件（溶解气、壶底粗糙度、水垢）给出可操作的边界变量。跨学科处在热学、声学与流体（空化）之间，还能延伸到舰船空化、超声波清洗等场景。常见科普多止步于“气泡破裂响”，把“为什么沸腾那一刻反而安静”的相变条件翻转讲透，能提供真正的新理解，新颖性中上。"
+      },
+      "primary_discipline_id": "math_natural_sciences",
+      "run_id": "20261230T200133Z-10ea99",
+      "scoring_features": {
+        "b_mode": 0.33333333333333337,
+        "n_det": 0.815468,
+        "n_llm": 0.66,
+        "u_long": 1.0,
+        "u_recent": 1.0,
+        "v_inter": 0.66,
+        "v_know": 0.82
+      },
+      "slug_hint": "kettle-boiling-bubble-noise",
+      "status": "proposed",
+      "subdiscipline_ids": [
+        "physics"
+      ],
+      "title": "水快开那几秒，水壶为什么反而最吵？",
+      "topic_description": "电水壶刚加热时声音不大，越接近沸腾越吵，真正沸腾时却突然变闷。加热过程中，壶底微小气泡先形成，升入上方较冷的水后蒸汽骤然冷凝收缩，气泡快速溃灭，激发出强烈的压力波，这是“白噪声”的主要来源。等到整壶水都接近沸点，气泡不再在中途凝结，能稳定浮到水面破裂，声音就从尖锐嘈杂转为低沉的冒泡声。水中溶解气体多少、壶底粗糙程度和水垢颗粒都会改变成核数量，从而影响噪声大小。"
+    },
+    {
+      "candidate_id": "cand_a04998d7045c",
+      "created_at": "2026-12-30T20:02:09Z",
+      "dedup_verdict": null,
+      "discipline_ids": [
+        "language_literature_communication"
+      ],
+      "exploration_mode": "frontier",
+      "exploration_score": 0.790171346667,
+      "keywords": [
+        "语音范畴",
+        "感知收窄",
+        "母语语音",
+        "婴儿语言发展",
+        "第二语言语音",
+        "音位对立"
+      ],
+      "llm_scores": {
+        "interdisciplinary_value": 0.76,
+        "knowledge_value": 0.86,
+        "novelty_value": 0.58,
+        "reasons": "语音感知收窄是发展认知科学的经典机制：范畴感知在第一年内按母语统计保留有用对立、压缩无用对立，“高效母语加工”与“外语语音障碍”是同一机制的两面，因果讲得清且可迁移到“专长化的代价”这类更普遍规律（感知学习、模式固化）。边界材料好（早期双语延迟收窄、无法无限保留），也便于纠正“听力退化”这一常见误解。跨学科连接语言学、听觉神经与发展心理学。选题在科普中已有不少讲述（婴儿语音辨别实验广为流传），新颖性主要靠讲透“收窄是优化而非损失”的机制翻转，而非现象本身。"
+      },
+      "primary_discipline_id": "language_literature_communication",
+      "run_id": "20261230T200133Z-10ea99",
+      "scoring_features": {
+        "b_mode": 0.33333333333333337,
+        "n_det": 0.8238084999999999,
+        "n_llm": 0.58,
+        "u_long": 1.0,
+        "u_recent": 1.0,
+        "v_inter": 0.76,
+        "v_know": 0.86
+      },
+      "slug_hint": "infant-speech-perception-narrowing",
+      "status": "proposed",
+      "subdiscipline_ids": [
+        "linguistics"
+      ],
+      "title": "婴儿能分清每一种语音，为什么长大就消失了？",
+      "topic_description": "很小的婴儿能听出不同语言里几乎所有的语音差别，成年后再学外语却常常分不清某些音。问题不在于耳朵退化，而在于大脑的语音范畴感知在生命第一年逐渐收窄到母语：频繁出现的声音对比被保留，母语中无意义的声音对立被压缩为同一类。这个“用进度退”的过程让母语加工更高效，但也给后学外语设置了障碍。早期双语或持续多语环境下，这种收窄会部分延迟或保留，但不可能无限期保持全部语音敏感。"
+    },
+    {
+      "candidate_id": "cand_d96a3b6c4aad",
+      "created_at": "2026-12-30T20:02:09Z",
+      "dedup_verdict": null,
+      "discipline_ids": [
+        "agriculture_food_veterinary"
+      ],
+      "exploration_mode": "frontier",
+      "exploration_score": 0.800574346667,
+      "keywords": [
+        "瘤胃",
+        "产甲烷菌",
+        "海藻",
+        "卤代物",
+        "甲烷排放",
+        "微生物适应"
       ],
       "llm_scores": {
         "interdisciplinary_value": 0.72,
-        "knowledge_value": 0.74,
-        "novelty_value": 0.42,
-        "reasons": "“冬天掉电快”是人人遇到的反常现象,能讲清可恢复和不可恢复的两类变化。低温使离子迁移变慢,内阻升高,电压提前触及截止值,所以容量暂时下降,回暖后恢复。低温大电流充电使锂在石墨负极表面析出,造成不可逆损伤,这就是限制低温充电的原因。它连接电化学、材料科学和热管理。描述里把原因主要归于电解液粘度,偏简化。低温下界面电荷转移和固体电解质界面膜(SEI)的阻抗往往更重要,需要查证后修正。主题常见,新意来自讲清析锂的机制和“暂时与永久损伤”的边界。"
+        "knowledge_value": 0.8,
+        "novelty_value": 0.8,
+        "reasons": "海藻降甲烷把反刍消化、微生物代谢与气候议题串成一条完整因果链：纤维发酵释氢→产甲烷菌还原成甲烷→卤代物抑制关键酶通路→氢改道、排放下降。最有科普价值的是边界：瘤胃菌群会适应、效果随饲喂时间与日粮漂移、过量有毒性，说明微生物种群弹性才是核心限制，读者由此理解“为什么实验室降幅不等于牧场长期效果”。跨学科覆盖微生物学、畜牧营养与气候治理。相对常见科普选题明显新颖，属于公众较少接触过的前沿机制，唯一风险是易被讲成研究动态综述，须紧扣“菌群为何终会适应”这一为什么。"
       },
-      "primary_discipline_id": "engineering_technology_information",
-      "run_id": "20261229T200125Z-2cf85e",
+      "primary_discipline_id": "agriculture_food_veterinary",
+      "run_id": "20261230T200133Z-10ea99",
       "scoring_features": {
-        "b_mode": 1.0,
-        "n_det": 0.7452380000000001,
-        "n_llm": 0.42,
-        "u_long": 0.0,
-        "u_recent": 0.0,
+        "b_mode": 0.33333333333333337,
+        "n_det": 0.823846,
+        "n_llm": 0.8,
+        "u_long": 1.0,
+        "u_recent": 1.0,
         "v_inter": 0.72,
-        "v_know": 0.74
+        "v_know": 0.8
       },
-      "slug_hint": "lithium-battery-cold-weather-drain",
+      "slug_hint": "rumen-seaweed-methane-inhibition",
       "status": "proposed",
       "subdiscipline_ids": [
-        "energy_power_engineering",
-        "electrical_electronic_engineering"
+        "animal_husbandry"
       ],
-      "title": "手机在冬天掉电快，是电池被冻坏了吗？",
-      "topic_description": "低温下手机电量跳水，不是电池被冻伤，而是锂离子在粘稠的电解液中迁移变慢，电池内阻升高，输出电压不稳定，可用容量暂时下降。若在低温下大电流充电，还可能析出金属锂，造成不可逆损伤；所以冬季厂商会限制充电功率。回到室温后部分容量会恢复，但长期低温快充会缩短寿命。"
+      "title": "给牛吃一点海藻，为什么能让它少打嗝？",
+      "topic_description": "牛打嗝排出的甲烷是反刍动物消化的副产品：瘤胃微生物发酵纤维时释放氢，产甲烷菌再把它还原成甲烷。某些红藻含有卤代物，能抑制产甲烷菌的关键酶通路，让氢改走其他代谢方向，甲烷排放快速下降。不过同一剂海藻并非一直有效，瘤胃菌群会逐步适应，效果随饲喂时间和日粮组成变化；过量还可能带来毒性或采食下降。这是当前调低反刍动物甲烷排放的前沿思路，核心限制在于微生物种群的弹性。"
+    },
+    {
+      "candidate_id": "cand_ae9388dae2af",
+      "created_at": "2026-12-30T20:02:09Z",
+      "dedup_verdict": null,
+      "discipline_ids": [
+        "language_literature_communication",
+        "education_psychology_behavior"
+      ],
+      "exploration_mode": "interdisciplinary",
+      "exploration_score": 0.723430226667,
+      "keywords": [
+        "协同发音",
+        "音系预测",
+        "语流吞音",
+        "语音感知",
+        "词库约束",
+        "噪声"
+      ],
+      "llm_scores": {
+        "interdisciplinary_value": 0.8,
+        "knowledge_value": 0.84,
+        "novelty_value": 0.64,
+        "reasons": "“语速快字音糊却听得懂”揭示语音感知的本质是预测加词库约束的补全，而不是逐音接收；语音协同发音解释模糊从何而来，音系预测与词汇知识解释为何不致命，噪声、方言、外语场景则暴露预测基础的边界。因果链完整，且能纠正“听清每个音才听得懂”的强误解，迁移面宽（可延伸到阅读中的词优效应、知觉的整体性）。跨学科处在语音学、音系学与认知心理学之间，连接自然。语流感知类科普相对少见，讲透“缺一两个音为何不塌”这层机制的较少，新颖性中上。"
+      },
+      "primary_discipline_id": "language_literature_communication",
+      "run_id": "20261230T200133Z-10ea99",
+      "scoring_features": {
+        "b_mode": 0.33333333333333337,
+        "n_det": 0.7526695000000501,
+        "n_llm": 0.64,
+        "u_long": 0.8104166666674248,
+        "u_recent": 0.8104166666674248,
+        "v_inter": 0.8,
+        "v_know": 0.84
+      },
+      "slug_hint": "coarticulation-speech-perception",
+      "status": "proposed",
+      "subdiscipline_ids": [
+        "linguistics",
+        "cognitive_science"
+      ],
+      "title": "语速那么快、字音那么糊，你为什么还是听得懂？",
+      "topic_description": "日常说话远比文字发音规律来得潦草，很多音节会被吞掉、弱化或被前后音同化，但母语者很少听错。原因在于大脑不是逐字接收，而是同时做两件事：利用前后语音环境预测即将出现的内容，并用词库和经验约束把残缺语音补全。这样即使个别音段缺失，整句话也不会坍塌。然而一旦进入强噪声、陌生方言或外语环境，预测和补全所需的基础变得薄弱，原本可忽略的模糊音就变得致命。"
+    },
+    {
+      "candidate_id": "cand_b3e45ce82c6b",
+      "created_at": "2026-12-30T20:02:09Z",
+      "dedup_verdict": null,
+      "discipline_ids": [
+        "sports_leisure_lifestyle_services",
+        "math_natural_sciences"
+      ],
+      "exploration_mode": "interdisciplinary",
+      "exploration_score": 0.783197626667,
+      "keywords": [
+        "湿衣",
+        "静止空气隔热",
+        "热导率",
+        "蒸发潜热",
+        "羽绒塌陷",
+        "疏水处理"
+      ],
+      "llm_scores": {
+        "interdisciplinary_value": 0.74,
+        "knowledge_value": 0.82,
+        "novelty_value": 0.6,
+        "reasons": "湿羽绒服能一次讲透三种传热机制的叠加：静止空气低热导是隔热本源，水挤占空气使导热陡增，贴身蒸发再抽走潜热，羽绒塌陷又消灭蓬松支撑，读者由此能解释“湿了为什么比不穿还冷”并在露营、落水、出汗等新情境中预测后果。边界诚实（防风与疏水处理只能延缓不能消除），符合“机制在哪失效”的讲解要求。跨学科连接材料学、传热物理与户外安全实践，实用迁移价值高。选题在日常科普里出现频率中等，新颖性靠量化对比（水与空气热导率差一个数量级）与潜热环节撑起。"
+      },
+      "primary_discipline_id": "sports_leisure_lifestyle_services",
+      "run_id": "20261230T200133Z-10ea99",
+      "scoring_features": {
+        "b_mode": 0.33333333333333337,
+        "n_det": 0.831637,
+        "n_llm": 0.6,
+        "u_long": 1.0,
+        "u_recent": 1.0,
+        "v_inter": 0.74,
+        "v_know": 0.82
+      },
+      "slug_hint": "wet-down-insulation-failure",
+      "status": "proposed",
+      "subdiscipline_ids": [
+        "fashion_apparel",
+        "physics"
+      ],
+      "title": "羽绒服一旦湿透，为什么比不穿还要冷？",
+      "topic_description": "干燥时，羽绒抓住一层不流动空气，空气热导率很低，形成隔热层。湿透后，水挤进同一空间，而水的热导率约为空气的二十多倍，热量迅速从身体传导出去；湿衣服贴近皮肤再蒸发时还要继续吸收大量潜热。羽绒亲水性不强，浸湿后容易塌成团，失去蓬松支撑。大风或持续高湿条件下，蒸发加快但隔热越来越差，人甚至会比不穿更冷。防风外套和疏水处理只能延缓这个过程，不能消除。"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-29T20:30:33Z"
+  "updated_at": "2026-12-30T20:23:24Z"
 }

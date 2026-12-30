@@ -1,6 +1,26 @@
 {
   "schema_version": 1,
   "theories": {
+    "thy_1a517cc1d17f": {
+      "article_ids": [
+        "20261231-rumen-seaweed-methane-inhibition"
+      ],
+      "canonical_name": "瘤胃发酵与氢汇模型",
+      "created_at": "2026-12-30T20:23:24Z",
+      "description": "把反刍动物甲烷生成还原为一条因果链的框架：瘤胃微生物把纤维发酵成挥发性脂肪酸并副产氢，氢积累会抑制发酵，产甲烷菌以氢还原二氧化碳作为氢汇清走废氢并生成甲烷，同时造成约2%~12%的饲料能量损失。模型还说明乙酸/丙酸路径的产氢差异如何使日粮组成改变甲烷基线。",
+      "discipline_ids": [
+        "agriculture_food_veterinary"
+      ],
+      "name": "瘤胃发酵与氢汇模型",
+      "related_concept_ids": [
+        "cpt_01aa9f208b61",
+        "cpt_4ce5d96bbfec",
+        "cpt_5c93271ab2b2",
+        "cpt_bb98e005fb9d"
+      ],
+      "theory_id": "thy_1a517cc1d17f",
+      "updated_at": "2026-12-30T20:23:24Z"
+    },
     "thy_1e178f47375e": {
       "article_ids": [
         "20261229-wound-bioelectric-field-healing"
@@ -80,6 +100,45 @@
       ],
       "theory_id": "thy_3596fe39f444",
       "updated_at": "2026-12-25T11:27:10Z"
+    },
+    "thy_4d5510cb23e7": {
+      "article_ids": [
+        "20261231-rumen-seaweed-methane-inhibition"
+      ],
+      "canonical_name": "微生物群落弹性适应框架",
+      "created_at": "2026-12-30T20:23:24Z",
+      "description": "用于解释甲烷抑制剂长期效果不确定性的框架：瘤胃菌群会在长期干预下重新组合，形成新的代谢路径，类似路网交通改道，而非单个菌株产生耐药性。文章借此说明甲烷排放早期即下降、群落结构随后重组，但长期减排是否衰减仍有争议，放牧试验的失效多归因于剂量不足与化合物降解。",
+      "discipline_ids": [
+        "agriculture_food_veterinary"
+      ],
+      "name": "微生物群落弹性适应框架",
+      "related_concept_ids": [
+        "cpt_71f405325c2a",
+        "cpt_bb98e005fb9d",
+        "cpt_e0b710c8e948"
+      ],
+      "theory_id": "thy_4d5510cb23e7",
+      "updated_at": "2026-12-30T20:23:24Z"
+    },
+    "thy_54edaff01558": {
+      "article_ids": [
+        "20261231-rumen-seaweed-methane-inhibition"
+      ],
+      "canonical_name": "卤代化合物抑制产甲烷与氢改道模型",
+      "created_at": "2026-12-30T20:23:24Z",
+      "description": "解释红藻Asparagopsis taxiformis减排机制的框架：溴仿等卤代化合物干扰产甲烷菌关键代谢步骤，使产甲烷功能在早期受抑（并非杀菌），瘤胃发酵与挥发性脂肪酸生产基本不受影响；被阻断的氢转以氢气形式排出，肉牛试验中氢气排出量提高三到近六倍。框架同时给出减排幅度随剂量与日粮变化，以及剂量窗口、田间降解等限制。",
+      "discipline_ids": [
+        "agriculture_food_veterinary"
+      ],
+      "name": "卤代化合物抑制产甲烷与氢改道模型",
+      "related_concept_ids": [
+        "cpt_01aa9f208b61",
+        "cpt_71f405325c2a",
+        "cpt_bb98e005fb9d",
+        "cpt_d89a2badb780"
+      ],
+      "theory_id": "thy_54edaff01558",
+      "updated_at": "2026-12-30T20:23:24Z"
     },
     "thy_5926f9a46b34": {
       "article_ids": [
@@ -241,5 +300,5 @@
       "updated_at": "2026-12-27T20:20:11Z"
     }
   },
-  "updated_at": "2026-12-29T20:30:33Z"
+  "updated_at": "2026-12-30T20:23:24Z"
 }
