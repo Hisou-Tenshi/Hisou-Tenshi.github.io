@@ -88,8 +88,7 @@
       return;
     }
     var roots = [
-      document.getElementById("article-body"),
-      document.getElementById("quiz-root")
+      document.getElementById("article-body")
     ];
     roots.forEach(function (root) {
       if (!root) {
@@ -368,439 +367,93 @@
     filter();
   }
 
-  /* ------------------------------------------------- quiz & local feedback */
-  var UNKNOWN_STATES = ["unknown_unreadable", "unknown_unsolvable"];
-
-  function initQuiz() {
-    var quizRoot = document.getElementById("quiz-root");
-    if (!quizRoot) {
-      return;
-    }
-    var articleId = quizRoot.getAttribute("data-article-id") || "";
-    var items = [].slice.call(quizRoot.querySelectorAll(".quiz-item[data-question-id]"));
-    var countEl = document.getElementById("quiz-count");
+  function initSurvey() {
+    var root = document.getElementById("survey-root");
+    if (!root) return;
+    var form = document.getElementById("reading-survey");
+    var articleId = root.dataset.articleId;
+    var key = "cee-survey-v2:" + articleId;
+    var status = document.getElementById("survey-status");
+    var statusEl = document.getElementById("export-status");
     var exportButton = document.getElementById("export-feedback");
     var copyButton = document.getElementById("copy-feedback");
-    var statusEl = document.getElementById("export-status");
-    var checkButton = document.getElementById("check-answers");
-    var checkResultEl = document.getElementById("check-result");
-    var ratingStatusEl = document.getElementById("difficulty-status");
-    var ratingInputs = [].slice.call(quizRoot.querySelectorAll('input[data-role="difficulty-rating"]'));
-    var checked = false;
-    var answerStorageKey = "cee-quiz-v1:" + articleId;
+    var attempted = false, canSave = true;
 
-    function readSavedAnswers() {
-      try {
-        var raw = window.localStorage.getItem(answerStorageKey);
-        var saved = raw ? JSON.parse(raw) : null;
-        return saved && saved.version === 1 && saved.questions && typeof saved.questions === "object"
-          ? saved : null;
-      } catch (error) {
+    function refresh() {
+      var completed = 0, firstMissing;
+      form.querySelectorAll(".survey-item").forEach(function (field) {
+        var groups = field.querySelectorAll(".survey-domain");
+        var missing = false;
+        (groups.length ? groups : [field]).forEach(function (group) {
+          var empty = !group.querySelector("input:checked");
+          group.classList.toggle("incomplete", attempted && empty);
+          if (empty) {
+            missing = true;
+            if (!firstMissing) firstMissing = group;
+          }
+        });
+        if (!missing) completed++;
+      });
+      status.textContent = "已填 " + completed + " / 9" +
+        (canSave ? "" : " · 无法保存本机草稿");
+      return firstMissing;
+    }
+
+    function collectFeedbackPayload() {
+      attempted = true;
+      var missing = refresh();
+      if (missing) {
+        status.textContent += " · 请补齐标出的项目";
+        missing.scrollIntoView({ block: "center" });
+        missing.querySelector("input").focus({ preventScroll: true });
         return null;
       }
+      var survey = { familiarity: {}, issues: [], changes: [] };
+      new FormData(form).forEach(function (value, name) {
+        if (name.startsWith("domain-")) survey.familiarity[name.slice(7)] = Number(value);
+        else if (name === "issues" || name === "changes") survey[name].push(value);
+        else survey[name] = Number(value);
+      });
+      return {format_version: 2, article_id: articleId,
+        exported_at: new Date().toISOString(), survey: survey};
     }
 
-    function saveAnswers() {
+    function choose(input) {
+      if (input.type === "checkbox" && input.checked) {
+        Array.from(form.elements.namedItem(input.name)).forEach(function (other) {
+          if (other !== input && (input.value === "none" || other.value === "none")) {
+            other.checked = false;
+          }
+        });
+      }
+    }
+    try {
+      var saved = JSON.parse(localStorage.getItem(key) || "[]");
+      form.querySelectorAll("input").forEach(function (input) {
+        input.checked = saved.includes(input.name + ":" + input.value);
+        choose(input);
+      });
+    } catch (error) { canSave = false; }
+    form.addEventListener("change", function (event) {
+      choose(event.target);
       try {
-        var questions = Object.create(null);
-        items.forEach(function (item) {
-          var questionId = item.getAttribute("data-question-id");
-          var confidence = item.querySelector('input[data-role="confidence"]:checked');
-          questions[questionId] = {
-            selected: optionInputs(item).filter(function (input) { return input.checked; })
-              .map(function (input) { return input.value; }),
-            confidence: confidence ? confidence.value : "sure"
-          };
-        });
-        var ratings = {};
-        ratingInputs.forEach(function (input) {
-          if (input.checked) { ratings[input.getAttribute("data-dimension")] = input.value; }
-        });
-        window.localStorage.setItem(answerStorageKey, JSON.stringify({
-          version: 1, savedAt: Date.now(), questions: questions, ratings: ratings
-        }));
-      } catch (error) { /* Private browsing or storage limits must not break the quiz. */ }
-    }
-
-    var savedAnswers = readSavedAnswers();
-
-    function optionInputs(item) {
-      return [].slice.call(item.querySelectorAll('input[data-role="option"]'));
-    }
-
-    function selectedIds(item) {
-      return optionInputs(item)
-        .filter(function (input) { return input.checked && !input.disabled; })
-        .map(function (input) { return input.value; });
-    }
-
-    function confidenceState(item) {
-      var input = item.querySelector('input[data-role="confidence"]:checked');
-      return input ? input.value : "sure";
-    }
-
-    function shuffled(list) {
-      var copy = list.slice();
-      for (var i = copy.length - 1; i > 0; i -= 1) {
-        var j = Math.floor(Math.random() * (i + 1));
-        var tmp = copy[i];
-        copy[i] = copy[j];
-        copy[j] = tmp;
-      }
-      return copy;
-    }
-
-    /* A fresh browser-side shuffle on every page load. option_id and
-       data-correct travel with the input; letters and analyses are re-matched
-       from option_id so the visible ordering stays internally consistent. */
-    function shuffleItemOptions(item) {
-      var optionWrap = item.querySelector(".quiz-options");
-      if (!optionWrap) {
-        return;
-      }
-      var labels = [].slice.call(optionWrap.querySelectorAll(".quiz-option"));
-      if (labels.length < 2) {
-        return;
-      }
-      shuffled(labels).forEach(function (label, index) {
-        var key = label.querySelector(".quiz-option-key");
-        if (key) {
-          key.textContent = String.fromCharCode(65 + index);
-        }
-        optionWrap.appendChild(label);
-      });
-      var noteList = item.querySelector(".option-note-list");
-      if (noteList) {
-        var order = {};
-        optionInputs(item).forEach(function (input, index) {
-          order[input.value] = index;
-        });
-        var notes = [].slice.call(noteList.querySelectorAll(".option-note"));
-        notes.sort(function (a, b) {
-          var ai = order[a.getAttribute("data-option-id")];
-          var bi = order[b.getAttribute("data-option-id")];
-          return (typeof ai === "number" ? ai : 99) - (typeof bi === "number" ? bi : 99);
-        });
-        notes.forEach(function (note, index) {
-          var key = note.querySelector(".option-note-key");
-          if (key) {
-            key.textContent = String.fromCharCode(65 + index) + ".";
-          }
-          noteList.appendChild(note);
-        });
-      }
-    }
-
-    function ratingValue(dimension) {
-      var input = ratingInputs.filter(function (candidate) {
-        return candidate.getAttribute("data-dimension") === dimension && candidate.checked;
-      })[0];
-      return input ? parseInt(input.value, 10) : null;
-    }
-
-    function collectDifficulty() {
-      var knowledge = ratingValue("knowledge");
-      var language = ratingValue("language");
-      var count = (knowledge === null ? 0 : 1) + (language === null ? 0 : 1);
-      return {
-        knowledge: knowledge,
-        language: language,
-        count: count,
-        touched: count > 0,
-        complete: knowledge !== null && language !== null
-      };
-    }
-
-    function updateRatingStatus() {
-      if (!ratingStatusEl) {
-        return;
-      }
-      var state = collectDifficulty();
-      if (!state.touched) {
-        ratingStatusEl.textContent = "尚未填写（可跳过）。";
-        ratingStatusEl.removeAttribute("data-state");
-      } else if (!state.complete) {
-        ratingStatusEl.textContent = "已填 " + state.count + " / 2 项；两项都选后才会随反馈 JSON 提交（不影响本页判卷）。";
-        ratingStatusEl.setAttribute("data-state", "pending");
-      } else {
-        ratingStatusEl.textContent = "已完成 2 / 2 项自评，将随反馈 JSON 提交。";
-        ratingStatusEl.setAttribute("data-state", "ok");
-      }
-    }
-
-    function partialRatingNote() {
-      var state = collectDifficulty();
-      return state.touched && !state.complete
-        ? " 注意：难度自评只填了 " + state.count + " / 2 项，未写入 JSON；补齐两项或清空后再导出。"
-        : "";
-    }
-
-    function updateCount() {
-      if (!countEl) {
-        return;
-      }
-      var answered = 0;
-      var flagged = 0;
-      items.forEach(function (item) {
-        var state = confidenceState(item);
-        if (state !== "sure") {
-          flagged += 1;
-        } else if (selectedIds(item).length > 0) {
-          answered += 1;
-        }
-      });
-      countEl.textContent = "已作答 " + answered + " / " + items.length + " 题 · 另有 " + flagged + " 题标记为拿不准或完全不会";
-    }
-
-    function syncItem(item) {
-      var state = confidenceState(item);
-      var unknown = UNKNOWN_STATES.indexOf(state) !== -1;
-      optionInputs(item).forEach(function (input) {
-        if (unknown) {
-          input.checked = false;
-        }
-        input.disabled = unknown;
-      });
-      item.setAttribute("data-answer-state", state);
-      updateCount();
-    }
-
-    function hideCheckedView() {
-      checked = false;
-      items.forEach(function (item) {
-        item.querySelectorAll(".quiz-option, .option-note").forEach(function (node) {
-          node.classList.remove("is-correct-answer");
-          node.classList.remove("is-wrong-selected");
-        });
-        var result = item.querySelector('[data-role="item-result"]');
-        if (result) {
-          result.hidden = true;
-          result.textContent = "";
-          result.removeAttribute("data-state");
-        }
-        var analysis = item.querySelector('[data-role="analysis"]');
-        if (analysis) {
-          analysis.hidden = true;
-        }
-      });
-      if (checkResultEl) {
-        checkResultEl.textContent = "";
-        checkResultEl.removeAttribute("data-state");
-      }
-      if (checkButton) {
-        checkButton.textContent = "查看结果与解析（仅本页）";
-      }
-    }
-
-    function gradeItem(item) {
-      var state = confidenceState(item);
-      var unknown = UNKNOWN_STATES.indexOf(state) !== -1;
-      var selected = selectedIds(item);
-      var inputs = optionInputs(item);
-      var letters = {};
-      inputs.forEach(function (input) {
-        var label = input.closest(".quiz-option");
-        var key = label ? label.querySelector(".quiz-option-key") : null;
-        letters[input.value] = key ? key.textContent.trim() : "";
-      });
-      var correctIds = inputs
-        .filter(function (input) { return input.getAttribute("data-correct") === "true"; })
-        .map(function (input) { return input.value; });
-      var attempted = !unknown && selected.length > 0;
-      var exact = attempted && selected.length === correctIds.length &&
-        selected.every(function (id) { return correctIds.indexOf(id) !== -1; });
-
-      var message;
-      if (unknown) {
-        message = "已标记为完全不会（不计入本页得分）。";
-      } else if (!attempted) {
-        message = "未作答（不计入本页得分）。";
-      } else if (exact) {
-        message = "✓ 回答正确。";
-      } else {
-        var allSelectedCorrect = selected.every(function (id) { return correctIds.indexOf(id) !== -1; });
-        var allCorrectSelected = correctIds.every(function (id) { return selected.indexOf(id) !== -1; });
-        if (allSelectedCorrect && selected.length < correctIds.length) {
-          message = "× 少选了正确答案。";
-        } else if (allCorrectSelected && selected.length > correctIds.length) {
-          message = "× 多选了选项。";
-        } else {
-          message = "× 回答错误。";
-        }
-      }
-      if (state === "guessing" && attempted) {
-        message += " 拿不准：不计入学习档案的掌握度提升。";
-      }
-      var result = item.querySelector('[data-role="item-result"]');
-      if (result) {
-        result.hidden = false;
-        result.textContent = message;
-        result.setAttribute("data-state", exact ? "correct" : (attempted ? "wrong" : "neutral"));
-      }
-      inputs.forEach(function (input) {
-        var label = input.closest(".quiz-option");
-        if (!label) {
-          return;
-        }
-        if (input.getAttribute("data-correct") === "true") {
-          label.classList.add("is-correct-answer");
-        } else if (input.checked) {
-          label.classList.add("is-wrong-selected");
-        }
-      });
-      item.querySelectorAll(".option-note").forEach(function (note) {
-        var optionId = note.getAttribute("data-option-id");
-        if (note.getAttribute("data-correct") === "true") {
-          note.classList.add("is-correct-answer");
-        } else if (selected.indexOf(optionId) !== -1) {
-          note.classList.add("is-wrong-selected");
-        }
-      });
-      var lettersEl = item.querySelector('[data-role="correct-letters"]');
-      if (lettersEl) {
-        lettersEl.textContent = correctIds.map(function (id) { return letters[id]; })
-          .filter(Boolean).join("、");
-      }
-      var analysis = item.querySelector('[data-role="analysis"]');
-      if (analysis) {
-        analysis.hidden = false;
-      }
-      return { attempted: attempted, correct: exact, flagged: unknown };
-    }
-
-    function checkAnswers() {
-      if (!checkButton) {
-        return;
-      }
-      if (checked) {
-        hideCheckedView();
-        return;
-      }
-      var touched = 0;
-      items.forEach(function (item) {
-        var state = confidenceState(item);
-        var hasSelection = selectedIds(item).length > 0;
-        if (state !== "sure" || hasSelection) {
-          touched += 1;
-        }
-      });
-      if (touched === 0) {
-        hideCheckedView();
-        if (checkResultEl) {
-          checkResultEl.textContent = "还没有可判卷的作答。请先作答至少一题，或把不会的题标记为完全不会，再点击查看。答案与解析不会提前显示。";
-          checkResultEl.setAttribute("data-state", "info");
-        }
-        return;
-      }
-      /* Once the final check is requested, every question reveals its answer
-         and analysis. Unanswered items are explicitly marked as not counted. */
-      var attempted = 0;
-      var correct = 0;
-      var flagged = 0;
-      items.forEach(function (item) {
-        var graded = gradeItem(item);
-        if (graded.attempted) {
-          attempted += 1;
-          if (graded.correct) {
-            correct += 1;
-          }
-        }
-        if (graded.flagged) {
-          flagged += 1;
-        }
-      });
-      checked = true;
-      checkButton.textContent = "收起结果与解析";
-      if (checkResultEl) {
-        if (attempted === 0) {
-          checkResultEl.textContent = "本页判卷：暂无可判分题目（" + flagged + " 题标记为完全不会）。正确答案与解析已在本页展开；没有上传任何内容。";
-          checkResultEl.setAttribute("data-state", "info");
-        } else {
-          checkResultEl.textContent = "本页判卷：答对 " + correct + " / " + attempted + " 题" +
-            (flagged ? "，另有 " + flagged + " 题标记为完全不会" : "") +
-            "。仅在本页显示，没有上传；修改作答后可重新检查。";
-          checkResultEl.setAttribute("data-state", correct === attempted ? "ok" : "info");
-        }
-      }
-    }
-
-    items.forEach(function (item) {
-      shuffleItemOptions(item);
-      var saved = savedAnswers && savedAnswers.questions[item.getAttribute("data-question-id")];
-      if (saved && Array.isArray(saved.selected)) {
-        optionInputs(item).forEach(function (input) {
-          input.checked = saved.selected.indexOf(input.value) !== -1;
-        });
-        item.querySelectorAll('input[data-role="confidence"]').forEach(function (input) {
-          if (input.value === saved.confidence) { input.checked = true; }
-        });
-      }
-      var confidenceInputs = [].slice.call(item.querySelectorAll('input[data-role="confidence"]'));
-      confidenceInputs.forEach(function (input) {
-        input.addEventListener("change", function () {
-          syncItem(item);
-          saveAnswers();
-          if (checked) {
-            hideCheckedView();
-          }
-        });
-      });
-      optionInputs(item).forEach(function (input) {
-        input.addEventListener("change", function () {
-          updateCount();
-          saveAnswers();
-          if (checked) {
-            hideCheckedView();
-          }
-        });
-      });
-      syncItem(item);
+        var selected = Array.from(form.querySelectorAll("input:checked"),
+          function (input) { return input.name + ":" + input.value; });
+        localStorage.setItem(key, JSON.stringify(selected));
+        canSave = true;
+      } catch (error) { canSave = false; }
+      setStatus(statusEl, "", "info");
+      refresh();
     });
-    ratingInputs.forEach(function (input) {
-      input.addEventListener("change", function () { updateRatingStatus(); saveAnswers(); });
-      if (savedAnswers && savedAnswers.ratings && savedAnswers.ratings[input.getAttribute("data-dimension")] === input.value) {
-        input.checked = true;
-      }
+    form.addEventListener("reset", function (event) {
+      event.preventDefault();
+      form.querySelectorAll("input").forEach(function (input) { input.checked = false; });
+      try { localStorage.removeItem(key); } catch (error) { canSave = false; }
+      attempted = false;
+      setStatus(statusEl, "", "info");
+      refresh();
     });
-    if (checkButton) {
-      checkButton.addEventListener("click", checkAnswers);
-    }
-    updateRatingStatus();
-
-    /* The exact FeedbackSubmission JSON schema shared with the CLI and the
-       optional community relay. Only answered or flagged questions are sent. */
-    function collectFeedbackPayload() {
-      var responses = [];
-      items.forEach(function (item) {
-        var questionId = item.getAttribute("data-question-id") || "";
-        if (!questionId) {
-          return;
-        }
-        var state = confidenceState(item);
-        var selected = state === "sure" || state === "guessing" ? selectedIds(item) : [];
-        if (state !== "sure" || selected.length > 0) {
-          responses.push({
-            question_id: questionId,
-            confidence_state: state,
-            selected_option_ids: selected
-          });
-        }
-      });
-      var payload = {
-        format_version: 1,
-        article_id: articleId,
-        exported_at: new Date().toISOString(),
-        responses: responses
-      };
-      var ratings = collectDifficulty();
-      if (ratings.complete) {
-        payload.difficulty_ratings = {
-          knowledge_difficulty: ratings.knowledge,
-          language_difficulty: ratings.language
-        };
-      }
-      return payload;
-    }
+    refresh();
 
     function legacyCopyText(text) {
       return new Promise(function (resolve, reject) {
@@ -842,6 +495,7 @@
     if (exportButton) {
       exportButton.addEventListener("click", function () {
         var payload = collectFeedbackPayload();
+        if (!payload) return;
         var blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
         var url = URL.createObjectURL(blob);
         var anchor = document.createElement("a");
@@ -852,39 +506,28 @@
         anchor.click();
         document.body.removeChild(anchor);
         window.setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
-        var total = payload.responses.length;
-        var note = partialRatingNote();
-        if (total === 0) {
-          setStatus(statusEl, "当前还没有作答或标记，已导出空反馈文件（responses 为空）。" + note, note ? "info" : "ok");
-        } else {
-          setStatus(statusEl, "已生成反馈 JSON，共 " + total + " 条作答记录。" + note, note ? "info" : "ok");
-        }
+        setStatus(statusEl, "已下载问卷 JSON。", "ok");
       });
     }
 
     if (copyButton) {
       copyButton.addEventListener("click", function () {
         var payload = collectFeedbackPayload();
+        if (!payload) return;
         copyText(JSON.stringify(payload, null, 2)).then(function () {
-          var total = payload.responses.length;
-          var note = partialRatingNote();
-          setStatus(statusEl, (total === 0
-            ? "当前还没有作答或标记，已复制空反馈 JSON（responses 为空）。"
-            : "已复制反馈 JSON，共 " + total + " 条作答记录。") + note, note ? "info" : "ok");
+          setStatus(statusEl, "已复制问卷 JSON。", "ok");
         }).catch(function () {
           setStatus(statusEl, "浏览器未允许写入剪贴板，请改用“下载反馈 JSON”。", "error");
         });
       });
     }
 
-    updateCount();
 
     /* Small public bridge used by community.js (kept separate so this file
        stays strictly local and network-free). */
     window.CognitiveEngine = {
-      version: "2.0.0",
+      version: "3.0.0",
       collectFeedback: collectFeedbackPayload,
-      getDifficultyRatings: collectDifficulty,
       setExportStatus: function (message, state) {
         setStatus(statusEl, message, state);
       }
@@ -935,7 +578,7 @@
     initVisuals();
     initArchiveFilters();
     initKnowledgeSearch();
-    initQuiz();
+    initSurvey();
     renderMath();
   }
 

@@ -24,7 +24,7 @@
   <link rel="icon" href="/horizons/static/favicon.svg?v=001c713d" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" href="/horizons/static/img/share-logo.png?v=4308c4cd">
   <link rel="stylesheet" href="/horizons/static/vendor/katex/katex.min.css?v=00e0b094">
-  <link rel="stylesheet" href="/horizons/static/css/style.css?v=9ea0c2b7">
+  <link rel="stylesheet" href="/horizons/static/css/style.css?v=1d5934ab">
   <script type="application/json" id="community-config">{"api_base": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev", "enabled": true, "oauth_login_url": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev/api/auth/login", "site_origin": "https://hisoutenshi.uk"}</script>
 </head>
 <body class="page page-article">
@@ -74,7 +74,8 @@
   <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></svg>
   约 10 分钟
 </span>
-<a href="#quiz-root">6 题自测 ↓</a>          <a href="#sources">参考资料 ↓</a>
+          <a href="#survey-root">读后反馈 ↓</a>
+          <a href="#sources">参考资料 ↓</a>
         </nav>
       </div>
       <img class="cover" src="/horizons/static/img/horizons/whale.webp?v=8b76b77c" alt="" width="1440" height="960">
@@ -93,7 +94,7 @@
           <span class="rail-meter-value num" id="reading-percent">0%</span>
         </div>
         <nav class="rail-jumps" aria-label="读后导航">
-<a href="#concepts">核心概念</a>          <a href="#quiz-root">读后自测</a><a href="#sources">参考资料</a>
+<a href="#concepts">核心概念</a>          <a href="#survey-root">读后反馈</a><a href="#sources">参考资料</a>
         </nav>
         <a class="rail-top" href="#main"><span aria-hidden="true">↑</span> 回到页首</a>
       </div>
@@ -243,482 +244,118 @@
         <p class="section-note">在<a href="/horizons/knowledge/">知识索引</a>中查看相关概念和出处。</p>
       </section>
 
-      <section class="article-section quiz-section" id="quiz-root" data-article-id="20261229-wound-bioelectric-field-healing" aria-labelledby="quiz-heading">
-        <h2 id="quiz-heading" class="block-title">读后自测 <span class="block-title-en" lang="en">Self-check</span><span class="quiz-mode-tag">自愿作答</span></h2>
-        <p class="quiz-intro">试着用刚读到的原理解决新问题。可以跳过任何一题，做完后在本页查看逐项解析。无需登录，答案不会自动上传。</p>
-        <p class="quiz-count" id="quiz-count" aria-live="polite"></p>
-
-        <div class="difficulty-ratings" data-role="difficulty-ratings" role="group" aria-labelledby="difficulty-heading">
-          <h3 class="difficulty-heading" id="difficulty-heading">开始前，先给两个刻度 <span class="difficulty-heading-en" lang="en">Before you start</span></h3>
-          <p class="difficulty-hint">1 = 最容易，5 = 最难。这两项只用于调整后续文章的讲解深度与先修桥接，不参与本页判卷；两项都选后，才会随下方反馈一起提交。</p>
-          <fieldset class="rating-question" data-rating="knowledge">
-            <legend>本文章的选题知识点难度如何？</legend>
-            <div class="rating-scale">
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="1" data-role="difficulty-rating" data-dimension="knowledge" data-label="早就学过"><span class="rating-label"><span class="rating-num">1</span>早就学过</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="2" data-role="difficulty-rating" data-dimension="knowledge" data-label="有一定基础"><span class="rating-label"><span class="rating-num">2</span>有一定基础</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="3" data-role="difficulty-rating" data-dimension="knowledge" data-label="似懂非懂"><span class="rating-label"><span class="rating-num">3</span>似懂非懂</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="4" data-role="difficulty-rating" data-dimension="knowledge" data-label="背景较少"><span class="rating-label"><span class="rating-num">4</span>背景较少</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="5" data-role="difficulty-rating" data-dimension="knowledge" data-label="难如天书"><span class="rating-label"><span class="rating-num">5</span>难如天书</span></label>
-            </div>
-          </fieldset>
-          <fieldset class="rating-question" data-rating="language">
-            <legend>本文章的讲解语言难度如何？</legend>
-            <div class="rating-scale">
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="1" data-role="difficulty-rating" data-dimension="language" data-label="非常轻松"><span class="rating-label"><span class="rating-num">1</span>非常轻松</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="2" data-role="difficulty-rating" data-dimension="language" data-label="比较流畅"><span class="rating-label"><span class="rating-num">2</span>比较流畅</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="3" data-role="difficulty-rating" data-dimension="language" data-label="难度适中"><span class="rating-label"><span class="rating-num">3</span>难度适中</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="4" data-role="difficulty-rating" data-dimension="language" data-label="比较吃力"><span class="rating-label"><span class="rating-num">4</span>比较吃力</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="5" data-role="difficulty-rating" data-dimension="language" data-label="晦涩难读"><span class="rating-label"><span class="rating-num">5</span>晦涩难读</span></label>
-            </div>
-          </fieldset>
-          <p class="difficulty-status" id="difficulty-status" role="status" aria-live="polite">尚未填写（可跳过）。</p>
-        </div>
-
-        <div class="quiz-objective-heading">
-          <h3 class="block-title">客观题 <span class="block-title-en" lang="en">Objective check</span></h3>
-          <p class="difficulty-hint">单选题与多选题都会出现；选项在每次打开页面时由本页脚本随机打乱，题面、字母与下方解析顺序保持一致。</p>
-        </div>
-
-        <fieldset class="quiz-item" data-question-id="q1">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 1 题</span>
-    <span class="quiz-type">单选题</span>
-    <span class="quiz-dim">机制理解</span>
-  </legend>
-
-  <p class="quiz-question">完整皮肤之所以能在内外两侧维持约 20–50 mV 的跨上皮电位，最根本的原因是什么？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="radio" name="answer-q1" value="o2" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">皮肤表面的角质层富含角蛋白，能物理阻止电子流失，从而产生静电积累。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q1" value="o1" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">上皮细胞基底侧的钠钾泵持续将 Na⁺ 泵向真皮侧，同时顶端侧钠通道允许 Na⁺ 内流，两者配合使正电荷稳定积累在内侧。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q1" value="o3" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">划破皮肤时血液中的电解质渗出，在皮肤内外两侧形成浓度差，这种浓度差自然产生电位差。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q1" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">神经系统向皮肤持续发送微弱电信号，维持皮肤两侧的电位差。</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q1">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q1">
-      <label class="confidence-option"><input type="radio" name="confidence-q1" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q1" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q1" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q1" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
+      <section class="article-section survey" id="survey-root" data-article-id="20261229-wound-bioelectric-field-healing" aria-labelledby="survey-heading">
+<h2 class="block-title" id="survey-heading">读后反馈 <span class="block-title-en" lang="en">Reading notes</span></h2>
+<p class="section-note">自愿填写，没有标准答案。草稿留在本机，只有主动提交才会发送。</p>
+<form id="reading-survey" autocomplete="off">
+  <fieldset class="survey-item">
+    <legend><b>01</b>阅读前，你对这些领域有多熟悉？</legend>
+    <fieldset class="survey-domain"><legend>医学与健康</legend><div class="survey-scale">
+  <label><input type="radio" name="domain-medicine_health" value="1"><span><b>1</b>完全陌生</span></label>
+  <label><input type="radio" name="domain-medicine_health" value="2"><span><b>2</b>略有耳闻</span></label>
+  <label><input type="radio" name="domain-medicine_health" value="3"><span><b>3</b>略有基础</span></label>
+  <label><input type="radio" name="domain-medicine_health" value="4"><span><b>4</b>比较熟悉</span></label>
+  <label><input type="radio" name="domain-medicine_health" value="5"><span><b>5</b>系统掌握</span></label>
+</div></fieldset>
+    <fieldset class="survey-domain"><legend>数学与自然科学</legend><div class="survey-scale">
+  <label><input type="radio" name="domain-math_natural_sciences" value="1"><span><b>1</b>完全陌生</span></label>
+  <label><input type="radio" name="domain-math_natural_sciences" value="2"><span><b>2</b>略有耳闻</span></label>
+  <label><input type="radio" name="domain-math_natural_sciences" value="3"><span><b>3</b>略有基础</span></label>
+  <label><input type="radio" name="domain-math_natural_sciences" value="4"><span><b>4</b>比较熟悉</span></label>
+  <label><input type="radio" name="domain-math_natural_sciences" value="5"><span><b>5</b>系统掌握</span></label>
+</div></fieldset>
+  </fieldset>
+  <fieldset class="survey-item">
+    <legend><b>02</b>本文涉及的知识难吗？</legend>
+    <div class="survey-scale">
+  <label><input type="radio" name="knowledge" value="1"><span><b>1</b>过于简单</span></label>
+  <label><input type="radio" name="knowledge" value="2"><span><b>2</b>比较简单</span></label>
+  <label><input type="radio" name="knowledge" value="3"><span><b>3</b>难度适中</span></label>
+  <label><input type="radio" name="knowledge" value="4"><span><b>4</b>有挑战性</span></label>
+  <label><input type="radio" name="knowledge" value="5"><span><b>5</b>难以理解</span></label>
+</div>
+  </fieldset>
+  <fieldset class="survey-item">
+    <legend><b>03</b>文章的语言读起来怎么样？</legend>
+    <div class="survey-scale">
+  <label><input type="radio" name="language" value="1"><span><b>1</b>过于浅白</span></label>
+  <label><input type="radio" name="language" value="2"><span><b>2</b>通俗易懂</span></label>
+  <label><input type="radio" name="language" value="3"><span><b>3</b>恰到好处</span></label>
+  <label><input type="radio" name="language" value="4"><span><b>4</b>略显晦涩</span></label>
+  <label><input type="radio" name="language" value="5"><span><b>5</b>很难读懂</span></label>
+</div>
+  </fieldset>
+  <fieldset class="survey-item">
+    <legend><b>04</b>读完后，你对核心原理理解到哪一步？</legend>
+    <div class="survey-scale">
+  <label><input type="radio" name="understanding" value="1"><span><b>1</b>仍不理解</span></label>
+  <label><input type="radio" name="understanding" value="2"><span><b>2</b>留下印象</span></label>
+  <label><input type="radio" name="understanding" value="3"><span><b>3</b>理解大意</span></label>
+  <label><input type="radio" name="understanding" value="4"><span><b>4</b>能讲清楚</span></label>
+  <label><input type="radio" name="understanding" value="5"><span><b>5</b>迁移推演</span></label>
+</div>
+  </fieldset>
+  <fieldset class="survey-item">
+    <legend><b>05</b>这篇文章给你带来了多少新认识？</legend>
+    <div class="survey-scale">
+  <label><input type="radio" name="gain" value="1"><span><b>1</b>几乎没有</span></label>
+  <label><input type="radio" name="gain" value="2"><span><b>2</b>补充细节</span></label>
+  <label><input type="radio" name="gain" value="3"><span><b>3</b>学到新知</span></label>
+  <label><input type="radio" name="gain" value="4"><span><b>4</b>建立联系</span></label>
+  <label><input type="radio" name="gain" value="5"><span><b>5</b>重构认识</span></label>
+</div>
+  </fieldset>
+  <fieldset class="survey-item">
+    <legend><b>06</b>你希望这篇文章讲到多深？</legend>
+    <div class="survey-scale">
+  <label><input type="radio" name="depth" value="1"><span><b>1</b>大幅简化</span></label>
+  <label><input type="radio" name="depth" value="2"><span><b>2</b>稍浅一些</span></label>
+  <label><input type="radio" name="depth" value="3"><span><b>3</b>维持现状</span></label>
+  <label><input type="radio" name="depth" value="4"><span><b>4</b>再深入些</span></label>
+  <label><input type="radio" name="depth" value="5"><span><b>5</b>大幅深入</span></label>
+</div>
+  </fieldset>
+  <fieldset class="survey-item">
+    <legend><b>07</b>这篇文章在多大程度上激发了你的好奇心？</legend>
+    <div class="survey-scale">
+  <label><input type="radio" name="curiosity" value="1"><span><b>1</b>毫无波澜</span></label>
+  <label><input type="radio" name="curiosity" value="2"><span><b>2</b>稍有兴趣</span></label>
+  <label><input type="radio" name="curiosity" value="3"><span><b>3</b>产生疑问</span></label>
+  <label><input type="radio" name="curiosity" value="4"><span><b>4</b>想查资料</span></label>
+  <label><input type="radio" name="curiosity" value="5"><span><b>5</b>持续探索</span></label>
+</div>
+  </fieldset>
+  <fieldset class="survey-item survey-multi">
+    <legend><b>08</b>这篇文章有哪些值得改进的地方？<small>多选</small></legend>
+    <label><input type="checkbox" name="issues" value="none"><span>没有特别需要指出的问题</span></label>
+    <div class="survey-group"><strong>知识基础</strong><div>
+<label><input type="checkbox" name="issues" value="missing_basics"><span>前置知识不足</span></label><label><input type="checkbox" name="issues" value="too_basic"><span>基础知识解释过多</span></label>    </div></div>
+    <div class="survey-group"><strong>讲解逻辑</strong><div>
+<label><input type="checkbox" name="issues" value="logic"><span>因果链跳跃</span></label><label><input type="checkbox" name="issues" value="mechanism"><span>关键机制解释不足</span></label><label><input type="checkbox" name="issues" value="limits"><span>缺少适用边界</span></label>    </div></div>
+    <div class="survey-group"><strong>语言表达</strong><div>
+<label><input type="checkbox" name="issues" value="jargon"><span>术语过多</span></label><label><input type="checkbox" name="issues" value="obscure"><span>表达晦涩</span></label><label><input type="checkbox" name="issues" value="casual"><span>过于口语化</span></label><label><input type="checkbox" name="issues" value="repetition"><span>重复啰嗦</span></label>    </div></div>
+    <div class="survey-group"><strong>内容组织</strong><div>
+<label><input type="checkbox" name="issues" value="structure"><span>结构混乱</span></label><label><input type="checkbox" name="issues" value="long"><span>篇幅过长</span></label><label><input type="checkbox" name="issues" value="short"><span>篇幅过短</span></label><label><input type="checkbox" name="issues" value="focus"><span>重点不突出</span></label>    </div></div>
+    <div class="survey-group"><strong>直观理解</strong><div>
+<label><input type="checkbox" name="issues" value="example"><span>缺少实例</span></label><label><input type="checkbox" name="issues" value="visual"><span>缺少图示</span></label><label><input type="checkbox" name="issues" value="analogy"><span>类比不恰当</span></label>    </div></div>
+    <div class="survey-group"><strong>内容价值</strong><div>
+<label><input type="checkbox" name="issues" value="novelty"><span>缺乏新意</span></label><label><input type="checkbox" name="issues" value="vague"><span>内容空泛</span></label><label><input type="checkbox" name="issues" value="duplicate"><span>与已有文章重复</span></label>    </div></div>
+    <div class="survey-group"><strong>可信程度</strong><div>
+<label><input type="checkbox" name="issues" value="accuracy"><span>事实存疑</span></label><label><input type="checkbox" name="issues" value="evidence"><span>证据不足</span></label><label><input type="checkbox" name="issues" value="overclaim"><span>推论过度</span></label>    </div></div>
+  </fieldset>
+  <fieldset class="survey-item survey-multi">
+    <legend><b>09</b>读完后，你的认识发生了哪些变化？<small>多选</small></legend>
+    <div class="survey-changes">
+<label><input type="checkbox" name="changes" value="facts"><span>知道了以前不知道的事实</span></label><label><input type="checkbox" name="changes" value="principles"><span>理解了以前只知道结论的原理</span></label><label><input type="checkbox" name="changes" value="correction"><span>纠正了原有的错误认识</span></label><label><input type="checkbox" name="changes" value="connections"><span>将原本孤立的知识联系了起来</span></label><label><input type="checkbox" name="changes" value="perspective"><span>获得了看待问题的新视角</span></label><label><input type="checkbox" name="changes" value="explain"><span>能够解释更多现实中的现象</span></label><label><input type="checkbox" name="changes" value="transfer"><span>能够将原理迁移到其他领域</span></label><label><input type="checkbox" name="changes" value="boundaries"><span>意识到了原有认识的适用边界</span></label>      <label><input type="checkbox" name="changes" value="none"><span>没有明显的认知变化</span></label>
     </div>
-    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
+  </fieldset>
+  <div class="survey-end">
+    <span id="survey-status" role="status"></span>
+    <button type="reset">清空本机草稿</button>
   </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">B</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-misconception" data-option-id="o2" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">错误。跨上皮电位是由离子（Na⁺、Cl⁻ 等）的定向转运形成的，不是静电积累，也不靠阻止电子流动来产生；角蛋白的防水作用与维持 TEP 的机制无关。 <span class="misconception">常见误区：把皮肤的电位差理解为类似摩擦起电的静电现象，误将角质层的物理屏障功能等同于电荷维持机制。</span></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o1" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">正确。跨上皮电位的核心是极性离子转运：基底侧 Na⁺/K⁺-ATP 酶将正电荷推向真皮侧，顶端侧 ENaC 等允许 Na⁺ 顺梯度内流，两者配合并由高电阻的上皮层将电荷&#34;锁住&#34;，形成稳定的内正外负电位差。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">错误。TEP 是皮肤完整时就已经存在的电位，不是划破之后才出现的；它依赖离子泵主动转运并持续维持，不是受伤后才由渗出电解质被动形成的浓度差结果。 <span class="misconception">常见误区：把 TEP 的产生时机误认为是在受伤之后，同时混淆了主动离子转运与被动扩散电位的区别。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">错误。皮肤的 TEP 是上皮细胞自主维持的，不依赖神经系统的调控指令；伤口电场的出现也不需要神经参与。 <span class="misconception">常见误区：把皮肤的生物电活动与神经信号混为一谈，错误地将两者的产生机制归为同一系统。</span></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>跨上皮电位（TEP）的建立依赖上皮细胞的极性：基底侧的 Na⁺/K⁺-ATP 酶主动将 Na⁺ 泵向真皮侧（消耗 ATP），顶端侧的 ENaC 等通道允许 Na⁺ 顺浓度梯度从皮肤表面侧流入细胞。两者协同，把正电荷稳定地维持在内侧，配合上皮层较高的电阻，使电位差得以&#34;锁住&#34;而不立即散失，形成内正外负、约 20–50 mV 的稳态电位。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q2">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 2 题</span>
-    <span class="quiz-type">多选题（全部选对得分）</span>
-    <span class="quiz-dim">迁移应用</span>
-  </legend>
-
-  <p class="quiz-question">研究者设计了一个微流控装置，可以在培养的完整角质形成细胞层两侧施加可控的电位差。以下哪些操作结果与本文讲述的机制相符？（多选）</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q2" value="o5" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">去除外加电位差后，只要细胞存活，细胞层会靠自身离子泵自然重建 TEP。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q2" value="o4" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">在不施加外加电位差的情况下，用阿米洛利阻断 ENaC，细胞层靠自身离子转运维持的内源电位差会明显下降。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q2" value="o3" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">施加极高电压（远超天然 TEP 量级）后，细胞迁移速度持续正比增加，越高越好。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q2" value="o2" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">将电位差方向设置为与天然 TEP 极性相反，细胞层连接处肌动蛋白被扰动，出现形态异常。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q2" value="o1" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">E</span>
-      <span class="quiz-option-text">将电位差方向设置为与天然 TEP 极性一致（内侧为正），细胞层出现汇合并覆盖缺口。</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q2">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q2">
-      <label class="confidence-option"><input type="radio" name="confidence-q2" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q2" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q2" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q2" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">A、B、D、E</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-correct" data-option-id="o5" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">正确。TEP 是由存活上皮细胞的极性离子转运主动维持的，不是被动产生或一次性消耗性的；只要细胞存活且离子泵功能正常，撤除外部干预后，自身系统可以重新建立 TEP。这与&#34;TEP 是动态维护的生理信号&#34;这一核心机制吻合。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o4" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">正确。ENaC 介导的 Na⁺ 吸收对维持内源跨上皮电位有实质贡献：动物实验中局部应用阿米洛利可使内源伤口电场降低约 50%。因此撤掉外加电位、只依赖细胞自身离子转运时，阻断 ENaC 会让内源电位差明显下降。注意这一结论只适用于内源电位由细胞自己维持的情形，不能外推到外加电压被仪器强制维持的场景。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">错误。角质形成细胞的趋电响应在约 100 mV/mm 时最佳，过高场强超出天然量级范围，细胞行为会发生变化，不存在&#34;越大越好&#34;的线性正比关系；外源电刺激必须在合适量级和方向下才可能有效，不能无限加大。 <span class="misconception">常见误区：把细胞趋电性的响应当成线性、无上限的关系，忽略了天然量级范围和最优场强阈值的存在。</span></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">正确。方向相反的跨上皮电位差会扰动连接处肌动蛋白和细胞形状，导致动态隆起和稳态破坏，这是实验已观察到的结果，与&#34;方向必须对&#34;这一机制完全一致。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o1" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">E.</span>
-          <span class="option-note-text">正确。与天然极性一致的跨上皮电位差能帮助缺陷上皮恢复汇合，这与正常伤口中内源电场引导上皮覆盖伤口的方向一致，机制吻合。 <strong>（正确）</strong></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>本题考查跨上皮电位与外加电位差的机制迁移。与天然极性一致的电位差帮助上皮汇合（a）、相反方向破坏稳态（b）、无外加电位时阻断 ENaC 会降低细胞自身维持的内源电位（d），以及存活细胞靠自身离子泵重建 TEP（e）均与已有证据和机制相符。唯一错误的是 c：趋电响应存在最优场强（约 100 mV/mm），外源电刺激不是越大越好，超出天然量级的高场强会改变细胞行为，不存在无限正比增强的关系。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q3">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 3 题</span>
-    <span class="quiz-type">单选题</span>
-    <span class="quiz-dim">概念理解</span>
-  </legend>
-
-  <p class="quiz-question">关于&#34;趋电性&#34;中细胞迁移的描述，以下哪项是正确的？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="radio" name="answer-q3" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">电场产生的电渗流（水和溶质随电场方向流动）将细胞冲向伤口，细胞自身不主动运动。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q3" value="o3" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">电场提供的能量直接分解 ATP，给细胞骨架的运动供能，所以场强越大细胞跑得越快。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q3" value="o1" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">细胞带有净电荷，在电场中受到库仑力直接推动，因此顺着电场方向运动。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q3" value="o2" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">细胞膜上的带电转运体在电场中重新分布，产生胞内信号不对称，调动肌动蛋白骨架，细胞向伤口方向主动伸出伪足迁移。</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q3">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q3">
-      <label class="confidence-option"><input type="radio" name="confidence-q3" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q3" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q3" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q3" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">D</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">错误。电渗流在上皮中确实被观察到、可能参与一部分现象，但把细胞当成被液体流冲走的被动客体就颠倒了主次：趋电迁移依赖活细胞感知方向并调动骨架，死细胞不会定向迁移。带电转运体信号通路与电渗流等物理效应的相对贡献目前尚无定论，但&#34;细胞完全被动&#34;这一理解肯定不成立。 <span class="misconception">常见误区：过度强调电渗流的被动物理效应，忽略细胞感知信号、调动骨架主动迁移这一核心，把两种机制的主次关系颠倒了。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">错误。电场不是通过直接分解 ATP 给骨架供能，而是作为方向信号被感知，细胞自己消耗代谢来的 ATP 驱动骨架运动；且响应存在最优场强，不是越大越好。 <span class="misconception">常见误区：把电场对细胞的物理作用（方向信号）与细胞的能量代谢（ATP 供能）混淆，错误地认为电场直接驱动骨架运动。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">错误。细胞并不是靠被动的库仑力推动，而是主动感知电场方向并调动骨架分子机器迁移；趋电迁移只见于活细胞，被动带电颗粒的解释无法说明这一点。 <span class="misconception">常见误区：把有生命活动的细胞趋电性混同于无生命的带电颗粒在电场中的被动漂移，忽略了细胞需要消耗 ATP、调动骨架才能迁移的主动性。</span></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">正确。趋电性的机制是：电场使膜上的带电转运体/通道在细胞两端分布不对称，这种不对称经细胞内信号通路传递，最终调制肌动蛋白骨架，驱使细胞主动伸出伪足向指定方向迁移。全程细胞在主动消耗能量。 <strong>（正确）</strong></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>趋电性的核心在于&#34;主动感知、主动迁移&#34;。细胞膜上的带电通道和转运体在电场中发生不对称重分布，导致细胞两端的胞内信号状态不同；这种不对称经信号通路传至细胞骨架，细胞向电场指定的一侧伸出伪足并爬行。整个过程细胞消耗自身 ATP，不是被电流推动，也不是单纯被电渗流冲刷——它是在读懂一个方向信号之后，自己动起来的。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q4">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 4 题</span>
-    <span class="quiz-type">单选题</span>
-    <span class="quiz-dim">概念理解</span>
-  </legend>
-
-  <p class="quiz-question">伤口处的电场场强最强的位置在哪里？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="radio" name="answer-q4" value="o3" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">距离伤口最远的完整表皮区域，因为那里离子泵最活跃、TEP 最高。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q4" value="o1" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">伤口正中心，因为那里电流汇聚最多。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q4" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">伤口深处的真皮层，因为皮下组织导电性好，电流密度更大。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q4" value="o2" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">伤口边缘到周围完整表皮的过渡区，因为那里电位从接近 0 mV 迅速升至完整表皮的 20–50 mV，梯度最陡。</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q4">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q4">
-      <label class="confidence-option"><input type="radio" name="confidence-q4" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q4" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q4" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q4" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">D</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">错误。场强描述的是电压的空间变化率，而非电压的绝对高低；远离伤口的完整表皮各处 TEP 相近（约 20–50 mV），彼此之间几乎没有横向梯度，场强反而接近零。 <span class="misconception">常见误区：把&#34;电位高&#34;与&#34;场强大&#34;混淆，误认为 TEP 最高的地方场强也最大，忽略了场强是电位的空间导数（梯度），需要两点之间存在差值才能产生。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">错误。伤口正中心的 TEP 已经被低电阻通路拉平至约 0 mV，恰恰是电位最低、相对均匀的区域；电场（电压梯度）最强的位置是电位变化最陡的地方，而不是电位最低的中心。 <span class="misconception">常见误区：把&#34;电流汇聚&#34;和&#34;场强最大&#34;画等号，误认为伤口中心因为是电流&#34;终点&#34;所以场强最强，忽略了场强等于电位梯度而非电位绝对值的概念。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">错误。内源伤口电场是沿皮肤表面横向分布的电位梯度，不是垂直向下的场；导电性好也不等于场强更强，场强取决于电位梯度，而不是组织的导电能力。 <span class="misconception">常见误区：把导电性好误解为&#34;电场更强&#34;，混淆了导电性（影响电流密度）和电场强度（取决于电位梯度）的关系，同时忽略了伤口电场的横向性质。</span></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">正确。电场强度等于电压梯度（单位距离上的电位差），伤口中心约 0 mV、周围完整表皮约 20–50 mV，两者之间的过渡区是电位变化最快、梯度最陡的地方，因此也是场强最高的区域。 <strong>（正确）</strong></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>电场强度定义为单位距离上的电位差（即电压梯度）。伤口中心的 TEP 被低电阻通路拉至约 0 mV，远处完整表皮维持约 20–50 mV，两者之间存在从低到高的电位过渡。梯度最陡（单位距离电位变化最大）的位置是伤口边缘到完整表皮的过渡区，而不是伤口中心，也不是远处的完整皮肤。这就是为什么修复细胞感受到的场强最强点在伤口边缘附近，而不是在伤口正中。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q5">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 5 题</span>
-    <span class="quiz-type">单选题</span>
-    <span class="quiz-dim">概念理解</span>
-  </legend>
-
-  <p class="quiz-question">关于慢性伤口（如糖尿病足溃疡）迟迟不愈合与电场信号的关系，以下哪项判断最准确？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="radio" name="answer-q5" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">只要组织还存活，不论缺血、感染多严重，恢复电场信号就足以让慢性伤口愈合。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q5" value="o1" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">慢性伤口不愈合的唯一原因就是伤口电场减弱，只要恢复电场就能治愈。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q5" value="o2" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">糖尿病伤口的高炎症微环境会干扰修复，电场可能是其中一个受损环节；外源电刺激或重塑电场可改善部分指标，但电场减弱是否独立解释不愈合目前尚无定论。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q5" value="o3" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">电场对伤口愈合完全没有实质意义，外源电刺激改善愈合的结果只是安慰剂效应。</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q5">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q5">
-      <label class="confidence-option"><input type="radio" name="confidence-q5" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q5" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q5" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q5" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">C</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">错误。即使细胞存活，严重缺血、感染和炎症失控的情况下，单靠电场信号也不足以驱动愈合；电场是引导线索，不是唯一决定因素，更无法替代血供、免疫调控和组织存活等必要条件。 <span class="misconception">常见误区：高估了电场信号的充分条件作用，把电场理解为只要信号恢复就能独立修复一切的&#34;万能开关&#34;，忽略了其他必要生理条件。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">错误。慢性伤口是多因素共同作用的结果，包括缺血、缺氧、持续炎症、M1 巨噬细胞占优、血管生成障碍等；电场是修复网络中的一环，而非唯一原因；在纯缺血坏死或无存活细胞的伤口中，单靠恢复电场信号无法驱动修复。 <span class="misconception">常见误区：把电场视为伤口愈合的唯一决定因素，把相关性（电场干预可改善部分指标）误解为充分且唯一的因果关系，忽略了其他多重病理机制的并存。</span></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">正确。糖尿病伤口以持续高炎症和 M1 型巨噬细胞占优为特征，重塑电场的干预可以改善 M1→M2 转换和血管生成，但目前尚不能证明电场减弱能独立解释慢性伤口不愈合；这是多因素交织的问题，电场只是其中一个可干预的环节。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">错误。有实验证据显示电场干预可以推动巨噬细胞极化转换、促进血管生成和清除氧化应激，且阻断钠通道降低内源电场会削弱伤口电场信号；这些结果有机制层面的支撑，不是安慰剂效应。 <span class="misconception">常见误区：走向另一个极端，全盘否定电场在伤口修复中的真实生理作用，忽略了现有的机制性实验证据。</span></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>慢性伤口不愈合是多因素交织的结果：缺血、缺氧、持续炎症、M1 型巨噬细胞长期占优、血管生成障碍，以及可能的电场信号紊乱，彼此相互加剧。电场干预可在实验中改善部分指标（如巨噬细胞极化、血管新生），说明电场是修复网络里真实的一环。但目前没有证据表明电场减弱能独立解释慢性伤口不愈合，因果关系与各因素的相对权重仍是开放问题；在纯缺血坏死或严重感染的情形下，单靠恢复电场信号也不足以驱动修复。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q6">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 6 题</span>
-    <span class="quiz-type">单选题</span>
-    <span class="quiz-dim">机制理解</span>
-  </legend>
-
-  <p class="quiz-question">临床上有一类&#34;电刺激促伤口愈合&#34;的设备，向伤口区域施加外部直流电场。以下关于它与内源伤口电场的比较，哪项说法最准确？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="radio" name="answer-q6" value="o2" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">两者都涉及电场对细胞迁移方向的引导这一类作用，但内源电场由皮肤自身离子泵动态产生，外源刺激来自外接电源，量级与空间分布不同，使用时还需关注方向是否与天然极性一致。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q6" value="o1" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">两者的电场来源相同，外源设备只是放大了皮肤自己产生的 TEP，本质完全等价。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q6" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">内源伤口电场是交流电，外源电刺激是直流电，两者作用机制完全不同，没有共同通路。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q6" value="o3" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">外源电刺激可以完全替代皮肤的 TEP，只要接上设备，即使皮肤离子泵全部失效，伤口照样能愈合。</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q6">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q6">
-      <label class="confidence-option"><input type="radio" name="confidence-q6" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q6" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q6" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q6" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">A</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">正确。两者都属于&#34;电场影响细胞行为&#34;这一类现象，但不能说成&#34;共享同一条信号通路&#34;：内源伤口电场由生理离子泵动态维持，外源刺激需要外接电源和电路，量级、时间与空间分布由仪器设定；方向上须与天然极性一致，反向会扰乱稳态。外源电刺激促进愈合的具体机制尚不完全清楚，因此两者不能简单等同。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">错误。内源伤口电场来自皮肤自身的极性离子泵和通道，是生理机器主动维持的动态信号；外源电刺激来自体外电源，空间分布、时间模式和量级与内源场不同，不能简单说是&#34;放大&#34;或&#34;等价&#34;。 <span class="misconception">常见误区：把来源不同的两种信号混为一体，错误地认为外源刺激是内源信号的量级延伸，忽略了两者在物理来源、动态调节能力和生理背景上的差异。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">错误。内源伤口电场是因 TEP 从破口漏出而形成的稳定横向直流电场，不是交流电；这个选项先把内源场的性质说错，又用&#34;机制完全不同&#34;一刀切地否认电场影响细胞行为的可能，两端都站不住。 <span class="misconception">常见误区：错误地将内源伤口电场的性质描述为交流电，混淆了两者的基本物理特征，从而错误地否定了共同机制的存在。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">错误。皮肤离子泵不仅建立 TEP，其活性还与屏障重建和再上皮化速率相关；外源电刺激最多只能部分提供方向信号，无法替代离子泵在上皮形成与功能中的完整作用。 <span class="misconception">常见误区：把外源电场对信号通路的激活等同于对离子泵全部生理功能的完全替代，高估了电场作为单一信号的充分性。</span></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>内源伤口电场与外源电刺激都属于&#34;电场可以影响细胞行为&#34;这一类现象，但两者已知的程度并不对称：内源电场的来源（皮肤极性离子泵维持的 TEP 从破口漏出）、量级（小鼠伤口实测约每毫米一两百毫伏）和随修复进程的动态变化都有直接测量支撑；而外源电刺激促进愈合的具体机制尚不完全清楚，其量级和空间分布由仪器设定，与内源场不同。尤其要注意方向：与天然极性一致时帮助上皮汇合，反向时破坏稳态。因此两者不能简单画等号，更不是同一件事。</p>
-    </div>
-  </div>
-</fieldset>
-
-        <div class="quiz-check" aria-labelledby="quiz-check-heading">
-          <h3 class="feedback-title" id="quiz-check-heading">查看结果与解析 <span class="feedback-title-en" lang="en">Local check · 仅本页</span></h3>
-          <p class="quiz-check-note">这一步仅在本页判卷：任何人都可以点，不需要 GitHub 登录，也不会提交或写入任何仓库。点击后展开正确答案与逐项解析；修改答案或把握程度后，结果会重新隐藏，直到再次查看。</p>
-          <button type="button" class="button" id="check-answers">查看结果与解析（仅本页）</button>
-          <p class="check-result" id="check-result" role="status" aria-live="polite"></p>
-        </div>
-
-        <div class="community" id="community-feedback" data-community-feedback aria-labelledby="community-heading">
+</form>        <div class="community" id="community-feedback" data-community-feedback aria-labelledby="community-heading">
           <h3 class="feedback-title" id="community-heading">提交到我的学习档案 <span class="feedback-title-en" lang="en">Community</span></h3>
-          <p class="feedback-note">仅站主可用。使用 GitHub 登录并主动提交后，作答和完整的难度自评会写入私有学习档案，用于调整后续文章的讲解深度。</p>
+          <p class="feedback-note">仅站主可用。使用 GitHub 登录并主动提交后，问卷会写入私有学习档案。再次提交会替换这篇文章的上一次反馈。</p>
           <p class="community-identity" id="community-identity" hidden>
             <span class="community-dot" aria-hidden="true"></span><span>已登录 </span><strong id="community-login"></strong>
           </p>
@@ -727,13 +364,13 @@
             <a class="button button-quiet" id="community-signin" href="https://cee-horizons-feedback.shiki-no-omusubi.workers.dev/api/auth/login" hidden>使用 GitHub 登录</a>
           </div>
           <p id="community-status" class="export-status" role="status" aria-live="polite">正在确认登录状态…</p>
-          <p class="community-privacy">页面脚本不读取、不保存任何登录令牌：登录状态由学习档案服务通过浏览器 Cookie 维护。</p>
-          <noscript><p class="feedback-note">登录与提交需要启用 JavaScript；本地导出同样依赖脚本，但文章、公式与解析在停用脚本时仍可完整阅读。</p></noscript>
+          <p class="community-privacy">登录状态通过 Cookie 或当前标签页的临时凭据维护。</p>
+          <noscript><p class="feedback-note">登录与提交需要启用 JavaScript；本地导出同样依赖脚本，但文章和公式在停用脚本时仍可完整阅读。</p></noscript>
         </div>
 
         <div class="feedback-export" id="feedback-export">
-          <h3 class="feedback-title">导出本次作答 <span class="feedback-title-en" lang="en">Local export · 用于提交</span></h3>
-          <p class="feedback-note">下载或复制 JSON 都不会上传。文件只包含已作答或标记过的题目，两项难度自评都填写后才会包含 difficulty_ratings。安装引擎后，可在终端提交这份文件。</p>
+          <h3 class="feedback-title">导出问卷 <span class="feedback-title-en" lang="en">Local export · 用于提交</span></h3>
+          <p class="feedback-note">下载或复制 JSON 都不会上传。文件包含文章编号、导出时间和问卷选项。安装引擎后，可在终端提交这份文件。</p>
           <div class="export-actions">
             <button type="button" class="button" id="export-feedback">下载反馈 JSON</button>
             <button type="button" class="button button-quiet" id="copy-feedback">复制反馈 JSON</button>
@@ -946,7 +583,7 @@
         <div class="footer-brand">
           <p class="footer-title">Horizons · 每日博物</p>
           <p class="footer-motto">每天，向一个值得理解的问题多走一步。</p>
-          <p class="footer-note">由认知演化引擎编写。每篇附有出处与自测，读完后可以试着用新学到的原理解释另一个现象。</p>
+          <p class="footer-note">由认知演化引擎编写。每篇附有出处与读后问卷，读完后可以试着用新学到的原理解释另一个现象。</p>
         </div>
         <nav class="footer-nav" aria-label="页脚导航">
           <p class="footer-label">栏目 <span lang="en">Index</span></p>
@@ -974,7 +611,7 @@
       </div>
       <p class="footer-legal">
         <span>© <span data-site-year>2026</span> Horizons · 每日博物</span>
-<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-31T08:33:01Z">2026-12-31</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 原创正文保留所有权利并适用 No Capture · 第三方图片按图注许可使用</span>
+<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-31T11:28:15Z">2026-12-31</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 原创正文保留所有权利并适用 No Capture · 第三方图片按图注许可使用</span>
         <span class="footer-sep" aria-hidden="true">/</span><span>本站政策：<a href="https://hisoutenshi.uk/terms-and-conditions/" target="_blank" rel="noopener noreferrer">服务条款</a> · <a href="https://hisoutenshi.uk/privacy-policy/" target="_blank" rel="noopener noreferrer">隐私政策</a> · <a href="https://hisoutenshi.uk/terms-and-conditions/#content-license" target="_blank" rel="noopener noreferrer">文本许可</a></span>
         <span class="footer-sep" aria-hidden="true">/</span><span class="footer-end" lang="en">HORIZONS</span>
       </p>
@@ -983,7 +620,7 @@
 
   <script src="/horizons/static/vendor/katex/katex.min.js?v=fa140498" defer></script>
   <script src="/horizons/static/vendor/katex/contrib/auto-render.min.js?v=e5372d19" defer></script>
-  <script src="/horizons/static/js/site.js?v=be35dc70" defer></script>
-  <script src="/horizons/static/js/community.js?v=3a014dab" defer></script>
+  <script src="/horizons/static/js/site.js?v=74db197a" defer></script>
+  <script src="/horizons/static/js/community.js?v=46597b1c" defer></script>
 </body>
 </html>

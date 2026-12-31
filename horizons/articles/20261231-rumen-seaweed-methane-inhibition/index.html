@@ -24,7 +24,7 @@
   <link rel="icon" href="/horizons/static/favicon.svg?v=001c713d" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" href="/horizons/static/img/share-logo.png?v=4308c4cd">
   <link rel="stylesheet" href="/horizons/static/vendor/katex/katex.min.css?v=00e0b094">
-  <link rel="stylesheet" href="/horizons/static/css/style.css?v=9ea0c2b7">
+  <link rel="stylesheet" href="/horizons/static/css/style.css?v=1d5934ab">
   <script type="application/json" id="community-config">{"api_base": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev", "enabled": true, "oauth_login_url": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev/api/auth/login", "site_origin": "https://hisoutenshi.uk"}</script>
 </head>
 <body class="page page-article">
@@ -74,7 +74,8 @@
   <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></svg>
   约 7 分钟
 </span>
-<a href="#quiz-root">6 题自测 ↓</a>          <a href="#sources">参考资料 ↓</a>
+          <a href="#survey-root">读后反馈 ↓</a>
+          <a href="#sources">参考资料 ↓</a>
         </nav>
       </div>
       <img class="cover" src="/horizons/static/img/horizons/blossom.webp?v=17f07aff" alt="" width="1440" height="960">
@@ -93,7 +94,7 @@
           <span class="rail-meter-value num" id="reading-percent">0%</span>
         </div>
         <nav class="rail-jumps" aria-label="读后导航">
-<a href="#concepts">核心概念</a>          <a href="#quiz-root">读后自测</a><a href="#sources">参考资料</a>
+<a href="#concepts">核心概念</a>          <a href="#survey-root">读后反馈</a><a href="#sources">参考资料</a>
         </nav>
         <a class="rail-top" href="#main"><span aria-hidden="true">↑</span> 回到页首</a>
       </div>
@@ -231,473 +232,118 @@
         <p class="section-note">在<a href="/horizons/knowledge/">知识索引</a>中查看相关概念和出处。</p>
       </section>
 
-      <section class="article-section quiz-section" id="quiz-root" data-article-id="20261231-rumen-seaweed-methane-inhibition" aria-labelledby="quiz-heading">
-        <h2 id="quiz-heading" class="block-title">读后自测 <span class="block-title-en" lang="en">Self-check</span><span class="quiz-mode-tag">自愿作答</span></h2>
-        <p class="quiz-intro">试着用刚读到的原理解决新问题。可以跳过任何一题，做完后在本页查看逐项解析。无需登录，答案不会自动上传。</p>
-        <p class="quiz-count" id="quiz-count" aria-live="polite"></p>
-
-        <div class="difficulty-ratings" data-role="difficulty-ratings" role="group" aria-labelledby="difficulty-heading">
-          <h3 class="difficulty-heading" id="difficulty-heading">开始前，先给两个刻度 <span class="difficulty-heading-en" lang="en">Before you start</span></h3>
-          <p class="difficulty-hint">1 = 最容易，5 = 最难。这两项只用于调整后续文章的讲解深度与先修桥接，不参与本页判卷；两项都选后，才会随下方反馈一起提交。</p>
-          <fieldset class="rating-question" data-rating="knowledge">
-            <legend>本文章的选题知识点难度如何？</legend>
-            <div class="rating-scale">
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="1" data-role="difficulty-rating" data-dimension="knowledge" data-label="早就学过"><span class="rating-label"><span class="rating-num">1</span>早就学过</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="2" data-role="difficulty-rating" data-dimension="knowledge" data-label="有一定基础"><span class="rating-label"><span class="rating-num">2</span>有一定基础</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="3" data-role="difficulty-rating" data-dimension="knowledge" data-label="似懂非懂"><span class="rating-label"><span class="rating-num">3</span>似懂非懂</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="4" data-role="difficulty-rating" data-dimension="knowledge" data-label="背景较少"><span class="rating-label"><span class="rating-num">4</span>背景较少</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="5" data-role="difficulty-rating" data-dimension="knowledge" data-label="难如天书"><span class="rating-label"><span class="rating-num">5</span>难如天书</span></label>
-            </div>
-          </fieldset>
-          <fieldset class="rating-question" data-rating="language">
-            <legend>本文章的讲解语言难度如何？</legend>
-            <div class="rating-scale">
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="1" data-role="difficulty-rating" data-dimension="language" data-label="非常轻松"><span class="rating-label"><span class="rating-num">1</span>非常轻松</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="2" data-role="difficulty-rating" data-dimension="language" data-label="比较流畅"><span class="rating-label"><span class="rating-num">2</span>比较流畅</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="3" data-role="difficulty-rating" data-dimension="language" data-label="难度适中"><span class="rating-label"><span class="rating-num">3</span>难度适中</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="4" data-role="difficulty-rating" data-dimension="language" data-label="比较吃力"><span class="rating-label"><span class="rating-num">4</span>比较吃力</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="5" data-role="difficulty-rating" data-dimension="language" data-label="晦涩难读"><span class="rating-label"><span class="rating-num">5</span>晦涩难读</span></label>
-            </div>
-          </fieldset>
-          <p class="difficulty-status" id="difficulty-status" role="status" aria-live="polite">尚未填写（可跳过）。</p>
-        </div>
-
-        <div class="quiz-objective-heading">
-          <h3 class="block-title">客观题 <span class="block-title-en" lang="en">Objective check</span></h3>
-          <p class="difficulty-hint">单选题与多选题都会出现；选项在每次打开页面时由本页脚本随机打乱，题面、字母与下方解析顺序保持一致。</p>
-        </div>
-
-        <fieldset class="quiz-item" data-question-id="q1">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 1 题</span>
-    <span class="quiz-type">多选题（全部选对得分）</span>
-    <span class="quiz-dim">概念理解</span>
-  </legend>
-
-  <p class="quiz-question">关于牛打嗝中甲烷的来源，以下哪几项描述是正确的？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q1" value="o3" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">产甲烷菌把氢和二氧化碳结合，生成甲烷，甲烷随打嗝排出体外。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q1" value="o2" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">瘤胃微生物在发酵纤维时会产出代谢氢，这些氢是甲烷的直接来源。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q1" value="o1" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">甲烷是牛的消化腺直接分解草料后产生的气体。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q1" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">甲烷主要来自反刍动物的肠道末端发酵，不是瘤胃。</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q1">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q1">
-      <label class="confidence-option"><input type="radio" name="confidence-q1" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q1" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q1" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q1" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
+      <section class="article-section survey" id="survey-root" data-article-id="20261231-rumen-seaweed-methane-inhibition" aria-labelledby="survey-heading">
+<h2 class="block-title" id="survey-heading">读后反馈 <span class="block-title-en" lang="en">Reading notes</span></h2>
+<p class="section-note">自愿填写，没有标准答案。草稿留在本机，只有主动提交才会发送。</p>
+<form id="reading-survey" autocomplete="off">
+  <fieldset class="survey-item">
+    <legend><b>01</b>阅读前，你对这些领域有多熟悉？</legend>
+    <fieldset class="survey-domain"><legend>农业、食品与兽医</legend><div class="survey-scale">
+  <label><input type="radio" name="domain-agriculture_food_veterinary" value="1"><span><b>1</b>完全陌生</span></label>
+  <label><input type="radio" name="domain-agriculture_food_veterinary" value="2"><span><b>2</b>略有耳闻</span></label>
+  <label><input type="radio" name="domain-agriculture_food_veterinary" value="3"><span><b>3</b>略有基础</span></label>
+  <label><input type="radio" name="domain-agriculture_food_veterinary" value="4"><span><b>4</b>比较熟悉</span></label>
+  <label><input type="radio" name="domain-agriculture_food_veterinary" value="5"><span><b>5</b>系统掌握</span></label>
+</div></fieldset>
+    <fieldset class="survey-domain"><legend>数学与自然科学</legend><div class="survey-scale">
+  <label><input type="radio" name="domain-math_natural_sciences" value="1"><span><b>1</b>完全陌生</span></label>
+  <label><input type="radio" name="domain-math_natural_sciences" value="2"><span><b>2</b>略有耳闻</span></label>
+  <label><input type="radio" name="domain-math_natural_sciences" value="3"><span><b>3</b>略有基础</span></label>
+  <label><input type="radio" name="domain-math_natural_sciences" value="4"><span><b>4</b>比较熟悉</span></label>
+  <label><input type="radio" name="domain-math_natural_sciences" value="5"><span><b>5</b>系统掌握</span></label>
+</div></fieldset>
+  </fieldset>
+  <fieldset class="survey-item">
+    <legend><b>02</b>本文涉及的知识难吗？</legend>
+    <div class="survey-scale">
+  <label><input type="radio" name="knowledge" value="1"><span><b>1</b>过于简单</span></label>
+  <label><input type="radio" name="knowledge" value="2"><span><b>2</b>比较简单</span></label>
+  <label><input type="radio" name="knowledge" value="3"><span><b>3</b>难度适中</span></label>
+  <label><input type="radio" name="knowledge" value="4"><span><b>4</b>有挑战性</span></label>
+  <label><input type="radio" name="knowledge" value="5"><span><b>5</b>难以理解</span></label>
+</div>
+  </fieldset>
+  <fieldset class="survey-item">
+    <legend><b>03</b>文章的语言读起来怎么样？</legend>
+    <div class="survey-scale">
+  <label><input type="radio" name="language" value="1"><span><b>1</b>过于浅白</span></label>
+  <label><input type="radio" name="language" value="2"><span><b>2</b>通俗易懂</span></label>
+  <label><input type="radio" name="language" value="3"><span><b>3</b>恰到好处</span></label>
+  <label><input type="radio" name="language" value="4"><span><b>4</b>略显晦涩</span></label>
+  <label><input type="radio" name="language" value="5"><span><b>5</b>很难读懂</span></label>
+</div>
+  </fieldset>
+  <fieldset class="survey-item">
+    <legend><b>04</b>读完后，你对核心原理理解到哪一步？</legend>
+    <div class="survey-scale">
+  <label><input type="radio" name="understanding" value="1"><span><b>1</b>仍不理解</span></label>
+  <label><input type="radio" name="understanding" value="2"><span><b>2</b>留下印象</span></label>
+  <label><input type="radio" name="understanding" value="3"><span><b>3</b>理解大意</span></label>
+  <label><input type="radio" name="understanding" value="4"><span><b>4</b>能讲清楚</span></label>
+  <label><input type="radio" name="understanding" value="5"><span><b>5</b>迁移推演</span></label>
+</div>
+  </fieldset>
+  <fieldset class="survey-item">
+    <legend><b>05</b>这篇文章给你带来了多少新认识？</legend>
+    <div class="survey-scale">
+  <label><input type="radio" name="gain" value="1"><span><b>1</b>几乎没有</span></label>
+  <label><input type="radio" name="gain" value="2"><span><b>2</b>补充细节</span></label>
+  <label><input type="radio" name="gain" value="3"><span><b>3</b>学到新知</span></label>
+  <label><input type="radio" name="gain" value="4"><span><b>4</b>建立联系</span></label>
+  <label><input type="radio" name="gain" value="5"><span><b>5</b>重构认识</span></label>
+</div>
+  </fieldset>
+  <fieldset class="survey-item">
+    <legend><b>06</b>你希望这篇文章讲到多深？</legend>
+    <div class="survey-scale">
+  <label><input type="radio" name="depth" value="1"><span><b>1</b>大幅简化</span></label>
+  <label><input type="radio" name="depth" value="2"><span><b>2</b>稍浅一些</span></label>
+  <label><input type="radio" name="depth" value="3"><span><b>3</b>维持现状</span></label>
+  <label><input type="radio" name="depth" value="4"><span><b>4</b>再深入些</span></label>
+  <label><input type="radio" name="depth" value="5"><span><b>5</b>大幅深入</span></label>
+</div>
+  </fieldset>
+  <fieldset class="survey-item">
+    <legend><b>07</b>这篇文章在多大程度上激发了你的好奇心？</legend>
+    <div class="survey-scale">
+  <label><input type="radio" name="curiosity" value="1"><span><b>1</b>毫无波澜</span></label>
+  <label><input type="radio" name="curiosity" value="2"><span><b>2</b>稍有兴趣</span></label>
+  <label><input type="radio" name="curiosity" value="3"><span><b>3</b>产生疑问</span></label>
+  <label><input type="radio" name="curiosity" value="4"><span><b>4</b>想查资料</span></label>
+  <label><input type="radio" name="curiosity" value="5"><span><b>5</b>持续探索</span></label>
+</div>
+  </fieldset>
+  <fieldset class="survey-item survey-multi">
+    <legend><b>08</b>这篇文章有哪些值得改进的地方？<small>多选</small></legend>
+    <label><input type="checkbox" name="issues" value="none"><span>没有特别需要指出的问题</span></label>
+    <div class="survey-group"><strong>知识基础</strong><div>
+<label><input type="checkbox" name="issues" value="missing_basics"><span>前置知识不足</span></label><label><input type="checkbox" name="issues" value="too_basic"><span>基础知识解释过多</span></label>    </div></div>
+    <div class="survey-group"><strong>讲解逻辑</strong><div>
+<label><input type="checkbox" name="issues" value="logic"><span>因果链跳跃</span></label><label><input type="checkbox" name="issues" value="mechanism"><span>关键机制解释不足</span></label><label><input type="checkbox" name="issues" value="limits"><span>缺少适用边界</span></label>    </div></div>
+    <div class="survey-group"><strong>语言表达</strong><div>
+<label><input type="checkbox" name="issues" value="jargon"><span>术语过多</span></label><label><input type="checkbox" name="issues" value="obscure"><span>表达晦涩</span></label><label><input type="checkbox" name="issues" value="casual"><span>过于口语化</span></label><label><input type="checkbox" name="issues" value="repetition"><span>重复啰嗦</span></label>    </div></div>
+    <div class="survey-group"><strong>内容组织</strong><div>
+<label><input type="checkbox" name="issues" value="structure"><span>结构混乱</span></label><label><input type="checkbox" name="issues" value="long"><span>篇幅过长</span></label><label><input type="checkbox" name="issues" value="short"><span>篇幅过短</span></label><label><input type="checkbox" name="issues" value="focus"><span>重点不突出</span></label>    </div></div>
+    <div class="survey-group"><strong>直观理解</strong><div>
+<label><input type="checkbox" name="issues" value="example"><span>缺少实例</span></label><label><input type="checkbox" name="issues" value="visual"><span>缺少图示</span></label><label><input type="checkbox" name="issues" value="analogy"><span>类比不恰当</span></label>    </div></div>
+    <div class="survey-group"><strong>内容价值</strong><div>
+<label><input type="checkbox" name="issues" value="novelty"><span>缺乏新意</span></label><label><input type="checkbox" name="issues" value="vague"><span>内容空泛</span></label><label><input type="checkbox" name="issues" value="duplicate"><span>与已有文章重复</span></label>    </div></div>
+    <div class="survey-group"><strong>可信程度</strong><div>
+<label><input type="checkbox" name="issues" value="accuracy"><span>事实存疑</span></label><label><input type="checkbox" name="issues" value="evidence"><span>证据不足</span></label><label><input type="checkbox" name="issues" value="overclaim"><span>推论过度</span></label>    </div></div>
+  </fieldset>
+  <fieldset class="survey-item survey-multi">
+    <legend><b>09</b>读完后，你的认识发生了哪些变化？<small>多选</small></legend>
+    <div class="survey-changes">
+<label><input type="checkbox" name="changes" value="facts"><span>知道了以前不知道的事实</span></label><label><input type="checkbox" name="changes" value="principles"><span>理解了以前只知道结论的原理</span></label><label><input type="checkbox" name="changes" value="correction"><span>纠正了原有的错误认识</span></label><label><input type="checkbox" name="changes" value="connections"><span>将原本孤立的知识联系了起来</span></label><label><input type="checkbox" name="changes" value="perspective"><span>获得了看待问题的新视角</span></label><label><input type="checkbox" name="changes" value="explain"><span>能够解释更多现实中的现象</span></label><label><input type="checkbox" name="changes" value="transfer"><span>能够将原理迁移到其他领域</span></label><label><input type="checkbox" name="changes" value="boundaries"><span>意识到了原有认识的适用边界</span></label>      <label><input type="checkbox" name="changes" value="none"><span>没有明显的认知变化</span></label>
     </div>
-    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
+  </fieldset>
+  <div class="survey-end">
+    <span id="survey-status" role="status"></span>
+    <button type="reset">清空本机草稿</button>
   </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">A、B</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-correct" data-option-id="o3" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">正确。产甲烷菌是专门利用氢的古菌，它们将氢与二氧化碳还原为甲烷，甲烷随嗳气和呼吸排出。这是整条因果链的最后一步。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">正确。微生物发酵纤维素、半纤维素时会释放大量代谢氢（溶解氢及甲酸、甲醇等载体形式），这些氢随后被产甲烷菌转化为甲烷。这是甲烷生成链条中不可缺少的一环。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">这个说法不正确。牛的消化腺几乎无法拆解草料中的纤维素，甲烷不是牛的消化酶直接产生的，而是瘤胃微生物发酵过程中的产物。 <span class="misconception">常见误区：把甲烷的来源归于牛自身的消化酶，忽视了瘤胃微生物在纤维分解中的核心作用。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">这个说法不正确。牛的肠道后段也有少量发酵，但反刍动物甲烷排放的绝大部分来自瘤胃发酵，而非肠道末端。把来源归于肠道末端会严重误判排放的来路。 <span class="misconception">常见误区：把反刍动物甲烷的主要来源误判为肠道后段，混淆了反刍动物与单胃动物甲烷排放位置的区别。</span></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>牛自身不能拆解纤维素，依靠瘤胃微生物发酵。发酵产生挥发性脂肪酸供牛利用，同时释放代谢氢。产甲烷菌再把氢还原为甲烷，经打嗝排出。整条链是：纤维→微生物发酵→代谢氢→产甲烷菌→甲烷→嗳气排出。甲烷不是牛的消化酶产生的，主要来源也不是肠道末端。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q2">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 2 题</span>
-    <span class="quiz-type">多选题（全部选对得分）</span>
-    <span class="quiz-dim">机制理解</span>
-  </legend>
-
-  <p class="quiz-question">关于代谢氢在瘤胃发酵中的角色，以下哪几项描述符合实际机制？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q2" value="o3" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">日粮里乙酸生成比例高时，会产出更多氢；而丙酸的生成路径则消耗部分氢。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q2" value="o1" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">氢是发酵不可避免的副产物，同时也必须被及时清除，否则会压制发酵继续进行。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q2" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">挥发性脂肪酸和甲烷的生成与氢代谢完全独立，互不影响。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q2" value="o2" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">氢可以在瘤胃中无限积累，不会影响发酵过程，只是最终随打嗝排出。</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q2">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q2">
-      <label class="confidence-option"><input type="radio" name="confidence-q2" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q2" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q2" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q2" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">A、B</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-correct" data-option-id="o3" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">正确。乙酸生成途径释放更多代谢氢，丙酸生成途径会消耗一部分氢。因此，日粮中粗料与精料的比例，通过改变挥发性脂肪酸的比例，直接影响瘤胃的氢代谢背景。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o1" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">正确。微生物发酵纤维时不可避免地产出氢，而氢若在瘤胃中积累会抑制发酵进程。产甲烷菌正是通过消耗氢来维持发酵的正常运转，这就是氢的双重角色。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">这个说法不正确。挥发性脂肪酸谱（乙酸、丙酸、丁酸的比例）和甲烷生成都与氢代谢高度相关。乙酸生成释放氢，丙酸生成消耗氢，甲烷生成也消耗氢，三者共同构成一个相互关联的氢代谢网络。 <span class="misconception">常见误区：把挥发性脂肪酸生成与甲烷生成视为彼此无关的独立过程，忽视了它们都通过氢代谢相互联结。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o2" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">这个说法不正确。氢在瘤胃中积累会升高氢分压，从而抑制发酵菌群继续产出氢，进而压制整个发酵进程。正因如此，氢的清运对维持发酵平衡至关重要。 <span class="misconception">常见误区：认为氢只是惰性废气，可以无限积累而不影响发酵，忽视了氢分压升高对微生物代谢的反馈抑制。</span></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>氢在瘤胃中扮演双重角色：它是发酵不可避免的产物，同时积累过多会压制发酵继续进行。产甲烷菌把氢清走，维持发酵平衡，代价是排出甲烷。日粮组成通过影响乙酸/丙酸比例，改变氢代谢背景，进而影响甲烷总产量。这三者——挥发性脂肪酸谱、氢代谢、甲烷生成——是相互联系的整体，而非独立环节。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q3">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 3 题</span>
-    <span class="quiz-type">单选题</span>
-    <span class="quiz-dim">概念理解</span>
-  </legend>
-
-  <p class="quiz-question">给肉牛饲喂红藻后，甲烷排放早期就明显下降，但产甲烷菌相对数量要过较长时间才显著减少。这说明红藻卤代物的作用机制最准确的描述是：</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="radio" name="answer-q3" value="o3" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">卤代物让所有瘤胃微生物都停止工作，使发酵整体暂停，甲烷因此减少。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q3" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">卤代物只是物理性地吸附甲烷气体，把已经产生的甲烷留在瘤胃里，所以排出量减少。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q3" value="o2" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">卤代物先抑制产甲烷菌的关键代谢功能，使甲烷生成受阻，菌群结构的改变则随后发生。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q3" value="o1" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">卤代物像广谱抗生素，把瘤胃里的产甲烷菌大量杀死，所以甲烷迅速下降。</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q3">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q3">
-      <label class="confidence-option"><input type="radio" name="confidence-q3" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q3" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q3" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q3" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">C</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">这个说法不符合实际。研究显示卤代物对挥发性脂肪酸生产没有明显负面影响，说明发酵整体并未停摆，受影响的主要是产甲烷功能，而不是所有微生物活动。 <span class="misconception">常见误区：把对产甲烷菌的选择性功能抑制误解为对所有瘤胃微生物的全面抑制。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">这个说法与机制不符。卤代物作用于产甲烷菌的代谢过程，抑制的是甲烷的生成，而非物理吸附已生成的甲烷。从氢气排出量大幅提高这一现象也可以看出，原来用于生成甲烷的氢改走了别的出路。 <span class="misconception">常见误区：把对代谢过程的抑制误解为对气体产物的物理吸附，混淆了减少生成与减少排放的机制差异。</span></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">正确。观察到的现象——甲烷排放早期就下降、产甲烷菌相对丰度的显著变化滞后——与&#34;功能先受抑，群落结构随后重组&#34;的描述一致。卤代物干扰的是产甲烷功能，而不是通过直接杀菌来减少甲烷。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">这个说法不符合观察到的现象。如果是大量杀死产甲烷菌，菌的数量应该与甲烷排放同步下降，但实验显示功能受抑先于菌群数量的显著变化。广谱杀菌也不能解释为何其他发酵功能基本不受影响。 <span class="misconception">常见误区：把卤代物的作用机制混同于广谱抗生素杀菌，忽视了功能抑制与菌群数量变化在时间上不同步这一关键观察。</span></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>卤代物干扰产甲烷菌的关键代谢步骤，使甲烷功能快速受抑，这就是甲烷排放早期下降的原因。而产甲烷菌相对数量的显著变化要在更长时间后才明显，说明功能抑制与菌群数量变化不在同一时间尺度。这与&#34;杀菌&#34;模式根本不同——整个瘤胃发酵继续运行，受影响的是产甲烷这一特定功能。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q4">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 4 题</span>
-    <span class="quiz-type">多选题（全部选对得分）</span>
-    <span class="quiz-dim">概念理解</span>
-  </legend>
-
-  <p class="quiz-question">关于红藻减排方案的实际边界，以下哪几项描述是有据可查的？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q4" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">体外实验室中接近95%的减排率可以直接代表放牧牛群的预期效果。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q4" value="o1" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">高剂量添加在降低甲烷的同时会使牛的干物质采食量下降，存在剂量与采食量之间的权衡。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q4" value="o3" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">放牧条件下，剂量递送不足和化合物田间降解是效果不稳定的主要原因之一。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q4" value="o2" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">日粮里粗料与精料的比例不影响减排幅度，同一剂量的海藻在任何日粮下效果相同。</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q4">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q4">
-      <label class="confidence-option"><input type="radio" name="confidence-q4" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q4" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q4" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q4" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">B、C</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">这个说法不正确。体外系统中5%添加量可减排95%，但活体肉牛试验中实际减排幅度是45%至68%，放牧条件下还可能更低。从体外到活体再到放牧，每一步都有明显衰减，不能把实验室数字直接当作牧场预期。 <span class="misconception">常见误区：把体外实验的极端减排率等同于现实条件下的预期效果，忽视了从体外到活体再到放牧条件的逐步衰减。</span></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o1" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">正确。高剂量海藻使干物质采食量下降约14%，尽管饲料转化效率提高，日增重和肉品质无显著差异，但采食量下降意味着有效剂量与安全剂量之间的窗口需要针对具体情况来确定。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o3" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">正确。放牧试验中实际溴仿摄入量只达到目标的约六成，加上田间储存降解和检测方法局限，试验后期看不到甲烷差异，这些障碍是放牧体系应用的硬瓶颈。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o2" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">这个说法不正确。日粮组成通过改变挥发性脂肪酸比例和氢代谢背景，影响同一剂量海藻的减排幅度。低粗料日粮下减排幅度更大，说明粗精比是不可忽视的调节因素。 <span class="misconception">常见误区：认为海藻减排效果与日粮无关，忽视了粗精比通过改变氢代谢背景而影响甲烷抑制效果的机制。</span></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>红藻减排方案存在多类实际边界：高剂量会压低采食量，形成剂量与采食量的权衡；日粮粗精比改变了氢代谢背景，使同一剂量在不同日粮下效果不同；放牧条件下剂量递送不足和化合物降解是独立的硬瓶颈。而体外到活体到放牧的衰减，提示不能用任何单一环境下的数字代表全部情形。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q5">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 5 题</span>
-    <span class="quiz-type">多选题（全部选对得分）</span>
-    <span class="quiz-dim">机制理解</span>
-  </legend>
-
-  <p class="quiz-question">关于&#34;长期饲喂海藻后减排效果可能下降&#34;的原因，以下哪几项描述与已有证据一致？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q5" value="o3" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">放牧条件下，剂量递送不足和化合物田间降解可能导致有效摄入量不够，使后期测不到效果。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q5" value="o2" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">放牧条件下效果后期消失，唯一原因是产甲烷菌产生了对卤代物的遗传耐药性。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q5" value="o1" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">瘤胃微生物群落会在功能受抑后逐渐重新调整，这种生态弹性适应可能是效果下降的原因之一。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q5" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">海藻本身在牛体内会被完全代谢失活，因此活性成分必然在数天内耗尽，解释了所有长期效果下降。</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q5">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q5">
-      <label class="confidence-option"><input type="radio" name="confidence-q5" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q5" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q5" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q5" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">A、C</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-correct" data-option-id="o3" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">正确。放牧试验中实际摄入量只有目标的约六成，加上溴仿在户外储存中的降解，有效剂量不足是后期无差异的重要原因。这与圈舍育肥场条件下的结论不可混同。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o2" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">这个说法过于绝对，也与证据不符。放牧试验后期无差异的主要归因是剂量不足、化合物降解和检测局限，并非产甲烷菌获得了遗传耐药性。把&#34;效果下降&#34;全部归于遗传耐药，混淆了生态弹性适应与遗传耐药两种不同机制。 <span class="misconception">常见误区：把微生物群落的生态弹性适应（群落重组、改变代谢策略）混同于个体层面的遗传耐药性，同时忽视了放牧条件下剂量不足等实际原因。</span></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o1" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">正确。研究显示微生物β多样性在处理后约3天内发生变化，提示群落结构在重组。这种生态弹性适应——菌群找到新的代谢策略——是效果随时间变化的可能解释之一。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">这个说法不符合现有证据的表述。有试验在147天内保持了相对稳定的减排效果，说明并非所有情况下活性成分都迅速耗尽。效果变化受多种因素影响，不能用单一的&#34;化合物耗尽&#34;解释所有情形。 <span class="misconception">常见误区：用&#34;活性成分耗尽&#34;这一单一解释覆盖所有长期效果变化，忽视了菌群适应、剂量维持和递送条件等多种因素的共同作用。</span></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>长期效果下降不是单一原因造成的。微生物群落的生态弹性适应——群落重组、找到新代谢策略——是一个可能机制；但放牧条件下后期无差异更主要归因于剂量不足、化合物降解和检测局限。两种原因在不同试验场景下权重不同，不能简单归结为遗传耐药或化合物耗尽。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q6">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 6 题</span>
-    <span class="quiz-type">单选题</span>
-    <span class="quiz-dim">迁移应用</span>
-  </legend>
-
-  <p class="quiz-question">假设科学家发现了另一种物质X，它进入瘤胃后能完全阻断丙酸的生成路径，使所有碳都流向乙酸。根据本文讲解的机制，最可能出现的结果是：</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="radio" name="answer-q6" value="o1" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">甲烷排放减少，因为丙酸生成被阻断，整体发酵放慢，氢产量也随之下降。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q6" value="o3" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">甲烷排放不变，因为氢的总量由纤维素的总量决定，与挥发性脂肪酸的比例无关。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q6" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">发酵完全停止，因为丙酸是维持瘤胃pH平衡的唯一物质，没有它发酵无法继续。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q6" value="o2" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">甲烷排放增加，因为乙酸生成路径释放更多氢，更多氢可供产甲烷菌利用。</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q6">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q6">
-      <label class="confidence-option"><input type="radio" name="confidence-q6" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q6" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q6" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q6" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">D</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">这个推断方向有误。丙酸的生成路径会消耗部分氢；阻断丙酸生成意味着这部分消耗氢的出路消失，氢的积累压力反而增大，而不是减少。整体发酵速率的变化也不能直接等同于氢产量的变化。 <span class="misconception">常见误区：把&#34;阻断一条消耗氢的路径&#34;误解为&#34;减少氢的总产量&#34;，混淆了氢的来源路径（发酵产氢）与氢的消耗路径（丙酸、甲烷、氢气等）。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">这个说法不正确。挥发性脂肪酸的比例直接影响氢的净产出量——乙酸路径产氢，丙酸路径耗氢。底物总量相同时，产酸比例改变会改变氢的净平衡，进而影响可供产甲烷菌利用的氢量和甲烷总产量。 <span class="misconception">常见误区：把&#34;纤维素总量决定氢总量&#34;误解为氢净产出与挥发性脂肪酸比例无关，忽视了乙酸和丙酸生成对氢的不同净效应。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">这个说法不正确。丙酸是重要的挥发性脂肪酸，但瘤胃pH的维持依赖多种缓冲机制和多种脂肪酸的共同作用，并非唯一依赖丙酸。把&#34;阻断一条路径&#34;等同于&#34;发酵完全停止&#34;是过度推断。 <span class="misconception">常见误区：过度放大丙酸在瘤胃缓冲和发酵维持中的作用，把它描述为唯一不可缺少的环节。</span></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">正确。乙酸生成路径释放更多代谢氢，丙酸生成路径消耗氢。阻断丙酸路径使所有碳流向乙酸，意味着产出更多氢、同时少了一条消耗氢的出路。在产甲烷菌功能正常的情况下，更多氢可供利用，甲烷生成量将升高。 <strong>（正确）</strong></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>乙酸生成路径释放代谢氢，丙酸生成路径消耗代谢氢。若丙酸路径被完全阻断、碳全流向乙酸，氢的净产出量会升高，同时少了丙酸路径这一消耗氢的出路。在产甲烷菌功能正常的情况下，更多氢可供利用，甲烷生成将增加。这正是&#34;日粮粗精比改变氢代谢背景&#34;这一机制的迁移应用：挥发性脂肪酸比例不是与氢独立的，而是通过释放或消耗氢深刻影响甲烷产量。</p>
-    </div>
-  </div>
-</fieldset>
-
-        <div class="quiz-check" aria-labelledby="quiz-check-heading">
-          <h3 class="feedback-title" id="quiz-check-heading">查看结果与解析 <span class="feedback-title-en" lang="en">Local check · 仅本页</span></h3>
-          <p class="quiz-check-note">这一步仅在本页判卷：任何人都可以点，不需要 GitHub 登录，也不会提交或写入任何仓库。点击后展开正确答案与逐项解析；修改答案或把握程度后，结果会重新隐藏，直到再次查看。</p>
-          <button type="button" class="button" id="check-answers">查看结果与解析（仅本页）</button>
-          <p class="check-result" id="check-result" role="status" aria-live="polite"></p>
-        </div>
-
-        <div class="community" id="community-feedback" data-community-feedback aria-labelledby="community-heading">
+</form>        <div class="community" id="community-feedback" data-community-feedback aria-labelledby="community-heading">
           <h3 class="feedback-title" id="community-heading">提交到我的学习档案 <span class="feedback-title-en" lang="en">Community</span></h3>
-          <p class="feedback-note">仅站主可用。使用 GitHub 登录并主动提交后，作答和完整的难度自评会写入私有学习档案，用于调整后续文章的讲解深度。</p>
+          <p class="feedback-note">仅站主可用。使用 GitHub 登录并主动提交后，问卷会写入私有学习档案。再次提交会替换这篇文章的上一次反馈。</p>
           <p class="community-identity" id="community-identity" hidden>
             <span class="community-dot" aria-hidden="true"></span><span>已登录 </span><strong id="community-login"></strong>
           </p>
@@ -706,13 +352,13 @@
             <a class="button button-quiet" id="community-signin" href="https://cee-horizons-feedback.shiki-no-omusubi.workers.dev/api/auth/login" hidden>使用 GitHub 登录</a>
           </div>
           <p id="community-status" class="export-status" role="status" aria-live="polite">正在确认登录状态…</p>
-          <p class="community-privacy">页面脚本不读取、不保存任何登录令牌：登录状态由学习档案服务通过浏览器 Cookie 维护。</p>
-          <noscript><p class="feedback-note">登录与提交需要启用 JavaScript；本地导出同样依赖脚本，但文章、公式与解析在停用脚本时仍可完整阅读。</p></noscript>
+          <p class="community-privacy">登录状态通过 Cookie 或当前标签页的临时凭据维护。</p>
+          <noscript><p class="feedback-note">登录与提交需要启用 JavaScript；本地导出同样依赖脚本，但文章和公式在停用脚本时仍可完整阅读。</p></noscript>
         </div>
 
         <div class="feedback-export" id="feedback-export">
-          <h3 class="feedback-title">导出本次作答 <span class="feedback-title-en" lang="en">Local export · 用于提交</span></h3>
-          <p class="feedback-note">下载或复制 JSON 都不会上传。文件只包含已作答或标记过的题目，两项难度自评都填写后才会包含 difficulty_ratings。安装引擎后，可在终端提交这份文件。</p>
+          <h3 class="feedback-title">导出问卷 <span class="feedback-title-en" lang="en">Local export · 用于提交</span></h3>
+          <p class="feedback-note">下载或复制 JSON 都不会上传。文件包含文章编号、导出时间和问卷选项。安装引擎后，可在终端提交这份文件。</p>
           <div class="export-actions">
             <button type="button" class="button" id="export-feedback">下载反馈 JSON</button>
             <button type="button" class="button button-quiet" id="copy-feedback">复制反馈 JSON</button>
@@ -921,7 +567,7 @@
         <div class="footer-brand">
           <p class="footer-title">Horizons · 每日博物</p>
           <p class="footer-motto">每天，向一个值得理解的问题多走一步。</p>
-          <p class="footer-note">由认知演化引擎编写。每篇附有出处与自测，读完后可以试着用新学到的原理解释另一个现象。</p>
+          <p class="footer-note">由认知演化引擎编写。每篇附有出处与读后问卷，读完后可以试着用新学到的原理解释另一个现象。</p>
         </div>
         <nav class="footer-nav" aria-label="页脚导航">
           <p class="footer-label">栏目 <span lang="en">Index</span></p>
@@ -949,7 +595,7 @@
       </div>
       <p class="footer-legal">
         <span>© <span data-site-year>2026</span> Horizons · 每日博物</span>
-<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-31T08:33:01Z">2026-12-31</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 原创正文保留所有权利并适用 No Capture · 第三方图片按图注许可使用</span>
+<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-31T11:28:15Z">2026-12-31</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 原创正文保留所有权利并适用 No Capture · 第三方图片按图注许可使用</span>
         <span class="footer-sep" aria-hidden="true">/</span><span>本站政策：<a href="https://hisoutenshi.uk/terms-and-conditions/" target="_blank" rel="noopener noreferrer">服务条款</a> · <a href="https://hisoutenshi.uk/privacy-policy/" target="_blank" rel="noopener noreferrer">隐私政策</a> · <a href="https://hisoutenshi.uk/terms-and-conditions/#content-license" target="_blank" rel="noopener noreferrer">文本许可</a></span>
         <span class="footer-sep" aria-hidden="true">/</span><span class="footer-end" lang="en">HORIZONS</span>
       </p>
@@ -958,7 +604,7 @@
 
   <script src="/horizons/static/vendor/katex/katex.min.js?v=fa140498" defer></script>
   <script src="/horizons/static/vendor/katex/contrib/auto-render.min.js?v=e5372d19" defer></script>
-  <script src="/horizons/static/js/site.js?v=be35dc70" defer></script>
-  <script src="/horizons/static/js/community.js?v=3a014dab" defer></script>
+  <script src="/horizons/static/js/site.js?v=74db197a" defer></script>
+  <script src="/horizons/static/js/community.js?v=46597b1c" defer></script>
 </body>
 </html>

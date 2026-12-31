@@ -24,7 +24,7 @@
   <link rel="icon" href="/horizons/static/favicon.svg?v=001c713d" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" href="/horizons/static/img/share-logo.png?v=4308c4cd">
   <link rel="stylesheet" href="/horizons/static/vendor/katex/katex.min.css?v=00e0b094">
-  <link rel="stylesheet" href="/horizons/static/css/style.css?v=9ea0c2b7">
+  <link rel="stylesheet" href="/horizons/static/css/style.css?v=1d5934ab">
   <script type="application/json" id="community-config">{"api_base": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev", "enabled": true, "oauth_login_url": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev/api/auth/login", "site_origin": "https://hisoutenshi.uk"}</script>
 </head>
 <body class="page page-article">
@@ -75,7 +75,8 @@
   <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></svg>
   约 6 分钟
 </span>
-<a href="#quiz-root">6 题自测 ↓</a>          <a href="#sources">参考资料 ↓</a>
+          <a href="#survey-root">读后反馈 ↓</a>
+          <a href="#sources">参考资料 ↓</a>
         </nav>
       </div>
       <img class="cover" src="/horizons/static/img/horizons/dunes.webp?v=277854f4" alt="" width="1440" height="960">
@@ -94,7 +95,7 @@
           <span class="rail-meter-value num" id="reading-percent">0%</span>
         </div>
         <nav class="rail-jumps" aria-label="读后导航">
-<a href="#concepts">核心概念</a>          <a href="#quiz-root">读后自测</a><a href="#sources">参考资料</a>
+<a href="#concepts">核心概念</a>          <a href="#survey-root">读后反馈</a><a href="#sources">参考资料</a>
         </nav>
         <a class="rail-top" href="#main"><span aria-hidden="true">↑</span> 回到页首</a>
       </div>
@@ -246,473 +247,125 @@
         <p class="section-note">在<a href="/horizons/knowledge/">知识索引</a>中查看相关概念和出处。</p>
       </section>
 
-      <section class="article-section quiz-section" id="quiz-root" data-article-id="20261230-yellow-light-dilemma-zone" aria-labelledby="quiz-heading">
-        <h2 id="quiz-heading" class="block-title">读后自测 <span class="block-title-en" lang="en">Self-check</span><span class="quiz-mode-tag">自愿作答</span></h2>
-        <p class="quiz-intro">试着用刚读到的原理解决新问题。可以跳过任何一题，做完后在本页查看逐项解析。无需登录，答案不会自动上传。</p>
-        <p class="quiz-count" id="quiz-count" aria-live="polite"></p>
-
-        <div class="difficulty-ratings" data-role="difficulty-ratings" role="group" aria-labelledby="difficulty-heading">
-          <h3 class="difficulty-heading" id="difficulty-heading">开始前，先给两个刻度 <span class="difficulty-heading-en" lang="en">Before you start</span></h3>
-          <p class="difficulty-hint">1 = 最容易，5 = 最难。这两项只用于调整后续文章的讲解深度与先修桥接，不参与本页判卷；两项都选后，才会随下方反馈一起提交。</p>
-          <fieldset class="rating-question" data-rating="knowledge">
-            <legend>本文章的选题知识点难度如何？</legend>
-            <div class="rating-scale">
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="1" data-role="difficulty-rating" data-dimension="knowledge" data-label="早就学过"><span class="rating-label"><span class="rating-num">1</span>早就学过</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="2" data-role="difficulty-rating" data-dimension="knowledge" data-label="有一定基础"><span class="rating-label"><span class="rating-num">2</span>有一定基础</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="3" data-role="difficulty-rating" data-dimension="knowledge" data-label="似懂非懂"><span class="rating-label"><span class="rating-num">3</span>似懂非懂</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="4" data-role="difficulty-rating" data-dimension="knowledge" data-label="背景较少"><span class="rating-label"><span class="rating-num">4</span>背景较少</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="5" data-role="difficulty-rating" data-dimension="knowledge" data-label="难如天书"><span class="rating-label"><span class="rating-num">5</span>难如天书</span></label>
-            </div>
-          </fieldset>
-          <fieldset class="rating-question" data-rating="language">
-            <legend>本文章的讲解语言难度如何？</legend>
-            <div class="rating-scale">
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="1" data-role="difficulty-rating" data-dimension="language" data-label="非常轻松"><span class="rating-label"><span class="rating-num">1</span>非常轻松</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="2" data-role="difficulty-rating" data-dimension="language" data-label="比较流畅"><span class="rating-label"><span class="rating-num">2</span>比较流畅</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="3" data-role="difficulty-rating" data-dimension="language" data-label="难度适中"><span class="rating-label"><span class="rating-num">3</span>难度适中</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="4" data-role="difficulty-rating" data-dimension="language" data-label="比较吃力"><span class="rating-label"><span class="rating-num">4</span>比较吃力</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="5" data-role="difficulty-rating" data-dimension="language" data-label="晦涩难读"><span class="rating-label"><span class="rating-num">5</span>晦涩难读</span></label>
-            </div>
-          </fieldset>
-          <p class="difficulty-status" id="difficulty-status" role="status" aria-live="polite">尚未填写（可跳过）。</p>
-        </div>
-
-        <div class="quiz-objective-heading">
-          <h3 class="block-title">客观题 <span class="block-title-en" lang="en">Objective check</span></h3>
-          <p class="difficulty-hint">单选题与多选题都会出现；选项在每次打开页面时由本页脚本随机打乱，题面、字母与下方解析顺序保持一致。</p>
-        </div>
-
-        <fieldset class="quiz-item" data-question-id="q1">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 1 题</span>
-    <span class="quiz-type">多选题（全部选对得分）</span>
-    <span class="quiz-dim">迁移应用</span>
-  </legend>
-
-  <p class="quiz-question">按文中的教学简化模型（72 km/h，反应 1.2 秒，减速度 3.2 m/s²，黄灯 3 秒，不计路口宽度和全红），黄灯亮起时车到停止线的距离为下列哪些值，会落入两难区？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q1" value="o2" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">70 米</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q1" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">90 米</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q1" value="o3" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">80 米</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q1" value="o1" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">50 米</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q1">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q1">
-      <label class="confidence-option"><input type="radio" name="confidence-q1" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q1" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q1" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q1" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
+      <section class="article-section survey" id="survey-root" data-article-id="20261230-yellow-light-dilemma-zone" aria-labelledby="survey-heading">
+<h2 class="block-title" id="survey-heading">读后反馈 <span class="block-title-en" lang="en">Reading notes</span></h2>
+<p class="section-note">自愿填写，没有标准答案。草稿留在本机，只有主动提交才会发送。</p>
+<form id="reading-survey" autocomplete="off">
+  <fieldset class="survey-item">
+    <legend><b>01</b>阅读前，你对这些领域有多熟悉？</legend>
+    <fieldset class="survey-domain"><legend>政治、法律、军事与治理</legend><div class="survey-scale">
+  <label><input type="radio" name="domain-politics_law_military_governance" value="1"><span><b>1</b>完全陌生</span></label>
+  <label><input type="radio" name="domain-politics_law_military_governance" value="2"><span><b>2</b>略有耳闻</span></label>
+  <label><input type="radio" name="domain-politics_law_military_governance" value="3"><span><b>3</b>略有基础</span></label>
+  <label><input type="radio" name="domain-politics_law_military_governance" value="4"><span><b>4</b>比较熟悉</span></label>
+  <label><input type="radio" name="domain-politics_law_military_governance" value="5"><span><b>5</b>系统掌握</span></label>
+</div></fieldset>
+    <fieldset class="survey-domain"><legend>工程、技术与信息</legend><div class="survey-scale">
+  <label><input type="radio" name="domain-engineering_technology_information" value="1"><span><b>1</b>完全陌生</span></label>
+  <label><input type="radio" name="domain-engineering_technology_information" value="2"><span><b>2</b>略有耳闻</span></label>
+  <label><input type="radio" name="domain-engineering_technology_information" value="3"><span><b>3</b>略有基础</span></label>
+  <label><input type="radio" name="domain-engineering_technology_information" value="4"><span><b>4</b>比较熟悉</span></label>
+  <label><input type="radio" name="domain-engineering_technology_information" value="5"><span><b>5</b>系统掌握</span></label>
+</div></fieldset>
+    <fieldset class="survey-domain"><legend>数学与自然科学</legend><div class="survey-scale">
+  <label><input type="radio" name="domain-math_natural_sciences" value="1"><span><b>1</b>完全陌生</span></label>
+  <label><input type="radio" name="domain-math_natural_sciences" value="2"><span><b>2</b>略有耳闻</span></label>
+  <label><input type="radio" name="domain-math_natural_sciences" value="3"><span><b>3</b>略有基础</span></label>
+  <label><input type="radio" name="domain-math_natural_sciences" value="4"><span><b>4</b>比较熟悉</span></label>
+  <label><input type="radio" name="domain-math_natural_sciences" value="5"><span><b>5</b>系统掌握</span></label>
+</div></fieldset>
+  </fieldset>
+  <fieldset class="survey-item">
+    <legend><b>02</b>本文涉及的知识难吗？</legend>
+    <div class="survey-scale">
+  <label><input type="radio" name="knowledge" value="1"><span><b>1</b>过于简单</span></label>
+  <label><input type="radio" name="knowledge" value="2"><span><b>2</b>比较简单</span></label>
+  <label><input type="radio" name="knowledge" value="3"><span><b>3</b>难度适中</span></label>
+  <label><input type="radio" name="knowledge" value="4"><span><b>4</b>有挑战性</span></label>
+  <label><input type="radio" name="knowledge" value="5"><span><b>5</b>难以理解</span></label>
+</div>
+  </fieldset>
+  <fieldset class="survey-item">
+    <legend><b>03</b>文章的语言读起来怎么样？</legend>
+    <div class="survey-scale">
+  <label><input type="radio" name="language" value="1"><span><b>1</b>过于浅白</span></label>
+  <label><input type="radio" name="language" value="2"><span><b>2</b>通俗易懂</span></label>
+  <label><input type="radio" name="language" value="3"><span><b>3</b>恰到好处</span></label>
+  <label><input type="radio" name="language" value="4"><span><b>4</b>略显晦涩</span></label>
+  <label><input type="radio" name="language" value="5"><span><b>5</b>很难读懂</span></label>
+</div>
+  </fieldset>
+  <fieldset class="survey-item">
+    <legend><b>04</b>读完后，你对核心原理理解到哪一步？</legend>
+    <div class="survey-scale">
+  <label><input type="radio" name="understanding" value="1"><span><b>1</b>仍不理解</span></label>
+  <label><input type="radio" name="understanding" value="2"><span><b>2</b>留下印象</span></label>
+  <label><input type="radio" name="understanding" value="3"><span><b>3</b>理解大意</span></label>
+  <label><input type="radio" name="understanding" value="4"><span><b>4</b>能讲清楚</span></label>
+  <label><input type="radio" name="understanding" value="5"><span><b>5</b>迁移推演</span></label>
+</div>
+  </fieldset>
+  <fieldset class="survey-item">
+    <legend><b>05</b>这篇文章给你带来了多少新认识？</legend>
+    <div class="survey-scale">
+  <label><input type="radio" name="gain" value="1"><span><b>1</b>几乎没有</span></label>
+  <label><input type="radio" name="gain" value="2"><span><b>2</b>补充细节</span></label>
+  <label><input type="radio" name="gain" value="3"><span><b>3</b>学到新知</span></label>
+  <label><input type="radio" name="gain" value="4"><span><b>4</b>建立联系</span></label>
+  <label><input type="radio" name="gain" value="5"><span><b>5</b>重构认识</span></label>
+</div>
+  </fieldset>
+  <fieldset class="survey-item">
+    <legend><b>06</b>你希望这篇文章讲到多深？</legend>
+    <div class="survey-scale">
+  <label><input type="radio" name="depth" value="1"><span><b>1</b>大幅简化</span></label>
+  <label><input type="radio" name="depth" value="2"><span><b>2</b>稍浅一些</span></label>
+  <label><input type="radio" name="depth" value="3"><span><b>3</b>维持现状</span></label>
+  <label><input type="radio" name="depth" value="4"><span><b>4</b>再深入些</span></label>
+  <label><input type="radio" name="depth" value="5"><span><b>5</b>大幅深入</span></label>
+</div>
+  </fieldset>
+  <fieldset class="survey-item">
+    <legend><b>07</b>这篇文章在多大程度上激发了你的好奇心？</legend>
+    <div class="survey-scale">
+  <label><input type="radio" name="curiosity" value="1"><span><b>1</b>毫无波澜</span></label>
+  <label><input type="radio" name="curiosity" value="2"><span><b>2</b>稍有兴趣</span></label>
+  <label><input type="radio" name="curiosity" value="3"><span><b>3</b>产生疑问</span></label>
+  <label><input type="radio" name="curiosity" value="4"><span><b>4</b>想查资料</span></label>
+  <label><input type="radio" name="curiosity" value="5"><span><b>5</b>持续探索</span></label>
+</div>
+  </fieldset>
+  <fieldset class="survey-item survey-multi">
+    <legend><b>08</b>这篇文章有哪些值得改进的地方？<small>多选</small></legend>
+    <label><input type="checkbox" name="issues" value="none"><span>没有特别需要指出的问题</span></label>
+    <div class="survey-group"><strong>知识基础</strong><div>
+<label><input type="checkbox" name="issues" value="missing_basics"><span>前置知识不足</span></label><label><input type="checkbox" name="issues" value="too_basic"><span>基础知识解释过多</span></label>    </div></div>
+    <div class="survey-group"><strong>讲解逻辑</strong><div>
+<label><input type="checkbox" name="issues" value="logic"><span>因果链跳跃</span></label><label><input type="checkbox" name="issues" value="mechanism"><span>关键机制解释不足</span></label><label><input type="checkbox" name="issues" value="limits"><span>缺少适用边界</span></label>    </div></div>
+    <div class="survey-group"><strong>语言表达</strong><div>
+<label><input type="checkbox" name="issues" value="jargon"><span>术语过多</span></label><label><input type="checkbox" name="issues" value="obscure"><span>表达晦涩</span></label><label><input type="checkbox" name="issues" value="casual"><span>过于口语化</span></label><label><input type="checkbox" name="issues" value="repetition"><span>重复啰嗦</span></label>    </div></div>
+    <div class="survey-group"><strong>内容组织</strong><div>
+<label><input type="checkbox" name="issues" value="structure"><span>结构混乱</span></label><label><input type="checkbox" name="issues" value="long"><span>篇幅过长</span></label><label><input type="checkbox" name="issues" value="short"><span>篇幅过短</span></label><label><input type="checkbox" name="issues" value="focus"><span>重点不突出</span></label>    </div></div>
+    <div class="survey-group"><strong>直观理解</strong><div>
+<label><input type="checkbox" name="issues" value="example"><span>缺少实例</span></label><label><input type="checkbox" name="issues" value="visual"><span>缺少图示</span></label><label><input type="checkbox" name="issues" value="analogy"><span>类比不恰当</span></label>    </div></div>
+    <div class="survey-group"><strong>内容价值</strong><div>
+<label><input type="checkbox" name="issues" value="novelty"><span>缺乏新意</span></label><label><input type="checkbox" name="issues" value="vague"><span>内容空泛</span></label><label><input type="checkbox" name="issues" value="duplicate"><span>与已有文章重复</span></label>    </div></div>
+    <div class="survey-group"><strong>可信程度</strong><div>
+<label><input type="checkbox" name="issues" value="accuracy"><span>事实存疑</span></label><label><input type="checkbox" name="issues" value="evidence"><span>证据不足</span></label><label><input type="checkbox" name="issues" value="overclaim"><span>推论过度</span></label>    </div></div>
+  </fieldset>
+  <fieldset class="survey-item survey-multi">
+    <legend><b>09</b>读完后，你的认识发生了哪些变化？<small>多选</small></legend>
+    <div class="survey-changes">
+<label><input type="checkbox" name="changes" value="facts"><span>知道了以前不知道的事实</span></label><label><input type="checkbox" name="changes" value="principles"><span>理解了以前只知道结论的原理</span></label><label><input type="checkbox" name="changes" value="correction"><span>纠正了原有的错误认识</span></label><label><input type="checkbox" name="changes" value="connections"><span>将原本孤立的知识联系了起来</span></label><label><input type="checkbox" name="changes" value="perspective"><span>获得了看待问题的新视角</span></label><label><input type="checkbox" name="changes" value="explain"><span>能够解释更多现实中的现象</span></label><label><input type="checkbox" name="changes" value="transfer"><span>能够将原理迁移到其他领域</span></label><label><input type="checkbox" name="changes" value="boundaries"><span>意识到了原有认识的适用边界</span></label>      <label><input type="checkbox" name="changes" value="none"><span>没有明显的认知变化</span></label>
     </div>
-    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
+  </fieldset>
+  <div class="survey-end">
+    <span id="survey-status" role="status"></span>
+    <button type="reset">清空本机草稿</button>
   </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">A、C</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">70 米大于通过边界 60 米，车无法在 3 秒内越过停止线；但 70 米又小于最短停车距离 86.5 米，车也来不及停住。因此 70 米落在两难区内，是正确答案之一。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">90 米大于最短停车距离 86.5 米，车有足够距离完成制动，属于安全停车区，不在两难区内。 <span class="misconception">常见误区：把任何较远的距离都归入危险，没有区分“能停住的远端”和“两难区”。</span></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o3" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">80 米同样大于通过边界 60 米，小于最短停车距离 86.5 米，落在两难区内，是正确答案之一。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">50 米小于 60 米（3 秒内能行驶的距离），车可以在黄灯结束前越过停止线，属于安全通过区，不在两难区内。 <span class="misconception">常见误区：把“离停止线近”误判为危险，忘记近处的车恰好是能在黄灯内通过的。</span></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>两难区的两端：近端是黄灯 3 秒内能行驶的距离（60 米），远端是最短停车距离（约 86.5 米）。落在这个区间内的车既无法在黄灯内越过停止线，也无法在剩余空间内刹停。50 米在近端之内可以通过，90 米在远端之外可以停住，70 米和 80 米才落在两难区。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q2">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 2 题</span>
-    <span class="quiz-type">多选题（全部选对得分）</span>
-    <span class="quiz-dim">迁移应用</span>
-  </legend>
-
-  <p class="quiz-question">下列哪些变化会使两难区变宽（其他条件不变）？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q2" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">把 72 km/h 路段的黄灯由 3 秒加长到约 4.3 秒</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q2" value="o3" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">驾驶人的感知反应时间由 1.2 秒变为 1.5 秒</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q2" value="o1" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">路面由干燥变为湿滑，可用减速度下降</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q2" value="o2" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">路段限速由 50 km/h 提高到 72 km/h，黄灯仍为 3 秒</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q2">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q2">
-      <label class="confidence-option"><input type="radio" name="confidence-q2" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q2" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q2" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q2" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">B、C、D</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">加长黄灯使车在黄灯内能走更远，通过边界外移。在文中的简化算例里，约 4.3 秒时通过边界已追上停车边界，两难区缩小到接近零，而不是变宽。 <span class="misconception">常见误区：认为加长黄灯会增加混乱从而加宽两难区，实际上加长是消除两难区的常用手段（代价是绿灯时间减少）。</span></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o3" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">反应时间变长，反应距离增大，最短停车距离的远端边界外移，两难区变宽。这是正确答案之一。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o1" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">减速度下降意味着同样速度下制动距离变长，最短停车距离的远端边界外移，而黄灯时长不变，通过边界不动，所以两难区变宽。这是正确答案之一。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">速度提高同时拉长反应距离和制动距离，最短停车距离大幅外移；而 3 秒内能走的通过边界只按速度线性增长，增幅小得多。文中算例显示两难区从约 5.1 米扩大到约 26.5 米。这是正确答案之一。 <strong>（正确）</strong></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>两难区的宽度由通过边界和停车边界之差决定。停车边界受反应时间、车速和减速度影响，任何让停车距离变长的因素（减速度下降、车速升高、反应变慢）都会让停车边界外移，从而加宽两难区。加长黄灯则让通过边界同步外移，使两难区缩小。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q3">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 3 题</span>
-    <span class="quiz-type">单选题</span>
-    <span class="quiz-dim">概念理解</span>
-  </legend>
-
-  <p class="quiz-question">黄灯配时真正要优化的目标是什么？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="radio" name="answer-q3" value="o3" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">尽可能延长黄灯，以消除一切风险</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q3" value="o2" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">让能安全停的车停住，让停不住的车能在变红前通过，把两难区压到最小</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q3" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">只给行人提供更长的过街时间</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q3" value="o1" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">让所有车辆在黄灯亮起后立刻停下</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q3">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q3">
-      <label class="confidence-option"><input type="radio" name="confidence-q3" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q3" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q3" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q3" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">B</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">加长黄灯确实能缩小两难区，但会压缩绿灯时间、增加路口延误，并且固定的长度仍然无法匹配所有路口的限速和宽度。配时是安全与效率之间的取舍。 <span class="misconception">常见误区：认为黄灯越长越好，忽略了延误代价以及不同路口需要不同配时这两点。</span></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">这正是黄灯配时的核心目标。黄灯是路权即将切换的提醒，设计要尽量消除既停不住又清不掉的区间，而不是要求所有人停车或冲过。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">行人过街时间由行人信号相位管理，与黄灯配时是不同的设计对象。黄灯针对的是机动车的感知反应时间和制动距离。 <span class="misconception">常见误区：混淆了黄灯（机动车相位切换）和行人过街信号的功能。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">这是最常见的误解。黄灯亮起时，离停止线很近的车已经停不住，强行刹停反而危险。黄灯的设计是要区分“能停”和“不能停”两类车，而不是要求所有人都停。 <span class="misconception">常见误区：把黄灯理解成一条“立即停止”的命令，忽略了车辆物理上存在制动距离。</span></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>黄灯是路权切换的提醒信号，设计目标是把“能安全停的车”和“停不住的车”分开处理，压缩两难区。无限加长或要求所有人停车都不符合这一目标。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q4">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 4 题</span>
-    <span class="quiz-type">单选题</span>
-    <span class="quiz-dim">机制理解</span>
-  </legend>
-
-  <p class="quiz-question">两难区中，离停止线较远的那条边界，对应的是哪段距离？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="radio" name="answer-q4" value="o3" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">黄灯时长乘以车速，即能越过停止线的最远距离</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q4" value="o1" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">反应距离与制动距离之和，即最短安全停车距离</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q4" value="o2" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">只有制动距离</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q4" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">全红时长对应的距离</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q4">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q4">
-      <label class="confidence-option"><input type="radio" name="confidence-q4" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q4" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q4" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q4" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">B</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">这条计算对应的是两难区的近端边界（通过边界），不是远端边界。近端以内能通过，远端以外能停住，两端之间才是两难区。 <span class="misconception">常见误区：把两条边界搞混，把通过边界当成了停车边界。</span></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o1" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">正确。离停止线超过这个距离，车有足够空间完成反应加制动，能安全停住；比这个距离更近，车已停不住，只能选择通过。这就是两难区远端边界的物理含义。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o2" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">制动距离只是停车所需距离的第二段。如果忽略反应距离，会低估最短停车距离，把实际上的两难区误算成安全停车区。 <span class="misconception">常见误区：认为看到黄灯就等于立刻开始刹车，忽略了感知和判断所需的反应时间内车辆仍在前进。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">全红是让已进入路口的车辆驶清路口用的，主要取决于路口宽度，不是划定两难区远端边界的量。 <span class="misconception">常见误区：把全红的作用（清空路口）混入了两难区边界的计算。</span></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>两难区有两条边界：近端是黄灯时长内能行驶的距离（通过边界），远端是反应距离加制动距离之和（最短停车距离）。远端以外的车能停住，近端以内的车能通过，中间就是两难区。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q5">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 5 题</span>
-    <span class="quiz-type">单选题</span>
-    <span class="quiz-dim">机制理解</span>
-  </legend>
-
-  <p class="quiz-question">现场数据显示，停车概率在 TTI 5.5 秒时为 100%，在 TTI 1.6 秒时仍有 9%。这说明什么？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="radio" name="answer-q5" value="o3" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">反应时间对停车决策没有任何影响</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q5" value="o1" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">所有驾驶人都在同一位置做出相同选择</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q5" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">TTI 小于 5.5 秒时所有车都会通过</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q5" value="o2" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">停车或通过的选择随到路口时间连续变化，两难区边界是概率性的，不是一条硬线</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q5">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q5">
-      <label class="confidence-option"><input type="radio" name="confidence-q5" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q5" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q5" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q5" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">D</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">文中指出感知反应时间随 TTI 线性增加，反应时间是停车距离的组成部分，对能否停住有直接影响。这个选项与机制相悖。 <span class="misconception">常见误区：把“反应时间不受车速和性别影响”误读成“反应时间对停车没有影响”。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">若所有人在同一位置做同样选择，停车概率应该是阶跃函数：某个距离前 100% 停，某个距离后 0% 停。而数据显示概率是连续变化的，说明并非所有人一致。 <span class="misconception">常见误区：把理论上的“两难区边界”当成所有驾驶人行为的统一分界线。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">数据显示 TTI 1.6 秒时仍有 9% 的驾驶人停车，说明即便到路口时间很短也不是所有人都通过，这个选项明显与数据矛盾。 <span class="misconception">常见误区：把“TTI 5.5 秒时 100% 停车”误读为其对立命题“TTI 小于 5.5 秒时 100% 通过”。</span></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">正确。从 100% 到 9% 的连续变化说明决策带有随机性，年龄、性别等因素都会影响选择，不能把理论边界当成所有人的统一行为阈值。 <strong>（正确）</strong></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>停车概率从 5.5 秒的 100% 连续降到 1.6 秒的 9%，说明停车/通过决策不是硬阈值，而是随多种因素（TTI、年龄、性别）连续变化的概率过程。两难区的边界只是设计参考，不代表所有人在同一位置做出一致选择。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q6">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 6 题</span>
-    <span class="quiz-type">单选题</span>
-    <span class="quiz-dim">迁移应用</span>
-  </legend>
-
-  <p class="quiz-question">某市把所有路口的黄灯统一设为 3 秒。这个做法最可能在哪类进口道最先失效？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="radio" name="answer-q6" value="o3" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">没有车辆经过的路口，因为没有驾驶人来判断</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q6" value="o2" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">限速较高的进口道，因为反应距离和制动距离都明显变大，两难区随之变宽</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q6" value="o1" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">限速较低的窄路口，因为车速慢、路口小</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q6" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">所有路口失效的程度完全相同</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q6">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q6">
-      <label class="confidence-option"><input type="radio" name="confidence-q6" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q6" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q6" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q6" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">B</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">没有车辆经过时不存在两难区问题。黄灯配时失效是指在有车辆到达时既停不住又过不去，空路口无此问题。 <span class="misconception">常见误区：把“路口没有车”当作配时问题的来源，混淆了问题发生的条件。</span></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">正确。文中算例：50 km/h 时两难区约 5.1 米，72 km/h 时约 26.5 米，速度仅提高 1.44 倍，两难区扩大到约 5 倍。高速路段需要更长的黄灯，统一 3 秒最先在这里失效。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">文中算例显示，50 km/h 时 3 秒黄灯产生的两难区只有约 5.1 米，问题较小。低速窄路口反而是统一黄灯最不容易出问题的地方。 <span class="misconception">常见误区：认为窄路口车辆更多、更拥挤，所以黄灯问题更严重，忽略了两难区大小主要由车速决定。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">两难区大小随车速变化显著，低速路口两难区窄，高速路口两难区宽，所以统一黄灯对不同路口的影响程度差异很大。 <span class="misconception">常见误区：认为信号配时是一刀切的，忽略了车速和路口几何对两难区大小的不同影响。</span></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>制动距离与速度的平方成正比，速度提高时最短停车距离增长远快于黄灯时长所能覆盖的通过距离，导致两难区迅速扩大。统一 3 秒黄灯在低速路口尚可，在高速进口道会让两难区变得很宽，最先失效。</p>
-    </div>
-  </div>
-</fieldset>
-
-        <div class="quiz-check" aria-labelledby="quiz-check-heading">
-          <h3 class="feedback-title" id="quiz-check-heading">查看结果与解析 <span class="feedback-title-en" lang="en">Local check · 仅本页</span></h3>
-          <p class="quiz-check-note">这一步仅在本页判卷：任何人都可以点，不需要 GitHub 登录，也不会提交或写入任何仓库。点击后展开正确答案与逐项解析；修改答案或把握程度后，结果会重新隐藏，直到再次查看。</p>
-          <button type="button" class="button" id="check-answers">查看结果与解析（仅本页）</button>
-          <p class="check-result" id="check-result" role="status" aria-live="polite"></p>
-        </div>
-
-        <div class="community" id="community-feedback" data-community-feedback aria-labelledby="community-heading">
+</form>        <div class="community" id="community-feedback" data-community-feedback aria-labelledby="community-heading">
           <h3 class="feedback-title" id="community-heading">提交到我的学习档案 <span class="feedback-title-en" lang="en">Community</span></h3>
-          <p class="feedback-note">仅站主可用。使用 GitHub 登录并主动提交后，作答和完整的难度自评会写入私有学习档案，用于调整后续文章的讲解深度。</p>
+          <p class="feedback-note">仅站主可用。使用 GitHub 登录并主动提交后，问卷会写入私有学习档案。再次提交会替换这篇文章的上一次反馈。</p>
           <p class="community-identity" id="community-identity" hidden>
             <span class="community-dot" aria-hidden="true"></span><span>已登录 </span><strong id="community-login"></strong>
           </p>
@@ -721,13 +374,13 @@
             <a class="button button-quiet" id="community-signin" href="https://cee-horizons-feedback.shiki-no-omusubi.workers.dev/api/auth/login" hidden>使用 GitHub 登录</a>
           </div>
           <p id="community-status" class="export-status" role="status" aria-live="polite">正在确认登录状态…</p>
-          <p class="community-privacy">页面脚本不读取、不保存任何登录令牌：登录状态由学习档案服务通过浏览器 Cookie 维护。</p>
-          <noscript><p class="feedback-note">登录与提交需要启用 JavaScript；本地导出同样依赖脚本，但文章、公式与解析在停用脚本时仍可完整阅读。</p></noscript>
+          <p class="community-privacy">登录状态通过 Cookie 或当前标签页的临时凭据维护。</p>
+          <noscript><p class="feedback-note">登录与提交需要启用 JavaScript；本地导出同样依赖脚本，但文章和公式在停用脚本时仍可完整阅读。</p></noscript>
         </div>
 
         <div class="feedback-export" id="feedback-export">
-          <h3 class="feedback-title">导出本次作答 <span class="feedback-title-en" lang="en">Local export · 用于提交</span></h3>
-          <p class="feedback-note">下载或复制 JSON 都不会上传。文件只包含已作答或标记过的题目，两项难度自评都填写后才会包含 difficulty_ratings。安装引擎后，可在终端提交这份文件。</p>
+          <h3 class="feedback-title">导出问卷 <span class="feedback-title-en" lang="en">Local export · 用于提交</span></h3>
+          <p class="feedback-note">下载或复制 JSON 都不会上传。文件包含文章编号、导出时间和问卷选项。安装引擎后，可在终端提交这份文件。</p>
           <div class="export-actions">
             <button type="button" class="button" id="export-feedback">下载反馈 JSON</button>
             <button type="button" class="button button-quiet" id="copy-feedback">复制反馈 JSON</button>
@@ -916,7 +569,7 @@
         <div class="footer-brand">
           <p class="footer-title">Horizons · 每日博物</p>
           <p class="footer-motto">每天，向一个值得理解的问题多走一步。</p>
-          <p class="footer-note">由认知演化引擎编写。每篇附有出处与自测，读完后可以试着用新学到的原理解释另一个现象。</p>
+          <p class="footer-note">由认知演化引擎编写。每篇附有出处与读后问卷，读完后可以试着用新学到的原理解释另一个现象。</p>
         </div>
         <nav class="footer-nav" aria-label="页脚导航">
           <p class="footer-label">栏目 <span lang="en">Index</span></p>
@@ -944,7 +597,7 @@
       </div>
       <p class="footer-legal">
         <span>© <span data-site-year>2026</span> Horizons · 每日博物</span>
-<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-31T08:33:01Z">2026-12-31</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 原创正文保留所有权利并适用 No Capture · 第三方图片按图注许可使用</span>
+<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-31T11:28:15Z">2026-12-31</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 原创正文保留所有权利并适用 No Capture · 第三方图片按图注许可使用</span>
         <span class="footer-sep" aria-hidden="true">/</span><span>本站政策：<a href="https://hisoutenshi.uk/terms-and-conditions/" target="_blank" rel="noopener noreferrer">服务条款</a> · <a href="https://hisoutenshi.uk/privacy-policy/" target="_blank" rel="noopener noreferrer">隐私政策</a> · <a href="https://hisoutenshi.uk/terms-and-conditions/#content-license" target="_blank" rel="noopener noreferrer">文本许可</a></span>
         <span class="footer-sep" aria-hidden="true">/</span><span class="footer-end" lang="en">HORIZONS</span>
       </p>
@@ -953,7 +606,7 @@
 
   <script src="/horizons/static/vendor/katex/katex.min.js?v=fa140498" defer></script>
   <script src="/horizons/static/vendor/katex/contrib/auto-render.min.js?v=e5372d19" defer></script>
-  <script src="/horizons/static/js/site.js?v=be35dc70" defer></script>
-  <script src="/horizons/static/js/community.js?v=3a014dab" defer></script>
+  <script src="/horizons/static/js/site.js?v=74db197a" defer></script>
+  <script src="/horizons/static/js/community.js?v=46597b1c" defer></script>
 </body>
 </html>

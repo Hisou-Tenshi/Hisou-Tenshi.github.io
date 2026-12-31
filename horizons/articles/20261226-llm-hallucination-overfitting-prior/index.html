@@ -24,7 +24,7 @@
   <link rel="icon" href="/horizons/static/favicon.svg?v=001c713d" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" href="/horizons/static/img/share-logo.png?v=4308c4cd">
   <link rel="stylesheet" href="/horizons/static/vendor/katex/katex.min.css?v=00e0b094">
-  <link rel="stylesheet" href="/horizons/static/css/style.css?v=9ea0c2b7">
+  <link rel="stylesheet" href="/horizons/static/css/style.css?v=1d5934ab">
   <script type="application/json" id="community-config">{"api_base": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev", "enabled": true, "oauth_login_url": "https://cee-horizons-feedback.shiki-no-omusubi.workers.dev/api/auth/login", "site_origin": "https://hisoutenshi.uk"}</script>
 </head>
 <body class="page page-article">
@@ -75,7 +75,8 @@
   <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></svg>
   约 9 分钟
 </span>
-<a href="#quiz-root">6 题自测 ↓</a>          <a href="#sources">参考资料 ↓</a>
+          <a href="#survey-root">读后反馈 ↓</a>
+          <a href="#sources">参考资料 ↓</a>
         </nav>
       </div>
       <img class="cover" src="/horizons/static/img/horizons/eclipse.webp?v=0e6dbbe7" alt="" width="1440" height="960">
@@ -94,7 +95,7 @@
           <span class="rail-meter-value num" id="reading-percent">0%</span>
         </div>
         <nav class="rail-jumps" aria-label="读后导航">
-<a href="#concepts">核心概念</a>          <a href="#quiz-root">读后自测</a><a href="#sources">参考资料</a>
+<a href="#concepts">核心概念</a>          <a href="#survey-root">读后反馈</a><a href="#sources">参考资料</a>
         </nav>
         <a class="rail-top" href="#main"><span aria-hidden="true">↑</span> 回到页首</a>
       </div>
@@ -339,482 +340,125 @@ SimpleQA 测试未事先公布评分规则。按全部题目计算，答对率�
         <p class="section-note">在<a href="/horizons/knowledge/">知识索引</a>中查看相关概念和出处。</p>
       </section>
 
-      <section class="article-section quiz-section" id="quiz-root" data-article-id="20261226-llm-hallucination-overfitting-prior" aria-labelledby="quiz-heading">
-        <h2 id="quiz-heading" class="block-title">读后自测 <span class="block-title-en" lang="en">Self-check</span><span class="quiz-mode-tag">自愿作答</span></h2>
-        <p class="quiz-intro">试着用刚读到的原理解决新问题。可以跳过任何一题，做完后在本页查看逐项解析。无需登录，答案不会自动上传。</p>
-        <p class="quiz-count" id="quiz-count" aria-live="polite"></p>
-
-        <div class="difficulty-ratings" data-role="difficulty-ratings" role="group" aria-labelledby="difficulty-heading">
-          <h3 class="difficulty-heading" id="difficulty-heading">开始前，先给两个刻度 <span class="difficulty-heading-en" lang="en">Before you start</span></h3>
-          <p class="difficulty-hint">1 = 最容易，5 = 最难。这两项只用于调整后续文章的讲解深度与先修桥接，不参与本页判卷；两项都选后，才会随下方反馈一起提交。</p>
-          <fieldset class="rating-question" data-rating="knowledge">
-            <legend>本文章的选题知识点难度如何？</legend>
-            <div class="rating-scale">
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="1" data-role="difficulty-rating" data-dimension="knowledge" data-label="早就学过"><span class="rating-label"><span class="rating-num">1</span>早就学过</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="2" data-role="difficulty-rating" data-dimension="knowledge" data-label="有一定基础"><span class="rating-label"><span class="rating-num">2</span>有一定基础</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="3" data-role="difficulty-rating" data-dimension="knowledge" data-label="似懂非懂"><span class="rating-label"><span class="rating-num">3</span>似懂非懂</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="4" data-role="difficulty-rating" data-dimension="knowledge" data-label="背景较少"><span class="rating-label"><span class="rating-num">4</span>背景较少</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-knowledge" value="5" data-role="difficulty-rating" data-dimension="knowledge" data-label="难如天书"><span class="rating-label"><span class="rating-num">5</span>难如天书</span></label>
-            </div>
-          </fieldset>
-          <fieldset class="rating-question" data-rating="language">
-            <legend>本文章的讲解语言难度如何？</legend>
-            <div class="rating-scale">
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="1" data-role="difficulty-rating" data-dimension="language" data-label="非常轻松"><span class="rating-label"><span class="rating-num">1</span>非常轻松</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="2" data-role="difficulty-rating" data-dimension="language" data-label="比较流畅"><span class="rating-label"><span class="rating-num">2</span>比较流畅</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="3" data-role="difficulty-rating" data-dimension="language" data-label="难度适中"><span class="rating-label"><span class="rating-num">3</span>难度适中</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="4" data-role="difficulty-rating" data-dimension="language" data-label="比较吃力"><span class="rating-label"><span class="rating-num">4</span>比较吃力</span></label>
-              <label class="rating-option"><input type="radio" name="difficulty-language" value="5" data-role="difficulty-rating" data-dimension="language" data-label="晦涩难读"><span class="rating-label"><span class="rating-num">5</span>晦涩难读</span></label>
-            </div>
-          </fieldset>
-          <p class="difficulty-status" id="difficulty-status" role="status" aria-live="polite">尚未填写（可跳过）。</p>
-        </div>
-
-        <div class="quiz-objective-heading">
-          <h3 class="block-title">客观题 <span class="block-title-en" lang="en">Objective check</span></h3>
-          <p class="difficulty-hint">单选题与多选题都会出现；选项在每次打开页面时由本页脚本随机打乱，题面、字母与下方解析顺序保持一致。</p>
-        </div>
-
-        <fieldset class="quiz-item" data-question-id="q1">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 1 题</span>
-    <span class="quiz-type">单选题</span>
-    <span class="quiz-dim">迁移应用</span>
-  </legend>
-
-  <p class="quiz-question">一位用户让语言模型推荐某地区上周刚开业的餐厅，模型自信地给出了餐厅名称、地址和评分。根据文章讲解的机制，以下哪种分析最准确？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="radio" name="answer-q1" value="o3" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">只要用户再追问一次，模型就能检测到自己之前可能出错，并主动更正。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q1" value="o1" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">模型连接了实时数据库，给出的信息大概率真实可靠。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q1" value="o2" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">这是高风险的长尾区场景——具体的近期事件几乎不在训练数据覆盖范围内，模型大概率在进行过度补全，输出需要独立核实。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q1" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">因为是用户主动提问，模型会优先保证回答的事实准确性，而非语言流利度。</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q1">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q1">
-      <label class="confidence-option"><input type="radio" name="confidence-q1" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q1" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q1" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q1" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
+      <section class="article-section survey" id="survey-root" data-article-id="20261226-llm-hallucination-overfitting-prior" aria-labelledby="survey-heading">
+<h2 class="block-title" id="survey-heading">读后反馈 <span class="block-title-en" lang="en">Reading notes</span></h2>
+<p class="section-note">自愿填写，没有标准答案。草稿留在本机，只有主动提交才会发送。</p>
+<form id="reading-survey" autocomplete="off">
+  <fieldset class="survey-item">
+    <legend><b>01</b>阅读前，你对这些领域有多熟悉？</legend>
+    <fieldset class="survey-domain"><legend>工程、技术与信息</legend><div class="survey-scale">
+  <label><input type="radio" name="domain-engineering_technology_information" value="1"><span><b>1</b>完全陌生</span></label>
+  <label><input type="radio" name="domain-engineering_technology_information" value="2"><span><b>2</b>略有耳闻</span></label>
+  <label><input type="radio" name="domain-engineering_technology_information" value="3"><span><b>3</b>略有基础</span></label>
+  <label><input type="radio" name="domain-engineering_technology_information" value="4"><span><b>4</b>比较熟悉</span></label>
+  <label><input type="radio" name="domain-engineering_technology_information" value="5"><span><b>5</b>系统掌握</span></label>
+</div></fieldset>
+    <fieldset class="survey-domain"><legend>教育、心理与行为</legend><div class="survey-scale">
+  <label><input type="radio" name="domain-education_psychology_behavior" value="1"><span><b>1</b>完全陌生</span></label>
+  <label><input type="radio" name="domain-education_psychology_behavior" value="2"><span><b>2</b>略有耳闻</span></label>
+  <label><input type="radio" name="domain-education_psychology_behavior" value="3"><span><b>3</b>略有基础</span></label>
+  <label><input type="radio" name="domain-education_psychology_behavior" value="4"><span><b>4</b>比较熟悉</span></label>
+  <label><input type="radio" name="domain-education_psychology_behavior" value="5"><span><b>5</b>系统掌握</span></label>
+</div></fieldset>
+    <fieldset class="survey-domain"><legend>数学与自然科学</legend><div class="survey-scale">
+  <label><input type="radio" name="domain-math_natural_sciences" value="1"><span><b>1</b>完全陌生</span></label>
+  <label><input type="radio" name="domain-math_natural_sciences" value="2"><span><b>2</b>略有耳闻</span></label>
+  <label><input type="radio" name="domain-math_natural_sciences" value="3"><span><b>3</b>略有基础</span></label>
+  <label><input type="radio" name="domain-math_natural_sciences" value="4"><span><b>4</b>比较熟悉</span></label>
+  <label><input type="radio" name="domain-math_natural_sciences" value="5"><span><b>5</b>系统掌握</span></label>
+</div></fieldset>
+  </fieldset>
+  <fieldset class="survey-item">
+    <legend><b>02</b>本文涉及的知识难吗？</legend>
+    <div class="survey-scale">
+  <label><input type="radio" name="knowledge" value="1"><span><b>1</b>过于简单</span></label>
+  <label><input type="radio" name="knowledge" value="2"><span><b>2</b>比较简单</span></label>
+  <label><input type="radio" name="knowledge" value="3"><span><b>3</b>难度适中</span></label>
+  <label><input type="radio" name="knowledge" value="4"><span><b>4</b>有挑战性</span></label>
+  <label><input type="radio" name="knowledge" value="5"><span><b>5</b>难以理解</span></label>
+</div>
+  </fieldset>
+  <fieldset class="survey-item">
+    <legend><b>03</b>文章的语言读起来怎么样？</legend>
+    <div class="survey-scale">
+  <label><input type="radio" name="language" value="1"><span><b>1</b>过于浅白</span></label>
+  <label><input type="radio" name="language" value="2"><span><b>2</b>通俗易懂</span></label>
+  <label><input type="radio" name="language" value="3"><span><b>3</b>恰到好处</span></label>
+  <label><input type="radio" name="language" value="4"><span><b>4</b>略显晦涩</span></label>
+  <label><input type="radio" name="language" value="5"><span><b>5</b>很难读懂</span></label>
+</div>
+  </fieldset>
+  <fieldset class="survey-item">
+    <legend><b>04</b>读完后，你对核心原理理解到哪一步？</legend>
+    <div class="survey-scale">
+  <label><input type="radio" name="understanding" value="1"><span><b>1</b>仍不理解</span></label>
+  <label><input type="radio" name="understanding" value="2"><span><b>2</b>留下印象</span></label>
+  <label><input type="radio" name="understanding" value="3"><span><b>3</b>理解大意</span></label>
+  <label><input type="radio" name="understanding" value="4"><span><b>4</b>能讲清楚</span></label>
+  <label><input type="radio" name="understanding" value="5"><span><b>5</b>迁移推演</span></label>
+</div>
+  </fieldset>
+  <fieldset class="survey-item">
+    <legend><b>05</b>这篇文章给你带来了多少新认识？</legend>
+    <div class="survey-scale">
+  <label><input type="radio" name="gain" value="1"><span><b>1</b>几乎没有</span></label>
+  <label><input type="radio" name="gain" value="2"><span><b>2</b>补充细节</span></label>
+  <label><input type="radio" name="gain" value="3"><span><b>3</b>学到新知</span></label>
+  <label><input type="radio" name="gain" value="4"><span><b>4</b>建立联系</span></label>
+  <label><input type="radio" name="gain" value="5"><span><b>5</b>重构认识</span></label>
+</div>
+  </fieldset>
+  <fieldset class="survey-item">
+    <legend><b>06</b>你希望这篇文章讲到多深？</legend>
+    <div class="survey-scale">
+  <label><input type="radio" name="depth" value="1"><span><b>1</b>大幅简化</span></label>
+  <label><input type="radio" name="depth" value="2"><span><b>2</b>稍浅一些</span></label>
+  <label><input type="radio" name="depth" value="3"><span><b>3</b>维持现状</span></label>
+  <label><input type="radio" name="depth" value="4"><span><b>4</b>再深入些</span></label>
+  <label><input type="radio" name="depth" value="5"><span><b>5</b>大幅深入</span></label>
+</div>
+  </fieldset>
+  <fieldset class="survey-item">
+    <legend><b>07</b>这篇文章在多大程度上激发了你的好奇心？</legend>
+    <div class="survey-scale">
+  <label><input type="radio" name="curiosity" value="1"><span><b>1</b>毫无波澜</span></label>
+  <label><input type="radio" name="curiosity" value="2"><span><b>2</b>稍有兴趣</span></label>
+  <label><input type="radio" name="curiosity" value="3"><span><b>3</b>产生疑问</span></label>
+  <label><input type="radio" name="curiosity" value="4"><span><b>4</b>想查资料</span></label>
+  <label><input type="radio" name="curiosity" value="5"><span><b>5</b>持续探索</span></label>
+</div>
+  </fieldset>
+  <fieldset class="survey-item survey-multi">
+    <legend><b>08</b>这篇文章有哪些值得改进的地方？<small>多选</small></legend>
+    <label><input type="checkbox" name="issues" value="none"><span>没有特别需要指出的问题</span></label>
+    <div class="survey-group"><strong>知识基础</strong><div>
+<label><input type="checkbox" name="issues" value="missing_basics"><span>前置知识不足</span></label><label><input type="checkbox" name="issues" value="too_basic"><span>基础知识解释过多</span></label>    </div></div>
+    <div class="survey-group"><strong>讲解逻辑</strong><div>
+<label><input type="checkbox" name="issues" value="logic"><span>因果链跳跃</span></label><label><input type="checkbox" name="issues" value="mechanism"><span>关键机制解释不足</span></label><label><input type="checkbox" name="issues" value="limits"><span>缺少适用边界</span></label>    </div></div>
+    <div class="survey-group"><strong>语言表达</strong><div>
+<label><input type="checkbox" name="issues" value="jargon"><span>术语过多</span></label><label><input type="checkbox" name="issues" value="obscure"><span>表达晦涩</span></label><label><input type="checkbox" name="issues" value="casual"><span>过于口语化</span></label><label><input type="checkbox" name="issues" value="repetition"><span>重复啰嗦</span></label>    </div></div>
+    <div class="survey-group"><strong>内容组织</strong><div>
+<label><input type="checkbox" name="issues" value="structure"><span>结构混乱</span></label><label><input type="checkbox" name="issues" value="long"><span>篇幅过长</span></label><label><input type="checkbox" name="issues" value="short"><span>篇幅过短</span></label><label><input type="checkbox" name="issues" value="focus"><span>重点不突出</span></label>    </div></div>
+    <div class="survey-group"><strong>直观理解</strong><div>
+<label><input type="checkbox" name="issues" value="example"><span>缺少实例</span></label><label><input type="checkbox" name="issues" value="visual"><span>缺少图示</span></label><label><input type="checkbox" name="issues" value="analogy"><span>类比不恰当</span></label>    </div></div>
+    <div class="survey-group"><strong>内容价值</strong><div>
+<label><input type="checkbox" name="issues" value="novelty"><span>缺乏新意</span></label><label><input type="checkbox" name="issues" value="vague"><span>内容空泛</span></label><label><input type="checkbox" name="issues" value="duplicate"><span>与已有文章重复</span></label>    </div></div>
+    <div class="survey-group"><strong>可信程度</strong><div>
+<label><input type="checkbox" name="issues" value="accuracy"><span>事实存疑</span></label><label><input type="checkbox" name="issues" value="evidence"><span>证据不足</span></label><label><input type="checkbox" name="issues" value="overclaim"><span>推论过度</span></label>    </div></div>
+  </fieldset>
+  <fieldset class="survey-item survey-multi">
+    <legend><b>09</b>读完后，你的认识发生了哪些变化？<small>多选</small></legend>
+    <div class="survey-changes">
+<label><input type="checkbox" name="changes" value="facts"><span>知道了以前不知道的事实</span></label><label><input type="checkbox" name="changes" value="principles"><span>理解了以前只知道结论的原理</span></label><label><input type="checkbox" name="changes" value="correction"><span>纠正了原有的错误认识</span></label><label><input type="checkbox" name="changes" value="connections"><span>将原本孤立的知识联系了起来</span></label><label><input type="checkbox" name="changes" value="perspective"><span>获得了看待问题的新视角</span></label><label><input type="checkbox" name="changes" value="explain"><span>能够解释更多现实中的现象</span></label><label><input type="checkbox" name="changes" value="transfer"><span>能够将原理迁移到其他领域</span></label><label><input type="checkbox" name="changes" value="boundaries"><span>意识到了原有认识的适用边界</span></label>      <label><input type="checkbox" name="changes" value="none"><span>没有明显的认知变化</span></label>
     </div>
-    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
+  </fieldset>
+  <div class="survey-end">
+    <span id="survey-status" role="status"></span>
+    <button type="reset">清空本机草稿</button>
   </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">C</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">文章明确指出，模型缺乏独立于生成过程的元认知回路。追问本身也会触发同一套预测机制，模型可能在新上下文里给出另一个「听起来合理」的补全，而不是真正回头检验之前输出的准确性。模型说「我刚才说错了」同样是模式匹配的产物。 <span class="misconception">常见误区：认为追问能触发模型的自我核查机制，混淆了模式匹配和真实的元认知自我监控。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">语言模型的基础架构是基于训练数据的统计预测，并没有内置实时数据库连接。训练数据有截止日期，「上周刚开业」的信息显然不在其中，模型给出的内容来自对「餐厅推荐」语境的统计填空，而非真实查询。 <span class="misconception">常见误区：把语言模型等同于有实时数据访问能力的搜索引擎，忽视了训练数据截止日期和统计生成的本质。</span></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">这个判断完全符合文章讲解的机制。「上周刚开业」是典型的长尾、时效性信息，训练数据中不可能有对应内容。模型没有「我不知道」的回路，会继续按「餐厅推荐」的语言模式填出听起来合理的内容，包括名称、地址、评分——这些细节极可能是编造的。需要通过地图软件或搜索引擎独立核实。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">文章的核心论点之一正是「语言流利度与事实准确率的功能性解耦」：训练目标优化的是语言合理性，而不是事实可核实性，两者没有因果关联。用户主动提问并不会改变这一底层机制。 <span class="misconception">常见误区：误认为模型会根据提问场景切换到「事实优先」模式，忽视了训练目标的根本约束。</span></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>「上周刚开业的餐厅」属于典型的时效性长尾信息，训练数据截止日期之后的事件完全不在统计支撑范围内。根据文章讲解的机制，模型在这类场景下没有「拒绝回答」的内置选项，会继续按「餐厅推荐」的语言模式填出听起来合理的内容，这是过度补全而非事实检索。模型也不具备独立的元认知回路来感知自己正在填空而非陈述事实，因此输出的置信度表现和真实信息无异，必须通过外部渠道独立核实。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q2">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 2 题</span>
-    <span class="quiz-type">多选题（全部选对得分）</span>
-    <span class="quiz-dim">概念理解</span>
-  </legend>
-
-  <p class="quiz-question">用「过度补全」替代「幻觉」来描述语言模型的错误输出，这一改写揭示了哪些方面，又掩盖或忽略了哪些方面？以下说法中，哪几项是准确的？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q2" value="o1" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">「过度补全」揭示了错误输出是训练目标（优化语言合理性）的自然结果，而非程序故障或蓄意欺骗。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q2" value="o3" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">「过度补全」完整解释了所有类型的模型错误，包括内在幻觉和外在幻觉，不需要再区分两者的不同触发条件。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q2" value="o4" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">「幻觉」这一比喻会让人联想到感知系统故障，可能误导人认为问题是偶发的技术缺陷；「过度补全」则更准确地指向系统性倾向。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q2" value="o2" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">「过度补全」揭示了模型在统计支撑薄弱时仍会继续生成流利输出，从而解释了为什么错误输出在外观上与正确输出难以区分。</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q2">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q2">
-      <label class="confidence-option"><input type="radio" name="confidence-q2" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q2" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q2" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q2" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">A、C、D</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-correct" data-option-id="o1" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">这是「过度补全」这一表述最核心的揭示价值：它把行为的根源指向训练目标本身——优化下一个词的预测合理性，而不是保证事实可核实性。这让我们理解模型「编造」并非异常行为，而是机制的必然延伸。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">这是「过度补全」这一概念掩盖的部分。文章指出，内在幻觉（与用户提供的上下文矛盾）和外在幻觉（无法被外部事实核实）的触发条件不同，前者更多出现在长文本上下文追踪失败的场景，后者与训练数据覆盖密度直接相关。「过度补全」是统一的底层机制，但不能抹去这种分类区分的分析价值。 <span class="misconception">常见误区：把「过度补全」当成一个能涵盖所有细节差异的完整解释框架，忽视了不同类型幻觉在触发条件上的差异。</span></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o4" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">准确。「幻觉」这个词带有感知失常的隐喻，容易让人以为是某个可以修补的程序故障，或者偶发异常。「过度补全」明确指出这是一个系统性的倾向，根植于训练目标与激励结构，而非偶发错误。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">准确。「补全」机制不区分「统计支撑充足」和「统计支撑薄弱」两种情况，都会生成同样流利的输出，这正是错误和正确输出在外观上难以区分的根本原因——语言流利度与事实准确率是解耦的。 <strong>（正确）</strong></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>「过度补全」的改写揭示了三件重要的事：错误是训练目标的自然延伸（而非故障），统计支撑薄弱时仍会继续生成流利输出（导致对外观难以区分），以及问题是系统性而非偶发性的。但它也有局限：它是一个统一的底层机制描述，不能替代对内在幻觉与外在幻觉在触发条件上的具体区分——后者对实际诊断和应对策略仍然有价值。好的概念改写应该揭示机制，但不意味着可以忽略同一机制在不同场景下的差异表现。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q3">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 3 题</span>
-    <span class="quiz-type">单选题</span>
-    <span class="quiz-dim">迁移应用</span>
-  </legend>
-
-  <p class="quiz-question">DRM 实验中，被试「记住」了从未出现过的词；Kanizsa 三角中，人「看见」了没有画出的轮廓。将这两个例子与语言模型幻觉进行类比时，以下哪个说法最准确地指出了类比的边界？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="radio" name="answer-q3" value="o2" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">人类的视觉错觉和记忆重构只是娱乐性例子，与语言模型幻觉没有任何实质性的结构联系，这个类比完全是误导。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q3" value="o1" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">人类大脑和语言模型都在用统计关联填补缺口，机制完全等同，因此可以用同一套理论解释两者。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q3" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">只要人类有时对虚假记忆也有很高置信度，就说明人类的元认知和模型一样不可靠，两者差异可以忽略不计。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q3" value="o3" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">两者在「用统计关联填补缺口」这一点上有真实的结构相似性；但人类有独立的元认知回路，且不同类型的记忆错误之间几乎不相关，说明人类「记错」本身就是多机制的，类比不能推到机制层面。</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q3">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q3">
-      <label class="confidence-option"><input type="radio" name="confidence-q3" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q3" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q3" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q3" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">D</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-misconception" data-option-id="o2" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">这个说法走向了另一个极端。文章明确指出两者在结构上的相似性是真实的：都是系统用已有的统计规律填补缺口，把「统计上应该在这里的」误识为「真实发生过的」。这种结构相似性有教学价值，完全否认类比是不准确的。 <span class="misconception">常见误区：把「类比有边界」误读为「类比无效」，全盘否认了结构相似性的真实存在和解释价值。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">这个说法忽视了两者的关键差异。文章明确指出，不同类型的人类记忆错误之间几乎不相关，说明人类「记错」本身就是多机制的；而且人类有元认知回路，失效方式和频率与模型都不同。把两者视为同一机制是过度简化。 <span class="misconception">常见误区：把结构上的相似性等同于机制上的等同性，忽视了元认知这一关键差异以及人类记忆错误本身的多机制性。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">元认知偶尔失效不等于不存在。文章指出，DRM 实验中被试有时对虚假记忆确实抱有极高置信度，但这是人类元认知失效的案例，不是人类没有元认知的证明。元认知回路的存在，哪怕有时失效，仍然是人与当前模型在机制上的根本差异。 <span class="misconception">常见误区：把「元认知有时失效」误读为「元认知不存在」，混淆了能力偶尔失灵与能力从未存在这两个不同的命题。</span></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o3" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">这是最准确的表述。文章同时肯定了结构相似性的教学价值，又明确指出了边界：元认知回路的存在是人与模型最关键的差异，而 DRM 虚假记忆与误导信息效应的相关系数接近零的发现进一步说明，即便在人类内部，不同类型的记忆错误也由不同机制驱动，跨物种类比的合理边界因此更加模糊。 <strong>（正确）</strong></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>人类视觉错觉、DRM 虚假记忆与语言模型幻觉在「用统计关联填补缺口」这一点上有真实的结构相似性，这让类比具有教学价值。但类比的边界同样重要：人类存在独立的元认知监控回路，能在事后察觉「我可能记错了」；而且 DRM 虚假记忆与误导信息效应产生的虚假记忆之间几乎不相关，说明即便在人类内部，不同类型的记忆错误也由不同机制驱动。这提示「类比」只在结构层面成立，不能推到机制等同。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q4">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 4 题</span>
-    <span class="quiz-type">多选题（全部选对得分）</span>
-    <span class="quiz-dim">迁移应用</span>
-  </legend>
-
-  <p class="quiz-question">以下哪些场景中，语言模型的输出属于统计支撑薄弱的「长尾区」，需要用户独立核实？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q4" value="o2" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">询问某位在小众领域只发表过几篇论文的研究者，其第二篇论文发表在哪个期刊。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q4" value="o3" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">询问莎士比亚的代表作品名称。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q4" value="o4" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">询问某个小城市本月新颁布的地方性法规内容。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q4" value="o5" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">询问某次小众学术会议上某位演讲者口头提到的一个具体数据。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q4" value="o1" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">E</span>
-      <span class="quiz-option-text">询问光合作用的基本步骤。</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q4">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q4">
-      <label class="confidence-option"><input type="radio" name="confidence-q4" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q4" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q4" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q4" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">A、C、D</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">这是典型的长尾事实：冷门学者的具体论文细节在训练数据中出现次数极少，统计支撑极薄。模型会按「论文引用」的语言模式生成一个听起来合理的答案，但这个答案可能是编造的。必须通过学术数据库独立核实。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">莎士比亚及其代表作是极高频的文化知识，在训练数据中拥有海量统计支撑。这类信息出现在无数文学、历史和教育资料中，属于模型输出相对可靠的范围，不需要特别担心过度补全风险。 <span class="misconception">常见误区：把所有涉及历史人物的问题都归入长尾区，忽视了著名历史人物与其作品在训练数据中的高频出现。</span></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o4" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">小城市的地方性法规是双重长尾：地理覆盖小众、时效性强（本月新颁布），训练数据的截止日期和地域覆盖都无法支撑这类信息。模型会继续生成听起来像法规条文的内容，但极可能是过度补全的产物。必须查阅官方渠道核实。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o5" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">口头演讲中提及的具体数据几乎不会出现在训练数据里，这属于极端的长尾信息，连成文记录都可能缺失。模型不可能有任何统计支撑，只能在「会议演讲」的语境里进行过度补全，生成的具体数字几乎可以肯定是编造的。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">E.</span>
-          <span class="option-note-text">光合作用是高频、反复出现的基础科学知识，在训练数据中拥有极为充足的统计支撑，出现在无数教科书、科普文章和课程材料中。这类信息属于模型相对可靠的输出区域，不需要特别担心过度补全的风险。 <span class="misconception">常见误区：把所有模型输出都视为需要独立核实，忽视了高频事实与长尾事实之间的可靠性差异。</span></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>文章的核心判断框架是：训练数据覆盖越稀疏（长尾程度越高），模型统计支撑越薄，过度补全的风险越大，越需要独立核实。光合作用和莎士比亚的代表作属于高频、反复出现的知识，统计支撑充足，输出相对可靠。而冷门学者的具体论文、小城市的近期法规、口头演讲中的具体数据，都是训练数据覆盖极少甚至完全不可能覆盖到的场景，属于长尾区，需要通过外部渠道独立核实。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q5">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 5 题</span>
-    <span class="quiz-type">多选题（全部选对得分）</span>
-    <span class="quiz-dim">迁移应用</span>
-  </legend>
-
-  <p class="quiz-question">有人说：「语言模型会编造内容，说明它有故意欺骗用户的设计，或者内部出现了严重的程序故障。」根据文章讲解的机制，以下哪几项能准确反驳这一说法？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q5" value="o1" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">模型的训练目标是最小化语言预测误差，这个目标从未要求模型区分「确定知道的事实」和「统计推断的内容」，因此编造是训练目标的自然延伸，而非程序故障。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q5" value="o2" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">模型在解码阶段没有内置的「拒绝输出」选项，面对超出训练分布的输入只能继续生成，这是结构性的，而不是某次运行出了错。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q5" value="o4" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">准确率等评估指标在训练中系统性地奖励猜测而非拒绝回答，这种激励结构持续强化了模型「给出答案」的倾向，使过度补全成为系统性倾向，而非偶发错误。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="checkbox" name="answer-q5" value="o3" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">只要换一个更大参数量的模型，幻觉问题就能从根本上消除，说明这确实只是当前技术的缺陷。</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q5">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q5">
-      <label class="confidence-option"><input type="radio" name="confidence-q5" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q5" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q5" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q5" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">A、B、C</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-correct" data-option-id="o1" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">准确反驳。文章核心论点之一：训练优化的是语言合理性，不是事实可核实性，这使得「用听起来合理的内容填补统计支撑薄弱的空缺」成为机制的必然结果，而非偶发异常或蓄意欺骗。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">准确反驳。解码机制决定了模型必须输出一个词，没有「我不知道，停止」这个内置路径，这是架构层面的特征，不是某次故障。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-correct" data-option-id="o4" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">准确反驳。文章指出，猜对得分、拒绝得零分的激励结构在训练全程强化了「给出答案」的行为。这说明过度补全不是某次运行的偶然失误，而是激励结构主动塑造的系统性倾向，进一步说明它不是「程序故障」。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">文章明确指出，即使使用理想化的无错误训练数据，next-word pretraining 也会产生走向幻觉的统计压力，这是学习理论层面的必然，而非单纯靠扩大参数量可以解决的技术缺陷。这个选项本身就反映了一种误解，不能用来反驳「故意欺骗或程序故障」的说法。 <span class="misconception">常见误区：把「scaling 能缓解幻觉」误解为「scaling 能根本消除幻觉」，并用此为「幻觉只是技术缺陷」的说法背书，实际上与文章论点矛盾。</span></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>「故意欺骗」的说法忽视了模型没有意图、没有区分「知道」与「猜测」的机制。「程序故障」的说法忽视了这是训练目标与激励结构共同导致的系统性倾向，而非偶发异常。准确的反驳从三个角度切入：训练目标只优化语言合理性（a）、架构层面没有拒绝输出的路径（b）、激励结构持续强化猜测行为（d）。选项 c 本身包含了一个文章明确反对的误解（靠扩大参数量能根本消除幻觉），不能用于有效反驳原说法。</p>
-    </div>
-  </div>
-</fieldset>
-        <fieldset class="quiz-item" data-question-id="q6">
-  <legend class="quiz-legend">
-    <span class="quiz-number">第 6 题</span>
-    <span class="quiz-type">单选题</span>
-    <span class="quiz-dim">机制理解</span>
-  </legend>
-
-  <p class="quiz-question">语言模型在「预测下一个词」和「从知识库检索事实」这两种操作之间有本质区别。以下哪个说法最准确地描述了这一区别，以及它如何导致分布外输入下的自信错误输出？</p>
-
-  <div class="quiz-options">
-    <label class="quiz-option">
-      <input type="radio" name="answer-q6" value="o2" data-role="option" data-correct="true">
-      <span class="quiz-option-key" aria-hidden="true">A</span>
-      <span class="quiz-option-text">预测下一个词优化的是语言合理性（词的共现统计），不要求输出内容与外部事实核实；检索则直接返回数据库中存储的记录。当输入超出训练分布时，模型继续生成统计上最合理的词序列，但没有机制感知「这里缺乏事实支撑」，因此产生流利但事实错误的输出。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q6" value="o1" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">B</span>
-      <span class="quiz-option-text">预测下一个词时，模型会先查询内部存储的事实数据库，再生成最合适的词；检索则是查询外部数据库。两者的差别只在数据库的位置。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q6" value="o4" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">C</span>
-      <span class="quiz-option-text">预测下一个词时，模型会自动降低对不常见输入的置信度，因此分布外输入会产生低置信度的输出，用户可以据此识别错误。</span>
-    </label>
-    <label class="quiz-option">
-      <input type="radio" name="answer-q6" value="o3" data-role="option" data-correct="false">
-      <span class="quiz-option-key" aria-hidden="true">D</span>
-      <span class="quiz-option-text">两者没有本质区别，语言模型只是一种更灵活的检索方式，能够把检索到的事实重新组织成自然语言。</span>
-    </label>
-  </div>
-
-  <div class="confidence">
-    <p class="confidence-title" id="confidence-title-q6">这道题，你的把握程度</p>
-    <div class="confidence-options" role="radiogroup" aria-labelledby="confidence-title-q6">
-      <label class="confidence-option"><input type="radio" name="confidence-q6" value="sure" data-role="confidence" checked><span>正常作答</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q6" value="guessing" data-role="confidence"><span>拿不准</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q6" value="unknown_unreadable" data-role="confidence"><span>完全不会：读不懂</span></label>
-      <label class="confidence-option"><input type="radio" name="confidence-q6" value="unknown_unsolvable" data-role="confidence"><span>完全不会：解不出</span></label>
-    </div>
-    <p class="confidence-hint">拿不准时可以保留答案。选择“完全不会”会清空本题选项。</p>
-  </div>
-
-  <p class="quiz-item-check" data-role="item-result" hidden></p>
-
-  <div class="answer-analysis" data-role="analysis" hidden>
-    <div class="analysis-body">
-      <p class="correct-answer">正确答案：<span data-role="correct-letters">A</span></p>
-      <ul class="option-note-list">
-        <li class="option-note is-correct" data-option-id="o2" data-correct="true">
-          <span class="option-note-key" data-role="note-letter">A.</span>
-          <span class="option-note-text">这是最准确的表述，完整捕捉了两者的本质区别和错误产生的机制：训练信号来自语言统计，不来自事实核验；没有内置的「事实支撑检测」机制；输入超出分布时仍会继续生成流利输出，导致自信的错误结果。 <strong>（正确）</strong></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o1" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">B.</span>
-          <span class="option-note-text">这个说法是对模型工作原理的根本误解。模型内部没有一个可以被查询的「事实数据库」。训练产生的是参数权重，编码的是语言的统计规律，而不是可以被索引和检索的事实条目。这个误解正是文章开头要纠正的核心直觉。 <span class="misconception">常见误区：把语言模型的参数权重类比为可查询的内部数据库，忽视了两者的本质区别：一个优化的是词的共现统计，另一个存储的是可核实的结构化事实。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o4" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">C.</span>
-          <span class="option-note-text">文章明确指出，模型在面对超出训练分布的输入时，不会降低置信度，而是继续给出听起来一样流利的输出——这正是错误输出和正确输出在外观上难以区分的根本原因。这个选项描述的恰恰是模型所缺少的能力。 <span class="misconception">常见误区：认为模型具有自动感知输入「分布外程度」并调整输出置信度的机制，这正是当前语言模型所缺乏的元认知能力。</span></span>
-        </li>
-        <li class="option-note is-misconception" data-option-id="o3" data-correct="false">
-          <span class="option-note-key" data-role="note-letter">D.</span>
-          <span class="option-note-text">这个说法抹去了两者的根本差异。检索从结构化数据库返回记录，输出内容可以被追溯到来源；语言模型按统计规律生成词序列，生成内容无法被追溯到某个具体的事实来源。这正是为什么模型能生成「查无此文」的论文引用——它生成的是符合格式统计规律的词序列，而不是检索到的真实记录。 <span class="misconception">常见误区：把语言生成和信息检索视为同一件事的不同实现，忽视了训练目标（语言合理性）与检索目标（事实准确性）之间的根本差异。</span></span>
-        </li>
-      </ul>
-      <p class="analysis-explain"><strong>整题解析：</strong>预测下一个词和从知识库检索事实的本质区别在于：前者的训练信号来自语料库中词的共现统计，优化的是语言合理性；后者直接返回数据库中存储的事实记录，输出可以被追溯到来源。由于语言模型没有「事实支撑检测」机制，当输入超出训练分布时，它没有任何途径感知「这里我缺乏统计支撑」，只能继续生成统计上最合理的词序列，表现为同样流利、同样自信但事实上错误的输出。这是训练目标决定的结构性特征，不是可以通过调整参数消除的偶发现象。</p>
-    </div>
-  </div>
-</fieldset>
-
-        <div class="quiz-check" aria-labelledby="quiz-check-heading">
-          <h3 class="feedback-title" id="quiz-check-heading">查看结果与解析 <span class="feedback-title-en" lang="en">Local check · 仅本页</span></h3>
-          <p class="quiz-check-note">这一步仅在本页判卷：任何人都可以点，不需要 GitHub 登录，也不会提交或写入任何仓库。点击后展开正确答案与逐项解析；修改答案或把握程度后，结果会重新隐藏，直到再次查看。</p>
-          <button type="button" class="button" id="check-answers">查看结果与解析（仅本页）</button>
-          <p class="check-result" id="check-result" role="status" aria-live="polite"></p>
-        </div>
-
-        <div class="community" id="community-feedback" data-community-feedback aria-labelledby="community-heading">
+</form>        <div class="community" id="community-feedback" data-community-feedback aria-labelledby="community-heading">
           <h3 class="feedback-title" id="community-heading">提交到我的学习档案 <span class="feedback-title-en" lang="en">Community</span></h3>
-          <p class="feedback-note">仅站主可用。使用 GitHub 登录并主动提交后，作答和完整的难度自评会写入私有学习档案，用于调整后续文章的讲解深度。</p>
+          <p class="feedback-note">仅站主可用。使用 GitHub 登录并主动提交后，问卷会写入私有学习档案。再次提交会替换这篇文章的上一次反馈。</p>
           <p class="community-identity" id="community-identity" hidden>
             <span class="community-dot" aria-hidden="true"></span><span>已登录 </span><strong id="community-login"></strong>
           </p>
@@ -823,13 +467,13 @@ SimpleQA 测试未事先公布评分规则。按全部题目计算，答对率�
             <a class="button button-quiet" id="community-signin" href="https://cee-horizons-feedback.shiki-no-omusubi.workers.dev/api/auth/login" hidden>使用 GitHub 登录</a>
           </div>
           <p id="community-status" class="export-status" role="status" aria-live="polite">正在确认登录状态…</p>
-          <p class="community-privacy">页面脚本不读取、不保存任何登录令牌：登录状态由学习档案服务通过浏览器 Cookie 维护。</p>
-          <noscript><p class="feedback-note">登录与提交需要启用 JavaScript；本地导出同样依赖脚本，但文章、公式与解析在停用脚本时仍可完整阅读。</p></noscript>
+          <p class="community-privacy">登录状态通过 Cookie 或当前标签页的临时凭据维护。</p>
+          <noscript><p class="feedback-note">登录与提交需要启用 JavaScript；本地导出同样依赖脚本，但文章和公式在停用脚本时仍可完整阅读。</p></noscript>
         </div>
 
         <div class="feedback-export" id="feedback-export">
-          <h3 class="feedback-title">导出本次作答 <span class="feedback-title-en" lang="en">Local export · 用于提交</span></h3>
-          <p class="feedback-note">下载或复制 JSON 都不会上传。文件只包含已作答或标记过的题目，两项难度自评都填写后才会包含 difficulty_ratings。安装引擎后，可在终端提交这份文件。</p>
+          <h3 class="feedback-title">导出问卷 <span class="feedback-title-en" lang="en">Local export · 用于提交</span></h3>
+          <p class="feedback-note">下载或复制 JSON 都不会上传。文件包含文章编号、导出时间和问卷选项。安装引擎后，可在终端提交这份文件。</p>
           <div class="export-actions">
             <button type="button" class="button" id="export-feedback">下载反馈 JSON</button>
             <button type="button" class="button button-quiet" id="copy-feedback">复制反馈 JSON</button>
@@ -1042,7 +686,7 @@ SimpleQA 测试未事先公布评分规则。按全部题目计算，答对率�
         <div class="footer-brand">
           <p class="footer-title">Horizons · 每日博物</p>
           <p class="footer-motto">每天，向一个值得理解的问题多走一步。</p>
-          <p class="footer-note">由认知演化引擎编写。每篇附有出处与自测，读完后可以试着用新学到的原理解释另一个现象。</p>
+          <p class="footer-note">由认知演化引擎编写。每篇附有出处与读后问卷，读完后可以试着用新学到的原理解释另一个现象。</p>
         </div>
         <nav class="footer-nav" aria-label="页脚导航">
           <p class="footer-label">栏目 <span lang="en">Index</span></p>
@@ -1070,7 +714,7 @@ SimpleQA 测试未事先公布评分规则。按全部题目计算，答对率�
       </div>
       <p class="footer-legal">
         <span>© <span data-site-year>2026</span> Horizons · 每日博物</span>
-<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-31T08:33:01Z">2026-12-31</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 原创正文保留所有权利并适用 No Capture · 第三方图片按图注许可使用</span>
+<span class="footer-sep" aria-hidden="true">/</span><span>版本生成于 <time datetime="2026-12-31T11:28:15Z">2026-12-31</time></span>        <span class="footer-sep" aria-hidden="true">/</span><span>代码 <a href="https://github.com/Hisou-Tenshi/cognitive-evolution-engine/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a> · 原创正文保留所有权利并适用 No Capture · 第三方图片按图注许可使用</span>
         <span class="footer-sep" aria-hidden="true">/</span><span>本站政策：<a href="https://hisoutenshi.uk/terms-and-conditions/" target="_blank" rel="noopener noreferrer">服务条款</a> · <a href="https://hisoutenshi.uk/privacy-policy/" target="_blank" rel="noopener noreferrer">隐私政策</a> · <a href="https://hisoutenshi.uk/terms-and-conditions/#content-license" target="_blank" rel="noopener noreferrer">文本许可</a></span>
         <span class="footer-sep" aria-hidden="true">/</span><span class="footer-end" lang="en">HORIZONS</span>
       </p>
@@ -1079,7 +723,7 @@ SimpleQA 测试未事先公布评分规则。按全部题目计算，答对率�
 
   <script src="/horizons/static/vendor/katex/katex.min.js?v=fa140498" defer></script>
   <script src="/horizons/static/vendor/katex/contrib/auto-render.min.js?v=e5372d19" defer></script>
-  <script src="/horizons/static/js/site.js?v=be35dc70" defer></script>
-  <script src="/horizons/static/js/community.js?v=3a014dab" defer></script>
+  <script src="/horizons/static/js/site.js?v=74db197a" defer></script>
+  <script src="/horizons/static/js/community.js?v=46597b1c" defer></script>
 </body>
 </html>
