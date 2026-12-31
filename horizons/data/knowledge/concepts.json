@@ -87,6 +87,27 @@
       ],
       "updated_at": "2026-12-27T20:20:11Z"
     },
+    "cpt_0c79e69a6a01": {
+      "aliases": [
+        "相对风速",
+        "运动生风"
+      ],
+      "article_ids": [
+        "20270101-treadmill-vs-outdoor-running-pace-feel"
+      ],
+      "canonical_name": "自生风",
+      "concept_id": "cpt_0c79e69a6a01",
+      "deepening_notes": [],
+      "description": "人体向前运动时与静止空气相对运动所产生的气流，其相对风速等于前进速度。它不需要天气有风，是空气阻力的真正来源，同时刷过皮肤加强对流与蒸发散热。低速时其耗氧代价可忽略，但冷却收益不随之消失，因此户外跑步的散热速率高于空气静止的跑步机。",
+      "discipline_ids": [
+        "sports_leisure_lifestyle_services",
+        "math_natural_sciences"
+      ],
+      "first_seen_at": "2026-12-31T20:20:45Z",
+      "name": "自生风",
+      "relations": [],
+      "updated_at": "2026-12-31T20:20:45Z"
+    },
     "cpt_0cc529e67353": {
       "aliases": [
         "仪式失败",
@@ -223,6 +244,49 @@
       ],
       "updated_at": "2026-12-26T07:47:15Z"
     },
+    "cpt_26d8572d1875": {
+      "aliases": [
+        "汗液蒸发冷却",
+        "蒸发冷却"
+      ],
+      "article_ids": [
+        "20270101-treadmill-vs-outdoor-running-pace-feel"
+      ],
+      "canonical_name": "蒸发散热",
+      "concept_id": "cpt_26d8572d1875",
+      "deepening_notes": [],
+      "description": "汗水由液态变为水汽时带走热量的散热方式，大汗时几乎是散热主力通道。其效率取决于皮肤表面湿空气能否被不断吹走换成干空气，风是这条通道的泵。跑步机上空气近乎静止，汗珠滞留、热量蓄积、核心温度上升，于是同一配速下更闷、汗更狼狈。",
+      "discipline_ids": [
+        "sports_leisure_lifestyle_services",
+        "math_natural_sciences"
+      ],
+      "first_seen_at": "2026-12-31T20:20:45Z",
+      "name": "蒸发散热",
+      "relations": [
+        {
+          "created_at": "2026-12-31T20:20:45Z",
+          "note": "风把皮肤表面湿空气吹走是蒸发持续的条件。",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20270101-treadmill-vs-outdoor-running-pace-feel",
+          "target_concept_id": "cpt_0c79e69a6a01"
+        },
+        {
+          "created_at": "2026-12-31T20:20:45Z",
+          "note": "散热变差是室内“闷”这一主观印象的来源之一。",
+          "relation_type": "part_of",
+          "source_article_id": "20270101-treadmill-vs-outdoor-running-pace-feel",
+          "target_concept_id": "cpt_8ca3b6efa259"
+        },
+        {
+          "created_at": "2026-12-31T20:20:45Z",
+          "note": "低速下风阻耗氧可忽略而风冷收益不消失，两笔账方向相反。",
+          "relation_type": "contrasts_with",
+          "source_article_id": "20270101-treadmill-vs-outdoor-running-pace-feel",
+          "target_concept_id": "cpt_70daeb2b3490"
+        }
+      ],
+      "updated_at": "2026-12-31T20:20:45Z"
+    },
     "cpt_27c2a204228c": {
       "aliases": [
         "表皮离子屏障"
@@ -316,6 +380,34 @@
       ],
       "updated_at": "2026-12-25T11:27:10Z"
     },
+    "cpt_37998ca9409f": {
+      "aliases": [
+        "坡度补偿",
+        "跑步机坡度经验法"
+      ],
+      "article_ids": [
+        "20270101-treadmill-vs-outdoor-running-pace-feel"
+      ],
+      "canonical_name": "1%坡度补偿法",
+      "concept_id": "cpt_37998ca9409f",
+      "deepening_notes": [],
+      "description": "把跑步机坡度调到约1%，用每步抬高身体所做的势能功近似顶替户外对抗风阻的耗功。其局限在于风阻账随速度平方增长而坡度账只随速度线性增长，两条曲线只在某个中速区间碰得上；低于该区间是白多付，高于则不够补，且坡度不补散热、视觉参照与履带力学三笔账。",
+      "discipline_ids": [
+        "sports_leisure_lifestyle_services"
+      ],
+      "first_seen_at": "2026-12-31T20:20:45Z",
+      "name": "1%坡度补偿法",
+      "relations": [
+        {
+          "created_at": "2026-12-31T20:20:45Z",
+          "note": "Suggested prerequisite of 1%坡度补偿法",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20270101-treadmill-vs-outdoor-running-pace-feel",
+          "target_concept_id": "cpt_70daeb2b3490"
+        }
+      ],
+      "updated_at": "2026-12-31T20:20:45Z"
+    },
     "cpt_3b4211be7675": {
       "aliases": [
         "共振",
@@ -343,6 +435,35 @@
         }
       ],
       "updated_at": "2026-12-25T11:27:10Z"
+    },
+    "cpt_3bb5a0e8dbb4": {
+      "aliases": [
+        "光流速度参照",
+        "地面光流"
+      ],
+      "article_ids": [
+        "20270101-treadmill-vs-outdoor-running-pace-feel"
+      ],
+      "canonical_name": "视觉光流",
+      "concept_id": "cpt_3bb5a0e8dbb4",
+      "deepening_notes": [],
+      "description": "视野中地面等背景向后流动的画面，是人判断自身速度的重要视觉参照。户外跑步时地面光流源源不断；跑步机上眼前是墙和屏幕，视觉上缺少“世界向后流”，大脑只能更多依赖呼吸与腿感估速，导致配速感漂移。它与腿部机械负担、散热是彼此独立的账。",
+      "discipline_ids": [
+        "sports_leisure_lifestyle_services",
+        "education_psychology_behavior"
+      ],
+      "first_seen_at": "2026-12-31T20:20:45Z",
+      "name": "视觉光流",
+      "relations": [
+        {
+          "created_at": "2026-12-31T20:20:45Z",
+          "note": "速度参照缺失使配速判断漂移，影响总体费力印象。",
+          "relation_type": "related_to",
+          "source_article_id": "20270101-treadmill-vs-outdoor-running-pace-feel",
+          "target_concept_id": "cpt_8ca3b6efa259"
+        }
+      ],
+      "updated_at": "2026-12-31T20:20:45Z"
     },
     "cpt_3c43e0109878": {
       "aliases": [
@@ -734,6 +855,35 @@
       "relations": [],
       "updated_at": "2026-12-27T20:20:11Z"
     },
+    "cpt_70daeb2b3490": {
+      "aliases": [
+        "风阻耗能",
+        "风阻负荷"
+      ],
+      "article_ids": [
+        "20270101-treadmill-vs-outdoor-running-pace-feel"
+      ],
+      "canonical_name": "空气阻力耗氧",
+      "concept_id": "cpt_70daeb2b3490",
+      "deepening_notes": [],
+      "description": "跑步时拨开前方空气所付出的代谢代价。相对风速低于约每秒4米时，风对耗氧量的影响落在个体波动与设备不确定度之内；超过后随速度平方增长，实测耗氧量与风速平方呈强线性关系。时速21.5公里时顶风使耗氧增加约2.2%，顺风降低约3.1%，马拉松配速下对抗空气约占总代谢功率7.8%，且个体涨幅在4%~8%间不等。",
+      "discipline_ids": [
+        "sports_leisure_lifestyle_services",
+        "math_natural_sciences"
+      ],
+      "first_seen_at": "2026-12-31T20:20:45Z",
+      "name": "空气阻力耗氧",
+      "relations": [
+        {
+          "created_at": "2026-12-31T20:20:45Z",
+          "note": "Suggested prerequisite of 空气阻力耗氧",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20270101-treadmill-vs-outdoor-running-pace-feel",
+          "target_concept_id": "cpt_0c79e69a6a01"
+        }
+      ],
+      "updated_at": "2026-12-31T20:20:45Z"
+    },
     "cpt_71f405325c2a": {
       "aliases": [
         "bromoform",
@@ -833,6 +983,50 @@
         }
       ],
       "updated_at": "2026-12-26T07:47:15Z"
+    },
+    "cpt_8ca3b6efa259": {
+      "aliases": [
+        "rpe",
+        "主观用力感",
+        "感知负荷"
+      ],
+      "article_ids": [
+        "20270101-treadmill-vs-outdoor-running-pace-feel"
+      ],
+      "canonical_name": "主观费力感",
+      "concept_id": "cpt_8ca3b6efa259",
+      "deepening_notes": [],
+      "description": "把呼吸、腿感、热感与视觉参照合并成一个“累不累”总体印象的感知量。它可以与实际耗能脱钩：跑步机上腿的机械负担因履带让力而减轻、呼吸因散热变差而更闷，两者本是两本账，合并成费力感时便显得拧巴。视觉、热感与配速判断各占几成目前无一致定量结论。",
+      "discipline_ids": [
+        "sports_leisure_lifestyle_services",
+        "education_psychology_behavior"
+      ],
+      "first_seen_at": "2026-12-31T20:20:45Z",
+      "name": "主观费力感",
+      "relations": [
+        {
+          "created_at": "2026-12-31T20:20:45Z",
+          "note": "Suggested prerequisite of 主观费力感",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20270101-treadmill-vs-outdoor-running-pace-feel",
+          "target_concept_id": "cpt_26d8572d1875"
+        },
+        {
+          "created_at": "2026-12-31T20:20:45Z",
+          "note": "Suggested prerequisite of 主观费力感",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20270101-treadmill-vs-outdoor-running-pace-feel",
+          "target_concept_id": "cpt_fb6c895f1c38"
+        },
+        {
+          "created_at": "2026-12-31T20:20:45Z",
+          "note": "Suggested prerequisite of 主观费力感",
+          "relation_type": "requires_prerequisite",
+          "source_article_id": "20270101-treadmill-vs-outdoor-running-pace-feel",
+          "target_concept_id": "cpt_3bb5a0e8dbb4"
+        }
+      ],
+      "updated_at": "2026-12-31T20:20:45Z"
     },
     "cpt_8ed21db8a9f0": {
       "aliases": [
@@ -1754,6 +1948,34 @@
       ],
       "updated_at": "2026-12-29T20:30:33Z"
     },
+    "cpt_fb6c895f1c38": {
+      "aliases": [
+        "地面退让",
+        "履带后送"
+      ],
+      "article_ids": [
+        "20270101-treadmill-vs-outdoor-running-pace-feel"
+      ],
+      "canonical_name": "履带让力",
+      "concept_id": "cpt_fb6c895f1c38",
+      "deepening_notes": [],
+      "description": "跑步机履带在电机驱动下向后移动，使蹬伸阶段需要主动发力把身体推过地面的那部分工作被机器分担一截，类似机场自动步道。它是跑步机“腿更轻”的主要来源，属于运动方式的账而非弹性账；与履带轻微下陷回弹的弹性效应证据分量不同，后者在真实跑步机上缺乏直接测量。",
+      "discipline_ids": [
+        "sports_leisure_lifestyle_services"
+      ],
+      "first_seen_at": "2026-12-31T20:20:45Z",
+      "name": "履带让力",
+      "relations": [
+        {
+          "created_at": "2026-12-31T20:20:45Z",
+          "note": "蹬伸让力是跑步机上“腿轻”这一主观印象的来源之一。",
+          "relation_type": "part_of",
+          "source_article_id": "20270101-treadmill-vs-outdoor-running-pace-feel",
+          "target_concept_id": "cpt_8ca3b6efa259"
+        }
+      ],
+      "updated_at": "2026-12-31T20:20:45Z"
+    },
     "cpt_fe2fcb7c6624": {
       "aliases": [
         "亭式舞台"
@@ -1784,5 +2006,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-30T20:23:24Z"
+  "updated_at": "2026-12-31T20:20:45Z"
 }

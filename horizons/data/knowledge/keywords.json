@@ -135,6 +135,15 @@
       "created_from_article_id": "20261230-yellow-light-dilemma-zone",
       "keyword_id": "kw_bb477d7bdc"
     },
+    "感知负荷": {
+      "aliases": [],
+      "article_ids": [
+        "20270101-treadmill-vs-outdoor-running-pace-feel"
+      ],
+      "canonical": "感知负荷",
+      "created_from_article_id": "20270101-treadmill-vs-outdoor-running-pace-feel",
+      "keyword_id": "kw_6c785ac0e4"
+    },
     "慢性伤口": {
       "aliases": [],
       "article_ids": [
@@ -143,6 +152,15 @@
       "canonical": "慢性伤口",
       "created_from_article_id": "20261229-wound-bioelectric-field-healing",
       "keyword_id": "kw_5fcb2228b1"
+    },
+    "散热机制": {
+      "aliases": [],
+      "article_ids": [
+        "20270101-treadmill-vs-outdoor-running-pace-feel"
+      ],
+      "canonical": "散热机制",
+      "created_from_article_id": "20270101-treadmill-vs-outdoor-running-pace-feel",
+      "keyword_id": "kw_a6c09ea55c"
     },
     "文物保存": {
       "aliases": [],
@@ -188,6 +206,15 @@
       "canonical": "模型幻觉",
       "created_from_article_id": "20261226-llm-hallucination-overfitting-prior",
       "keyword_id": "kw_d8c88f1759"
+    },
+    "步态差异": {
+      "aliases": [],
+      "article_ids": [
+        "20270101-treadmill-vs-outdoor-running-pace-feel"
+      ],
+      "canonical": "步态差异",
+      "created_from_article_id": "20270101-treadmill-vs-outdoor-running-pace-feel",
+      "keyword_id": "kw_db0e98a7a9"
     },
     "氯离子": {
       "aliases": [],
@@ -270,6 +297,15 @@
       "created_from_article_id": "20261229-wound-bioelectric-field-healing",
       "keyword_id": "kw_815e23ac8f"
     },
+    "空气阻力": {
+      "aliases": [],
+      "article_ids": [
+        "20270101-treadmill-vs-outdoor-running-pace-feel"
+      ],
+      "canonical": "空气阻力",
+      "created_from_article_id": "20270101-treadmill-vs-outdoor-running-pace-feel",
+      "keyword_id": "kw_caa290950d"
+    },
     "组织修复": {
       "aliases": [],
       "article_ids": [
@@ -314,6 +350,15 @@
       "canonical": "趋电性",
       "created_from_article_id": "20261229-wound-bioelectric-field-healing",
       "keyword_id": "kw_3c43e01098"
+    },
+    "跑步机": {
+      "aliases": [],
+      "article_ids": [
+        "20270101-treadmill-vs-outdoor-running-pace-feel"
+      ],
+      "canonical": "跑步机",
+      "created_from_article_id": "20270101-treadmill-vs-outdoor-running-pace-feel",
+      "keyword_id": "kw_1fc9198700"
     },
     "身份切换": {
       "aliases": [],
@@ -371,5 +416,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-30T20:23:24Z"
+  "updated_at": "2026-12-31T20:20:45Z"
 }

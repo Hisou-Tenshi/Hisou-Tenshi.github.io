@@ -1,0 +1,197 @@
+{
+  "applied_at": "2026-12-31T20:20:45Z",
+  "applied_concept_ids": [
+    "cpt_0c79e69a6a01",
+    "cpt_26d8572d1875",
+    "cpt_37998ca9409f",
+    "cpt_3bb5a0e8dbb4",
+    "cpt_70daeb2b3490",
+    "cpt_8ca3b6efa259",
+    "cpt_fb6c895f1c38"
+  ],
+  "applied_theory_ids": [
+    "thy_28cfd6c97156"
+  ],
+  "article_id": "20270101-treadmill-vs-outdoor-running-pace-feel",
+  "delta": {
+    "additional_subdiscipline_ids": [
+      "rehabilitation_sports_medicine",
+      "physics"
+    ],
+    "concept_mappings": [],
+    "covered_theories": [
+      {
+        "description": "把同一配速下室内外体感差异拆成几笔独立账的框架：空气阻力耗氧账（低速近零、随速度平方增长）、蒸发散热账（自生风冷却在室内被没收）、履带让力账（蹬伸工作被机器分担）与视觉光流账（速度参照缺失）。框架强调代谢上可比与体感上可比是两回事，主观费力感把各账合并后才会显得矛盾，并据此定位风扇与坡度各自能补哪一笔。",
+        "discipline_ids": [
+          "sports_leisure_lifestyle_services",
+          "math_natural_sciences"
+        ],
+        "name": "跑步机与户外跑步分账模型",
+        "related_concept_names": [
+          "自生风",
+          "空气阻力耗氧",
+          "蒸发散热",
+          "履带让力",
+          "视觉光流",
+          "主观费力感",
+          "1%坡度补偿法"
+        ]
+      }
+    ],
+    "covered_topic_statement": "本文拆解同一配速下跑步机与户外跑步体感差异：低速时空气阻力耗氧可忽略，但自生风对蒸发散热的冷却作用不可忽略，故室内更闷；跑步机履带向后送走地面，分担蹬伸让力，故腿更轻；视觉光流缺失使配速感漂移；风扇补散热账、1%坡度仅近似补风阻做功且随速度失配。",
+    "deepened_concepts": [],
+    "future_exploration_leads": [
+      "在真实跑步机上，履带与滚轴系统的弹性到底吸收并返还了多少落地冲击能量？能否用测力台与高速摄影直接测出这笔弹性账的份额？",
+      "高温高湿环境下长时间跑步时，室内外热蓄积与核心温度上升的差异有多大？短时间风洞实验的散热结论在马拉松尺度上还成立吗？",
+      "跑步机上的配速感漂移能否被量化：当视觉光流被屏幕模拟或完全移除时，人对自己速度的判断偏差随速度与疲劳如何变化？",
+      "1%坡度经验法在什么速度区间才真正等价于户外风阻？超过该区间后，坡度对跑姿、步频与膝踝受力的改变会带来哪些额外代价？"
+    ],
+    "keyword_merges": [],
+    "new_concepts": [
+      {
+        "aliases": [
+          "相对风速",
+          "运动生风"
+        ],
+        "description": "人体向前运动时与静止空气相对运动所产生的气流，其相对风速等于前进速度。它不需要天气有风，是空气阻力的真正来源，同时刷过皮肤加强对流与蒸发散热。低速时其耗氧代价可忽略，但冷却收益不随之消失，因此户外跑步的散热速率高于空气静止的跑步机。",
+        "discipline_ids": [
+          "sports_leisure_lifestyle_services",
+          "math_natural_sciences"
+        ],
+        "name": "自生风",
+        "suggested_prerequisite_names": []
+      },
+      {
+        "aliases": [
+          "风阻耗能",
+          "风阻负荷"
+        ],
+        "description": "跑步时拨开前方空气所付出的代谢代价。相对风速低于约每秒4米时，风对耗氧量的影响落在个体波动与设备不确定度之内；超过后随速度平方增长，实测耗氧量与风速平方呈强线性关系。时速21.5公里时顶风使耗氧增加约2.2%，顺风降低约3.1%，马拉松配速下对抗空气约占总代谢功率7.8%，且个体涨幅在4%~8%间不等。",
+        "discipline_ids": [
+          "sports_leisure_lifestyle_services",
+          "math_natural_sciences"
+        ],
+        "name": "空气阻力耗氧",
+        "suggested_prerequisite_names": [
+          "自生风"
+        ]
+      },
+      {
+        "aliases": [
+          "汗液蒸发冷却",
+          "蒸发冷却"
+        ],
+        "description": "汗水由液态变为水汽时带走热量的散热方式，大汗时几乎是散热主力通道。其效率取决于皮肤表面湿空气能否被不断吹走换成干空气，风是这条通道的泵。跑步机上空气近乎静止，汗珠滞留、热量蓄积、核心温度上升，于是同一配速下更闷、汗更狼狈。",
+        "discipline_ids": [
+          "sports_leisure_lifestyle_services",
+          "math_natural_sciences"
+        ],
+        "name": "蒸发散热",
+        "suggested_prerequisite_names": []
+      },
+      {
+        "aliases": [
+          "地面退让",
+          "履带后送"
+        ],
+        "description": "跑步机履带在电机驱动下向后移动，使蹬伸阶段需要主动发力把身体推过地面的那部分工作被机器分担一截，类似机场自动步道。它是跑步机“腿更轻”的主要来源，属于运动方式的账而非弹性账；与履带轻微下陷回弹的弹性效应证据分量不同，后者在真实跑步机上缺乏直接测量。",
+        "discipline_ids": [
+          "sports_leisure_lifestyle_services"
+        ],
+        "name": "履带让力",
+        "suggested_prerequisite_names": []
+      },
+      {
+        "aliases": [
+          "地面光流",
+          "光流速度参照"
+        ],
+        "description": "视野中地面等背景向后流动的画面，是人判断自身速度的重要视觉参照。户外跑步时地面光流源源不断；跑步机上眼前是墙和屏幕，视觉上缺少“世界向后流”，大脑只能更多依赖呼吸与腿感估速，导致配速感漂移。它与腿部机械负担、散热是彼此独立的账。",
+        "discipline_ids": [
+          "sports_leisure_lifestyle_services",
+          "education_psychology_behavior"
+        ],
+        "name": "视觉光流",
+        "suggested_prerequisite_names": []
+      },
+      {
+        "aliases": [
+          "感知负荷",
+          "主观用力感",
+          "RPE"
+        ],
+        "description": "把呼吸、腿感、热感与视觉参照合并成一个“累不累”总体印象的感知量。它可以与实际耗能脱钩：跑步机上腿的机械负担因履带让力而减轻、呼吸因散热变差而更闷，两者本是两本账，合并成费力感时便显得拧巴。视觉、热感与配速判断各占几成目前无一致定量结论。",
+        "discipline_ids": [
+          "sports_leisure_lifestyle_services",
+          "education_psychology_behavior"
+        ],
+        "name": "主观费力感",
+        "suggested_prerequisite_names": [
+          "蒸发散热",
+          "履带让力",
+          "视觉光流"
+        ]
+      },
+      {
+        "aliases": [
+          "坡度补偿",
+          "跑步机坡度经验法"
+        ],
+        "description": "把跑步机坡度调到约1%，用每步抬高身体所做的势能功近似顶替户外对抗风阻的耗功。其局限在于风阻账随速度平方增长而坡度账只随速度线性增长，两条曲线只在某个中速区间碰得上；低于该区间是白多付，高于则不够补，且坡度不补散热、视觉参照与履带力学三笔账。",
+        "discipline_ids": [
+          "sports_leisure_lifestyle_services"
+        ],
+        "name": "1%坡度补偿法",
+        "suggested_prerequisite_names": [
+          "空气阻力耗氧"
+        ]
+      }
+    ],
+    "new_relations": [
+      {
+        "object_concept_name": "空气阻力耗氧",
+        "rationale": "相对风速是空气阻力的来源，理解风阻耗能需先懂自生风。",
+        "relation_type": "prerequisite_of",
+        "subject_concept_name": "自生风"
+      },
+      {
+        "object_concept_name": "蒸发散热",
+        "rationale": "风把皮肤表面湿空气吹走是蒸发持续的条件。",
+        "relation_type": "prerequisite_of",
+        "subject_concept_name": "自生风"
+      },
+      {
+        "object_concept_name": "1%坡度补偿法",
+        "rationale": "坡度补偿法是用势能功近似顶替风阻耗功。",
+        "relation_type": "prerequisite_of",
+        "subject_concept_name": "空气阻力耗氧"
+      },
+      {
+        "object_concept_name": "主观费力感",
+        "rationale": "散热变差是室内“闷”这一主观印象的来源之一。",
+        "relation_type": "part_of",
+        "subject_concept_name": "蒸发散热"
+      },
+      {
+        "object_concept_name": "主观费力感",
+        "rationale": "蹬伸让力是跑步机上“腿轻”这一主观印象的来源之一。",
+        "relation_type": "part_of",
+        "subject_concept_name": "履带让力"
+      },
+      {
+        "object_concept_name": "主观费力感",
+        "rationale": "速度参照缺失使配速判断漂移，影响总体费力印象。",
+        "relation_type": "related_to",
+        "subject_concept_name": "视觉光流"
+      },
+      {
+        "object_concept_name": "空气阻力耗氧",
+        "rationale": "低速下风阻耗氧可忽略而风冷收益不消失，两笔账方向相反。",
+        "relation_type": "contrasts_with",
+        "subject_concept_name": "蒸发散热"
+      }
+    ]
+  },
+  "run_id": "20261231T200134Z-c28c22",
+  "schema_version": 1
+}

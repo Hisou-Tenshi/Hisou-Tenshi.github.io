@@ -80,6 +80,30 @@
       "theory_id": "thy_26e2b04d5c31",
       "updated_at": "2026-12-26T07:47:15Z"
     },
+    "thy_28cfd6c97156": {
+      "article_ids": [
+        "20270101-treadmill-vs-outdoor-running-pace-feel"
+      ],
+      "canonical_name": "跑步机与户外跑步分账模型",
+      "created_at": "2026-12-31T20:20:45Z",
+      "description": "把同一配速下室内外体感差异拆成几笔独立账的框架：空气阻力耗氧账（低速近零、随速度平方增长）、蒸发散热账（自生风冷却在室内被没收）、履带让力账（蹬伸工作被机器分担）与视觉光流账（速度参照缺失）。框架强调代谢上可比与体感上可比是两回事，主观费力感把各账合并后才会显得矛盾，并据此定位风扇与坡度各自能补哪一笔。",
+      "discipline_ids": [
+        "sports_leisure_lifestyle_services",
+        "math_natural_sciences"
+      ],
+      "name": "跑步机与户外跑步分账模型",
+      "related_concept_ids": [
+        "cpt_0c79e69a6a01",
+        "cpt_26d8572d1875",
+        "cpt_37998ca9409f",
+        "cpt_3bb5a0e8dbb4",
+        "cpt_70daeb2b3490",
+        "cpt_8ca3b6efa259",
+        "cpt_fb6c895f1c38"
+      ],
+      "theory_id": "thy_28cfd6c97156",
+      "updated_at": "2026-12-31T20:20:45Z"
+    },
     "thy_3596fe39f444": {
       "article_ids": [
         "20261225-ancient-opera-stage-acoustics"
@@ -300,5 +324,5 @@
       "updated_at": "2026-12-27T20:20:11Z"
     }
   },
-  "updated_at": "2026-12-30T20:23:24Z"
+  "updated_at": "2026-12-31T20:20:45Z"
 }

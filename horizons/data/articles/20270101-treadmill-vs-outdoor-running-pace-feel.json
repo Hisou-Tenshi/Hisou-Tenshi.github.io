@@ -1,0 +1,461 @@
+{
+  "article_id": "20270101-treadmill-vs-outdoor-running-pace-feel",
+  "body_markdown": "健身房里常有一幕：有人在跑步机上按六分钟一公里跑完五公里，扶着扶手喘气，汗把T恤浸透；过了几天，他沿河边平路用同样的配速跑同样距离，呼吸反而顺一些，汗也没那么狼狈，可落地时小腿和膝盖却觉得“实”了一点。同一个人，同一个配速，为什么像换了两种运动？更奇怪的是，两种感受朝着相反方向走：呼吸更闷，腿却更轻。这不是心理作用。户外那一趟里被捆在一起结算的几件事，在跑步机上被拆开了，各自单独找上门。\n\n## 没有风，静止的空气凭什么算负担\n\n先解决一个容易卡住的疑问。空气阻力听起来需要有风，其实不需要。回想无风天骑自行车：越蹬越快，脸上和手臂上的风越来越硬——那股风不是天气给的，是身体撞开空气换来的。你往前走多快，空气相对你就往后流多快，这份“相对风速”才是空气阻力真正的来源。跑步也一样：每一步都在身体前方扫出一条人形截面的空气通道，把这些空气拨开、再给它们一点速度，就得付力。走路时这笔力小到可以无视，跑起来才开始上账。\n\n那么六分一公里（每秒约2.8米）的配速下，撞空气要付多少？答案出乎意料地少。风洞测量显示，相对风速低于大约每秒4米（时速14.4公里）时，风对耗氧量的影响落在个体自身波动和设备不确定度之内，要达到或超过这个风速，生理差异才稳定显现[^src_17c8c7c18964]。也就是说，六分配速下，户外风阻这笔账几乎是零头，室内外在“耗能”意义上几乎可比。\n\n但这笔账随速度涨得飞快，而且不是匀速涨。道理可以粗略地想：速度翻倍时，你每秒拨开的空气量翻倍，拨动每一份空气的力也翻倍，账单就近似按速度的平方往上翻；实测里，耗氧量确实与风速的平方呈很强的线性关系[^src_17c8c7c18964]。有人用外加水平阻力的办法在实验室里模拟风阻，发现时速21.5公里时，跑步自生的顶风让耗氧量增加约2.2%，同速的顺风反而让它降低约3.1%[^src_bee9aff00ea4]；折算到两小时马拉松那种配速，光是对抗空气就要吃掉总代谢功率的约7.8%[^src_bee9aff00ea4]。顺带一个提醒：同样的阻力加在不同人身上，代谢功率的涨幅从约4%到8%不等[^src_bee9aff00ea4]。任何“按体重统一折算”的补偿比例，都只是人群平均值，不是你个人的账单。\n\n## 那股“闷”，从哪来\n\n如果耗能几乎一样，室内的闷就不是力气花多了，而是热散不出去了。\n\n做个小实验就能体会：出汗的手臂对着电扇吹，几秒就凉，可空气温度一点没降。凉意来自蒸发——汗水变成水汽时带走热量，而风把皮肤表面已经吃饱水汽的湿空气不断吹走，换成干的，蒸发才得以持续。大汗淋漓的时候，蒸发几乎是散热的主力通道，风就是这条通道的泵。\n\n户外跑步时，你等于自带一台移动风扇：身体一路向前，气流一路刷过皮肤，对流和蒸发都被这股自生风加强。跑步机上没有这股风，机房空气近乎静止，汗珠挂在皮肤上不太走，热量在体内越积越多，核心温度往上爬，于是同一配速下更闷、汗更狼狈。所以“代谢上可比”和“体感上可比”是两回事：低速下风的耗氧代价可以忽略，但风的冷却收益并不跟着消失，户外跑步的冷却速率就是更高[^src_17c8c7c18964]。闷，是散热账，不是能量账。\n\n这条道理也有边界。风洞和跑步机上的实验，多数在受控温度、短时间、刻意安排休息避免体温升高的条件下进行，为的是把风阻的代谢效应干净地分离出来；长时间、高温高湿环境下的热蓄积和疲劳，不能直接拿这些数字外推。\n\n[[visual:accounts]]\n\n## 履带看上去一样硬，腿为什么反而轻\n\n再看腿上那份轻松。直觉的解释往往是“履带像软垫，把落地吸掉了”。这个直觉一半对，一半错，而且错得有意思。\n\n先把落地有多重摆出来：跑步时脚落地，地面给人的反作用力可以达到体重的两三倍[^src_b41d2e91229d]。这么大的力一路经过小腿、膝盖和髋，腿当然记得住每一次落地。跑步机上的轻松感，可以拆成两笔来源不同的账。\n\n第一笔是运动方式的账。户外跑步时地面静止，你要把整个身体一步步向前“搬”过去，每一步的蹬伸都在为前进付力。跑步机的履带却在电机驱动下向后走——有点像机场的自动步道：你只要在原地稳住重心，地面自己被送走。蹬伸阶段需要主动发力把身体推过地面的那部分工作，被机器分担了一截。注意自动步道这个类比的限度：步道是载着你被动走的，跑步机上你仍然要完整地跑，履带送的只是“地面退让”这一层。这不是“软”，是“让”。\n\n第二笔才是弹性账。履带和滚轴系统不是完全刚性，落脚时会轻微下陷再回弹，吸收一部分冲击，也许还返还一点能量。这一笔的证据分量跟第一笔不一样：支撑面向后移动，是跑步机这个装置定义的直接推论，基本没有争议；而履带弹性到底吸了多少、还了多少，在真实跑步机上缺乏直接测量，份额说不清。把它夸大成“软垫”甚至“蹦床”，会高估这一笔——同样节奏下在迷你蹦床上慢跑，接触力反而显著高于跑步机，人也很难把心率顶进目标区间[^src_6ecb04415418]。可见“面软”不等于“省力”：面太软，你还得额外做功把身体从坑里拔出来。\n\n跑步能量账里最大的一笔，其实既不是风，也不是地面软硬，而是撑住并搬运自己的身体。给跑姿加上身体支撑、让车架分担一部分体重之后，同速度下的能量成本明显低于自由跑步[^src_112ccf091125]。历史上自行车越造越快，人体把代谢功转成机械功的净效率却几乎没变，一直停在两成七上下[^src_2d24b82ad480]——机器省掉的是路上多付的冤枉账，省不掉身体本身的转化。跑步机替你省下的也只是路上那几笔，而六分配速下真正省下的，主要是蹬伸的让力，不是风阻。\n\n## 眼前的地面不动，配速感跟着漂\n\n还有一笔账不在身体上，在眼睛里。\n\n坐高铁时看窗外，近处的电线杆飞快后退，你不用看仪表也知道车速不慢；盯着不动的小桌板，速度感就没了锚。人对自身速度的判断，是视觉、腿部肌肉、呼吸和内耳混在一起算出来的，其中“地面向后流动”的画面是很重的一块筹码。户外跑步，地面光流源源不断；跑步机上，眼前是墙和屏幕，脚下那块履带虽然在动，视觉上却没有“世界向后流”这回事。大脑失去最顺手的速度参照，只能更多依赖呼吸和腿感来估速。这个高铁类比只是帮助理解配速漂移的直觉，并不是由下面这些实验数据直接量出的结论。\n\n这就解释了开头那对矛盾的感受为什么能同时成立。腿上的机械负担轻了一截，是蹬伸让力；呼吸闷，是散热变差；两者本来就是两本账。主观费力感把它们合并成一个“累不累”的总体印象时，当然会显得拧巴——费力感和实际耗能可以脱钩，腿觉得轻、呼吸觉得闷并不矛盾。至于视觉、热感和配速判断在这个偏差里各占几成、随速度和温度怎么变，目前没有一致的定量结论，不必假装有人算清了。\n\n## 风扇和1%坡度，各自补哪一笔\n\n明白了分账，补救办法就可以对号入座。\n\n在机身前摆一台风扇，补的是散热账：气流恢复，蒸发重新顺畅，闷的问题对症下药。它不会把风阻负荷加回来——而在六分配速下，那笔负荷本来就近乎零，不必心疼。真到了快配速，风扇更是刚需，因为那时被免掉的风阻才开始值钱：配速越快，跑步机替你免掉的空气阻力按速度的平方往上翻。\n\n把坡度调到1%左右，补的是另一本账。爬过浅坡的人都知道，哪怕只有一两度的小坡，也比平路明显费劲，因为每一步都把身体抬高了那么一点，多做的功一目了然。1%坡度正是借用这份体感：每跑一段距离，把身体抬高一小截，用这份抬升的势能开销，近似顶替户外对抗风阻的耗功。但这个替代法天生站不稳：风阻账随速度平方增长[^src_17c8c7c18964]，坡度账只随速度线性增长，两条曲线只在某个中速区间碰得上头。低于那个区间，户外风阻本来就小，加坡是白多付；高于它，1%又不够补；真把坡度拧陡了，跑姿、步频和膝踝的受力都会跟着变，经验法就用滥了。而且无论怎么调坡度，散热、视觉参照和履带力学这三笔账它一概不认——1%补的从来只是做功那一项。\n\n[[visual:fixes]]\n\n回到开头那个扶着扶手喘气的人。他没有感觉错：闷和轻都是真的，只是各属于机制的一半。跑步机也没有证明户外那些功是白费的——户外对抗空气的功，在快配速下是实打实的负荷，机器只是替环境免了这单，也顺手没收了那阵凉风。下次把配速拧到四分半，不妨想想此刻被免掉的是哪一笔、被没收的又是哪一笔：风阻的账单正按速度的平方涨上来，而那台风扇，其实早就该开了。",
+  "concept_ids": [
+    "cpt_0c79e69a6a01",
+    "cpt_26d8572d1875",
+    "cpt_37998ca9409f",
+    "cpt_3bb5a0e8dbb4",
+    "cpt_70daeb2b3490",
+    "cpt_8ca3b6efa259",
+    "cpt_fb6c895f1c38"
+  ],
+  "credits": {
+    "author": "claude-sonnet-5-5",
+    "editors": [
+      "deepseek-v4-pro"
+    ],
+    "planners": [
+      "gemini-4-helium",
+      "claude-sonnet-5-5"
+    ]
+  },
+  "discipline_ids": [
+    "sports_leisure_lifestyle_services",
+    "medicine_health",
+    "math_natural_sciences"
+  ],
+  "discipline_weights": {
+    "math_natural_sciences": 0.333333333334,
+    "medicine_health": 0.333333333333,
+    "sports_leisure_lifestyle_services": 0.333333333333
+  },
+  "evidence_source_ids": [
+    "src_69509c7638a2",
+    "src_6ecb04415418",
+    "src_92d583deffc9",
+    "src_ad66947f0aae",
+    "src_b41d2e91229d"
+  ],
+  "exploration_mode": "deepening",
+  "foundational_source_ids": [
+    "src_fcaebbb7bb02",
+    "src_bee9aff00ea4",
+    "src_489c0db0ac16",
+    "src_2d24b82ad480",
+    "src_17c8c7c18964",
+    "src_f8318dacc96c",
+    "src_112ccf091125"
+  ],
+  "html_path": "articles/20270101-treadmill-vs-outdoor-running-pace-feel/index.html",
+  "keywords": [
+    "跑步机",
+    "空气阻力",
+    "散热机制",
+    "步态差异",
+    "感知负荷"
+  ],
+  "learning_objectives": [
+    "解释户外跑步中静止空气为何同时构成推进阻力与散热气流，并说清这是同一股相对气流的两面。",
+    "区分履带支撑面向后移动与履带下陷回弹两条力学来源，并分别说明它们如何减少蹬伸发力。",
+    "预测在跑步机前加风扇或调高坡度后，闷热感与腿部轻松感各自朝哪个方向变化，并说明理由。",
+    "判断 1% 坡度补偿法只在中等跑速区间近似成立，并能指出它补不上散热、视觉与履带力学这三笔账。",
+    "辨别“跑步机省力说明户外那部分功白费”的误解，说明低速下耗能可比而体感仍可不同。"
+  ],
+  "publish_date": "2027-01-01",
+  "published_at": "2026-12-31T20:20:45Z",
+  "questions": [],
+  "run_id": "20261231T200134Z-c28c22",
+  "schema_version": 1,
+  "slug": "treadmill-vs-outdoor-running-pace-feel",
+  "sources": [
+    {
+      "access_level": "fulltext",
+      "authors": [],
+      "container_title": null,
+      "credibility_tier": "high",
+      "doi": null,
+      "http_status": 200,
+      "published_year": null,
+      "retrieved_at": "2026-12-31T20:08:02Z",
+      "source_category": "foundational",
+      "source_id": "src_fcaebbb7bb02",
+      "source_kind": "institution_doc",
+      "title": "How and Why Machines Work | Mechanical Engineering | MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/courses/2-000-how-and-why-machines-work-spring-2002/",
+      "url_reachable": true,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": false
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Edson Soares da Silva",
+        "Rodger Kram",
+        "Wouter Hoogkamer"
+      ],
+      "container_title": "Journal of Applied Physiology",
+      "credibility_tier": "high",
+      "doi": "10.1152/japplphysiol.00086.2022",
+      "http_status": 403,
+      "published_year": 2022,
+      "retrieved_at": "2026-12-31T20:08:02Z",
+      "source_category": "foundational",
+      "source_id": "src_bee9aff00ea4",
+      "source_kind": "journal_paper",
+      "title": "The metabolic cost of emulated aerodynamic drag forces in marathon running",
+      "url": "https://doi.org/10.1152/japplphysiol.00086.2022",
+      "url_reachable": false,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Francesco Luciano",
+        "Valentina Natalucci",
+        "Raphael M. Mesquita",
+        "Patrick A. Willems",
+        "Giovanna Catavitello",
+        "Giuseppe Gibertini",
+        "Arthur Henri Dewolf",
+        "Gaspare Pavei",
+        "Alberto Enrico Minetti"
+      ],
+      "container_title": "Journal of The Royal Society Interface",
+      "credibility_tier": "high",
+      "doi": "10.1098/rsif.2026.0154",
+      "http_status": 403,
+      "published_year": 2026,
+      "retrieved_at": "2026-12-31T20:08:02Z",
+      "source_category": "foundational",
+      "source_id": "src_489c0db0ac16",
+      "source_kind": "journal_paper",
+      "title": "How air drag, gravity and traction forces shape the metabolic cost of human locomotion",
+      "url": "https://doi.org/10.1098/rsif.2026.0154",
+      "url_reachable": false,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Alberto Enrico Minetti",
+        "John Pinkerton",
+        "Paola Zamparo"
+      ],
+      "container_title": "Proceedings of the Royal Society B: Biological Sciences",
+      "credibility_tier": "high",
+      "doi": "10.1098/rspb.2001.1662",
+      "http_status": 403,
+      "published_year": 2001,
+      "retrieved_at": "2026-12-31T20:08:02Z",
+      "source_category": "foundational",
+      "source_id": "src_2d24b82ad480",
+      "source_kind": "journal_paper",
+      "title": "From bipedalism to bicyclism: evolution in energetics and biomechanics of historic bicycles",
+      "url": "https://doi.org/10.1098/rspb.2001.1662",
+      "url_reachable": false,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Naoyuki Yamashita",
+        "Cynthia Ly",
+        "James W. Smallcombe",
+        "Simon Hodder",
+        "George Havenith"
+      ],
+      "container_title": "Journal of Applied Physiology",
+      "credibility_tier": "high",
+      "doi": "10.1152/japplphysiol.00159.2024",
+      "http_status": 403,
+      "published_year": 2024,
+      "retrieved_at": "2026-12-31T20:08:02Z",
+      "source_category": "foundational",
+      "source_id": "src_17c8c7c18964",
+      "source_kind": "journal_paper",
+      "title": "Air speed and direction affect metabolic and thermoregulatory responses during walking and running in a temperate environment",
+      "url": "https://doi.org/10.1152/japplphysiol.00159.2024",
+      "url_reachable": false,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "World Bank"
+      ],
+      "container_title": "World Bank, Washington, DC eBooks",
+      "credibility_tier": "high",
+      "doi": "10.1596/25013",
+      "http_status": 200,
+      "published_year": 2016,
+      "retrieved_at": "2026-12-31T20:08:02Z",
+      "source_category": "foundational",
+      "source_id": "src_f8318dacc96c",
+      "source_kind": "textbook_course",
+      "title": "The Cost of Air Pollution",
+      "url": "https://doi.org/10.1596/25013",
+      "url_reachable": true,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Leandro Werle",
+        "Lucas Dalla Vecchia Lanzarini",
+        "Isadora Dalla Lana",
+        "Ricardo Dantas de Lucas",
+        "Edson Soares da Silva",
+        "Gabriela Fischer"
+      ],
+      "container_title": "Revista Brasileira de Ciências do Esporte",
+      "credibility_tier": "high",
+      "doi": "10.1590/rbce.48.e20240116",
+      "http_status": 403,
+      "published_year": 2026,
+      "retrieved_at": "2026-12-31T20:08:02Z",
+      "source_category": "foundational",
+      "source_id": "src_112ccf091125",
+      "source_kind": "journal_paper",
+      "title": "Energy cost of running on Frame Running",
+      "url": "https://doi.org/10.1590/rbce.48.e20240116",
+      "url_reachable": false,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "T. M. Gibson",
+        "Michael H. Harrison",
+        "R. M. Wellicome"
+      ],
+      "container_title": "British Journal of Sports Medicine",
+      "credibility_tier": "high",
+      "doi": "10.1136/bjsm.13.1.6",
+      "http_status": 403,
+      "published_year": 1979,
+      "retrieved_at": "2026-12-31T20:08:02Z",
+      "source_category": "evidence",
+      "source_id": "src_69509c7638a2",
+      "source_kind": "journal_paper",
+      "title": "An evaluation of a treadmill work test.",
+      "url": "https://doi.org/10.1136/bjsm.13.1.6",
+      "url_reachable": false,
+      "used_for": "支撑本文核心机制、实验事实与证据论述",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Palak V. Shah"
+      ],
+      "container_title": "OhioLink ETD Center (Ohio Library and Information Network)",
+      "credibility_tier": "low",
+      "doi": null,
+      "http_status": 200,
+      "published_year": 2007,
+      "retrieved_at": "2026-12-31T20:08:02Z",
+      "source_category": "evidence",
+      "source_id": "src_6ecb04415418",
+      "source_kind": "journal_paper",
+      "title": "A Comparative Study of Treadmill Walking/Jogging and Mini-trampoline Jogging for Metabolic Cost and Contact Forces",
+      "url": "http://rave.ohiolink.edu/etdc/view?acc_num=ohiou1195077861",
+      "url_reachable": true,
+      "used_for": "支撑本文核心机制、实验事实与证据论述",
+      "verified_doi": false
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Kayla M. Baker"
+      ],
+      "container_title": "STARS (University of Central Florida)",
+      "credibility_tier": "low",
+      "doi": null,
+      "http_status": 200,
+      "published_year": 2016,
+      "retrieved_at": "2026-12-31T20:08:02Z",
+      "source_category": "evidence",
+      "source_id": "src_92d583deffc9",
+      "source_kind": "journal_paper",
+      "title": "Mathematical Modeling of Heart Rate Deflection Point in Relation to Respiratory Compensation and Treadmill Running Performance",
+      "url": "https://stars.library.ucf.edu/etd/4897",
+      "url_reachable": true,
+      "used_for": "支撑本文核心机制、实验事实与证据论述",
+      "verified_doi": false
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Marie-Ève Riou"
+      ],
+      "container_title": "uO Research (University of Ottawa)",
+      "credibility_tier": "high",
+      "doi": "10.20381/ruor-3820",
+      "http_status": 200,
+      "published_year": 2014,
+      "retrieved_at": "2026-12-31T20:08:02Z",
+      "source_category": "evidence",
+      "source_id": "src_ad66947f0aae",
+      "source_kind": "journal_paper",
+      "title": "Energy Compensation Following Exercise-Induced Energy Expenditure",
+      "url": "https://doi.org/10.20381/ruor-3820",
+      "url_reachable": true,
+      "used_for": "支撑本文核心机制、实验事实与证据论述",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Sarah Squires Blackwell"
+      ],
+      "container_title": "Digital Commons - USU (Utah State University)",
+      "credibility_tier": "high",
+      "doi": "10.26076/fdee-8801",
+      "http_status": 200,
+      "published_year": 2012,
+      "retrieved_at": "2026-12-31T20:08:02Z",
+      "source_category": "evidence",
+      "source_id": "src_b41d2e91229d",
+      "source_kind": "journal_paper",
+      "title": "Relationship of Metabolic Costs of Aquatic Treadmill Versus Land Treadmill Running",
+      "url": "https://doi.org/10.26076/fdee-8801",
+      "url_reachable": true,
+      "used_for": "支撑本文核心机制、实验事实与证据论述",
+      "verified_doi": true
+    }
+  ],
+  "subdiscipline_ids": [
+    "sports_exercise_science",
+    "leisure_recreation_outdoor",
+    "rehabilitation_sports_medicine",
+    "physics"
+  ],
+  "summary": "同一配速在室内外体感不同，不是心理作用：户外的空气阻力与风冷是同一股气流的两面，跑步机把这两笔账拆开，又用向后送走的履带分担了蹬伸。读完你会知道闷从哪来、轻从哪来，1%坡度和风扇各能补回什么。",
+  "teaching_spec": {
+    "case_complexity": 2,
+    "concept_intro_rate": 2,
+    "derivation_depth": 3,
+    "formalism_level": 1,
+    "interdisciplinary_extension_depth": 2,
+    "intuition_anchors": [
+      "无风天骑自行车迎面感到的风：说明空气阻力来自身体相对空气运动，而不是必须有自然风；但自行车速度更快，跑步速度较低，风阻比例要小一些。",
+      "闷热房间里风扇吹汗会凉：说明风冷主要靠蒸发，不靠空气降温；但它只代表散热一侧，不能抵消跑步机少了风阻负荷。",
+      "机场自动人行道或向后滑动的传送带上走路：只用于体会支撑面主动后移会改变蹬伸感；注意跑步机履带不是完全载人被动走，类比不覆盖履带弹性。",
+      "硬地与弹簧床或缓冲跑道落地：说明缓冲对冲击和推蹬的影响；跑步机缓冲远小于弹簧床，不能夸大成软垫。",
+      "坐车看窗外飞驰与盯着白墙：可用来说明人会借助地面向后流动的画面感受速度，但只是直觉辅助；不暗示跑步机配速偏差由视觉单独决定，也不暗示已有给定实验直接测出这一贡献。"
+    ],
+    "max_new_concepts": 6,
+    "misconceptions_to_preempt": [
+      "跑步机感觉省力说明户外那部分功白费：纠正为风阻是真实推进负荷，低速下占比很小，快配速下可占总代谢功率约 7.8%。",
+      "履带像软垫吸掉冲击所以省力：纠正为支撑面向后移动是更主要的力学差异，履带弹性吸能量级缺乏直接测量；蹦床接触力反而更高。",
+      "低速室内外代谢差不多所以体感也应差不多：纠正为代谢可比不等于散热可比，跑步机更闷是散热账。",
+      "1%坡度是万能补偿：纠正为它只近似中速区间，补不了散热、视觉参照与履带力学；陡坡还会改变跑姿与膝踝负荷。"
+    ],
+    "plain_language_emphasis": false,
+    "prereq_explanation_depth": 2,
+    "prerequisites_to_bridge": [
+      {
+        "bridge_hint": "让读者回想骑自行车时，即使无风，车速越快脸和手臂越明显感到风；跑步时身体相对空气也有同样的速度差。空气阻力不是需要刮风，而是身体在撞开空气。",
+        "name": "相对风速与空气阻力",
+        "why_needed": "讲到户外跑步会额外消耗能量时，如果读者不理解“无风也有空气阻力”，会认为静止空气不该制造负担。"
+      },
+      {
+        "bridge_hint": "用风扇吹汗湿的手臂：空气温度没变，但汗液蒸发变快、皮肤更凉。户外跑步相当于自己制造持续气流；跑步机房里几乎没有相对风速，汗液容易积聚、散热变差。",
+        "name": "风冷与蒸发散热",
+        "why_needed": "解释跑步机更闷热时，读者需要区分“气温高”和“汗液难以蒸发带走热量”。"
+      },
+      {
+        "bridge_hint": "让读者对比在硬地和有一定缓冲的跑道上跑跳；跑步机履带下不是完全刚性，它轻微下陷并回弹，吸收一部分落地冲击，同时后蹬时支撑面会向后让一点，减少每一步需要把身体向前推进的硬蹬力量。",
+        "name": "地面反作用力与支撑面性质",
+        "why_needed": "讲跑步机履带弹性会改变下肢发力时，读者会疑惑“履带也是硬的，怎么就更省力”。"
+      },
+      {
+        "bridge_hint": "用坐车看窗外近处景物快速后退对比盯着地板，说明人常用地面向后流动的视觉画面来感受速度。跑步机上这种画面很少，可能让速度感失去一个常用参照；这只是帮助理解的直觉，现有材料没有直接测量视觉在跑步机配速偏差中的贡献。",
+        "name": "视觉光流与速度感知",
+        "why_needed": "解释为什么跑步机上缺乏户外相对运动可能让配速感失真时，需要先建立“速度感来自多感官混合”这个前提，但必须与给定实验证据的边界分开。"
+      },
+      {
+        "bridge_hint": "用走路爬浅坡比平路更费劲的体验，说明加坡度让身体每一段多抬升一点、多付一份势能功。有人用这份抬升功去近似户外风阻耗功，这就是 1%坡度作为教学经验规则的来历；但风阻随速度平方变化而坡度补偿随速度线性变化，只在中速区间近似成立，不能当作每档速度都适用的补偿公式。",
+        "name": "坡度与做功补偿",
+        "why_needed": "讲到 1% 坡度经验法时，读者需要理解为什么轻微坡度能近似替代空气阻力带来的能量损失，同时知道它只是经验近似。"
+      }
+    ],
+    "profile_confidence_band": "low"
+  },
+  "theory_ids": [
+    "thy_28cfd6c97156"
+  ],
+  "title": "六分一公里，为什么在跑步机上又闷又轻？",
+  "topic": {
+    "dedup_angle": "从\"同样是 6 分配速，跑步机上更闷、腿却更轻松\"的体感分裂切入，讲空气阻力与风冷散热的双重作用、履带与地面移动造成的蹬伸差异，以及室内缺乏视觉流速参照带来的感知偏差。",
+    "dedup_category": "brand_new",
+    "exploration_mode": "deepening",
+    "origin_candidate_id": "cand_097216e3bbba",
+    "primary_discipline_id": "sports_leisure_lifestyle_services",
+    "selected_run_id": "20261231T200134Z-c28c22",
+    "selection_score": 0.88577512,
+    "title": "跑步机配速6分钟和户外平路配速6分钟，为什么感觉像两种运动？",
+    "topic_description": "不少跑者都有同一种困惑：在跑步机上按6分钟一公里的配速跑完五公里，呼吸和出汗往往比户外更闷热，可双腿落地却似乎轻松一点。这种体感落差并不是心理作用，而是室内外物理环境与动作细节叠加的结果。本文从跑者的喘息和落脚感出发，讲清户外空气阻力与风冷散热如何同时带来负荷和降温、履带微弱弹性与地面移动怎样改变蹬伸发力，以及室内缺乏视觉流速参照时大脑对配速与疲劳的感知偏差，并说明把跑步机坡度调到1%左右的经验法在什么速度区间才近似成立。",
+    "topic_id": "cand_097216e3bbba"
+  },
+  "url_path": "/horizons/articles/20270101-treadmill-vs-outdoor-running-pace-feel/",
+  "visuals": [
+    {
+      "caption": "同一个人、同一配速，两种环境差的就是这三笔账。",
+      "id": "accounts",
+      "items": [
+        {
+          "detail": "户外：身体撞开空气，需额外推进功；相对风速低于约4 m/s时代价几乎测不出，越快涨得越陡。跑步机：无相对气流，这笔账为零。",
+          "label": "风阻账",
+          "value": null
+        },
+        {
+          "detail": "户外：自生风强化对流与汗液蒸发。跑步机：空气近乎静止，蒸发变慢，热量蓄积，更闷。",
+          "label": "散热账",
+          "value": null
+        },
+        {
+          "detail": "户外：每步把身体向前推过静止地面，落地反作用力可达体重两三倍。跑步机：支撑面向后送走，蹬伸发力少一截；履带轻微下陷回弹另算一小笔，量级尚无直接测量。",
+          "label": "蹬伸账",
+          "value": null
+        }
+      ],
+      "kind": "compare",
+      "source_id": "src_17c8c7c18964",
+      "title": "户外与跑步机：三笔账",
+      "unit": ""
+    },
+    {
+      "caption": "滑动看看每种做法动到的是哪一本账。",
+      "id": "fixes",
+      "items": [
+        {
+          "detail": "只补散热账：恢复气流与蒸发冷却。低速下风阻账本来近乎零，所以这是对症的办法。",
+          "label": "加一台风扇",
+          "value": null
+        },
+        {
+          "detail": "只补做功账：用抬升身体的势能近似替代风阻耗功。风阻随速度平方涨、坡度补偿随速度线性涨，只在中速区间近似成立；陡坡还会改变跑姿与膝踝负荷。",
+          "label": "加1%坡度",
+          "value": null
+        },
+        {
+          "detail": "风阻账开始变大：马拉松配速下对抗空气可占总代谢功率约7.8%，跑步机免掉的这单越来越值钱，闷热感也更依赖风扇来补。",
+          "label": "提速到快配速",
+          "value": null
+        }
+      ],
+      "kind": "explore",
+      "source_id": "src_bee9aff00ea4",
+      "title": "三种情境，各碰一笔账",
+      "unit": ""
+    }
+  ]
+}
