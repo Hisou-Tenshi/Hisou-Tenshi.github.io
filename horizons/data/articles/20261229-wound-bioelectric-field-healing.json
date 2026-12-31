@@ -21,10 +21,12 @@
     ]
   },
   "discipline_ids": [
-    "medicine_health"
+    "medicine_health",
+    "math_natural_sciences"
   ],
   "discipline_weights": {
-    "medicine_health": 1.0
+    "math_natural_sciences": 0.5,
+    "medicine_health": 0.5
   },
   "evidence_source_ids": [
     "src_938b03331345",
@@ -582,7 +584,9 @@
     }
   ],
   "subdiscipline_ids": [
-    "basic_medicine"
+    "basic_medicine",
+    "biology",
+    "physics"
   ],
   "summary": "读完这篇，你会明白：完整皮肤靠离子泵维持着一道跨层电位差，划破时这道电位从破口漏出，形成指向伤口中心的电压梯度；周围的修复细胞并非被电流冲过去，而是主动感知方向、调动自身骨架爬过去；糖尿病等慢性伤口迟迟不收口时，这道\"导航信号\"的紊乱可能是原因之一，也可能是结果，这一点仍在研究之中。",
   "teaching_spec": {

@@ -28,11 +28,15 @@
   },
   "discipline_ids": [
     "arts_design",
-    "engineering_technology_information"
+    "engineering_technology_information",
+    "math_natural_sciences",
+    "education_psychology_behavior"
   ],
   "discipline_weights": {
-    "arts_design": 0.5,
-    "engineering_technology_information": 0.5
+    "arts_design": 0.25,
+    "education_psychology_behavior": 0.25,
+    "engineering_technology_information": 0.25,
+    "math_natural_sciences": 0.25
   },
   "evidence_source_ids": [
     "src_5b21c3ba9c7d",
@@ -526,7 +530,9 @@
   ],
   "subdiscipline_ids": [
     "theatre_chinese_opera",
-    "civil_architecture_planning"
+    "civil_architecture_planning",
+    "physics",
+    "cognitive_science"
   ],
   "summary": "古戏台不用话筒，靠的是低矮天花与藻井把散逸的声能折回观众席，再配合人耳的优先效应把短延迟反射并进唱腔里。本文拆解这套无源扩音系统的声学逻辑：亭式戏台的“声音外壳”怎样向观众和演员提供有益反射，约 1–50 毫秒的反射为什么听起来浑然一体，台板下埋瓮的传说卡在哪一环，以及哪些改动会让这套系统失效。",
   "teaching_spec": {

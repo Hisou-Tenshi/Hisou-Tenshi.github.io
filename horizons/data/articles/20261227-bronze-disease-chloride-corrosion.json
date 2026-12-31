@@ -22,10 +22,14 @@
     ]
   },
   "discipline_ids": [
-    "history_archaeology_heritage"
+    "history_archaeology_heritage",
+    "math_natural_sciences",
+    "engineering_technology_information"
   ],
   "discipline_weights": {
-    "history_archaeology_heritage": 1.0
+    "engineering_technology_information": 0.333333333334,
+    "history_archaeology_heritage": 0.333333333333,
+    "math_natural_sciences": 0.333333333333
   },
   "evidence_source_ids": [
     "src_96127687125d",
@@ -555,7 +559,9 @@
   ],
   "subdiscipline_ids": [
     "archaeology",
-    "museums_cultural_heritage"
+    "museums_cultural_heritage",
+    "chemistry",
+    "chemical_engineering_materials"
   ],
   "summary": "读完这篇，你会弄懂同一座墓坑里的青铜器为何命运迥异——一件光洁如初，另一件轻触即碎——以及那个让少量氯离子持续腐蚀几千年的自驱动循环是怎么运转的，又在什么条件下能被切断。",
   "teaching_spec": {

@@ -16,11 +16,15 @@
       ],
       "discipline_ids": [
         "arts_design",
-        "engineering_technology_information"
+        "engineering_technology_information",
+        "math_natural_sciences",
+        "education_psychology_behavior"
       ],
       "discipline_weights": {
-        "arts_design": 0.5,
-        "engineering_technology_information": 0.5
+        "arts_design": 0.25,
+        "education_psychology_behavior": 0.25,
+        "engineering_technology_information": 0.25,
+        "math_natural_sciences": 0.25
       },
       "exploration_mode": "interdisciplinary",
       "keywords": [
@@ -36,7 +40,9 @@
       "slug": "ancient-opera-stage-acoustics",
       "subdiscipline_ids": [
         "theatre_chinese_opera",
-        "civil_architecture_planning"
+        "civil_architecture_planning",
+        "physics",
+        "cognitive_science"
       ],
       "summary": "古戏台不用话筒，靠的是低矮天花与藻井把散逸的声能折回观众席，再配合人耳的优先效应把短延迟反射并进唱腔里。本文拆解这套无源扩音系统的声学逻辑：亭式戏台的“声音外壳”怎样向观众和演员提供有益反射，约 1–50 毫秒的反射为什么听起来浑然一体，台板下埋瓮的传说卡在哪一环，以及哪些改动会让这套系统失效。",
       "title": "古戏台的无声设计：一套没有话筒的扩音系统",
@@ -58,11 +64,13 @@
       ],
       "discipline_ids": [
         "engineering_technology_information",
-        "education_psychology_behavior"
+        "education_psychology_behavior",
+        "math_natural_sciences"
       ],
       "discipline_weights": {
-        "education_psychology_behavior": 0.5,
-        "engineering_technology_information": 0.5
+        "education_psychology_behavior": 0.333333333333,
+        "engineering_technology_information": 0.333333333333,
+        "math_natural_sciences": 0.333333333334
       },
       "exploration_mode": "frontier",
       "keywords": [
@@ -80,7 +88,8 @@
       "slug": "llm-hallucination-overfitting-prior",
       "subdiscipline_ids": [
         "artificial_intelligence_llm",
-        "cognitive_science"
+        "cognitive_science",
+        "statistics"
       ],
       "summary": "读完这篇，你会弄懂语言模型「编造」内容的根本原因：它从来不是在查询事实，而是在按统计规律填空；你也会明白为什么人类能说「我好像记错了」，而模型却不能——以及这个差异对你使用 AI 时的判断有什么实际意义。",
       "title": "一本正经的填空——语言模型为什么会编造一篇查无此文的论文",
@@ -98,10 +107,14 @@
         "cpt_ee49d7a63c26"
       ],
       "discipline_ids": [
-        "history_archaeology_heritage"
+        "history_archaeology_heritage",
+        "math_natural_sciences",
+        "engineering_technology_information"
       ],
       "discipline_weights": {
-        "history_archaeology_heritage": 1.0
+        "engineering_technology_information": 0.333333333334,
+        "history_archaeology_heritage": 0.333333333333,
+        "math_natural_sciences": 0.333333333333
       },
       "exploration_mode": "adjacent",
       "keywords": [
@@ -118,7 +131,9 @@
       "slug": "bronze-disease-chloride-corrosion",
       "subdiscipline_ids": [
         "archaeology",
-        "museums_cultural_heritage"
+        "museums_cultural_heritage",
+        "chemistry",
+        "chemical_engineering_materials"
       ],
       "summary": "读完这篇，你会弄懂同一座墓坑里的青铜器为何命运迥异——一件光洁如初，另一件轻触即碎——以及那个让少量氯离子持续腐蚀几千年的自驱动循环是怎么运转的，又在什么条件下能被切断。",
       "title": "手指一碰掉渣：青铜器为什么会\"生病\"",
@@ -138,11 +153,15 @@
       ],
       "discipline_ids": [
         "society_culture_anthropology",
-        "philosophy_religion_thought"
+        "philosophy_religion_thought",
+        "language_literature_communication",
+        "education_psychology_behavior"
       ],
       "discipline_weights": {
-        "philosophy_religion_thought": 0.5,
-        "society_culture_anthropology": 0.5
+        "education_psychology_behavior": 0.25,
+        "language_literature_communication": 0.25,
+        "philosophy_religion_thought": 0.25,
+        "society_culture_anthropology": 0.25
       },
       "exploration_mode": "interdisciplinary",
       "keywords": [
@@ -160,7 +179,9 @@
       "subdiscipline_ids": [
         "anthropology",
         "folklore_everyday_life",
-        "philosophy"
+        "philosophy",
+        "linguistics",
+        "psychology"
       ],
       "summary": "读完这篇，你会弄懂一件事：为什么婚礼上的一句话能改变两个人的社会关系，而私下里说同一句话却什么都改变不了——以及这背后三层叠加的机制，还有这套机制在哪些条件下会彻底失效。",
       "title": "为什么\"我愿意\"要在众目睽睽下说出来——仪式如何把私人感受变成公共事实",
@@ -177,10 +198,12 @@
         "cpt_bea1c84d01d8"
       ],
       "discipline_ids": [
-        "medicine_health"
+        "medicine_health",
+        "math_natural_sciences"
       ],
       "discipline_weights": {
-        "medicine_health": 1.0
+        "math_natural_sciences": 0.5,
+        "medicine_health": 0.5
       },
       "exploration_mode": "frontier",
       "keywords": [
@@ -196,7 +219,9 @@
       "run_id": "20261228T200130Z-a081ba",
       "slug": "wound-bioelectric-field-healing",
       "subdiscipline_ids": [
-        "basic_medicine"
+        "basic_medicine",
+        "biology",
+        "physics"
       ],
       "summary": "读完这篇，你会明白：完整皮肤靠离子泵维持着一道跨层电位差，划破时这道电位从破口漏出，形成指向伤口中心的电压梯度；周围的修复细胞并非被电流冲过去，而是主动感知方向、调动自身骨架爬过去；糖尿病等慢性伤口迟迟不收口时，这道\"导航信号\"的紊乱可能是原因之一，也可能是结果，这一点仍在研究之中。",
       "title": "皮肤划破后，伤口边缘在漏电——这道微弱电流如何指挥细胞爬回来",
@@ -214,10 +239,14 @@
         "cpt_f6c51ae62c29"
       ],
       "discipline_ids": [
-        "politics_law_military_governance"
+        "politics_law_military_governance",
+        "engineering_technology_information",
+        "math_natural_sciences"
       ],
       "discipline_weights": {
-        "politics_law_military_governance": 1.0
+        "engineering_technology_information": 0.333333333333,
+        "math_natural_sciences": 0.333333333334,
+        "politics_law_military_governance": 0.333333333333
       },
       "exploration_mode": "adjacent",
       "keywords": [
@@ -233,7 +262,9 @@
       "slug": "yellow-light-dilemma-zone",
       "subdiscipline_ids": [
         "public_policy_governance",
-        "policing_public_safety"
+        "policing_public_safety",
+        "aerospace_transport_engineering",
+        "physics"
       ],
       "summary": "黄灯时长是把驾驶人的反应时间和车辆的制动距离换算成秒数。车离停止线不近不远时，既停不住也过不去，这段空间就是两难区。限速越高，两难区越宽，所以同一个秒数不能照搬到所有路口。",
       "title": "黄灯那几秒，为什么总让人左右为难？",
@@ -251,10 +282,12 @@
         "cpt_e0b710c8e948"
       ],
       "discipline_ids": [
-        "agriculture_food_veterinary"
+        "agriculture_food_veterinary",
+        "math_natural_sciences"
       ],
       "discipline_weights": {
-        "agriculture_food_veterinary": 1.0
+        "agriculture_food_veterinary": 0.5,
+        "math_natural_sciences": 0.5
       },
       "exploration_mode": "frontier",
       "keywords": [
@@ -270,7 +303,9 @@
       "run_id": "20261230T200133Z-10ea99",
       "slug": "rumen-seaweed-methane-inhibition",
       "subdiscipline_ids": [
-        "animal_husbandry"
+        "animal_husbandry",
+        "biology",
+        "chemistry"
       ],
       "summary": "读完这篇，你会弄懂牛打嗝排出甲烷的完整来龙去脉——从草料进瘤胃、微生物发酵产生氢废料、产甲烷菌把氢变成甲烷，到某种红藻如何卡住这条通路让氢改道，以及为什么这个方法不能一劳永逸。",
       "title": "牛打嗝里的甲烷，是怎么从一口青草里\"长\"出来的？",
@@ -278,5 +313,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-30T20:23:24Z"
+  "updated_at": "2026-12-31T08:32:37Z"
 }

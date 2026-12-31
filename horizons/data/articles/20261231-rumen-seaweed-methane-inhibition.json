@@ -22,10 +22,12 @@
     ]
   },
   "discipline_ids": [
-    "agriculture_food_veterinary"
+    "agriculture_food_veterinary",
+    "math_natural_sciences"
   ],
   "discipline_weights": {
-    "agriculture_food_veterinary": 1.0
+    "agriculture_food_veterinary": 0.5,
+    "math_natural_sciences": 0.5
   },
   "evidence_source_ids": [
     "src_f1dee5747d00",
@@ -580,7 +582,9 @@
     }
   ],
   "subdiscipline_ids": [
-    "animal_husbandry"
+    "animal_husbandry",
+    "biology",
+    "chemistry"
   ],
   "summary": "读完这篇，你会弄懂牛打嗝排出甲烷的完整来龙去脉——从草料进瘤胃、微生物发酵产生氢废料、产甲烷菌把氢变成甲烷，到某种红藻如何卡住这条通路让氢改道，以及为什么这个方法不能一劳永逸。",
   "teaching_spec": {

@@ -22,10 +22,14 @@
     ]
   },
   "discipline_ids": [
-    "politics_law_military_governance"
+    "politics_law_military_governance",
+    "engineering_technology_information",
+    "math_natural_sciences"
   ],
   "discipline_weights": {
-    "politics_law_military_governance": 1.0
+    "engineering_technology_information": 0.333333333333,
+    "math_natural_sciences": 0.333333333334,
+    "politics_law_military_governance": 0.333333333333
   },
   "evidence_source_ids": [
     "src_0e9bdd882dd9",
@@ -507,7 +511,9 @@
   ],
   "subdiscipline_ids": [
     "public_policy_governance",
-    "policing_public_safety"
+    "policing_public_safety",
+    "aerospace_transport_engineering",
+    "physics"
   ],
   "summary": "黄灯时长是把驾驶人的反应时间和车辆的制动距离换算成秒数。车离停止线不近不远时，既停不住也过不去，这段空间就是两难区。限速越高，两难区越宽，所以同一个秒数不能照搬到所有路口。",
   "teaching_spec": {
