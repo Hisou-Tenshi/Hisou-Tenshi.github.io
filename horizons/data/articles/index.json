@@ -353,8 +353,47 @@
       "summary": "同一配速在室内外体感不同，不是心理作用：户外的空气阻力与风冷是同一股气流的两面，跑步机把这两笔账拆开，又用向后送走的履带分担了蹬伸。读完你会知道闷从哪来、轻从哪来，1%坡度和风扇各能补回什么。",
       "title": "六分一公里，为什么在跑步机上又闷又轻？",
       "topic_id": "cand_097216e3bbba"
+    },
+    {
+      "article_id": "20270102-cinema-popcorn-price-discrimination",
+      "concept_ids": [
+        "cpt_048e3a2858c7",
+        "cpt_1294116cf1a3",
+        "cpt_a90f50e57e64",
+        "cpt_a9a834eb227c",
+        "cpt_c3afb2926752",
+        "cpt_ca8044c911a0"
+      ],
+      "discipline_ids": [
+        "economics_management",
+        "education_psychology_behavior"
+      ],
+      "discipline_weights": {
+        "economics_management": 0.5,
+        "education_psychology_behavior": 0.5
+      },
+      "exploration_mode": "deepening",
+      "keywords": [
+        "价格歧视",
+        "互补品定价",
+        "票房分账",
+        "封闭场景",
+        "爆米花经济"
+      ],
+      "publish_date": "2027-01-02",
+      "published_at": "2027-01-01T20:27:37Z",
+      "run_id": "20270101T200126Z-82be37",
+      "slug": "cinema-popcorn-price-discrimination",
+      "subdiscipline_ids": [
+        "economics",
+        "marketing",
+        "behavioral_decision_science"
+      ],
+      "summary": "从电影票与爆米花几乎同价的现象出发，解释低价电影票如何充当入口、封闭观影场景如何充当屏障，以及高价零食可能让不同支付意愿的观众自我筛选，并说明这套定价在哪些条件下会失效。",
+      "title": "电影院里的爆米花，为什么能卖成一顿正餐？",
+      "topic_id": "cand_78fa3e607f47"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-31T20:20:45Z"
+  "updated_at": "2027-01-01T20:27:37Z"
 }

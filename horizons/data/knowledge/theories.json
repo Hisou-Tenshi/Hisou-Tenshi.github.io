@@ -264,6 +264,29 @@
       "theory_id": "thy_9e777311dc37",
       "updated_at": "2026-12-29T20:30:33Z"
     },
+    "thy_a0b759cd81e0": {
+      "article_ids": [
+        "20270102-cinema-popcorn-price-discrimination"
+      ],
+      "canonical_name": "两部收费制与自我选择定价框架",
+      "created_at": "2027-01-01T20:27:37Z",
+      "description": "把影院定价解释为“低价入口＋高价配套”的两部收费结构，并说明在不能强迫购买时，影院如何用票价与零食价的组合让不同支付意愿的观众自我选择。框架同时指出该结构依赖互补品关系与封闭场景，一旦外带放开或替代品可及，高价就会被压缩。",
+      "discipline_ids": [
+        "economics_management",
+        "education_psychology_behavior"
+      ],
+      "name": "两部收费制与自我选择定价框架",
+      "related_concept_ids": [
+        "cpt_048e3a2858c7",
+        "cpt_1294116cf1a3",
+        "cpt_a90f50e57e64",
+        "cpt_a9a834eb227c",
+        "cpt_c3afb2926752",
+        "cpt_ca8044c911a0"
+      ],
+      "theory_id": "thy_a0b759cd81e0",
+      "updated_at": "2027-01-01T20:27:37Z"
+    },
     "thy_b37838d2c79b": {
       "article_ids": [
         "20261229-wound-bioelectric-field-healing"
@@ -324,5 +347,5 @@
       "updated_at": "2026-12-27T20:20:11Z"
     }
   },
-  "updated_at": "2026-12-31T20:20:45Z"
+  "updated_at": "2027-01-01T20:27:37Z"
 }

@@ -1,432 +1,431 @@
 {
   "candidates": [
     {
-      "candidate_id": "cand_3a365217f1f0",
-      "created_at": "2026-12-31T20:01:53Z",
+      "candidate_id": "cand_78fa3e607f47",
+      "created_at": "2027-01-01T20:01:56Z",
       "dedup_verdict": null,
       "discipline_ids": [
-        "economics_management",
-        "education_psychology_behavior"
+        "economics_management"
       ],
       "exploration_mode": "deepening",
-      "exploration_score": 0.739257548571,
+      "exploration_score": 0.85143872,
       "keywords": [
-        "尾数定价",
-        "左位数字效应",
-        "感知价值",
-        "价格锚定",
-        "消费者心理"
+        "价格歧视",
+        "互补品定价",
+        "票房分账",
+        "封闭场景",
+        "爆米花经济"
       ],
       "llm_scores": {
-        "interdisciplinary_value": 0.62,
-        "knowledge_value": 0.74,
-        "novelty_value": 0.52,
-        "reasons": "左位数字效应是一条可迁移的知觉规律：人比较价格时先对齐首位数字，后面的尾数被压缩处理，所以9.9与10元的差距在直觉上被放大成一档。妙处在于它把感觉编码、参照点依赖和心理账户串成一条链，还能给出可检验的边界：高价耐用品、逐项核算单价、品牌用整数塑造高端感时会反向使用。缺点是尾数定价本身是营销教科书的老案例，需要靠机制深度和失效条件取胜。"
+        "interdisciplinary_value": 0.7,
+        "knowledge_value": 0.85,
+        "novelty_value": 0.65,
+        "reasons": "把爆米花贵解释为封闭场景下互补品定价与价格歧视，能帮读者理解影院如何用低票价吸引客流、再用高毛利零食筛选对体验更敏感的高支付意愿顾客。机制可迁移到打印机墨盒、剃须刀片、游乐园餐饮等互补品定价场景。与票房分账结构结合后，解释了影院为何把重心放在餐饮上，讲得清因果链条。新颖度中等，因为常见科普也会提互补品定价，但这里把分账制度与支付意愿筛选拼接得较完整。"
       },
       "primary_discipline_id": "economics_management",
-      "run_id": "20261231T200134Z-c28c22",
+      "run_id": "20270101T200126Z-82be37",
       "scoring_features": {
-        "b_mode": 1.0,
-        "n_det": 0.8044693571428,
-        "n_llm": 0.52,
-        "u_long": 0.7291666666658,
-        "u_recent": 0.7291666666658,
-        "v_inter": 0.62,
-        "v_know": 0.74
+        "b_mode": 0.75,
+        "n_det": 0.855484,
+        "n_llm": 0.65,
+        "u_long": 1.0,
+        "u_recent": 1.0,
+        "v_inter": 0.7,
+        "v_know": 0.85
       },
-      "slug_hint": "charm-pricing-left-digit-effect",
+      "slug_hint": "cinema-popcorn-price-discrimination",
       "status": "proposed",
       "subdiscipline_ids": [
-        "marketing",
-        "behavioral_decision_science"
+        "economics",
+        "marketing"
       ],
-      "title": "9.9元和10元只差一毛，为什么货架上却像便宜了一整块？",
-      "topic_description": "在超市货架和网购页面里，标价9.9元、19.8元或199元的商品远比整数标价常见。虽然消费者理性上知道只差一毛或一块，但第一眼扫过标签时，大脑仍会觉得前者便宜了一个档次。这篇文章从结账与比价的日常体验出发，拆解左位数字效应、感知锚定与心理账户如何让“尾数定价”扭曲价格直觉，并进一步说明这种机制在哪些情境下会失效：例如高价耐用品、需要逐项核算单价的理性比价场景，以及品牌刻意塑造高端质感而主动采用整数标价的时候。"
+      "title": "电影院的爆米花为什么卖得比正餐还贵？",
+      "topic_description": "一张电影票只卖几十元，旁边的爆米花和可乐却能卖到同样价格，而且影院门口很少见便宜爆米花店抢生意。这并非简单的漫天要价，而是影院利用封闭场景和互补品定价进行价格歧视：电影本身是吸引客流的钩子，高毛利零食则用来筛选对体验更敏感、支付意愿更高的顾客。同时，片方分账主要针对票房，零食收入几乎全归影院，进一步推高了影院把重心放在餐饮上的动力。一旦允许观众随意自带外卖，或周边便利店足够近，这套定价机制就会被削弱。"
     },
     {
-      "candidate_id": "cand_4bc3e726d3c3",
-      "created_at": "2026-12-31T20:01:53Z",
+      "candidate_id": "cand_4ebc1f7ed327",
+      "created_at": "2027-01-01T20:01:56Z",
       "dedup_verdict": null,
       "discipline_ids": [
-        "economics_management",
-        "engineering_technology_information"
+        "economics_management"
       ],
-      "exploration_mode": "interdisciplinary",
-      "exploration_score": 0.683407942857,
+      "exploration_mode": "adjacent",
+      "exploration_score": 0.78879456,
       "keywords": [
-        "冷链物流",
-        "相变吸热",
-        "气泡膜",
-        "干冰",
-        "物流成本"
+        "集聚效应",
+        "搜寻成本",
+        "霍特林模型",
+        "夜市经济",
+        "空间竞争"
       ],
       "llm_scores": {
-        "interdisciplinary_value": 0.85,
+        "interdisciplinary_value": 0.65,
         "knowledge_value": 0.8,
-        "novelty_value": 0.68,
-        "reasons": "这是典型的“为什么不用更强的方案”问题，答案落在物理与制度的双重约束上：冰袋靠0℃相变潜热把温度钳在安全带内，气泡膜用静止空气层抑制导热，干冰虽更冷却是-78℃升华、不产生液体、会胀袋、冻伤、被空运限制，且挥发快难控温。把热学、材料、包装、危险品运输和物流成本连成一条因果链，边界清楚（超低温食材、长途冷链才必须用干冰），跨界迁移价值高。"
+        "novelty_value": 0.55,
+        "reasons": "从搜寻成本和比较成本解释同类摊主扎堆，能讲清集聚如何降低购买者的不确定性、做大整体客流，并用霍特林模型解释竞争者向中心靠拢。机制可迁移到餐馆一条街、家居卖场聚集、线上比价平台。边界条件也明确：完全标准化且线上比价方便时，物理扎堆吸引力下降。选题不算特别新颖，但相比常见说法，提供了空间竞争模型的解释路径。"
       },
       "primary_discipline_id": "economics_management",
-      "run_id": "20261231T200134Z-c28c22",
+      "run_id": "20270101T200126Z-82be37",
       "scoring_features": {
-        "b_mode": 0.4285714285714286,
-        "n_det": 0.78509928571435,
-        "n_llm": 0.68,
-        "u_long": 0.6499999999999999,
-        "u_recent": 0.6499999999999999,
-        "v_inter": 0.85,
+        "b_mode": 0.5,
+        "n_det": 0.847432,
+        "n_llm": 0.55,
+        "u_long": 1.0,
+        "u_recent": 1.0,
+        "v_inter": 0.65,
         "v_know": 0.8
       },
-      "slug_hint": "cold-chain-ice-pack-vs-dry-ice",
+      "slug_hint": "night-market-vendor-clustering",
+      "status": "proposed",
+      "subdiscipline_ids": [
+        "economics",
+        "business_administration"
+      ],
+      "title": "菜市场和夜市里，同行摊主为什么喜欢扎堆开店？",
+      "topic_description": "按直觉，卖烤串或卖青菜的摊主该尽量离同行远一点，独占客流。但现实中，同类小摊往往一排排挤在一起。这是因为顾客去买东西需要付出搜寻成本和比较成本，单打独斗的小摊很难把人吸引过来，而扎堆形成专业市集后，顾客确信这里选择多、价格透明，反而愿意专程跑一趟，把整体客流做大。此外，在直线或环形街区中，为了争夺中间位置的顾客，竞争者也会自然向中心靠拢。不过，当商品完全标准化且线上比价极其方便时，物理扎堆的吸引力就会下降。"
+    },
+    {
+      "candidate_id": "cand_052620d08478",
+      "created_at": "2027-01-01T20:01:56Z",
+      "dedup_verdict": null,
+      "discipline_ids": [
+        "economics_management"
+      ],
+      "exploration_mode": "frontier",
+      "exploration_score": 0.78461036,
+      "keywords": [
+        "末端履约",
+        "牛鞭效应",
+        "物流瓶颈",
+        "波峰错配",
+        "驿站拥堵"
+      ],
+      "llm_scores": {
+        "interdisciplinary_value": 0.7,
+        "knowledge_value": 0.85,
+        "novelty_value": 0.7,
+        "reasons": "抓住大促包裹卡在驿站的日常体验，揭示波峰放大与末端履约瓶颈：干线可快速扩容，末端依赖人力、电瓶车和固定货架，几乎无弹性。该机制可迁移到任何排队系统和供应链缺口，也能帮助读者理解满减促销为何制造订单脉冲。提出错峰预售或动态调价作为缓解条件，有清晰边界。新颖度较好，因为多数讨论聚焦物流速度，较少把最后一公里弹性缺失作为核心机制讲透。"
+      },
+      "primary_discipline_id": "economics_management",
+      "run_id": "20270101T200126Z-82be37",
+      "scoring_features": {
+        "b_mode": 0.25,
+        "n_det": 0.8201295,
+        "n_llm": 0.7,
+        "u_long": 1.0,
+        "u_recent": 1.0,
+        "v_inter": 0.7,
+        "v_know": 0.85
+      },
+      "slug_hint": "last-mile-delivery-peak-bottleneck",
       "status": "proposed",
       "subdiscipline_ids": [
         "logistics_supply_chain",
-        "chemical_engineering_materials"
-      ],
-      "title": "生鲜快递箱里为什么常塞冰袋和气泡膜，却很少直接放干冰？",
-      "topic_description": "拆开一份网上买来的冷链生鲜，箱底往往躺着几袋融化了一半的凝胶冰袋，四周塞满气泡膜，而不是冷气更足的干冰。这背后并不是商家舍不得降温，而是一套关于相变吸热、隔热阻断、安全合规与物流成本的精密权衡。本文沿着包裹从冷库到餐桌的路径，解释普通冰袋如何在0℃附近靠相变潜热稳住温度、气泡膜里的静止空气层怎样减缓导热，以及干冰超低温升华可能带来的冻伤、胀袋和空运限制，同时交代在长途运输或超低温食材场景下这套方案的边界。"
-    },
-    {
-      "candidate_id": "cand_f4e0b4615c6f",
-      "created_at": "2026-12-31T20:01:53Z",
-      "dedup_verdict": null,
-      "discipline_ids": [
-        "economics_management"
-      ],
-      "exploration_mode": "deepening",
-      "exploration_score": 0.85687144,
-      "keywords": [
-        "客房周转率",
-        "酒店排班",
-        "收益管理",
-        "布草洗涤",
-        "退房时间"
-      ],
-      "llm_scores": {
-        "interdisciplinary_value": 0.68,
-        "knowledge_value": 0.76,
-        "novelty_value": 0.6,
-        "reasons": "12点退房与14点入住之间的空窗，本质是峰值排队问题：集中退房把清洁工作量压缩进两小时，而房间数是固定资源，布草洗涤周转还构成更长的闭环，收益管理则不愿为延迟退房让渡可售库存。它能让人看懂“尖峰负载决定规则”这一普遍规律，并能解释低入住率、滚动排班、楼层分区、自助布草等条件下为何会变灵活。材料常见，讲透瓶颈形成的机制仍有空间。"
-      },
-      "primary_discipline_id": "economics_management",
-      "run_id": "20261231T200134Z-c28c22",
-      "scoring_features": {
-        "b_mode": 1.0,
-        "n_det": 0.810893,
-        "n_llm": 0.6,
-        "u_long": 1.0,
-        "u_recent": 1.0,
-        "v_inter": 0.68,
-        "v_know": 0.76
-      },
-      "slug_hint": "hotel-checkout-noon-checkin-window",
-      "status": "proposed",
-      "subdiscipline_ids": [
-        "tourism_hospitality",
         "management_science_engineering"
       ],
-      "title": "为什么酒店退房多在中午12点，入住却要等到下午2点？",
-      "topic_description": "出门住酒店时，几乎所有人都会遇到这个让人不太自在的空窗期：中午12点必须退房，但新来的客人往往要等到下午2点或3点才能拿房卡。这个看似死板的规定，其实是由客房周转率、保洁排班峰值和布草洗涤周期共同卡出来的运行平衡。本文从前台排队等房的日常场景切入，讲清集中退房如何制造两小时内的清洁瓶颈、客房收益管理为何不愿轻易放宽延迟退房，以及在入住率偏低或全天候滚动排班的新模式下，这个时间窗口为什么可以变得灵活。"
+      "title": "快递次日达，为什么一到大促就卡在最后一个驿站？",
+      "topic_description": "平时网购次日就能到手，一到电商大促，包裹常常在主干线上跑得飞快，最后却在离家几百米的驿站或网点一压就是好几天。这背后是供应链中的波峰放大与末端履约瓶颈：干线运输可以通过提前调车、包机和自动化分拣快速扩容，但末端派送高度依赖人工、电瓶车和固定容量的货架，几乎没有弹性。同时，上游的满减促销人为制造了订单脉冲，需求波动沿链条层层放大，最终在缺乏缓冲的最后一公里集中爆发。只有在推行错峰预售或动态提价调度时，这种拥堵才会明显缓解。"
     },
     {
-      "candidate_id": "cand_376e5f1b5dbb",
-      "created_at": "2026-12-31T20:01:53Z",
-      "dedup_verdict": null,
-      "discipline_ids": [
-        "economics_management"
-      ],
-      "exploration_mode": "deepening",
-      "exploration_score": 0.79653008,
-      "keywords": [
-        "卖场动线",
-        "刚需锚点",
-        "冲动消费",
-        "决策疲劳",
-        "货架陈列"
-      ],
-      "llm_scores": {
-        "interdisciplinary_value": 0.55,
-        "knowledge_value": 0.63,
-        "novelty_value": 0.42,
-        "reasons": "牛奶在后面、口香糖在收银台，能用刚需锚点延长路径、冲动物理陈列、决策疲劳三个机制串起来讲，也能对照即时零售下的改写。但它属于流传很广的零售常识，读者多半听过结论，真正能新增的是“决策疲劳如何在结账队列末端起作用”“哪些说法其实被夸大”这类澄清。若要写，需要靠测量证据和失效情形（目标明确的速购、仓储店动线）撑起增量。"
-      },
-      "primary_discipline_id": "economics_management",
-      "run_id": "20261231T200134Z-c28c22",
-      "scoring_features": {
-        "b_mode": 1.0,
-        "n_det": 0.814126,
-        "n_llm": 0.42,
-        "u_long": 1.0,
-        "u_recent": 1.0,
-        "v_inter": 0.55,
-        "v_know": 0.63
-      },
-      "slug_hint": "supermarket-layout-milk-back-impulse-checkout",
-      "status": "proposed",
-      "subdiscipline_ids": [
-        "marketing",
-        "business_administration"
-      ],
-      "title": "牛奶总在超市最里头，口香糖却蹲在收银台边：一条动线怎么悄悄花掉你的钱？",
-      "topic_description": "哪怕你只想买一盒牛奶就走，也很少能在进门三米内拿到它——牛奶和鸡蛋几乎总是藏在超市最深处的冷柜旁，而糖果、口香糖和电池却紧紧贴着收银台排队区。这不是货架随手摆放的结果，而是卖场动线设计对高频刚需与决策疲劳的精准利用。本文从一次“原本只想买一样东西”的采购路线出发，拆解刚需锚点如何拉长顾客停留路径、沿途视觉陈列如何触发计划外购买，以及在即时零售和线上下单场景里，这套空间动线机制为什么正在被重新改写。"
-    },
-    {
-      "candidate_id": "cand_bf3e3f1c8ad4",
-      "created_at": "2026-12-31T20:01:53Z",
-      "dedup_verdict": null,
-      "discipline_ids": [
-        "sports_leisure_lifestyle_services",
-        "agriculture_food_veterinary"
-      ],
-      "exploration_mode": "interdisciplinary",
-      "exploration_score": 0.745317977143,
-      "keywords": [
-        "面筋网络",
-        "醒面弛豫",
-        "延展性",
-        "拉面工艺",
-        "蛋白交联"
-      ],
-      "llm_scores": {
-        "interdisciplinary_value": 0.76,
-        "knowledge_value": 0.82,
-        "novelty_value": 0.66,
-        "reasons": "一团面为什么能拉成细丝，背后是麦谷蛋白提供弹性、麦醇溶蛋白提供黏性，交联成的网络在拉伸时靠链段滑移和分子间作用重排；醒面是应力弛豫，拉制速度是应变速率问题，盐与碱会改变链间作用，过度揉面则因网络过度致密反而变脆。这实际是食品科学与高分子流变学的桥接，可用同一套“能拉伸的网”概念迁移到塑料、肌肉纤维与纤维材料，讲得清又有手感。"
-      },
-      "primary_discipline_id": "sports_leisure_lifestyle_services",
-      "run_id": "20261231T200134Z-c28c22",
-      "scoring_features": {
-        "b_mode": 0.4285714285714286,
-        "n_det": 0.8077247142856501,
-        "n_llm": 0.66,
-        "u_long": 0.8374999999990249,
-        "u_recent": 0.8374999999990249,
-        "v_inter": 0.76,
-        "v_know": 0.82
-      },
-      "slug_hint": "hand-pulled-noodle-gluten-relaxation",
-      "status": "proposed",
-      "subdiscipline_ids": [
-        "culinary_food_culture",
-        "food_science"
-      ],
-      "title": "同样一斤面粉，拉面师傅能甩出细丝不断，自己揉面却一扯就断？",
-      "topic_description": "在厨房里和面时，很多人都有过这样的挫败：同样的面粉和水，拉面馆师傅能把面团反复对折拉成细丝，自己手里的面团却刚拉长一点就“啪”地断掉。决定成败的不只是力气，而是面筋蛋白网络的建立、醒面时的应力弛豫以及拉伸速度的配合。本文从手里的面团弹性切入，拆解揉面怎样让麦谷蛋白和麦醇溶蛋白交联成网、静置醒面为何能解开内部紧绷、碱水或盐分如何调节韧性，以及过度揉面为什么反而会让面团发死、失去延展性。"
-    },
-    {
-      "candidate_id": "cand_a286f4cd46fc",
-      "created_at": "2026-12-31T20:01:53Z",
-      "dedup_verdict": null,
-      "discipline_ids": [
-        "sports_leisure_lifestyle_services",
-        "math_natural_sciences"
-      ],
-      "exploration_mode": "adjacent",
-      "exploration_score": 0.662601617143,
-      "keywords": [
-        "羽绒蓬松度",
-        "静止空气层",
-        "表面张力",
-        "滚筒烘干",
-        "网球拍打"
-      ],
-      "llm_scores": {
-        "interdisciplinary_value": 0.78,
-        "knowledge_value": 0.78,
-        "novelty_value": 0.6,
-        "reasons": "结块不是羽绒坏了，而是残余水在细纤维间形成弯液面、表面张力把它们黏连成团，绒朵塌陷后失去能锁住静止空气的三维结构，保温随之崩塌。网球的滚动干击靠反复弯折和冲击解开黏连，热风则降低黏着力并帮助水分蒸发。这条“结构决定功能”的因果链可以迁移到羊毛毡化、纤维絮片、保温材料设计。还自带边界：高温烘干会损伤涂层与羽绒油脂，说明同一操作在什么条件下有害。"
-      },
-      "primary_discipline_id": "sports_leisure_lifestyle_services",
-      "run_id": "20261231T200134Z-c28c22",
-      "scoring_features": {
-        "b_mode": 0.4285714285714286,
-        "n_det": 0.78252021428565,
-        "n_llm": 0.6,
-        "u_long": 0.6499999999999999,
-        "u_recent": 0.6499999999999999,
-        "v_inter": 0.78,
-        "v_know": 0.78
-      },
-      "slug_hint": "down-jacket-tennis-ball-dryer-loft",
-      "status": "proposed",
-      "subdiscipline_ids": [
-        "home_economics_life_management",
-        "physics"
-      ],
-      "title": "羽绒服晒干后结成一坨不保暖，丢两个网球进烘干机为什么就能救活？",
-      "topic_description": "洗完的羽绒服晾干后，原本蓬松的衣服常常塌成一块块硬疙瘩，穿在身上漏风又不保暖；可只要丢进烘干机、顺手放两个网球滚动一会儿，它就能重新鼓起来。这背后不是神奇的“护衣魔法”，而是静止空气层、水分子表面张力与机械拍打的共同作用。本文从日常洗衣的痛点切入，解释羽绒纤维的三维绒朵如何锁住空气来保温、残余水分的表面张力为何让细丝粘连成团，以及网球撞击与热风怎样拆开绒朵结块；同时说明哪些情况下高温烘干反而会损伤涂层或羽毛油脂。"
-    },
-    {
-      "candidate_id": "cand_097216e3bbba",
-      "created_at": "2026-12-31T20:01:53Z",
-      "dedup_verdict": null,
-      "discipline_ids": [
-        "sports_leisure_lifestyle_services"
-      ],
-      "exploration_mode": "deepening",
-      "exploration_score": 0.88577512,
-      "keywords": [
-        "跑步机",
-        "空气阻力",
-        "散热机制",
-        "步态差异",
-        "感知负荷"
-      ],
-      "llm_scores": {
-        "interdisciplinary_value": 0.74,
-        "knowledge_value": 0.82,
-        "novelty_value": 0.68,
-        "reasons": "同一配速体感不同，是并列的三条机制：户外要克服空气阻力做额外功，但风也带来对流散热；跑步机履带被动后移，蹬伸模式与地面支撑特性有别；室内缺少视觉流参照，配速与疲劳的知觉判断发生偏移。最妙的是1%坡度补偿并非普适，它来自特定速度区间下的阻力近似，低速时不准、高速时也偏。这正好构成一个“经验法则何时失效”的完整范例，讲练结合、可测量。"
-      },
-      "primary_discipline_id": "sports_leisure_lifestyle_services",
-      "run_id": "20261231T200134Z-c28c22",
-      "scoring_features": {
-        "b_mode": 1.0,
-        "n_det": 0.827189,
-        "n_llm": 0.68,
-        "u_long": 1.0,
-        "u_recent": 1.0,
-        "v_inter": 0.74,
-        "v_know": 0.82
-      },
-      "slug_hint": "treadmill-vs-outdoor-running-pace-feel",
-      "status": "proposed",
-      "subdiscipline_ids": [
-        "sports_exercise_science",
-        "leisure_recreation_outdoor"
-      ],
-      "title": "跑步机配速6分钟和户外平路配速6分钟，为什么感觉像两种运动？",
-      "topic_description": "不少跑者都有同一种困惑：在跑步机上按6分钟一公里的配速跑完五公里，呼吸和出汗往往比户外更闷热，可双腿落地却似乎轻松一点。这种体感落差并不是心理作用，而是室内外物理环境与动作细节叠加的结果。本文从跑者的喘息和落脚感出发，讲清户外空气阻力与风冷散热如何同时带来负荷和降温、履带微弱弹性与地面移动怎样改变蹬伸发力，以及室内缺乏视觉流速参照时大脑对配速与疲劳的感知偏差，并说明把跑步机坡度调到1%左右的经验法在什么速度区间才近似成立。"
-    },
-    {
-      "candidate_id": "cand_dd49c84ce67d",
-      "created_at": "2026-12-31T20:01:53Z",
-      "dedup_verdict": null,
-      "discipline_ids": [
-        "sports_leisure_lifestyle_services"
-      ],
-      "exploration_mode": "frontier",
-      "exploration_score": 0.7763628,
-      "keywords": [
-        "手冲咖啡",
-        "萃取率",
-        "细粉堵塞",
-        "水流旁路",
-        "研磨粒径"
-      ],
-      "llm_scores": {
-        "interdisciplinary_value": 0.72,
-        "knowledge_value": 0.85,
-        "novelty_value": 0.72,
-        "reasons": "直觉是“越细表面积越大，萃取越充分”，现实却是细粉迁移到滤纸底部形成堵塞层，透水性下降，水被迫寻找旁路、走捷径冲刷边缘，结果局部过萃发苦、整体萃取不足发涩、时间拖长——两个方向同时发生，是少见的强反直觉案例。它能讲清表面积与渗透率之间的取舍，也解释为什么细研磨在高压浓缩咖啡里反而合适，因为压力能克服阻力，而手冲的重力不行。是理想的“为什么反了”主题。"
-      },
-      "primary_discipline_id": "sports_leisure_lifestyle_services",
-      "run_id": "20261231T200134Z-c28c22",
-      "scoring_features": {
-        "b_mode": 0.1428571428571429,
-        "n_det": 0.849535,
-        "n_llm": 0.72,
-        "u_long": 1.0,
-        "u_recent": 1.0,
-        "v_inter": 0.72,
-        "v_know": 0.85
-      },
-      "slug_hint": "pour-over-coffee-fine-grind-choking",
-      "status": "proposed",
-      "subdiscipline_ids": [
-        "culinary_food_culture",
-        "hotels_catering"
-      ],
-      "title": "手冲咖啡磨得越细，为什么有时反而出液更慢、味道更涩？",
-      "topic_description": "按直觉想，咖啡豆磨得越细，热水能接触的表面积越大，萃取出来的咖啡应该更香浓。可在厨房台面上实际手冲时，细粉常常让滤纸滴水变慢，喝起来既苦又涩，甚至像泥水一样发闷。这篇文章从手冲壶注水的瞬间切入，拆解颗粒粒径分布如何同时影响溶解速度与粉床透水性、细粉迁移怎样在底部形成堵塞层并逼出水流旁路，从而让局部过萃取与整体发涩同时发生；也会说明在什么器具和压力条件下，更细的研磨度才是合适的选择。"
-    },
-    {
-      "candidate_id": "cand_5f6ab63ee04f",
-      "created_at": "2026-12-31T20:01:53Z",
+      "candidate_id": "cand_eb309872feab",
+      "created_at": "2027-01-01T20:01:56Z",
       "dedup_verdict": null,
       "discipline_ids": [
         "arts_design",
         "engineering_technology_information"
       ],
-      "exploration_mode": "adjacent",
-      "exploration_score": 0.635714662858,
+      "exploration_mode": "interdisciplinary",
+      "exploration_score": 0.60749655,
       "keywords": [
-        "陶瓷开片",
-        "热膨胀系数",
-        "残余应力",
-        "釉面裂纹",
-        "日用陶瓷"
+        "黑体与宋体",
+        "像素渲染",
+        "衬线体",
+        "屏幕可读性",
+        "字体设计"
       ],
       "llm_scores": {
-        "interdisciplinary_value": 0.8,
-        "knowledge_value": 0.84,
-        "novelty_value": 0.75,
-        "reasons": "老碗开片而洗手盆少见，是创作矛盾对照的好题：釉层与胎体热膨胀系数失配，在烧成冷却中积下残余应力，日后反复冷热循环与湿气让裂纹缓慢扩展；古人把这种缺陷发展成开片美学，现代卫浴则靠配方与工艺把应力压到门槛之下。它同时覆盖材料力学、热学与陶瓷史、设计取舍，结论不是“哪种更好”，而是同一物理过程在不同标准下被当成美学还是缺陷，讲得透彻且有品位。"
+        "interdisciplinary_value": 0.7,
+        "knowledge_value": 0.75,
+        "novelty_value": 0.55,
+        "reasons": "从像素网格与字体结构解释宋体在低分辨率屏幕上发虚、断笔，黑体等粗无衬线更清晰，能讲清屏幕成像与视觉识别之间的因果机制。可迁移到界面字体选择、图标设计、电子阅读排版。高分辨率下宋体行气引导优势重新显现，补充了适用边界。不过字体可读性话题在设计和科普中不算生僻，新颖度一般。"
       },
       "primary_discipline_id": "arts_design",
-      "run_id": "20261231T200134Z-c28c22",
+      "run_id": "20270101T200126Z-82be37",
       "scoring_features": {
-        "b_mode": 0.4285714285714286,
-        "n_det": 0.72545114285725,
-        "n_llm": 0.75,
-        "u_long": 0.49910714285834995,
-        "u_recent": 0.49910714285834995,
-        "v_inter": 0.8,
-        "v_know": 0.84
+        "b_mode": 0.5,
+        "n_det": 0.8128475,
+        "n_llm": 0.55,
+        "u_long": 0.51796875,
+        "u_recent": 0.51796875,
+        "v_inter": 0.7,
+        "v_know": 0.75
       },
-      "slug_hint": "ceramic-glaze-crazing-thermal-expansion",
+      "slug_hint": "heiti-vs-songti-screen-readability",
       "status": "proposed",
       "subdiscipline_ids": [
-        "crafts",
-        "chemical_engineering_materials"
+        "design_interaction_service_social",
+        "computer_information"
       ],
-      "title": "老式瓷碗用久了表面会“开片”，为什么同样是瓷器的洗手盆却很少这样？",
-      "topic_description": "家里的老式陶瓷碗碟用上几年，釉面上常常会悄悄爬满一层细密的网状裂纹，行话叫“开片”；可卫生间里每天冷热交替、同样烧制出来的陶瓷洗手盆，却很少出现这种纹路。这背后是胎体与釉层热膨胀系数不匹配、烧制冷却时攒下的残余应力在时间里的缓慢释放。本文从餐具表面摸得到的细纹切入，解释为什么微小温差和日常湿气会诱发“惊釉”，古代窑工又如何把这种缺陷变成宋瓷美学，并说明现代卫浴陶瓷为何能通过配方匹配把它压制下来。"
+      "title": "同样是汉字，为什么屏幕上黑体比宋体更好认？",
+      "topic_description": "在纸质书籍里，笔画有粗细变化、带三角形装饰角的宋体端庄易读；可一到低分辨率电子屏幕上，宋体却容易显得发虚、断笔，远不如等粗无衬线的黑体清楚。这既关乎字体结构，也关乎屏幕成像原理：像素网格擅长对齐横平竖直的等粗笔画，却很难精准描绘宋体细腻的撇捺和三角衬线，容易产生锯齿或灰边模糊，干扰人眼快速抓取字形轮廓。但随着高分辨率视网膜屏普及，像素颗粒远低于人眼分辨极限，宋体在长文阅读中的行气引导优势又会重新显现。"
     },
     {
-      "candidate_id": "cand_7007173812a3",
-      "created_at": "2026-12-31T20:01:53Z",
+      "candidate_id": "cand_7ff8729a50b2",
+      "created_at": "2027-01-01T20:01:56Z",
       "dedup_verdict": null,
       "discipline_ids": [
-        "language_literature_communication",
-        "education_psychology_behavior"
+        "language_literature_communication"
       ],
-      "exploration_mode": "adjacent",
-      "exploration_score": 0.618653148572,
+      "exploration_mode": "deepening",
+      "exploration_score": 0.7323744,
       "keywords": [
-        "语义饱和",
-        "重复抑制",
-        "字形识别",
-        "汉字认知",
-        "阅读疲劳"
+        "句号语用",
+        "数字沟通",
+        "语调补偿",
+        "标点符号",
+        "社群约定"
       ],
       "llm_scores": {
-        "interdisciplinary_value": 0.72,
-        "knowledge_value": 0.78,
-        "novelty_value": 0.52,
-        "reasons": "盯久了字变陌生，是视觉重复抑制与语义提取在大脑里失联：字形表征仍被激活，通达词义的路径效率下降，熟悉的“意义感”先褪去，留下笔画空转。用汉字做例子还能补上图形分析是否可以先于语义处理的讨论，并解释朗读或移开视线为何能迅速复位。机制清楚、可解释，但语义饱和本身是流传很广的心理现象，新意要靠精确机制与常见误说（它不是眼睛疲劳或神经损坏）的辨析撑起。"
+        "interdisciplinary_value": 0.65,
+        "knowledge_value": 0.7,
+        "novelty_value": 0.6,
+        "reasons": "解释即时聊天中句号为何被赋予冷漠或终止对话的额外语用含义，核心机制是文字交流丢失语音语调后，发送动作本身已完成边界切分，句号显得多余且带有情绪标记。可迁移到感叹号、表情符号、邮件句尾等数字沟通线索。社群和语境的差异提供了边界。主题常见，但把语用学补偿机制讲得清楚，仍有一定讲解价值。"
       },
       "primary_discipline_id": "language_literature_communication",
-      "run_id": "20261231T200134Z-c28c22",
+      "run_id": "20270101T200126Z-82be37",
       "scoring_features": {
-        "b_mode": 0.4285714285714286,
-        "n_det": 0.7509322142857,
-        "n_llm": 0.52,
-        "u_long": 0.57827380952415,
-        "u_recent": 0.57827380952415,
-        "v_inter": 0.72,
-        "v_know": 0.78
+        "b_mode": 0.75,
+        "n_det": 0.7937425,
+        "n_llm": 0.6,
+        "u_long": 0.7968749999999999,
+        "u_recent": 0.7968749999999999,
+        "v_inter": 0.65,
+        "v_know": 0.7
       },
-      "slug_hint": "semantic-satiation-chinese-character-unfamiliar",
+      "slug_hint": "period-anger-in-text-messaging",
       "status": "proposed",
       "subdiscipline_ids": [
         "linguistics",
-        "cognitive_science"
+        "digital_media_platform_studies"
       ],
-      "title": "同一个汉字盯久了，为什么会突然陌生得不像个字？",
-      "topic_description": "写作业、改稿子或抄笔记时，如果连续盯着同一个汉字看上十几秒，它往往会突然“解体”：笔画还是那些笔画，你却怎么看都觉得不对劲，甚至怀疑自己写错了。这种让人短暂恍惚的现象叫“语义饱和”。本文从日常读写里的小故障切入，拆解视觉系统与语义网络在高频重复刺激下如何发生神经重复抑制、字形表征和词义连接怎样暂时脱钩，以及为什么只要移开视线或换成声音朗读，这个字的“熟悉感”就会迅速恢复。"
+      "title": "发微信时句尾加个句号，为什么会让人觉得你在生气？",
+      "topic_description": "在正式邮件或纸质信件里，句号只是正常的停顿标记；但在即时聊天软件里，回复一句“好的。”往往比“好的”显得冷漠、敷衍甚至带点怒气。这是因为文字聊天丢掉了面对面交流中的语音、语调和表情，读者必须寻找替代线索来判断情绪。在碎片化对话中，发送动作本身已经完成了“说完”的边界切分，多出来的句号因此被赋予了额外语用含义——像是故意关上门、终止对话。不过，这种情绪联想高度依赖代际与社群习惯，在正式工作通知或长段落陈述中，句号依然保持中性。"
+    },
+    {
+      "candidate_id": "cand_6a62bfa9430f",
+      "created_at": "2027-01-01T20:01:56Z",
+      "dedup_verdict": null,
+      "discipline_ids": [
+        "philosophy_religion_thought",
+        "history_archaeology_heritage"
+      ],
+      "exploration_mode": "interdisciplinary",
+      "exploration_score": 0.72390707,
+      "keywords": [
+        "同一性悖论",
+        "忒修斯之船",
+        "古建筑修缮",
+        "连续性",
+        "遗产原真性"
+      ],
+      "llm_scores": {
+        "interdisciplinary_value": 0.85,
+        "knowledge_value": 0.8,
+        "novelty_value": 0.55,
+        "reasons": "用古建筑修缮切入忒修斯之船同一性悖论，指出同一性判断更依赖时空连续性、结构功能延续与社群共同认可，而非物质成分不变。机制可迁移到人体细胞更替、品牌演变、城市更新。跨学科桥接哲学与文物保护，价值很高。不过忒修斯之船本身是经典思想实验，新颖度中等，但古建筑修缮的具体案例角度仍有一定新意。"
+      },
+      "primary_discipline_id": "philosophy_religion_thought",
+      "run_id": "20270101T200126Z-82be37",
+      "scoring_features": {
+        "b_mode": 0.5,
+        "n_det": 0.80704149999995,
+        "n_llm": 0.55,
+        "u_long": 0.773177083332575,
+        "u_recent": 0.773177083332575,
+        "v_inter": 0.85,
+        "v_know": 0.8
+      },
+      "slug_hint": "ship-of-theseus-ancient-temple-restoration",
+      "status": "proposed",
+      "subdiscipline_ids": [
+        "philosophy",
+        "museums_cultural_heritage"
+      ],
+      "title": "木梁全换了一遍的古寺，还是原来那座古寺吗？",
+      "topic_description": "很多千年木构古建筑在历代修缮中，腐朽的柱子、瓦片和梁枋早已换过好几轮；我们自己的身体细胞也在持续更替。可大家依然毫不犹豫地认定“它就是同一座古寺”。这触及了哲学上古老的同一性悖论：判断一个事物是否还是“它自己”，物质成分不变只是其中一种标准，更关键的往往是时空上的连续性、结构功能的延续，以及社群共同认可的记忆与形制。在文物保护中，这种观念分歧甚至会直接决定一座建筑是该保留残迹还是按原貌复建。"
+    },
+    {
+      "candidate_id": "cand_31f330858923",
+      "created_at": "2027-01-01T20:01:56Z",
+      "dedup_verdict": null,
+      "discipline_ids": [
+        "society_culture_anthropology",
+        "education_psychology_behavior"
+      ],
+      "exploration_mode": "interdisciplinary",
+      "exploration_score": 0.62653913,
+      "keywords": [
+        "礼貌性忽视",
+        "私人空间",
+        "电梯社交",
+        "眼神回避",
+        "城市密度"
+      ],
+      "llm_scores": {
+        "interdisciplinary_value": 0.7,
+        "knowledge_value": 0.7,
+        "novelty_value": 0.5,
+        "reasons": "以电梯盯楼层数字为入口，解释礼貌性忽视作为高密度城市中的无声社交协议，让读者理解人类如何在被迫拉近物理距离时通过目光回避维持心理边界。可迁移到地铁、排队、拥挤空间中的行为规范。礼貌性忽视是社会学经典概念，新颖度一般，但结合电梯场景能讲清机制及其解除条件。"
+      },
+      "primary_discipline_id": "society_culture_anthropology",
+      "run_id": "20270101T200126Z-82be37",
+      "scoring_features": {
+        "b_mode": 0.5,
+        "n_det": 0.74228599999995,
+        "n_llm": 0.5,
+        "u_long": 0.6309895833325749,
+        "u_recent": 0.6309895833325749,
+        "v_inter": 0.7,
+        "v_know": 0.7
+      },
+      "slug_hint": "elevator-civil-inattention-protocol",
+      "status": "proposed",
+      "subdiscipline_ids": [
+        "sociology",
+        "psychology"
+      ],
+      "title": "电梯里站满陌生人，为什么大家默契地盯着楼层数字？",
+      "topic_description": "狭窄的电梯轿厢把七八个陌生人塞进不足两平方米的空间，远比平时交谈的安全距离近得多，可大家既不聊天也不对视，只是整齐划一地抬头看楼层数字或低头看手机。社会学把这种默契称为“礼貌性忽视”：它并非冷漠，而是一套高密度城市生活里的无声社交协议。通过主动撤回目光关注，每个人都在向对方发出“我尊重你的私人边界，没有冒犯意图”的信号，从而迅速化解侵入私人空间的尴尬与防御心理。一旦电梯突然停电或发生异响，这套常态协议就会瞬间解除。"
+    },
+    {
+      "candidate_id": "cand_b13a422085fa",
+      "created_at": "2027-01-01T20:01:56Z",
+      "dedup_verdict": null,
+      "discipline_ids": [
+        "history_archaeology_heritage"
+      ],
+      "exploration_mode": "deepening",
+      "exploration_score": 0.750811159999,
+      "keywords": [
+        "埋藏学",
+        "保存偏差",
+        "灰坑考古",
+        "建材再利用",
+        "时间胶囊"
+      ],
+      "llm_scores": {
+        "interdisciplinary_value": 0.65,
+        "knowledge_value": 0.8,
+        "novelty_value": 0.8,
+        "reasons": "反直觉地指出宏伟石殿常被拆光、垃圾坑反而成为考古宝藏，核心是埋藏学与保存偏差：迅速掩埋隔绝氧气和后续利用，耐腐材料形成时间胶囊。机制可迁移到历史记录缺失、数据保存偏差等更一般的认知问题。对大众而言较新颖，能纠正“越宏伟越容易留存”的误解，并给出极端干旱或强酸土壤下规律翻转的边界。"
+      },
+      "primary_discipline_id": "history_archaeology_heritage",
+      "run_id": "20270101T200126Z-82be37",
+      "scoring_features": {
+        "b_mode": 0.75,
+        "n_det": 0.7788894999999,
+        "n_llm": 0.8,
+        "u_long": 0.7291666666644999,
+        "u_recent": 0.7291666666644999,
+        "v_inter": 0.65,
+        "v_know": 0.8
+      },
+      "slug_hint": "archaeology-trash-pits-vs-stone-palaces",
+      "status": "proposed",
+      "subdiscipline_ids": [
+        "archaeology",
+        "museums_cultural_heritage"
+      ],
+      "title": "为什么宏伟石殿常被拆光，反倒古代垃圾坑成了考古宝藏？",
+      "topic_description": "人们常以为越宏伟的石质宫殿越容易留存千年，但考古现场常常相反：地面上的精致石料往往早被后人拆去盖新房、修城墙，只剩地基轮廓；反倒是不起眼的灰坑、垃圾堆和烂泥井保存了最丰富的古人生活线索。这背后是埋藏学与保存偏差的作用：废弃物品被迅速掩埋后，隔绝了氧气、阳光和后续人类的再利用；而陶瓷碎片、炭化谷物和动物骨骼又极其耐腐，成了按时间层层密封的“生活快照”。当然，如果遇到极端干旱或强酸土壤，这种保存规律也会彻底翻转。"
+    },
+    {
+      "candidate_id": "cand_af4f61f90c52",
+      "created_at": "2027-01-01T20:01:56Z",
+      "dedup_verdict": null,
+      "discipline_ids": [
+        "politics_law_military_governance",
+        "economics_management"
+      ],
+      "exploration_mode": "interdisciplinary",
+      "exploration_score": 0.715040599999,
+      "keywords": [
+        "队列公平",
+        "叫号机制",
+        "公共规则",
+        "排队心理",
+        "预期确定性"
+      ],
+      "llm_scores": {
+        "interdisciplinary_value": 0.7,
+        "knowledge_value": 0.75,
+        "novelty_value": 0.55,
+        "reasons": "对比安检口与银行叫号机，揭示规则设计如何通过公平的可感知性和预期确定性降低排队焦躁。叫号机把身体抢位转化为公开电子排序，让等待者能估计时长、不必警惕插队。机制可迁移到交通拥堵、公共政策、服务流程设计。选题常见，但把等待心理与制度设计结合得较清楚，边界条件如VIP插队过多导致信任崩塌也明确。"
+      },
+      "primary_discipline_id": "politics_law_military_governance",
+      "run_id": "20270101T200126Z-82be37",
+      "scoring_features": {
+        "b_mode": 0.5,
+        "n_det": 0.78019499999995,
+        "n_llm": 0.55,
+        "u_long": 0.8239583333319249,
+        "u_recent": 0.8239583333319249,
+        "v_inter": 0.7,
+        "v_know": 0.75
+      },
+      "slug_hint": "queue-design-fairness-and-ticketing",
+      "status": "proposed",
+      "subdiscipline_ids": [
+        "public_policy_governance",
+        "management_science_engineering"
+      ],
+      "title": "没有隔离带的安检口越挤越慢，银行叫号机凭什么让人乖乖等？",
+      "topic_description": "同样是等待办事，机场或车站缺少引导的安检口常让人焦躁加塞、越挤越慢，而银行营业厅里坐着等叫号，即使时间一样长，争执也少得多。核心差别在于规则设计是否保证了“公平的可感知性”和“预期确定性”。叫号机把模糊的身体抢位转化为公开透明的电子排序，人们不必时刻紧绷神经防着有人插队，还能通过前面的人数估算等待时长，心理焦灼感大幅下降。不过，如果窗口频繁叫号却长期空着，或VIP插队过多，人们对这套规则的信任就会迅速崩塌。"
+    },
+    {
+      "candidate_id": "cand_442e4d3703a2",
+      "created_at": "2027-01-01T20:01:56Z",
+      "dedup_verdict": null,
+      "discipline_ids": [
+        "sports_leisure_lifestyle_services",
+        "agriculture_food_veterinary"
+      ],
+      "exploration_mode": "adjacent",
+      "exploration_score": 0.682743259999,
+      "keywords": [
+        "淀粉回生",
+        "水分迁移",
+        "米饭变硬",
+        "薯条变软",
+        "酥脆外壳"
+      ],
+      "llm_scores": {
+        "interdisciplinary_value": 0.6,
+        "knowledge_value": 0.8,
+        "novelty_value": 0.7,
+        "reasons": "以米饭变硬、薯条变软这一对日常对比为线索，讲清淀粉回生与水分迁移两条相反机制：米饭中糊化淀粉重排结晶挤出水分，薯条内部水汽向外迁移泡软外壳。机制可迁移到面包老化、面条复热、油炸食品回脆等厨房问题。新颖度较好，因为常见食物科普多分开讲米饭或薯条，较少把两者并置揭示同一物质在不同水分环境下的相反变化。"
+      },
+      "primary_discipline_id": "sports_leisure_lifestyle_services",
+      "run_id": "20270101T200126Z-82be37",
+      "scoring_features": {
+        "b_mode": 0.5,
+        "n_det": 0.79132199999995,
+        "n_llm": 0.7,
+        "u_long": 0.681770833331925,
+        "u_recent": 0.681770833331925,
+        "v_inter": 0.6,
+        "v_know": 0.8
+      },
+      "slug_hint": "cold-rice-hardens-fries-soggy",
+      "status": "proposed",
+      "subdiscipline_ids": [
+        "culinary_food_culture",
+        "food_science"
+      ],
+      "title": "米饭放凉会变硬，薯条放凉却变软：淀粉和水分玩了什么花样？",
+      "topic_description": "都是富含淀粉的热食物，刚出锅时一个松软、一个酥脆，可放凉十分钟后却走向了完全相反的结局：米饭发干变硬，薯条却软塌发韧。原因在于两者所处的水分环境和淀粉状态截然不同。米饭冷却时，糊化的淀粉分子重新排列结晶、挤出水分，发生“回生”而变硬；而薯条内部是高水分的泥状淀粉，刚炸好时靠极低含水率的外壳撑起酥脆感，放凉后内部水蒸气不断向外迁移，把外壳泡软。把冷薯条放进空气炸锅重新逼出表层水分，脆感就能部分回来。"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-31T20:20:45Z"
+  "updated_at": "2027-01-01T20:27:37Z"
 }

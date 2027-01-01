@@ -1,0 +1,177 @@
+{
+  "applied_at": "2027-01-01T20:27:37Z",
+  "applied_concept_ids": [
+    "cpt_048e3a2858c7",
+    "cpt_1294116cf1a3",
+    "cpt_a90f50e57e64",
+    "cpt_a9a834eb227c",
+    "cpt_c3afb2926752",
+    "cpt_ca8044c911a0"
+  ],
+  "applied_theory_ids": [
+    "thy_a0b759cd81e0"
+  ],
+  "article_id": "20270102-cinema-popcorn-price-discrimination",
+  "delta": {
+    "additional_subdiscipline_ids": [
+      "behavioral_decision_science"
+    ],
+    "concept_mappings": [],
+    "covered_theories": [
+      {
+        "description": "把影院定价解释为“低价入口＋高价配套”的两部收费结构，并说明在不能强迫购买时，影院如何用票价与零食价的组合让不同支付意愿的观众自我选择。框架同时指出该结构依赖互补品关系与封闭场景，一旦外带放开或替代品可及，高价就会被压缩。",
+        "discipline_ids": [
+          "economics_management",
+          "education_psychology_behavior"
+        ],
+        "name": "两部收费制与自我选择定价框架",
+        "related_concept_names": [
+          "两部收费制",
+          "互补品定价",
+          "支付意愿",
+          "自我选择机制",
+          "价格歧视",
+          "封闭场景"
+        ]
+      }
+    ],
+    "covered_topic_statement": "本文以影院爆米花与电影票近乎同价的现象为切口，讲清两部收费制与互补品定价如何用低价票作入口、高价零食作利润来源，支付意愿差异如何让观众在“只买票”与“票加零食”间自我选择，以及封闭观影场景与排他经营如何暂时消除替代品、支撑高价，并说明客流总量、票房分账和固定成本如何约束定价边界。",
+    "deepened_concepts": [],
+    "future_exploration_leads": [
+      "为什么同一部电影在流媒体平台上的“票价”与影院票价可以差出数倍，而影院仍能靠餐饮维持利润？",
+      "如果影院允许观众自带零食，票价与餐饮价格会如何重新组合，哪些影院会先失去利润？",
+      "航空公司用退改签条款分拣乘客，影院用爆米花分拣观众，这两种自我选择机制在信息成本和执行成本上有什么不同？",
+      "汽车影院允许自带食物却仍能经营，它的收入结构靠什么替代了封闭场景下的零食加价？"
+    ],
+    "keyword_merges": [],
+    "new_concepts": [
+      {
+        "aliases": [
+          "两部定价",
+          "two-part tariff"
+        ],
+        "description": "先收取一笔固定入门费、再按消费量收取使用费的定价结构。影院以较低票价吸引观众入场，再通过零食柜台回收利润；打印机与墨盒、游戏主机与游戏订阅、刀架与刀片都属同一骨架。其成立依赖入口商品与配套品之间的互补关系，以及配套品在消费场景中难以被替代。",
+        "discipline_ids": [
+          "economics_management"
+        ],
+        "name": "两部收费制",
+        "suggested_prerequisite_names": [
+          "互补品定价"
+        ]
+      },
+      {
+        "aliases": [
+          "willingness to pay",
+          "WTP"
+        ],
+        "description": "消费者为获得某件商品或完整体验所愿意支付的最高金额。同一瓶水在家、球场与沙漠中的支付意愿不同，原因在于替代选择改变。影院无法直接观察每位观众的支付意愿，于是用低价票加高价零食的组合让不同支付意愿的人通过购买行为自我标示。",
+        "discipline_ids": [
+          "economics_management",
+          "education_psychology_behavior"
+        ],
+        "name": "支付意愿",
+        "suggested_prerequisite_names": []
+      },
+      {
+        "aliases": [
+          "self-selection",
+          "自选择"
+        ],
+        "description": "卖方设计一组选项，让不同支付意愿或不同需求的顾客自行选择，从而在不掌握个体信息的情况下实现分拣。影院提供“只买票”与“票加零食”两种组合，价格敏感者选前者，体验偏好者选后者；航空公司用退改签限制与提前购买条件实现类似分拣。",
+        "discipline_ids": [
+          "economics_management",
+          "education_psychology_behavior"
+        ],
+        "name": "自我选择机制",
+        "suggested_prerequisite_names": [
+          "支付意愿",
+          "价格歧视"
+        ]
+      },
+      {
+        "aliases": [
+          "差别定价",
+          "price discrimination"
+        ],
+        "description": "卖方对同一商品或服务向不同支付意愿的顾客收取不同价格的定价策略。本文强调它不是贬义标签，而是一种按支付意愿分拣人群的机制：影院不需要知道每个人的支付上限，只需让顾客在“只买票”和“票加零食”之间自己选边，从而让愿意多付的人多付。",
+        "discipline_ids": [
+          "economics_management"
+        ],
+        "name": "价格歧视",
+        "suggested_prerequisite_names": [
+          "支付意愿"
+        ]
+      },
+      {
+        "aliases": [
+          "complementary pricing",
+          "互补品策略"
+        ],
+        "description": "对必须或适合搭配使用的商品组合进行定价的策略。电影票与爆米花、打印机与墨盒、游戏主机与游戏订阅都是互补品：入口商品定低价以扩大用户基础，配套品定高价以回收利润。互补品的需求相互带动，因此配套品的销量主要由入口商品的消费量决定。",
+        "discipline_ids": [
+          "economics_management"
+        ],
+        "name": "互补品定价",
+        "suggested_prerequisite_names": []
+      },
+      {
+        "aliases": [
+          "封闭消费场景",
+          "captive setting"
+        ],
+        "description": "消费者在一段时间内处于难以离开或难以获得外部替代品的环境，例如电影放映中的影厅。影院通过限制外带、把零食柜台放在唯一方便的位置，在观影两小时内制造短期独家经营，使替代选择暂时消失、零食需求对价格变得不敏感，从而支撑高价。",
+        "discipline_ids": [
+          "economics_management"
+        ],
+        "name": "封闭场景",
+        "suggested_prerequisite_names": []
+      }
+    ],
+    "new_relations": [
+      {
+        "object_concept_name": "价格歧视",
+        "rationale": "理解价格歧视需要先理解不同顾客的支付意愿存在差异。",
+        "relation_type": "prerequisite_of",
+        "subject_concept_name": "支付意愿"
+      },
+      {
+        "object_concept_name": "自我选择机制",
+        "rationale": "自我选择机制的设计前提是顾客支付意愿不同且卖方无法直接观察。",
+        "relation_type": "prerequisite_of",
+        "subject_concept_name": "支付意愿"
+      },
+      {
+        "object_concept_name": "两部收费制",
+        "rationale": "两部收费制依赖入口商品与配套品之间的互补关系。",
+        "relation_type": "prerequisite_of",
+        "subject_concept_name": "互补品定价"
+      },
+      {
+        "object_concept_name": "互补品定价",
+        "rationale": "影院票与零食、打印机与墨盒都是两部收费制与互补品定价的共同案例。",
+        "relation_type": "related_to",
+        "subject_concept_name": "两部收费制"
+      },
+      {
+        "object_concept_name": "价格歧视",
+        "rationale": "自我选择是影院实施价格歧视、按支付意愿分拣顾客的具体机制。",
+        "relation_type": "part_of",
+        "subject_concept_name": "自我选择机制"
+      },
+      {
+        "object_concept_name": "价格歧视",
+        "rationale": "封闭场景暂时消除替代品，使高价零食的价格歧视设计得以维持。",
+        "relation_type": "related_to",
+        "subject_concept_name": "封闭场景"
+      },
+      {
+        "object_concept_name": "封闭场景",
+        "rationale": "两部收费制在影院中依赖封闭场景来防止配套品被外部低价替代。",
+        "relation_type": "applies_to",
+        "subject_concept_name": "两部收费制"
+      }
+    ]
+  },
+  "run_id": "20270101T200126Z-82be37",
+  "schema_version": 1
+}

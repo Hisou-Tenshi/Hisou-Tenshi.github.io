@@ -27,6 +27,15 @@
       "created_from_article_id": "20261230-yellow-light-dilemma-zone",
       "keyword_id": "kw_8ed21db8a9"
     },
+    "互补品定价": {
+      "aliases": [],
+      "article_ids": [
+        "20270102-cinema-popcorn-price-discrimination"
+      ],
+      "canonical": "互补品定价",
+      "created_from_article_id": "20270102-cinema-popcorn-price-discrimination",
+      "keyword_id": "kw_048e3a2858"
+    },
     "交通规则": {
       "aliases": [],
       "article_ids": [
@@ -53,6 +62,15 @@
       "canonical": "仪式",
       "created_from_article_id": "20261228-ritual-performativity-identity",
       "keyword_id": "kw_d41be15e31"
+    },
+    "价格歧视": {
+      "aliases": [],
+      "article_ids": [
+        "20270102-cinema-popcorn-price-discrimination"
+      ],
+      "canonical": "价格歧视",
+      "created_from_article_id": "20270102-cinema-popcorn-price-discrimination",
+      "keyword_id": "kw_ca8044c911"
     },
     "伤口电场": {
       "aliases": [],
@@ -107,6 +125,15 @@
       "canonical": "大语言模型",
       "created_from_article_id": "20261226-llm-hallucination-overfitting-prior",
       "keyword_id": "kw_94b8d2ab62"
+    },
+    "封闭场景": {
+      "aliases": [],
+      "article_ids": [
+        "20270102-cinema-popcorn-price-discrimination"
+      ],
+      "canonical": "封闭场景",
+      "created_from_article_id": "20270102-cinema-popcorn-price-discrimination",
+      "keyword_id": "kw_a90f50e57e"
     },
     "建筑声学": {
       "aliases": [],
@@ -243,6 +270,15 @@
       "created_from_article_id": "20261227-bronze-disease-chloride-corrosion",
       "keyword_id": "kw_82213712d6"
     },
+    "爆米花经济": {
+      "aliases": [],
+      "article_ids": [
+        "20270102-cinema-popcorn-price-discrimination"
+      ],
+      "canonical": "爆米花经济",
+      "created_from_article_id": "20270102-cinema-popcorn-price-discrimination",
+      "keyword_id": "kw_ea0d7e887b"
+    },
     "甲烷排放": {
       "aliases": [],
       "article_ids": [
@@ -287,6 +323,15 @@
       "canonical": "社会事实",
       "created_from_article_id": "20261228-ritual-performativity-identity",
       "keyword_id": "kw_d1e0517384"
+    },
+    "票房分账": {
+      "aliases": [],
+      "article_ids": [
+        "20270102-cinema-popcorn-price-discrimination"
+      ],
+      "canonical": "票房分账",
+      "created_from_article_id": "20270102-cinema-popcorn-price-discrimination",
+      "keyword_id": "kw_3b5cfc8bb9"
     },
     "离子电流": {
       "aliases": [],
@@ -416,5 +461,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-31T20:20:45Z"
+  "updated_at": "2027-01-01T20:27:37Z"
 }

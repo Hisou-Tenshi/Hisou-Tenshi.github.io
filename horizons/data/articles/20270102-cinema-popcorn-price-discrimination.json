@@ -1,0 +1,383 @@
+{
+  "article_id": "20270102-cinema-popcorn-price-discrimination",
+  "body_markdown": "站在影院柜台前，你很容易撞见一个价格上的怪事：一张电影票也许三四十元，一桶小号爆米花加一杯可乐也差不多三四十元。门外便利店的可乐只卖几块钱，街边也不见十元爆米花摊开到影院门口。更奇怪的是，没有人逼你买。为什么一份膨化食品能和一张电影票平起平坐？\n\n答案不是爆米花忽然变高级了，而是电影院售卖的并不是“一部电影”和“一桶零食”两样无关的东西。它售卖的是一段大约两小时、离开柜台后很难临时换替代品的观影体验。爆米花的价格，是这段体验的账单的另一半。\n\n## 票和爆米花，是一套体验的两半\n如果只看原料，爆米花的成本很低；但价格并不主要由原料决定。把票和爆米花放在一起看，它们是一对互补品：有了电影票，爆米花才成为观影氛围的一部分；爆米花的销量也主要被观影人次带动。打印机便宜、墨盒贵，游戏主机便宜、游戏和订阅贵，刀架便宜、刀片贵，都是同一个骨架：先用低门槛的入口商品把使用者拉进来，再用配套品回收利润。经济学家把这种结构称为两部收费制——先付一笔固定费进门，再在消费中按选择付使用费。[^src_1cf7bb4e54f9][^src_1071f8e8a7fc]\n\n但影院与剃须刀有一个重要区别：刀片几乎是必需耗材，爆米花却可以不吃。于是问题变成：影院如何在不能强迫每个人买的情况下，让愿意多付的人自己多付？\n\n## 让顾客自己举手的定价\n这里需要先弄清一个词：支付意愿。同一瓶水，在家、在球场、在沙漠里，你愿意付的钱可能完全不同。改变的不是水的成本，而是你面前的替代选择。不同观众为“电影＋爆米花”的完整体验愿意付的钱也不同。影院看不到你心里的数字，直接问也不可靠。低价票加高价零食的组合，相当于一种自我选择：对价格较敏感的观众可以只买票进场；对体验更在意、支付意愿更高的人，会走向零食柜台，用购买行为把自己标示出来。价格歧视在这里不是骂人的标签，而是一种把人群按支付意愿分开的机制。[^src_1cf7bb4e54f9] 它不需要影院知道每个人的上限，只需要让顾客在“只买票”和“票加零食”之间自己选边。\n\n这有点像同一班飞机上，邻座乘客可能付了完全不同的票价。航空公司无法逐一知道你有多赶时间，于是用退改签限制、提前购买时间等条件，让时间灵活的人选低价票，让必须飞的人选高价票。影院没有那么多合同条款，却有更简单的分拣器：那桶摆在放映厅入口旁的爆米花。\n\n这一连串机制可以缩成一条线：\n\n[[visual:flow]]\n\n## 那扇门把替代选择关掉了\n不过，光有“低价入口＋高价配套”还不够。如果影院门口有十元爆米花摊，或外卖能随时送到座位，这个设计立刻会漏气。爆米花能卖得贵，还因为观影那两小时是一个封闭场景。影院通过禁止或限制外带、把零食柜台放在唯一方便的位置，实际上创造了短期的独家经营。[^src_1b5456dcd17f] 观众并非失去理性，而是那段时间里折返出去的成本太高：电影正在放映，离开既错过剧情，也损失时间。替代选择暂时消失，零食需求对价格就不那么敏感。换句话说，贵的不是玉米本身，而是那两小时内买不到便宜替代品的位置和时间。\n\n为什么门口不见便宜摊？不是因为摊主不会做爆米花，而是影院人流最密集的那段通道本身就是极宝贵的零售位置。要进入大厅或门廊，摊主需要租约或许可；影院若把最赚钱的餐饮位置租给低价竞争者，等于放弃自己回收利润的通道。排他安排要稳定，往往需要合同与分成配合。[^src_1b5456dcd17f]\n\n还应看到，票房收入不会完整地留在影院手里。片方和发行方要按合同分成，电影票的毛收入不等于影院的净收入。零食柜台则更像影院自己的零售生意，运营上被当作由观影人次驱动的模块，与排片、备货和人工计划联动。[^src_0dd3952066ef] 这种差别让影院有动力把注意力放在食品饮料上：票款热闹，零食是更接近自己能经营的现金。\n\n## 为什么不定得更贵？\n如果爆米花贵到吓跑观众，损失的不只是零食销量，而是整场人流。高价零食虽然能筛选支付意愿，但前提是电影票仍能把足够多的人请进门。票价和零食价合起来，是观众心里的一笔总账。若爆米花贵到让整趟消费显得不值，部分观众会减少观影频次，甚至换个影院或在家看流媒体。爆米花的定价，其实是在为整段体验定门槛；它可以把一部分人的钱多收上来，但不能把原本愿意买票的人推走。高毛利也不等于净利润：柜台后面还有租金、设备、人工、损耗和卖不掉的库存。客流不足时，看起来很高的毛利也可能被固定成本吃掉。影院真正要盘算的，是客流带来的整体收入，而不是单桶爆米花的进价与售价之差。\n\n## 边界在哪里\n这套机制有清晰的适用条件。汽车影院、独立影院、高端影院并不都长同一副面孔：汽车影院可能允许自带食物；独立影院在流媒体竞争下更强调现场沉浸感。[^src_a6f28b966bb6] 一旦外带放开、周边便利店足够近，或外卖能轻易进影厅，观众对零食的需求弹性上升，高价就会被压缩。外部冲击会改变影院收入的持续性，票价与零食的组合也会随之调整。[^src_846852ca4622] 这正是为什么“打印机便宜、墨盒贵”不能原样搬到影院：墨盒有技术和专利锁定，爆米花没有；爆米花的锁定只有那两小时和那扇门。\n\n目前也不容易严格切分，高价中有多少来自支付意愿筛选，多少只是封闭场景下的垄断加价；两者在现实里常常混在一起。走出影厅再看，爆米花又变回普通玉米膨化食品。它贵的不是玉米，也不是糖浆，而是电影票把它带进的那个短暂封闭情境，以及低票价与高零食价分开的价格结构。下次你站在柜台前，也许可以这样想：你是否买下那桶爆米花，其实是在替自己回答——这一次，我愿意为完整的两小时体验多付多少钱。",
+  "concept_ids": [
+    "cpt_048e3a2858c7",
+    "cpt_1294116cf1a3",
+    "cpt_a90f50e57e64",
+    "cpt_a9a834eb227c",
+    "cpt_c3afb2926752",
+    "cpt_ca8044c911a0"
+  ],
+  "credits": {
+    "author": "deepseek-v4-pro",
+    "editors": [
+      "deepseek-v4-pro"
+    ],
+    "planners": [
+      "gemini-4-helium",
+      "deepseek-v4-pro"
+    ]
+  },
+  "discipline_ids": [
+    "economics_management",
+    "education_psychology_behavior"
+  ],
+  "discipline_weights": {
+    "economics_management": 0.5,
+    "education_psychology_behavior": 0.5
+  },
+  "evidence_source_ids": [
+    "src_2971d9507516",
+    "src_a6f28b966bb6",
+    "src_846852ca4622",
+    "src_0dd3952066ef"
+  ],
+  "exploration_mode": "deepening",
+  "foundational_source_ids": [
+    "src_1cf7bb4e54f9",
+    "src_1071f8e8a7fc",
+    "src_39af560f3090",
+    "src_1b8fc65befc7",
+    "src_1b5456dcd17f",
+    "src_e4022a471614"
+  ],
+  "html_path": "articles/20270102-cinema-popcorn-price-discrimination/index.html",
+  "keywords": [
+    "价格歧视",
+    "互补品定价",
+    "票房分账",
+    "封闭场景",
+    "爆米花经济"
+  ],
+  "learning_objectives": [
+    "解释低价电影票与高价零食如何共同构成互补品定价结构，并在现有证据下明确这一结构只是有条件的解释，而非影院有意的价格歧视设计。",
+    "解释为什么在观影两小时的封闭场景中替代选择减少能让影院零食价格高于便利店，并说明禁止外带和短期排他经营如何支撑这一价格差。",
+    "区分毛利与净利润，说明爆米花高价虽可能来自支付意愿筛选的自我选择，但价格仍受观影人次以及租金、人工、损耗等固定成本约束。",
+    "判断高价零食中支付意愿筛选的解释只是有条件假说，并在现有证据与材料范围内说明不能把它与封闭场景下的垄断加价完全分开。",
+    "说明在外带放开、周边便利店增加或流媒体竞争增强时，影院高价零食所依赖的封闭场景和客流条件如何减弱，并指出其对价格的约束。"
+  ],
+  "publish_date": "2027-01-02",
+  "published_at": "2027-01-01T20:27:37Z",
+  "questions": [],
+  "run_id": "20270101T200126Z-82be37",
+  "schema_version": 1,
+  "slug": "cinema-popcorn-price-discrimination",
+  "sources": [
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Yang, Zheng"
+      ],
+      "container_title": "UKnowledge (University of Kentucky)",
+      "credibility_tier": "high",
+      "doi": "10.13023/etd.2019.317",
+      "http_status": 200,
+      "published_year": 2019,
+      "retrieved_at": "2027-01-01T20:11:50Z",
+      "source_category": "foundational",
+      "source_id": "src_1cf7bb4e54f9",
+      "source_kind": "journal_paper",
+      "title": "Price Discrimination on Complementary Goods",
+      "url": "https://doi.org/10.13023/etd.2019.317",
+      "url_reachable": true,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Reiko Aoki",
+        "John Small"
+      ],
+      "container_title": "Institutional Repositories DataBase (IRDB)",
+      "credibility_tier": "low",
+      "doi": null,
+      "http_status": 200,
+      "published_year": 2010,
+      "retrieved_at": "2027-01-01T20:11:50Z",
+      "source_category": "foundational",
+      "source_id": "src_1071f8e8a7fc",
+      "source_kind": "dataset_report",
+      "title": "The Economics of Number Portability: Switching Costs and Two-Part Tariffs",
+      "url": "https://hit-u.repo.nii.ac.jp/records/2054543",
+      "url_reachable": true,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": false
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "H. Spencer Banzhaf",
+        "Kyle Magnum"
+      ],
+      "container_title": "Working paper",
+      "credibility_tier": "medium",
+      "doi": "10.3386/w25699",
+      "http_status": 200,
+      "published_year": 2019,
+      "retrieved_at": "2027-01-01T20:11:50Z",
+      "source_category": "foundational",
+      "source_id": "src_39af560f3090",
+      "source_kind": "dataset_report",
+      "title": "Capitalization as a Two-Part Tariff: The Equilibrium Structure of Housing Prices",
+      "url": "https://doi.org/10.3386/w25699",
+      "url_reachable": true,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Yann Ménière",
+        "Sarah Parlane"
+      ],
+      "container_title": "Information Economics and Policy",
+      "credibility_tier": "high",
+      "doi": "10.1016/j.infoecopol.2009.10.003",
+      "http_status": 200,
+      "published_year": 2009,
+      "retrieved_at": "2027-01-01T20:11:50Z",
+      "source_category": "foundational",
+      "source_id": "src_1b8fc65befc7",
+      "source_kind": "journal_paper",
+      "title": "Decentralized licensing of complementary patents: Comparing the royalty, fixed-fee and two-part tariff regimes",
+      "url": "https://doi.org/10.1016/j.infoecopol.2009.10.003",
+      "url_reachable": true,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Gangshu George Cai",
+        "Yue Dai",
+        "Sean X. Zhou"
+      ],
+      "container_title": "Marketing Science",
+      "credibility_tier": "high",
+      "doi": "10.1287/mksc.1110.0688",
+      "http_status": 403,
+      "published_year": 2011,
+      "retrieved_at": "2027-01-01T20:11:50Z",
+      "source_category": "foundational",
+      "source_id": "src_1b5456dcd17f",
+      "source_kind": "journal_paper",
+      "title": "Exclusive Channels and Revenue Sharing in a Complementary Goods Market",
+      "url": "https://doi.org/10.1287/mksc.1110.0688",
+      "url_reachable": false,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Sissel Jensen"
+      ],
+      "container_title": "International Journal of Industrial Organization",
+      "credibility_tier": "high",
+      "doi": "10.1016/j.ijindorg.2007.02.004",
+      "http_status": 200,
+      "published_year": 2007,
+      "retrieved_at": "2027-01-01T20:11:50Z",
+      "source_category": "foundational",
+      "source_id": "src_e4022a471614",
+      "source_kind": "journal_paper",
+      "title": "Two-part tariffs with quality degradation",
+      "url": "https://doi.org/10.1016/j.ijindorg.2007.02.004",
+      "url_reachable": true,
+      "used_for": "提供本文基础概念框架与教材级原理背景",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Retsef Levi",
+        "Georgia Perakis",
+        "Cong Shi",
+        "Wei Sun"
+      ],
+      "container_title": "Production and Operations Management",
+      "credibility_tier": "high",
+      "doi": "10.1111/poms.13128",
+      "http_status": 403,
+      "published_year": 2020,
+      "retrieved_at": "2027-01-01T20:11:50Z",
+      "source_category": "evidence",
+      "source_id": "src_2971d9507516",
+      "source_kind": "journal_paper",
+      "title": "Strategic Capacity Planning Problems in Revenue‐Sharing Joint Ventures",
+      "url": "https://doi.org/10.1111/poms.13128",
+      "url_reachable": false,
+      "used_for": "支撑本文核心机制、实验事实与证据论述",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Isabel S. Cruz"
+      ],
+      "container_title": "Clark Digital Commons (Clark University)",
+      "credibility_tier": "low",
+      "doi": null,
+      "http_status": 200,
+      "published_year": 2018,
+      "retrieved_at": "2027-01-01T20:11:50Z",
+      "source_category": "evidence",
+      "source_id": "src_a6f28b966bb6",
+      "source_kind": "journal_paper",
+      "title": "The Rise, Fall, and Revival of the Moviegoing Experience: The Viability of Independent Theatres in a Multiplex World",
+      "url": "https://commons.clarku.edu/idce_masters_papers/209",
+      "url_reachable": true,
+      "used_for": "支撑本文核心机制、实验事实与证据论述",
+      "verified_doi": false
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Francisco José Gil Ruiz",
+        "Luis Alberiko Gil-Alana",
+        "María Hernández Herrera",
+        "Raquel Ayestarán-Crespo"
+      ],
+      "container_title": "Humanities and Social Sciences Communications",
+      "credibility_tier": "high",
+      "doi": "10.1057/s41599-023-02563-4",
+      "http_status": 200,
+      "published_year": 2024,
+      "retrieved_at": "2027-01-01T20:11:50Z",
+      "source_category": "evidence",
+      "source_id": "src_846852ca4622",
+      "source_kind": "journal_paper",
+      "title": "A look at the Spanish film industry and its level of persistence",
+      "url": "https://doi.org/10.1057/s41599-023-02563-4",
+      "url_reachable": true,
+      "used_for": "支撑本文核心机制、实验事实与证据论述",
+      "verified_doi": true
+    },
+    {
+      "access_level": "fulltext",
+      "authors": [
+        "Katherine Goff Inglis"
+      ],
+      "container_title": null,
+      "credibility_tier": "high",
+      "doi": "10.32920/ryerson.14644209",
+      "http_status": 200,
+      "published_year": 2021,
+      "retrieved_at": "2027-01-01T20:11:50Z",
+      "source_category": "evidence",
+      "source_id": "src_0dd3952066ef",
+      "source_kind": "journal_paper",
+      "title": "Demand driven operations management in motion picture exhibition",
+      "url": "https://doi.org/10.32920/ryerson.14644209",
+      "url_reachable": true,
+      "used_for": "支撑本文核心机制、实验事实与证据论述",
+      "verified_doi": true
+    }
+  ],
+  "subdiscipline_ids": [
+    "economics",
+    "marketing",
+    "behavioral_decision_science"
+  ],
+  "summary": "从电影票与爆米花几乎同价的现象出发，解释低价电影票如何充当入口、封闭观影场景如何充当屏障，以及高价零食可能让不同支付意愿的观众自我筛选，并说明这套定价在哪些条件下会失效。",
+  "teaching_spec": {
+    "case_complexity": 2,
+    "concept_intro_rate": 1,
+    "derivation_depth": 3,
+    "formalism_level": 1,
+    "interdisciplinary_extension_depth": 2,
+    "intuition_anchors": [
+      "剃须刀架便宜、刀片贵是文献用两部收费制解释过的互补品案例；可用它入门，但需点明刀片是必需耗材，爆米花是可选消费，影院零食的锁定只靠场景与规则。",
+      "瓶装水在家、球场和沙漠中的支付意愿不同，可作为“价格不是成本标签，而是替代选择塑造”的直觉导入；仅作导入，不直接证明影院定价。",
+      "机场安检后餐饮区通常比市区贵，可提示封闭场景下替代选择减少会扩大定价空间；但它不来自本材料来源，且旅客时间压力与影院不同，只能当引入现象，不能当作影院证据。"
+    ],
+    "max_new_concepts": 5,
+    "misconceptions_to_preempt": [
+      "“爆米花原料便宜，所以卖得贵就是暴利”——纠正：原料成本低只表示毛利可能高，不等于净利润高，且价格还受客流与替代选择约束。",
+      "“影院只是趁封闭场景乱涨价”——纠正：封闭场景扩大了定价空间，但低价票加高价零食也可被理解为有条件的定价结构；现有材料不能证明影院有意的价格歧视，也不等同漫天要价。",
+      "“爆米花越贵影院越赚”——纠正：价格过高会减少观影人次，影院受整体客流与固定成本约束。",
+      "“所有影院都靠爆米花暴利”——纠正：独立、汽车、高端影院差异大，汽车影院甚至可自带食物，机制有明确边界。"
+    ],
+    "plain_language_emphasis": false,
+    "prereq_explanation_depth": 1,
+    "prerequisites_to_bridge": [
+      {
+        "bridge_hint": "用同一航班不同票价或学生票说明同一服务对不同人收不同价；然后回到影院，说明购买高价零食可以被解释为自我选择，但文章应写明现有材料无法直接证明影院有意做此设计。",
+        "name": "价格歧视/差别定价",
+        "why_needed": "讲到高支付意愿观众可能通过购买零食自我选择时，需先澄清价格歧视不是贬义，而是一种按支付意愿划分的机制。"
+      },
+      {
+        "bridge_hint": "用剃须刀架便宜、刀片贵作入门类比：先用低门槛商品把人拉进来，再从配套品回收利润；同时指出爆米花不是必需耗材，类比有边界。",
+        "name": "互补品与互补品定价",
+        "why_needed": "理解低价票和零食为何是一个整体策略，需要互补品概念。"
+      },
+      {
+        "bridge_hint": "用一瓶水在家、球场和沙漠的主观价值差异说明：价格不是商品成本标签，而是情境与替代选择塑造的；影院观众对完整体验的支付意愿不同。",
+        "name": "支付意愿",
+        "why_needed": "区分票价和零食价为何能针对不同顾客，需要先理解支付意愿受情境和替代选择影响。"
+      },
+      {
+        "bridge_hint": "先区分电影票的票面收入与影院实际可支配收入：片方、发行方要分成，而零食更接近影院自有零售；不写具体分成比例，因为材料未提供可比数字。",
+        "name": "票房分账",
+        "why_needed": "理解影院为什么更关注零食收入，需要知道票房收入并不都归影院。"
+      },
+      {
+        "bridge_hint": "用机场安检后餐饮区作类比：替代少、移动成本高、经营权集中；对影院应看作有限类比，因为它还取决于禁止外带的实际执行和周边环境。",
+        "name": "封闭场景与经营权限制",
+        "why_needed": "解释门口为何没有便宜摊位，需要触及竞争为何被隔断。"
+      }
+    ],
+    "profile_confidence_band": "low"
+  },
+  "theory_ids": [
+    "thy_a0b759cd81e0"
+  ],
+  "title": "电影院里的爆米花，为什么能卖成一顿正餐？",
+  "topic": {
+    "dedup_angle": "从影院把爆米花与可乐卖得比正餐还贵的反常现象切入，追问封闭场景如何把低毛利的电影票变成筛选支付意愿的钩子。",
+    "dedup_category": "brand_new",
+    "exploration_mode": "deepening",
+    "origin_candidate_id": "cand_78fa3e607f47",
+    "primary_discipline_id": "economics_management",
+    "selected_run_id": "20270101T200126Z-82be37",
+    "selection_score": 0.85143872,
+    "title": "电影院的爆米花为什么卖得比正餐还贵？",
+    "topic_description": "一张电影票只卖几十元，旁边的爆米花和可乐却能卖到同样价格，而且影院门口很少见便宜爆米花店抢生意。这并非简单的漫天要价，而是影院利用封闭场景和互补品定价进行价格歧视：电影本身是吸引客流的钩子，高毛利零食则用来筛选对体验更敏感、支付意愿更高的顾客。同时，片方分账主要针对票房，零食收入几乎全归影院，进一步推高了影院把重心放在餐饮上的动力。一旦允许观众随意自带外卖，或周边便利店足够近，这套定价机制就会被削弱。",
+    "topic_id": "cand_78fa3e607f47"
+  },
+  "url_path": "/horizons/articles/20270102-cinema-popcorn-price-discrimination/",
+  "visuals": [
+    {
+      "caption": "",
+      "id": "flow",
+      "items": [
+        {
+          "detail": "先让更多观众进到影院，像低门槛的固定入场费。",
+          "label": "低价电影票",
+          "value": null
+        },
+        {
+          "detail": "观影期间外带被限制，附近便宜替代品很难即时进入。",
+          "label": "封闭场景",
+          "value": null
+        },
+        {
+          "detail": "想获得完整体验的观众自愿购买高价爆米花和可乐。",
+          "label": "可选零食",
+          "value": null
+        },
+        {
+          "detail": "零食承担起在票房之外回收利润的角色。",
+          "label": "配套品回收利润",
+          "value": null
+        }
+      ],
+      "kind": "steps",
+      "source_id": "src_1cf7bb4e54f9",
+      "title": "高价爆米花的形成顺序",
+      "unit": ""
+    }
+  ]
+}
